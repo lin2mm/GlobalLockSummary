@@ -1,0 +1,66 @@
+---
+title: "LOQED LOQED Touch Smart Lock Architecture Teardown & Retrofit Analysis"
+description: "In-depth engineering teardown of LOQED LOQED Touch Smart Lock, covering physical dimensions, mounting mechanics, torque benchmark conditions, and generational evolution."
+slug: "competitors-loqed-touch.html"
+lang: "en"
+---
+
+<div class="category-top-nav" style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px; padding-bottom: 12px; border-bottom: 1px solid #e2e8f0;">
+  <a class="category-top-nav__back" href="/en/competitors" style="text-decoration: none; font-size: 0.88rem; font-weight: 600; color: #0f172a;">
+    &larr; Back to Competitor Overview
+  </a>
+  <span style="font-size: 0.82rem; color: #64748b; font-family: ui-monospace, monospace;">TEARDOWN &middot; CC BY 4.0</span>
+</div>
+
+<div class="overview-header" style="background: #0f172a; color: #ffffff; padding: 24px; border-radius: 8px; margin-bottom: 24px;">
+  <div style="display: flex; align-items: center; gap: 12px; margin-bottom: 12px;">
+    <img src="/assets/img/brands/loqed.svg" alt="LOQED icon" width="36" height="36"/>
+    <span style="font-size: 0.82rem; font-weight: 700; color: #38bdf8; text-transform: uppercase;">
+      LOQED · Heavy-Duty Multipoint Euro Cylinder Smart Lock
+    </span>
+  </div>
+  <h1 style="margin: 0 0 10px; font-size: 1.75rem; font-weight: 800; letter-spacing: -0.02em; color: #ffffff;">LOQED LOQED Touch Smart Lock</h1>
+  <p style="margin: 0; font-size: 0.94rem; color: #cbd5e1; line-height: 1.5; max-width: 820px;">
+    Design Philosophy: <b>Engineered for heavy European multipoint mortise doors, 100% keyless with SKG 3-star high security rating</b>
+  </p>
+</div>
+
+<div style="background: #eff6ff; border: 1px solid #bfdbfe; border-radius: 6px; padding: 10px 14px; margin-bottom: 20px; font-size: 0.84rem;">
+  📊 View 2022 Cross-Benchmark Historical Snapshot (Dimensions, Compatibility Matrix, Battery Life):
+  <a href="/en/competitors#tedee-2022-snapshot" style="color: #2563eb; text-decoration: underline; font-weight: 600; margin-left: 6px;">
+    View 2022 Benchmark Snapshot &rarr;
+  </a>
+</div>
+
+<h2 id="key-specs">1. Key Engineering Specifications</h2>
+
+<div style="background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 8px; padding: 18px 20px; margin-bottom: 24px;">
+  <ul style="font-size: 0.88rem; color: #334155; line-height: 1.8; margin: 0; padding-left: 20px;">
+    <li><b>Physical Dimensions:</b> Indoor: 284 × 60 × 29 mm; Outdoor: 51 × 51 × 11 mm</li>
+    <li><b>Mounting Interface:</b> Replaces original Euro cylinder with integrated high-strength security escutcheon</li>
+    <li><b>Lock Compatibility:</b> European DIN 18251 multipoint mortise locks (PZ 72/92 mm)</li>
+    <li><b>Nominal Torque:</b> ≥ 2.0 N·m (engineered for European 3-point/5-point multipoint locks)</li>
+    <li><b>Power & Battery Life:</b> 8x AA alkaline batteries (nominal 9-12 months)</li>
+    <li><b>Radio Protocols:</b> Built-in Wi-Fi 2.4GHz, BLE 5.0</li>
+  </ul>
+</div>
+
+<h2 id="version-iterations">2. Generational Evolution History</h2>
+
+<div style="background: #ffffff; border: 1px solid #e2e8f0; border-radius: 8px; padding: 18px 20px; margin-bottom: 24px;">
+  <ol style="font-size: 0.88rem; color: #334155; line-height: 1.8; margin: 0; padding-left: 20px;">
+    <li><b>2021-02 (LOQED Touch Launch):</b> Dutch team unveils first 100% keyless smart lock with SKG*** security certification</li><li><b>2023-05 (Firmware Multipoint Adaptation):</b> Dynamic current compensation for seasonal thermal door warping</li>
+  </ol>
+</div>
+
+<h2 id="engineering-takeaways">3. Retrofit Engineering Implications</h2>
+
+<div style="background: #f1f5f9; border-left: 4px solid #2563eb; border-radius: 0 8px 8px 0; padding: 16px 20px; margin-bottom: 24px;">
+  <ul style="font-size: 0.88rem; color: #1e293b; line-height: 1.7; margin: 0; padding-left: 20px;">
+    <li><b>Multipoint Torque Overhead:</b> Driving multi-point locking pins requires ≥2.0 N·m peak torque and robust 8x AA power bank.</li><li><b>Integrated Escutcheon Structural Anchorage:</b> Bolting through the door prevents torque reaction tilt inherent in adhesive retrofit units.</li><li><b>Keyless Emergency Fallback:</b> Eliminating keys requires external 9V jump-start terminals and failsafe capacitive bypass.</li>
+  </ul>
+</div>
+
+<div style="padding: 12px 16px; background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 6px; font-size: 0.84rem; color: #475569;">
+  Official Source: <a href="https://loqed.com/en/loqed-touch-smart-lock/" target="_blank" rel="noopener noreferrer" style="color: #2563eb; text-decoration: underline;">LOQED Touch Official Technical Datasheet & SKG Certificate &nearr;</a>
+</div>
