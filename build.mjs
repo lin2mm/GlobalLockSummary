@@ -1953,6 +1953,14 @@ Sitemap: ${BASE_URL}/sitemap.xml
   if (existsSync(join(ROOT, 'public'))) cpSync(join(ROOT, 'public'), OUT, { recursive: true });
 
   // Copy content/data/pages to _site/data/pages for machine-readable JSON mirrors
+  // Copy content/catalog/retrofit-index.json to _site/data/retrofit-index.json
+  const retrofitIndexSrc = join(CONTENT, 'catalog', 'retrofit-index.json');
+  const retrofitIndexDst = join(OUT, 'data', 'retrofit-index.json');
+  if (existsSync(retrofitIndexSrc)) {
+    mkdirSync(join(OUT, 'data'), { recursive: true });
+    writeFileSync(retrofitIndexDst, readFileSync(retrofitIndexSrc));
+  }
+
   const pagesDataSrc = join(CONTENT, 'data', 'pages');
   const pagesDataDst = join(OUT, 'data', 'pages');
   if (existsSync(pagesDataSrc)) {
@@ -2037,7 +2045,7 @@ function buildLlmsTxt() {
     'euro-locks-catalog.html': lang === 'zh' ? '欧洲 22 款实物锁型实拍图谱' : 'European 22 Physical Lock Models Catalog',
     'tedee-2022-smart-locks-compared.html': lang === 'zh' ? 'Tedee 2022 智能锁对比整理' : 'Tedee 2022 Smart Locks Comparison Matrix',
   };
-  for (const slug of ['identify.html', 'measure.html', 'photo.html', 'euro-locks-overview.html', 'design-guide.html', 'sources-confidence.html', 'euro-locks-catalog.html', 'tedee-2022-smart-locks-compared.html']) {
+  for (const slug of ['identify.html', 'measure.html', 'photo.html', 'euro-locks-overview.html', 'design-guide.html', 'sources-confidence.html', 'retrofit-index.html', 'euro-locks-catalog.html', 'tedee-2022-smart-locks-compared.html']) {
     if (existsFor(lang, slug)) {
       const prettyPath = toPrettyUrl(`/${urlFor(lang, slug)}`);
       L.push(`- [${entryLabels[slug]}](${prettyPath}): ${lang === 'zh' ? '欧洲锁型实拍图谱、1:1 剖面图与尺寸兼容矩阵' : 'European lock catalog, proportional schematics and compatibility matrix'}`);
@@ -2047,6 +2055,7 @@ function buildLlmsTxt() {
     L.push('- [欧洲锁型总览 JSON 数据镜像](/data/pages/euro-locks-overview.zh.json): 标题大纲、核心入口、设计矩阵、图片清单与来源规范');
   } else {
     L.push('- [European Locks Overview JSON Mirror](/data/pages/euro-locks-overview.en.json): Machine-readable outline, design matrix, images, and literature citations');
+    L.push('- [Retrofit Master Index JSON Mirror](/data/retrofit-index.json): 9-branch engineering taxonomy, confidence tags, and links');
   }
   L.push('');
   L.push(lang === 'zh' ? '## 改造设计' : '## Retrofit design');

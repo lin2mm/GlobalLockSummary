@@ -1,0 +1,403 @@
+[
+  {
+    "id": "node-0",
+    "name": { "zh": "0 范围与边界", "en": "0 Scope & Boundaries" },
+    "summary": { "zh": "明确改装可行域，不承诺一把锁适配全部门，逃生门与防火门暂不支持。", "en": "Defines feasible retrofit domain. No one-size-fits-all claims. Panic/fire exits unsupported." },
+    "tier": "A",
+    "status": { "zh": "已核实", "en": "Verified" },
+    "children": [
+      {
+        "id": "node-0-1",
+        "name": { "zh": "支持与不支持范围", "en": "Supported vs Unsupported Scope" },
+        "link": "/zh/design-guide#branch-1",
+        "linkEn": "/en/design-guide#branch-1",
+        "status": { "zh": "已核实", "en": "Verified" },
+        "tier": "A"
+      },
+      {
+        "id": "node-0-2",
+        "name": { "zh": "逃生门与防火门 (暂不支持需单独评估)", "en": "Panic & Fire Doors (Unsupported, Review Needed)" },
+        "link": "/zh/design-guide#branch-1",
+        "linkEn": "/en/design-guide#branch-1",
+        "status": { "zh": "已核实", "en": "Verified" },
+        "tier": "A"
+      },
+      {
+        "id": "node-0-3",
+        "name": { "zh": "全球锁具多样性与无损约束", "en": "Global Diversity & Reversibility" },
+        "link": "/zh/patent-avoidance",
+        "linkEn": "/en/patent-avoidance",
+        "status": { "zh": "已核实", "en": "Verified" },
+        "tier": "B"
+      }
+    ]
+  },
+  {
+    "id": "node-1",
+    "name": { "zh": "1 认锁 (锁型与机构)", "en": "1 Lock Identification" },
+    "summary": { "zh": "先认锁芯与锁体机构，区分欧标、北欧、瑞士、英标及多点联动。", "en": "Identify cylinder profile and mortise kinematics before selecting actuators." },
+    "tier": "A",
+    "status": { "zh": "已核实", "en": "Verified" },
+    "children": [
+      {
+        "id": "node-1-1",
+        "name": { "zh": "锁芯类型 (欧标/北欧/瑞士/英国椭圆)", "en": "Cylinder Types (Euro, Nordic, Swiss RZ, UK Oval)" },
+        "link": "/zh/euro-locks-overview",
+        "linkEn": "/en/euro-locks-overview",
+        "status": { "zh": "已核实", "en": "Verified" },
+        "tier": "A"
+      },
+      {
+        "id": "node-1-2",
+        "name": { "zh": "锁体类型 (单点/多点/自动多点/夜闩/5拨杆)", "en": "Lock Case Types (Single, Multipoint, Auto, Nightlatch, 5-Lever)" },
+        "link": "/zh/euro-locks-overview",
+        "linkEn": "/en/euro-locks-overview",
+        "status": { "zh": "已核实", "en": "Verified" },
+        "tier": "B"
+      },
+      {
+        "id": "node-1-3",
+        "name": { "zh": "门与场景 (木门/uPVC/铝框/防火门)", "en": "Door Leaf & Stile (Wood, uPVC, Narrow Aluminum)" },
+        "link": "/zh/measure",
+        "linkEn": "/en/measure",
+        "status": { "zh": "已核实", "en": "Verified" },
+        "tier": "B"
+      },
+      {
+        "id": "node-1-4",
+        "name": { "zh": "双向应急功能与转接件", "en": "Dual-Clutch Emergency Override & Adapters" },
+        "link": "/zh/adapters",
+        "linkEn": "/en/adapters",
+        "status": { "zh": "已核实", "en": "Verified" },
+        "tier": "A"
+      }
+    ]
+  },
+  {
+    "id": "node-2",
+    "name": { "zh": "2 量 (尺寸与配合)", "en": "2 Measurement & Geometry" },
+    "summary": { "zh": "量准 5 个核心尺寸；扣盒深度目前无公开统一定义，需现场实测。", "en": "Measure 5 core dimensions. Strike pocket depth unacquired, field check required." },
+    "tier": "B",
+    "status": { "zh": "已核实", "en": "Verified" },
+    "children": [
+      {
+        "id": "node-2-1",
+        "name": { "zh": "锁芯 A/B 半长", "en": "Cylinder Half-Lengths (A / B)" },
+        "link": "/zh/design-guide#branch-2",
+        "linkEn": "/en/design-guide#branch-2",
+        "status": { "zh": "已核实", "en": "Verified" },
+        "tier": "A"
+      },
+      {
+        "id": "node-2-2",
+        "name": { "zh": "旋钮直径与外凸高度", "en": "Thumbturn Diameter & Projection" },
+        "link": "/zh/design-guide#branch-2",
+        "linkEn": "/en/design-guide#branch-2",
+        "status": { "zh": "已核实", "en": "Verified" },
+        "tier": "B"
+      },
+      {
+        "id": "node-2-3",
+        "name": { "zh": "背距与中心距 (英国多点PZ待核实测)", "en": "Backset & Centre Distance (UK PZ Pending)" },
+        "link": "/zh/design-guide#branch-2",
+        "linkEn": "/en/design-guide#branch-2",
+        "status": { "zh": "待核", "en": "Pending" },
+        "tier": "E"
+      },
+      {
+        "id": "node-2-4",
+        "name": { "zh": "扣盒 (口袋深度未获取实测/锁舌宽)", "en": "Strike Box (Pocket Depth Unacquired, Latch Width)" },
+        "link": "/zh/design-guide#branch-2",
+        "linkEn": "/en/design-guide#branch-2",
+        "status": { "zh": "未获取", "en": "Unacquired" },
+        "tier": "E"
+      },
+      {
+        "id": "node-2-5",
+        "name": { "zh": "门缝净间隙", "en": "Door-to-Frame Clearance Gap" },
+        "link": "/zh/design-guide#branch-2",
+        "linkEn": "/en/design-guide#branch-2",
+        "status": { "zh": "已核实", "en": "Verified" },
+        "tier": "B"
+      },
+      {
+        "id": "node-2-6",
+        "name": { "zh": "测量模板与数据提交", "en": "Measurement Templates & Data Sheet" },
+        "link": "/zh/measure",
+        "linkEn": "/en/measure",
+        "status": { "zh": "已核实", "en": "Verified" },
+        "tier": "B"
+      }
+    ]
+  },
+  {
+    "id": "node-3",
+    "name": { "zh": "3 力与机械", "en": "3 Torque & Mechanical Power" },
+    "summary": { "zh": "标准与厂商扭矩在 1.2–2.0 N·m；老旧门卡阻未获取，需锁匠四步法排查。", "en": "Standard torque 1.2-2.0 N·m. Warped door torque unacquired, use 4-step diagnostic." },
+    "tier": "B",
+    "status": { "zh": "已核实", "en": "Verified" },
+    "children": [
+      {
+        "id": "node-3-1",
+        "name": { "zh": "扭矩基准 (EN 12209 摘要 / 厂商标称)", "en": "Torque Benchmarks (EN 12209 / OEM Ratings)" },
+        "link": "/zh/design-guide#branch-3",
+        "linkEn": "/en/design-guide#branch-3",
+        "status": { "zh": "已核实", "en": "Verified" },
+        "tier": "A"
+      },
+      {
+        "id": "node-3-2",
+        "name": { "zh": "卡阻与错位诊断 (锁匠四步流程)", "en": "Locksmith 4-Step Jamming Diagnostics" },
+        "link": "/zh/design-guide#branch-3",
+        "linkEn": "/en/design-guide#branch-3",
+        "status": { "zh": "已核实", "en": "Verified" },
+        "tier": "C"
+      },
+      {
+        "id": "node-3-3",
+        "name": { "zh": "行程、圈数与动作时间 (360°/720°)", "en": "Stroke, Rotations & Action Time (360/720 deg)" },
+        "link": "/zh/tedee-2022-smart-locks-compared",
+        "linkEn": "/en/tedee-2022-smart-locks-compared",
+        "status": { "zh": "已核实", "en": "Verified" },
+        "tier": "C"
+      },
+      {
+        "id": "node-3-4",
+        "name": { "zh": "手动退出与机械应急优先", "en": "Manual Escape & Physical Key Override" },
+        "link": "/zh/patent-avoidance#clutch-disconnect",
+        "linkEn": "/en/patent-avoidance#clutch-disconnect",
+        "status": { "zh": "已核实", "en": "Verified" },
+        "tier": "A"
+      },
+      {
+        "id": "node-3-5",
+        "name": { "zh": "多点锁抬把手前置条件", "en": "Multipoint Handle-Lifting Prerequisite" },
+        "link": "/zh/design-guide#branch-1",
+        "linkEn": "/en/design-guide#branch-1",
+        "status": { "zh": "已核实", "en": "Verified" },
+        "tier": "B"
+      }
+    ]
+  },
+  {
+    "id": "node-4",
+    "name": { "zh": "4 驱动与电气 (工程假设)", "en": "4 Electromechanical Sizing" },
+    "summary": { "zh": "基于 1S 供电、35% 效率估算电流速比；Kelvin 采样与末级绝对磁编码器。", "en": "1S supply, 35% efficiency models. Kelvin shunt and output shaft magnetic encoder." },
+    "tier": "D",
+    "status": { "zh": "工程假设", "en": "Engineering Hypothesis" },
+    "children": [
+      {
+        "id": "node-4-1",
+        "name": { "zh": "电机与减速比估算逻辑", "en": "Motor Sizing & Gear Reduction Ratio" },
+        "link": "/zh/design-guide#branch-4",
+        "linkEn": "/en/design-guide#branch-4",
+        "status": { "zh": "工程假设", "en": "Engineering Hypothesis" },
+        "tier": "D"
+      },
+      {
+        "id": "node-4-2",
+        "name": { "zh": "单节锂电池/干电池供电工况", "en": "1S Lithium / Dry Cell Discharge Limits" },
+        "link": "/zh/design-guide#branch-4",
+        "linkEn": "/en/design-guide#branch-4",
+        "status": { "zh": "工程假设", "en": "Engineering Hypothesis" },
+        "tier": "D"
+      },
+      {
+        "id": "node-4-3",
+        "name": { "zh": "驱动与硬件锁存过流保护", "en": "H-Bridge Driver & Hardware Fault Latching" },
+        "link": "/zh/design-guide#branch-4",
+        "linkEn": "/en/design-guide#branch-4",
+        "status": { "zh": "已核实", "en": "Verified" },
+        "tier": "B"
+      },
+      {
+        "id": "node-4-4",
+        "name": { "zh": "Kelvin 电流采样与带载电压监测", "en": "Kelvin Shunt & Loaded Voltage Sensing" },
+        "link": "/zh/design-guide#branch-4",
+        "linkEn": "/en/design-guide#branch-4",
+        "status": { "zh": "工程假设", "en": "Engineering Hypothesis" },
+        "tier": "D"
+      },
+      {
+        "id": "node-4-5",
+        "name": { "zh": "末级输出轴绝对磁编码器", "en": "Output-Shaft Magnetic Absolute Encoder" },
+        "link": "/zh/design-guide#branch-4",
+        "linkEn": "/en/design-guide#branch-4",
+        "status": { "zh": "已核实", "en": "Verified" },
+        "tier": "B"
+      },
+      {
+        "id": "node-4-6",
+        "name": { "zh": "功耗预算与续航估算 (待建)", "en": "Power Budget & Battery Life (Pending Build)" },
+        "status": { "zh": "待建", "en": "Pending Build" },
+        "tier": "D"
+      }
+    ]
+  },
+  {
+    "id": "node-5",
+    "name": { "zh": "5 状态感知与门框模块", "en": "5 State Sensing & Strike Module" },
+    "summary": { "zh": "区分关门与上锁，真值表融合感知，离线时只报未验证。", "en": "True state truth table: door closed vs deadbolt engaged. Report unverified when offline." },
+    "tier": "D",
+    "status": { "zh": "工程假设", "en": "Engineering Hypothesis" },
+    "children": [
+      {
+        "id": "node-5-1",
+        "name": { "zh": "状态真值表 (输出轴/门位/入扣/抬把手) (待建)", "en": "Truth Table: Shaft, Position, Strike, Lift (Pending Build)" },
+        "status": { "zh": "待建", "en": "Pending Build" },
+        "tier": "D"
+      },
+      {
+        "id": "node-5-2",
+        "name": { "zh": "入扣传感方案 (微动/探针/磁力) (待建)", "en": "Bolt Engagement Sensing Options (Pending Build)" },
+        "status": { "zh": "待建", "en": "Pending Build" },
+        "tier": "D"
+      },
+      {
+        "id": "node-5-3",
+        "name": { "zh": "薄膜 FPC 尾巴与扣盒耐久 (待建)", "en": "FPC Tail & Strike Pocket Durability (Pending Build)" },
+        "status": { "zh": "待建", "en": "Pending Build" },
+        "tier": "D"
+      },
+      {
+        "id": "node-5-4",
+        "name": { "zh": "门框模块供电与续航 (待建)", "en": "Jamb Module Power & Lifespan (Pending Build)" },
+        "status": { "zh": "待建", "en": "Pending Build" },
+        "tier": "D"
+      },
+      {
+        "id": "node-5-5",
+        "name": { "zh": "离线时报推断锁定或未验证", "en": "Report Inferred Lock or Unverified Offline" },
+        "link": "/zh/field-issues#fl-04",
+        "linkEn": "/en/field-issues#fl-04",
+        "status": { "zh": "已核实", "en": "Verified" },
+        "tier": "B"
+      }
+    ]
+  },
+  {
+    "id": "node-6",
+    "name": { "zh": "6 无线与软件生态", "en": "6 Wireless & Software Stack" },
+    "summary": { "zh": "门锁与门框握手，Matter-over-Thread 前置条件，有界自学习。", "en": "Lock-to-jamb handshake, Matter-over-Thread prerequisites, bounded calibration." },
+    "tier": "B",
+    "status": { "zh": "已核实", "en": "Verified" },
+    "children": [
+      {
+        "id": "node-6-1",
+        "name": { "zh": "门锁与门框模块近场握手 (待建)", "en": "Lock & Strike Module Handshake (Pending Build)" },
+        "status": { "zh": "待建", "en": "Pending Build" },
+        "tier": "D"
+      },
+      {
+        "id": "node-6-2",
+        "name": { "zh": "BLE, Thread, Matter 准入路径", "en": "BLE, Thread, Matter Pathway" },
+        "link": "/zh/design-guide#branch-5",
+        "linkEn": "/en/design-guide#branch-5",
+        "status": { "zh": "已核实", "en": "Verified" },
+        "tier": "B"
+      },
+      {
+        "id": "node-6-3",
+        "name": { "zh": "第三方商业生态生态类型 (待建)", "en": "Commercial Ecosystems (Pending Build)" },
+        "status": { "zh": "待建", "en": "Pending Build" },
+        "tier": "D"
+      },
+      {
+        "id": "node-6-4",
+        "name": { "zh": "OTA 固件与有界自学习防堵转", "en": "OTA & Bounded Auto-Calibration" },
+        "link": "/zh/design-guide#branch-4",
+        "linkEn": "/en/design-guide#branch-4",
+        "status": { "zh": "已核实", "en": "Verified" },
+        "tier": "B"
+      }
+    ]
+  },
+  {
+    "id": "node-7",
+    "name": { "zh": "7 安全与市场合规", "en": "7 Safety & Market Compliance" },
+    "summary": { "zh": "RED 网络安全强制，CRA 法案落地，2027 电池可更换法规。", "en": "Mandatory RED cybersecurity, CRA compliance, 2027 user-replaceable battery rule." },
+    "tier": "A",
+    "status": { "zh": "已核实", "en": "Verified" },
+    "children": [
+      {
+        "id": "node-7-1",
+        "name": { "zh": "RED + EN 18031 网络安全强制", "en": "RED + EN 18031 Cybersecurity" },
+        "link": "/zh/design-guide#branch-5",
+        "linkEn": "/en/design-guide#branch-5",
+        "status": { "zh": "已核实", "en": "Verified" },
+        "tier": "A"
+      },
+      {
+        "id": "node-7-2",
+        "name": { "zh": "欧盟 CRA 网络韧性法案 I 类", "en": "EU Cyber Resilience Act (CRA) Class I" },
+        "link": "/zh/design-guide#branch-5",
+        "linkEn": "/en/design-guide#branch-5",
+        "status": { "zh": "已核实", "en": "Verified" },
+        "tier": "A"
+      },
+      {
+        "id": "node-7-3",
+        "name": { "zh": "电池法规与运输 (UN 38.3 / 可更换)", "en": "Battery Mandates (UN 38.3 / Removability)" },
+        "link": "/zh/design-guide#branch-5",
+        "linkEn": "/en/design-guide#branch-5",
+        "status": { "zh": "已核实", "en": "Verified" },
+        "tier": "A"
+      },
+      {
+        "id": "node-7-4",
+        "name": { "zh": "EN 12209 / EN 16867 防火逃生", "en": "EN 12209 / EN 16867 Fire & Escape" },
+        "link": "/zh/euro-locks-overview#safety-alert",
+        "linkEn": "/en/euro-locks-overview#safety-alert",
+        "status": { "zh": "已核实", "en": "Verified" },
+        "tier": "A"
+      },
+      {
+        "id": "node-7-5",
+        "name": { "zh": "隐私保护与无泄密铁律", "en": "Privacy & Anti-Leak Safeguards" },
+        "link": "/zh/sources-confidence",
+        "linkEn": "/en/sources-confidence",
+        "status": { "zh": "已核实", "en": "Verified" },
+        "tier": "A"
+      }
+    ]
+  },
+  {
+    "id": "node-8",
+    "name": { "zh": "8 验证与数据", "en": "8 Verification & Data" },
+    "summary": { "zh": "测试清单，可信度分级体系，待核条目与数据提交。", "en": "Test matrix, confidence tiers, unverified list, and direct feedback flow." },
+    "tier": "A",
+    "status": { "zh": "已核实", "en": "Verified" },
+    "children": [
+      {
+        "id": "node-8-1",
+        "name": { "zh": "台架与现场测试清单 (待建)", "en": "Bench & Field Test Checklist (Pending Build)" },
+        "status": { "zh": "待建", "en": "Pending Build" },
+        "tier": "D"
+      },
+      {
+        "id": "node-8-2",
+        "name": { "zh": "数据来源与可信度分级体系", "en": "Data Sources & Confidence Tiers" },
+        "link": "/zh/sources-confidence",
+        "linkEn": "/en/sources-confidence",
+        "status": { "zh": "已核实", "en": "Verified" },
+        "tier": "A"
+      },
+      {
+        "id": "node-8-3",
+        "name": { "zh": "待核条目清单 (现场需复核)", "en": "Unverified Items & Field Pending List" },
+        "link": "/zh/sources-confidence#pages-status-summary",
+        "linkEn": "/en/sources-confidence#pages-status-summary",
+        "status": { "zh": "已核实", "en": "Verified" },
+        "tier": "A"
+      },
+      {
+        "id": "node-8-4",
+        "name": { "zh": "提交需求与纠错数据", "en": "Submit Specs & Engineering Feedback" },
+        "link": "#feedback",
+        "linkEn": "#feedback",
+        "status": { "zh": "已核实", "en": "Verified" },
+        "tier": "A"
+      }
+    ]
+  }
+]
