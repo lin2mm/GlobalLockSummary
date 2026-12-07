@@ -2,14 +2,17 @@
  * Cloudflare Pages Function: /api/feedback
  * Receives engineer feedback directly inside the site.
  *
- * Rules:
- * - Returns { ok, ticket?, stored, notified, error? }
- * - If neither env.DB nor notification webhook is configured -> ok: false, error: "not_configured", HTTP 503
- * - Honeypot check: 'website' field must be empty; if filled, return ok: true (silent drop), stored: false, notified: false
- * - Turnstile check: if env.TURNSTILE_SECRET is set, verify 'cf-turnstile-response' / token. If invalid -> ok: false, error: "turnstile_failed", HTTP 400
- * - D1 insert: if env.DB is bound, execute INSERT. If D1 fails -> ok: false, error: "storage_error", HTTP 500
- * - Webhook: if env.FEEDBACK_WEBHOOK_URL is set, send notification. If webhook fails -> ok: true (if stored), notified: false
- * - Never log message or contact to console. Never leak secrets.
+ * Unified Error Code & Status Contract:
+ * - not_configured: Neither env.DB nor env.FEEDBACK_WEBHOOK_URL is bound (HTTP 503)
+ * - missing_fields: Required field 'message' is missing or < 3 chars (HTTP 400)
+ * - turnstile_failed: Turnstile secret is configured but token verification failed (HTTP 403)
+ * - storage_failed: D1 database query execution failed (HTTP 500)
+ * - notify_failed: Webhook failed (HTTP 200, but warning notified: false, notify_status: failed_xxx)
+ *
+ * Honeypot:
+ * - 'website' or 'hp' field filled -> silently dropped with HTTP 200 (stored: false, notified: false)
+ *
+ * Never logs sensitive message/contact info to server console.
  */
 
 export async function onRequestPost(context) {
@@ -18,30 +21,57 @@ export async function onRequestPost(context) {
   try {
     const contentType = request.headers.get('content-type') || '';
     if (!contentType.includes('application/json')) {
-      return new Response(JSON.stringify({ ok: false, stored: false, notified: false, error: 'invalid_content_type' }), {
+      return new Response(JSON.stringify({ ok: false, stored: false, notified: false, error: 'missing_fields' }), {
         status: 400,
         headers: { 'Content-Type': 'application/json', 'Access-Control-Allow-Origin': '*' },
       });
     }
 
     const body = await request.json();
-    
-    // Honeypot check
+
+    // 1. Honeypot check: Silent drop
     const honeypot = String(body.website || body.hp || '').trim();
     if (honeypot) {
-      // Silently accept bots without saving
-      return new Response(JSON.stringify({ ok: true, stored: false, notified: false, ticket: 'GLS-BOT-IGNORED' }), {
+      return new Response(JSON.stringify({ ok: true, stored: false, notified: false, ticket: 'GLS-BOT-DROP' }), {
         status: 200,
         headers: { 'Content-Type': 'application/json', 'Access-Control-Allow-Origin': '*' },
       });
     }
 
-    // Turnstile check if secret configured
+    // 2. Validate environment configuration
+    const hasDB = Boolean(env && env.DB);
+    const hasWebhook = Boolean(env && env.FEEDBACK_WEBHOOK_URL);
+
+    if (!hasDB && !hasWebhook) {
+      console.error('Feedback API error: Neither env.DB nor env.FEEDBACK_WEBHOOK_URL is configured in Pages environment.');
+      return new Response(JSON.stringify({ ok: false, stored: false, notified: false, error: 'not_configured' }), {
+        status: 503,
+        headers: { 'Content-Type': 'application/json', 'Access-Control-Allow-Origin': '*' },
+      });
+    }
+
+    // 3. Validate required fields
+    const message = String(body.message || '').trim();
+    if (!message || message.length < 3) {
+      return new Response(JSON.stringify({ ok: false, stored: false, notified: false, error: 'missing_fields' }), {
+        status: 400,
+        headers: { 'Content-Type': 'application/json', 'Access-Control-Allow-Origin': '*' },
+      });
+    }
+
+    if (message.length > 2000) {
+      return new Response(JSON.stringify({ ok: false, stored: false, notified: false, error: 'missing_fields' }), {
+        status: 400,
+        headers: { 'Content-Type': 'application/json', 'Access-Control-Allow-Origin': '*' },
+      });
+    }
+
+    // 4. Turnstile verification (if secret configured)
     if (env && env.TURNSTILE_SECRET) {
       const turnstileToken = body.turnstileToken || body['cf-turnstile-response'] || '';
       if (!turnstileToken) {
-        return new Response(JSON.stringify({ ok: false, stored: false, notified: false, error: 'turnstile_missing' }), {
-          status: 400,
+        return new Response(JSON.stringify({ ok: false, stored: false, notified: false, error: 'turnstile_failed' }), {
+          status: 403,
           headers: { 'Content-Type': 'application/json', 'Access-Control-Allow-Origin': '*' },
         });
       }
@@ -59,54 +89,25 @@ export async function onRequestPost(context) {
         const outcome = await verifyRes.json();
         if (!outcome.success) {
           return new Response(JSON.stringify({ ok: false, stored: false, notified: false, error: 'turnstile_failed' }), {
-            status: 400,
+            status: 403,
             headers: { 'Content-Type': 'application/json', 'Access-Control-Allow-Origin': '*' },
           });
         }
       } catch (tsErr) {
-        console.error('Turnstile verification error:', tsErr.message || tsErr);
-        return new Response(JSON.stringify({ ok: false, stored: false, notified: false, error: 'turnstile_service_error' }), {
-          status: 500,
+        console.error('Turnstile verification network error:', tsErr.message || tsErr);
+        return new Response(JSON.stringify({ ok: false, stored: false, notified: false, error: 'turnstile_failed' }), {
+          status: 403,
           headers: { 'Content-Type': 'application/json', 'Access-Control-Allow-Origin': '*' },
         });
       }
-    } else {
-      // Turnstile secret not configured - skip check
     }
 
     const category = String(body.category || 'other').slice(0, 50);
-    const message = String(body.message || '').trim();
     const pagePath = String(body.pagePath || body.page || '').slice(0, 200);
     const pageTitle = String(body.pageTitle || '').slice(0, 200);
     const contact = String(body.contact || '').trim().slice(0, 100);
     const lang = String(body.lang || (pagePath.startsWith('/en') ? 'en' : 'zh')).slice(0, 10);
     const ua = (request.headers.get('user-agent') || '').slice(0, 250);
-
-    if (!message || message.length < 3) {
-      return new Response(JSON.stringify({ ok: false, stored: false, notified: false, error: 'message_too_short' }), {
-        status: 400,
-        headers: { 'Content-Type': 'application/json', 'Access-Control-Allow-Origin': '*' },
-      });
-    }
-
-    if (message.length > 2000) {
-      return new Response(JSON.stringify({ ok: false, stored: false, notified: false, error: 'message_too_long' }), {
-        status: 400,
-        headers: { 'Content-Type': 'application/json', 'Access-Control-Allow-Origin': '*' },
-      });
-    }
-
-    const hasDB = Boolean(env && env.DB);
-    const hasWebhook = Boolean(env && env.FEEDBACK_WEBHOOK_URL);
-
-    // Rule: If neither DB nor Webhook configured -> ok: false, error: "not_configured", HTTP 503
-    if (!hasDB && !hasWebhook) {
-      console.error('Feedback API error: Neither env.DB nor env.FEEDBACK_WEBHOOK_URL is configured in Pages environment.');
-      return new Response(JSON.stringify({ ok: false, stored: false, notified: false, error: 'not_configured' }), {
-        status: 503,
-        headers: { 'Content-Type': 'application/json', 'Access-Control-Allow-Origin': '*' },
-      });
-    }
 
     const ticket = 'GLS-' + Date.now().toString(36).toUpperCase() + '-' + Math.random().toString(36).slice(2, 6).toUpperCase();
     const timestamp = new Date().toISOString();
@@ -115,7 +116,7 @@ export async function onRequestPost(context) {
     let notified = false;
     let notifyStatus = 'none';
 
-    // 1. Webhook delivery first or concurrently to determine notify_status
+    // 5. Send Webhook notification (if configured)
     if (hasWebhook) {
       try {
         const textPayload = `【GlobalLockSummary 工程师反馈】\n编号: ${ticket}\n类型: ${category}\n页面: ${pagePath} (${pageTitle})\n联系方式: ${contact || '未提供'}\n内容:\n${message}\n时间: ${timestamp}`;
@@ -144,7 +145,7 @@ export async function onRequestPost(context) {
       }
     }
 
-    // 2. D1 storage
+    // 6. D1 insertion (if bound)
     if (hasDB) {
       try {
         await env.DB.prepare(
@@ -154,15 +155,14 @@ export async function onRequestPost(context) {
         stored = true;
       } catch (dbErr) {
         console.error('D1 execution failed:', dbErr.message || dbErr);
-        // If DB failed, return ok: false, error: 'storage_error'
-        return new Response(JSON.stringify({ ok: false, ticket, stored: false, notified, error: 'storage_error' }), {
+        return new Response(JSON.stringify({ ok: false, ticket, stored: false, notified, error: 'storage_failed' }), {
           status: 500,
           headers: { 'Content-Type': 'application/json', 'Access-Control-Allow-Origin': '*' },
         });
       }
     }
 
-    // Success response
+    // Contract: If stored is true, return ok: true. If webhook failed, notified is false (warning contract)
     return new Response(JSON.stringify({
       ok: true,
       ticket,
@@ -174,7 +174,7 @@ export async function onRequestPost(context) {
     });
   } catch (err) {
     console.error('Feedback request unhandled exception:', err.message || err);
-    return new Response(JSON.stringify({ ok: false, stored: false, notified: false, error: 'server_error' }), {
+    return new Response(JSON.stringify({ ok: false, stored: false, notified: false, error: 'storage_failed' }), {
       status: 500,
       headers: { 'Content-Type': 'application/json', 'Access-Control-Allow-Origin': '*' },
     });

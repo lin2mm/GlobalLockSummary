@@ -1,21 +1,36 @@
 /* Per-page engineer feedback:
  * 1. Supports direct in-site submission without GitHub via /api/feedback (Cloudflare Pages Functions).
- * 2. Only shows success when ok: true AND stored: true (no fake success).
- * 3. Gracefully falls back to local clipboard copy and external forms.
- * 4. Never exposes API keys, webhooks, or secrets in client code.
+ * 2. Dynamically fetches runtime config (Turnstile sitekey, formUrl) from /api/feedback-config.
+ * 3. Only shows genuine success when ok: true AND stored: true.
+ * 4. Gracefully falls back to local clipboard copy and dynamic external form link.
+ * 5. Strictly conforms to backend error contracts: not_configured, missing_fields, turnstile_failed, storage_failed.
  */
 (function () {
   'use strict';
 
-  function issueUrl(issuesUrl, title, pagePath, category, message, contact) {
-    var body = [
-      'Page: ' + pagePath,
-      'Category: ' + category,
-      contact ? ('Contact: ' + contact) : '',
-      '',
-      message,
-    ].filter(Boolean).join('\n');
-    return issuesUrl.replace(/\/$/, '') + '/new?title=' + encodeURIComponent(title) + '&body=' + encodeURIComponent(body);
+  var runtimeConfig = {
+    loaded: false,
+    turnstileSiteKey: '',
+    formUrl: ''
+  };
+
+  function fetchRuntimeConfig(callback) {
+    if (runtimeConfig.loaded) {
+      if (callback) callback(runtimeConfig);
+      return;
+    }
+    fetch('/api/feedback-config')
+      .then(function (res) { return res.ok ? res.json() : {}; })
+      .then(function (data) {
+        runtimeConfig.loaded = true;
+        runtimeConfig.turnstileSiteKey = data.turnstileSiteKey || '';
+        runtimeConfig.formUrl = data.formUrl || '';
+        if (callback) callback(runtimeConfig);
+      })
+      .catch(function () {
+        runtimeConfig.loaded = true;
+        if (callback) callback(runtimeConfig);
+      });
   }
 
   function reportText(title, pagePath, category, message, contact) {
@@ -39,11 +54,10 @@
     var hpInput = root.querySelector('[data-feedback-hp]');
     var submitBtn = root.querySelector('[data-feedback-submit]');
     var copyBtn = root.querySelector('[data-feedback-copy]');
-    var issue = root.querySelector('[data-feedback-issue]');
+    var formBtn = root.querySelector('[data-feedback-form-link]');
     var status = root.querySelector('[data-feedback-status]');
     var pageTitle = root.getAttribute('data-page-title') || (typeof document !== 'undefined' ? document.title : '');
     var pagePath = root.getAttribute('data-page-path') || (typeof location !== 'undefined' ? location.pathname : '');
-    var issuesUrl = root.getAttribute('data-issues-url') || '';
     var isZh = (typeof document !== 'undefined' && document.documentElement && document.documentElement.lang === 'zh');
 
     // Populate category dropdown if present
@@ -56,6 +70,14 @@
       });
     }
 
+    // Dynamically update fallback form button once runtime config is fetched
+    fetchRuntimeConfig(function (cfg) {
+      if (formBtn && cfg.formUrl) {
+        formBtn.href = cfg.formUrl;
+        formBtn.style.display = 'inline-block';
+      }
+    });
+
     function values() {
       var category = (select && select.value) || Object.keys(categories)[0] || 'other';
       var message = (textarea && textarea.value ? textarea.value.trim() : '');
@@ -63,24 +85,6 @@
       var hp = (hpInput && hpInput.value ? hpInput.value.trim() : '');
       return { category: category, message: message, contact: contact, hp: hp };
     }
-
-    function update() {
-      var vals = values();
-      if (issue) {
-        issue.href = issueUrl(
-          issuesUrl,
-          pageTitle + ' — ' + (categories[vals.category] || vals.category),
-          pagePath,
-          categories[vals.category] || vals.category,
-          vals.message,
-          vals.contact
-        );
-      }
-    }
-
-    if (select && select.addEventListener) select.addEventListener('change', update);
-    if (textarea && textarea.addEventListener) textarea.addEventListener('input', update);
-    if (contactInput && contactInput.addEventListener) contactInput.addEventListener('input', update);
 
     // In-site direct submission
     if (submitBtn) {
@@ -130,7 +134,7 @@
         .then(function (result) {
           submitBtn.disabled = false;
           var data = result.data || {};
-          // Rule: Only ok: true AND stored: true is considered genuine success
+          // Genuine success requires ok: true AND stored: true
           if (data.ok && data.stored) {
             if (status) {
               var succMsg = isZh ? '提交成功！工单号：' : 'Submitted successfully! Ticket: ';
@@ -139,13 +143,12 @@
               status.style.color = '#16a34a';
             }
             if (textarea) textarea.value = '';
-            update();
           } else {
-            var errCode = data.error || (data.stored === false ? 'not_stored' : ('HTTP_' + result.status));
+            var errCode = data.error || (data.stored === false ? 'storage_failed' : ('HTTP_' + result.status));
             if (status) {
               var failMsg = isZh
-                ? ('站内接口暂未启用或失败 [' + errCode + ']，请使用“复制反馈”或下方表单链接')
-                : ('API not enabled or failed [' + errCode + ']. Please use "Copy" or form below');
+                ? ('站内接口暂未就绪 [' + errCode + ']，请点击“复制反馈”或使用备用表单')
+                : ('API unavailable [' + errCode + ']. Please use "Copy" or fallback form');
               status.textContent = failMsg;
               status.className = 'feedback__status feedback__status--err';
               status.style.color = '#dc2626';
@@ -156,8 +159,8 @@
           submitBtn.disabled = false;
           if (status) {
             var failMsg = isZh
-              ? '站内接口未响应，请使用“复制反馈”或下方表单链接'
-              : 'API unavailable. Please use "Copy" or form link below';
+              ? '站内接口未响应，请点击“复制反馈”或使用备用表单'
+              : 'API connection error. Please use "Copy" or fallback form';
             status.textContent = failMsg;
             status.className = 'feedback__status feedback__status--err';
             status.style.color = '#dc2626';
@@ -197,12 +200,10 @@
         }
       });
     }
-
-    update();
   }
 
   if (typeof window !== 'undefined') {
-    window.GlobalLockFeedback = { issueUrl: issueUrl, reportText: reportText, init: init };
+    window.GlobalLockFeedback = { reportText: reportText, init: init };
     if (typeof document !== 'undefined') {
       document.addEventListener('DOMContentLoaded', function () {
         document.querySelectorAll('[data-feedback]').forEach(init);
