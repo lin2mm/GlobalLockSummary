@@ -43,7 +43,7 @@ lang: "en"
           </tr>
           <tr>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-weight: 600;">B. Multipoint Locking (MPL)</td>
-            <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">uPVC / Composite doors (Winkhaus, FUHR) <a href="/en/multipoint-locks" target="_blank" rel="noopener noreferrer" aria-label=" style="color: #2563eb; text-decoration: underline; font-weight: 600; font-size: 0.80rem; margin-left: 6px;" (opens in a new tab)"> style="color: #2563eb; text-decoration: underline; font-weight: 600; font-size: 0.80rem; margin-left: 6px;" ↗</a></td>
+            <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">uPVC / Composite doors (Winkhaus, FUHR) <a href="/en/multipoint-locks" target="_blank" rel="noopener noreferrer" aria-label="opens in a new tab" style="color: #2563eb; text-decoration: underline; font-weight: 600; font-size: 0.80rem; margin-left: 6px;">↗</a></td>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">Manual handle lift mandatory; central deadbolt throw does not mean all hooks engaged</td>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0; color: #854d0e;">Conditional; motor only deadlocks cam after human handle lift</td>
           </tr>
@@ -129,7 +129,7 @@ lang: "en"
     </div>
 
     <div style="font-size: 0.85rem; color: #1d4ed8; margin-bottom: 8px;">
-      Field Measurement Tools: Download and print our <a href="/en/measure" target="_blank" rel="noopener noreferrer" aria-label=" style="text-decoration: underline; font-weight: 600;" (opens in a new tab)"> style="text-decoration: underline; font-weight: 600;" ↗</a> and <a href="/assets/templates/lock_measurement_template.csv" target="_blank" rel="noopener noreferrer" aria-label=" style="text-decoration: underline; font-weight: 600;" (opens in a new tab)"> style="text-decoration: underline; font-weight: 600;" ↗</a>.
+      Field Measurement Tools: Download and print our <a href="/en/measure" target="_blank" rel="noopener noreferrer" aria-label="opens in a new tab" style="color: #2563eb; text-decoration: underline; font-weight: 600; font-size: 0.80rem; margin-left: 6px;">↗</a> and <a href="/assets/templates/lock_measurement_template.csv" target="_blank" rel="noopener noreferrer" aria-label="opens in a new tab" style="color: #2563eb; text-decoration: underline; font-weight: 600; font-size: 0.80rem; margin-left: 6px;">↗</a>.
     </div>
 
     <details style="background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 6px; padding: 10px 14px; font-size: 0.85rem; color: #475569;">
@@ -168,7 +168,7 @@ lang: "en"
           </tr>
           <tr>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-weight: 600;">Nuki Official Rated Torque</td>
-            <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">2.0 N·m <a href="/en/tedee-2022-smart-locks-compared#tedee-matrix" target="_blank" rel="noopener noreferrer" aria-label=" style="color: #2563eb; text-decoration: underline; font-weight: 600; font-size: 0.80rem; margin-left: 6px;" (opens in a new tab)"> style="color: #2563eb; text-decoration: underline; font-weight: 600; font-size: 0.80rem; margin-left: 6px;" ↗</a></td>
+            <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">2.0 N·m <a href="/en/tedee-2022-smart-locks-compared#tedee-matrix" target="_blank" rel="noopener noreferrer" aria-label="opens in a new tab" style="color: #2563eb; text-decoration: underline; font-weight: 600; font-size: 0.80rem; margin-left: 6px;">↗</a></td>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">European market benchmark; accommodates moderate seal friction and double throws</td>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0; color: #166534;">Tier B (Nuki Official Spec)</td>
           </tr>
@@ -180,7 +180,7 @@ lang: "en"
           </tr>
           <tr>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-weight: 600;">Tedee GO2 Official Rating</td>
-            <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">1.6 N·m <a href="/en/tedee-2022-smart-locks-compared#tedee-matrix" target="_blank" rel="noopener noreferrer" aria-label=" style="color: #2563eb; text-decoration: underline; font-weight: 600; font-size: 0.80rem; margin-left: 6px;" (opens in a new tab)"> style="color: #2563eb; text-decoration: underline; font-weight: 600; font-size: 0.80rem; margin-left: 6px;" ↗</a></td>
+            <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">1.6 N·m <a href="/en/tedee-2022-smart-locks-compared#tedee-matrix" target="_blank" rel="noopener noreferrer" aria-label="opens in a new tab" style="color: #2563eb; text-decoration: underline; font-weight: 600; font-size: 0.80rem; margin-left: 6px;">↗</a></td>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">Dry-cell powered dedicated euro thumbturn retrofit unit</td>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0; color: #166534;">Tier B (Tedee Official Spec)</td>
           </tr>
@@ -219,7 +219,7 @@ lang: "en"
       4. Engineering Assumptions: Kinematics, Electrical &amp; Control Architecture
     </h2>
     <p style="font-size: 0.88rem; color: #475569; margin-bottom: 14px;">
-      <b>Conclusion:</b> Assuming a 1S lithium power source (3.7 V nominal), 35% total powertrain efficiency, and target output speed of 10 rpm (~6 seconds per revolution). Mechanical power follows $P = \tau \times &omega;$. Kelvin current sensing and hardware latching are mandatory to avoid motor burnouts under door jams.
+      <b>Conclusion:</b> Assuming a 1S lithium power source (3.7 V nominal), 35% total powertrain efficiency, and target output speed of 10 rpm (~6 seconds per revolution). Mechanical power follows P = &tau; × &omega;. Kelvin current sensing and hardware latching are mandatory to avoid motor burnouts under door jams.
     </p>
 
     <div style="overflow-x: auto; margin-bottom: 14px;">
@@ -338,7 +338,7 @@ lang: "en"
           </tr>
           <tr>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-weight: 600;">EN 16867 Mechatronic Cylinders</td>
-            <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">Voluntary standard <a href="/en/retrofit-index#node-7" target="_blank" rel="noopener noreferrer" aria-label=" style="color: #2563eb; text-decoration: underline; font-size: 0.80rem; margin-left: 4px;" (opens in a new tab)"> style="color: #2563eb; text-decoration: underline; font-size: 0.80rem; margin-left: 4px;" ↗</a></td>
+            <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">Voluntary standard <a href="/en/retrofit-index#node-7" target="_blank" rel="noopener noreferrer" aria-label="opens in a new tab" style="color: #2563eb; text-decoration: underline; font-weight: 600; font-size: 0.80rem; margin-left: 6px;">↗</a></td>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">Mechatronic cylinder durability, physical attack resistance, and credential security</td>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0; color: #475569;">Voluntary benchmark</td>
           </tr>

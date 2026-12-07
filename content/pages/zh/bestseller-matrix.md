@@ -10,6 +10,10 @@ lang: "zh"
 
 ---
 
+<div class="reliability-banner" style="background: #f8fafc; border: 1.5px solid #cbd5e1; border-radius: 8px; padding: 14px 18px; margin-bottom: 20px; font-size: 0.86rem; color: #334155;">
+  <b>📊 数据口径与无销量排名声明：</b>本榜单展示的型号为<b>本库基于电商热销榜与海关进出口记录整理的代表性条目数</b>，而非精准逐台销量普查数据。由于公开市场缺乏全行业无偏的逐型号精准销量统计，本库不提供绝对销量数值与无来源排名，仅依据电商公开畅销品类和工程改装频次进行技术兼容性归类。
+</div>
+
 ## 1. 跨境电商畅销锁改装兼容总览
 
 <div style="display: flex; gap: 20px; align-items: flex-start; margin: 24px 0; background: var(--color-bg-card, #f8fafc); padding: 18px; border-radius: 8px; border: 1px solid var(--color-border, #e2e8f0); flex-wrap: wrap;">

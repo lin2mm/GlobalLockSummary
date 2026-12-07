@@ -17,7 +17,7 @@ slug: "euro-locks-catalog.html"
   </div>
   <h1 style="margin: 0 0 10px; font-size: 1.75rem; font-weight: 800; letter-spacing: -0.02em; color: #ffffff;">European 22 Physical Lock Models Catalog</h1>
   <p style="margin: 0; font-size: 0.94rem; color: #cbd5e1; line-height: 1.5; max-width: 820px;">
-    This catalog presents all 22 verified physical lock items across Continental Europe and the United Kingdom. Fully normalized: <b>resolved duplicate IDs, unified UK country codes, removed Australian item AU-39, and eliminated stock image reuse</b>. Items lacking direct photos are clearly designated as No photo available.
+    This catalog presents all 22 verified physical lock items across Continental Europe and the United Kingdom. Fully normalized: <b>resolved duplicate IDs, unified UK country codes, removed Australian item AU-39, and eliminated stock image reuse</b>. Items lacking direct photos are clearly designated as No photo available. <b>[Scope & Alignment Note]</b>: The homepage highlights 16 core Continental European mortise profiles (EU-19 through EU-34); this sub-page expands across 22 verified physical items by also including British and Nordic cross-channel variants (multi-point, 5-lever mortise, and Scandinavian rim cylinders).
   </p>
 </div>
 
