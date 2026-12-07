@@ -1,0 +1,53 @@
+# Retrofit Master Index Architecture Tree (9 Branches)
+
+├── 0 范围与边界 / 0 Scope & Boundaries [Tier A]
+│   ├── node-0-1 支持与不支持范围 (Supported vs Unsupported Scope) [已核实 / Tier A] -> /zh/design-guide#branch-1
+│   ├── node-0-2 逃生门与防火门 (暂不支持需单独评估) (Panic & Fire Doors (Unsupported, Review Needed)) [已核实 / Tier A] -> /zh/design-guide#branch-1
+│   └── node-0-3 全球锁具多样性与无损约束 (Global Diversity & Reversibility) [已核实 / Tier B] -> /zh/patent-avoidance
+├── 1 认锁 (锁型与机构) / 1 Lock Identification [Tier A]
+│   ├── node-1-1 锁芯类型 (欧标/北欧/瑞士/英国椭圆) (Cylinder Types (Euro, Nordic, Swiss RZ, UK Oval)) [已核实 / Tier A] -> /zh/euro-locks-overview
+│   ├── node-1-2 锁体类型 (单点/多点/自动多点/夜闩/5拨杆) (Lock Case Types (Single, Multipoint, Auto, Nightlatch, 5-Lever)) [已核实 / Tier B] -> /zh/euro-locks-overview
+│   ├── node-1-3 门与场景 (木门/uPVC/铝框/防火门) (Door Leaf & Stile (Wood, uPVC, Narrow Aluminum)) [已核实 / Tier B] -> /zh/measure
+│   └── node-1-4 双向应急功能与转接件 (Dual-Clutch Emergency Override & Adapters) [已核实 / Tier A] -> /zh/adapters
+├── 2 量 (尺寸与配合) / 2 Measurement & Geometry [Tier B]
+│   ├── node-2-1 锁芯 A/B 半长 (Cylinder Half-Lengths (A / B)) [已核实 / Tier A] -> /zh/dimension-reference#euro-cylinder
+│   ├── node-2-2 旋钮直径与外凸高度 (Thumbturn Diameter & Projection) [已核实 / Tier B] -> /zh/dimension-reference#euro-cylinder
+│   ├── node-2-3 背距与中心距 (英国多点PZ待核实测) (Backset & Centre Distance (UK PZ Pending)) [待核 / Tier E] -> /zh/dimension-reference#multipoint
+│   ├── node-2-4 扣盒 (口袋深度未获取实测/锁舌宽) (Strike Box (Pocket Depth Unacquired, Latch Width)) [未获取 / Tier E] -> /zh/dimension-reference#strike-box
+│   ├── node-2-5 门缝净间隙 (Door-to-Frame Clearance Gap) [已核实 / Tier B] -> /zh/dimension-reference#strike-box
+│   └── node-2-6 测量模板与数据提交 (Measurement Templates & Data Sheet) [已核实 / Tier B] -> /zh/measure
+├── 3 力与机械 / 3 Torque & Mechanical Power [Tier B]
+│   ├── node-3-1 扭矩基准 (EN 12209 摘要 / 厂商标称) (Torque Benchmarks (EN 12209 / OEM Ratings)) [已核实 / Tier A] -> /zh/design-guide#branch-3
+│   ├── node-3-2 卡阻与错位诊断 (锁匠四步流程) (Locksmith 4-Step Jamming Diagnostics) [已核实 / Tier C] -> /zh/design-guide#branch-3
+│   ├── node-3-3 行程、圈数与动作时间 (360°/720°) (Stroke, Rotations & Action Time (360/720 deg)) [已核实 / Tier C] -> /zh/tedee-2022-smart-locks-compared
+│   ├── node-3-4 手动退出与机械应急优先 (Manual Escape & Physical Key Override) [已核实 / Tier A] -> /zh/patent-avoidance#clutch-disconnect
+│   └── node-3-5 多点锁抬把手前置条件 (Multipoint Handle-Lifting Prerequisite) [已核实 / Tier B] -> /zh/design-guide#branch-1
+├── 4 驱动与电气 (工程假设) / 4 Electromechanical Sizing [Tier D]
+│   ├── node-4-1 电机与减速比估算逻辑 (Motor Sizing & Gear Reduction Ratio) [工程假设 / Tier D] -> /zh/design-guide#branch-4
+│   ├── node-4-2 单节锂电池/干电池供电工况 (1S Lithium / Dry Cell Discharge Limits) [工程假设 / Tier D] -> /zh/design-guide#branch-4
+│   ├── node-4-3 驱动与硬件锁存过流保护 (H-Bridge Driver & Hardware Fault Latching) [工程假设 / Tier D] -> /zh/drive-protection#protection-principles
+│   ├── node-4-4 Kelvin 电流采样与带载电压监测 (Kelvin Shunt & Loaded Voltage Sensing) [工程假设 / Tier D] -> /zh/design-guide#branch-4
+│   ├── node-4-5 末级输出轴绝对磁编码器 (Output-Shaft Magnetic Absolute Encoder) [已核实 / Tier B] -> /zh/design-guide#branch-4
+│   └── node-4-6 功耗预算与续航估算 (Power Budget & Battery Life Estimation) [工程假设 / Tier D] -> /zh/frame-module#power-budget
+├── 5 状态感知与门框模块 / 5 State Sensing & Strike Module [Tier D]
+│   ├── node-5-1 四维状态真值表 (轴位/门位/入扣/抬把手) (4D State Truth Table (Actuator/Door/Bolt/Handle)) [工程假设 / Tier D] -> /zh/state-sensing#truth-table
+│   ├── node-5-2 入扣传感方案对比 (微动/探针/压力/电感) (Strike Pocket Sensor Modality Comparison) [工程假设 / Tier D] -> /zh/state-sensing#sensor-comparison
+│   ├── node-5-3 薄膜 FPC 尾巴与门缝应力验证计划 (FPC Ribbon Routing & Rebate Validation Plan) [待核 / Tier D] -> /zh/state-sensing#fpc-validation-plan
+│   ├── node-5-4 门框模块供电与微瓦功耗方法 (Frame Module Power & Microwatt Budgeting) [工程假设 / Tier D] -> /zh/frame-module#power-budget
+│   └── node-5-5 离线时报推断锁定或未验证 (Report Inferred Lock or Unverified Offline) [已核实 / Tier B] -> /zh/field-issues#fl-04
+├── 6 无线与软件生态 / 6 Wireless & Software Stack [Tier B]
+│   ├── node-6-1 门锁与门框模块近场无线握手 (Lock-to-Frame Near-Field Wireless Handshake) [工程假设 / Tier D] -> /zh/frame-module#wireless-handshake
+│   ├── node-6-2 BLE, Thread, Matter 准入路径 (BLE, Thread, Matter Pathway) [已核实 / Tier B] -> /zh/design-guide#branch-5
+│   ├── node-6-3 相邻五金领域加装改造跨界调研 (Adjacent Hardware Retrofit Cross-Domain Survey) [已核实 / Tier B] -> /zh/adjacent-products
+│   └── node-6-4 OTA 固件与有界自学习防堵转 (OTA & Bounded Auto-Calibration) [已核实 / Tier B] -> /zh/design-guide#branch-4
+├── 7 安全与市场合规 / 7 Safety & Market Compliance [Tier A]
+│   ├── node-7-1 RED + EN 18031 网络安全强制 (RED + EN 18031 Cybersecurity) [已核实 / Tier A] -> /zh/design-guide#branch-5
+│   ├── node-7-2 欧盟 CRA 网络韧性法案 I 类 (EU Cyber Resilience Act (CRA) Class I) [已核实 / Tier A] -> /zh/design-guide#branch-5
+│   ├── node-7-3 电池法规与运输 (UN 38.3 / 可更换) (Battery Mandates (UN 38.3 / Removability)) [已核实 / Tier A] -> /zh/design-guide#branch-5
+│   ├── node-7-4 EN 12209 / EN 16867 防火逃生 (EN 12209 / EN 16867 Fire & Escape) [已核实 / Tier A] -> /zh/euro-locks-overview#safety-alert
+│   └── node-7-5 隐私保护与无泄密铁律 (Privacy & Anti-Leak Safeguards) [已核实 / Tier A] -> /zh/sources-confidence
+└── 8 验证与数据 / 8 Verification & Data [Tier A]
+    ├── node-8-1 台架保护原则与验证清单 (TI DRV8213) (Bench Protection Principles (TI DRV8213)) [工程假设 / Tier D] -> /zh/drive-protection#bench-candidate
+    ├── node-8-2 数据来源与可信度分级体系 (Data Sources & Confidence Tiers) [已核实 / Tier A] -> /zh/sources-confidence
+    ├── node-8-3 待核条目清单 (现场需复核) (Unverified Items & Field Pending List) [已核实 / Tier A] -> /zh/sources-confidence#pages-status-summary
+    └── node-8-4 提交需求与纠错数据 (Submit Specs & Engineering Feedback) [已核实 / Tier A] -> #feedback

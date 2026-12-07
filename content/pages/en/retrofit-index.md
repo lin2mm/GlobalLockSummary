@@ -7,152 +7,557 @@ slug: "retrofit-index.html"
 ---
 
 <div class="retrofit-tree-wrap" style="max-width: 960px; margin: 0 auto; line-height: 1.6;">
-<div style="background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 8px; padding: 16px 20px; margin-bottom: 24px;">
-<h2 style="margin: 0 0 8px; font-size: 1.15rem; color: #0f172a; font-weight: 700;">🌳 Retrofit Master Index Architecture Tree</h2>
-<p style="margin: 0; font-size: 0.88rem; color: #475569;">From kinematic definition, physical measurement, powertrain dynamics to EU regulatory compliance. Leaf nodes link directly to granular fact cards (fact_id) and authoritative literature source cards (source_id).</p>
-<div style="margin-top: 10px; font-size: 0.80rem; color: #64748b;">
-  <b>Machine-Readable JSON Mirror: </b> <a href="/data/retrofit-index.json" style="color: #2563eb; text-decoration: underline;">/data/retrofit-index.json</a> &middot; <a href="/data/facts.json" style="color: #2563eb; text-decoration: underline;">/data/facts.json</a>
+  <div style="background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 8px; padding: 18px 20px; margin-bottom: 24px;">
+    <h2 style="margin: 0 0 8px; font-size: 1.15rem; color: #0f172a; font-weight: 700;">
+      🌳 Retrofit Master Index Architecture Tree
+    </h2>
+    <p style="margin: 0; font-size: 0.88rem; color: #475569;">
+      Comprehensive 9-branch engineering taxonomy comprising 42 leaf design nodes. Rendered with hierarchical tree branches, linking directly to technical specifications and literature sources in new tabs.
+    </p>
+    <div style="display: flex; gap: 12px; align-items: center; margin-top: 14px; flex-wrap: wrap;">
+      <button id="copy-tree-btn" type="button" style="padding: 6px 14px; background: #0f172a; color: #fff; border: 1px solid #0f172a; border-radius: 4px; font-size: 0.82rem; font-weight: 600; cursor: pointer;">
+        📋 Copy Plain Text Tree
+      </button>
+      <a href="/data/retrofit-index.txt" target="_blank" rel="noopener noreferrer" style="font-size: 0.82rem; color: #2563eb; text-decoration: underline;">
+        View Raw Plain Text Tree (/data/retrofit-index.txt) &#8599;
+      </a>
+      <span id="copy-tree-status" style="font-size: 0.80rem; font-weight: 600; color: #16a34a;"></span>
+    </div>
+  </div>
+
+  <style>
+    .tree-node-list::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      bottom: 12px;
+      left: 6px;
+      width: 2px;
+      background: #cbd5e1;
+    }
+    .tree-node-item::before {
+      content: "";
+      position: absolute;
+      top: 16px;
+      left: 6px;
+      width: 12px;
+      height: 2px;
+      background: #cbd5e1;
+    }
+  </style>
+
+  <div class="retrofit-tree-hierarchy" style="margin-top: 20px;">
+<details class="tree-branch" id="node-0" open style="margin-bottom: 16px; border: 1px solid #cbd5e1; border-radius: 8px; background: #ffffff; overflow: hidden;">
+  <summary style="padding: 12px 16px; background: #f8fafc; font-weight: 700; font-size: 1.05rem; color: #0f172a; cursor: pointer; display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #e2e8f0;">
+    <span>🌳 0 Scope & Boundaries</span>
+    <span style="font-size: 0.75rem; font-weight: 600; padding: 2px 8px; border-radius: 4px; background: #0284c715; color: #0284c7; border: 1px solid #0284c740;">
+      Verified (Tier A)
+    </span>
+  </summary>
+  <div style="padding: 14px 18px;">
+    <p style="margin: 0 0 12px; font-size: 0.86rem; color: #475569;">
+      <b>Core Scope: </b>Defines feasible retrofit domain. No one-size-fits-all claims. Panic/fire exits unsupported.
+    </p>
+    <div style="overflow-x: auto;">
+      <ul class="tree-node-list" style="list-style: none; padding-left: 20px; margin: 0; position: relative;">
+        <li class="tree-node-item" id="node-0-1" style="position: relative; padding: 6px 0 6px 20px; font-size: 0.88rem; color: #334155; line-height: 1.5;">
+          <span style="font-family: ui-monospace, monospace; font-size: 0.78rem; font-weight: 700; color: #64748b; margin-right: 6px;">node-0-1</span>
+          <span style="font-weight: 600; color: #0f172a;">Supported vs Unsupported Scope</span>
+          <span style="display: inline-block; font-size: 0.70rem; font-weight: 600; padding: 1px 6px; border-radius: 3px; background: #f1f5f9; color: #475569; border: 1px solid #cbd5e1; margin-left: 6px;">
+            Verified (Tier A)
+          </span>
+           <a href="/en/design-guide#branch-1" target="_blank" rel="noopener noreferrer" aria-label="Supported vs Unsupported Scope (opens in a new tab)" style="color: #2563eb; font-weight: 600; text-decoration: underline; margin-left: 8px; font-size: 0.80rem;">Details &#8599;</a>
+        </li>
+        <li class="tree-node-item" id="node-0-2" style="position: relative; padding: 6px 0 6px 20px; font-size: 0.88rem; color: #334155; line-height: 1.5;">
+          <span style="font-family: ui-monospace, monospace; font-size: 0.78rem; font-weight: 700; color: #64748b; margin-right: 6px;">node-0-2</span>
+          <span style="font-weight: 600; color: #0f172a;">Panic & Fire Doors (Unsupported, Review Needed)</span>
+          <span style="display: inline-block; font-size: 0.70rem; font-weight: 600; padding: 1px 6px; border-radius: 3px; background: #f1f5f9; color: #475569; border: 1px solid #cbd5e1; margin-left: 6px;">
+            Verified (Tier A)
+          </span>
+           <a href="/en/design-guide#branch-1" target="_blank" rel="noopener noreferrer" aria-label="Panic & Fire Doors (Unsupported, Review Needed) (opens in a new tab)" style="color: #2563eb; font-weight: 600; text-decoration: underline; margin-left: 8px; font-size: 0.80rem;">Details &#8599;</a>
+        </li>
+        <li class="tree-node-item" id="node-0-3" style="position: relative; padding: 6px 0 6px 20px; font-size: 0.88rem; color: #334155; line-height: 1.5;">
+          <span style="font-family: ui-monospace, monospace; font-size: 0.78rem; font-weight: 700; color: #64748b; margin-right: 6px;">node-0-3</span>
+          <span style="font-weight: 600; color: #0f172a;">Global Diversity & Reversibility</span>
+          <span style="display: inline-block; font-size: 0.70rem; font-weight: 600; padding: 1px 6px; border-radius: 3px; background: #f1f5f9; color: #475569; border: 1px solid #cbd5e1; margin-left: 6px;">
+            Verified (Tier B)
+          </span>
+           <a href="/en/patent-avoidance" target="_blank" rel="noopener noreferrer" aria-label="Global Diversity & Reversibility (opens in a new tab)" style="color: #2563eb; font-weight: 600; text-decoration: underline; margin-left: 8px; font-size: 0.80rem;">Details &#8599;</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</details>
+<details class="tree-branch" id="node-1" open style="margin-bottom: 16px; border: 1px solid #cbd5e1; border-radius: 8px; background: #ffffff; overflow: hidden;">
+  <summary style="padding: 12px 16px; background: #f8fafc; font-weight: 700; font-size: 1.05rem; color: #0f172a; cursor: pointer; display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #e2e8f0;">
+    <span>🌳 1 Lock Identification</span>
+    <span style="font-size: 0.75rem; font-weight: 600; padding: 2px 8px; border-radius: 4px; background: #0284c715; color: #0284c7; border: 1px solid #0284c740;">
+      Verified (Tier A)
+    </span>
+  </summary>
+  <div style="padding: 14px 18px;">
+    <p style="margin: 0 0 12px; font-size: 0.86rem; color: #475569;">
+      <b>Core Scope: </b>Identify cylinder profile and mortise kinematics before selecting actuators.
+    </p>
+    <div style="overflow-x: auto;">
+      <ul class="tree-node-list" style="list-style: none; padding-left: 20px; margin: 0; position: relative;">
+        <li class="tree-node-item" id="node-1-1" style="position: relative; padding: 6px 0 6px 20px; font-size: 0.88rem; color: #334155; line-height: 1.5;">
+          <span style="font-family: ui-monospace, monospace; font-size: 0.78rem; font-weight: 700; color: #64748b; margin-right: 6px;">node-1-1</span>
+          <span style="font-weight: 600; color: #0f172a;">Cylinder Types (Euro, Nordic, Swiss RZ, UK Oval)</span>
+          <span style="display: inline-block; font-size: 0.70rem; font-weight: 600; padding: 1px 6px; border-radius: 3px; background: #f1f5f9; color: #475569; border: 1px solid #cbd5e1; margin-left: 6px;">
+            Verified (Tier A)
+          </span>
+           <a href="/en/euro-locks-overview" target="_blank" rel="noopener noreferrer" aria-label="Cylinder Types (Euro, Nordic, Swiss RZ, UK Oval) (opens in a new tab)" style="color: #2563eb; font-weight: 600; text-decoration: underline; margin-left: 8px; font-size: 0.80rem;">Details &#8599;</a>
+        </li>
+        <li class="tree-node-item" id="node-1-2" style="position: relative; padding: 6px 0 6px 20px; font-size: 0.88rem; color: #334155; line-height: 1.5;">
+          <span style="font-family: ui-monospace, monospace; font-size: 0.78rem; font-weight: 700; color: #64748b; margin-right: 6px;">node-1-2</span>
+          <span style="font-weight: 600; color: #0f172a;">Lock Case Types (Single, Multipoint, Auto, Nightlatch, 5-Lever)</span>
+          <span style="display: inline-block; font-size: 0.70rem; font-weight: 600; padding: 1px 6px; border-radius: 3px; background: #f1f5f9; color: #475569; border: 1px solid #cbd5e1; margin-left: 6px;">
+            Verified (Tier B)
+          </span>
+           <a href="/en/euro-locks-overview" target="_blank" rel="noopener noreferrer" aria-label="Lock Case Types (Single, Multipoint, Auto, Nightlatch, 5-Lever) (opens in a new tab)" style="color: #2563eb; font-weight: 600; text-decoration: underline; margin-left: 8px; font-size: 0.80rem;">Details &#8599;</a>
+        </li>
+        <li class="tree-node-item" id="node-1-3" style="position: relative; padding: 6px 0 6px 20px; font-size: 0.88rem; color: #334155; line-height: 1.5;">
+          <span style="font-family: ui-monospace, monospace; font-size: 0.78rem; font-weight: 700; color: #64748b; margin-right: 6px;">node-1-3</span>
+          <span style="font-weight: 600; color: #0f172a;">Door Leaf & Stile (Wood, uPVC, Narrow Aluminum)</span>
+          <span style="display: inline-block; font-size: 0.70rem; font-weight: 600; padding: 1px 6px; border-radius: 3px; background: #f1f5f9; color: #475569; border: 1px solid #cbd5e1; margin-left: 6px;">
+            Verified (Tier B)
+          </span>
+           <a href="/en/measure" target="_blank" rel="noopener noreferrer" aria-label="Door Leaf & Stile (Wood, uPVC, Narrow Aluminum) (opens in a new tab)" style="color: #2563eb; font-weight: 600; text-decoration: underline; margin-left: 8px; font-size: 0.80rem;">Details &#8599;</a>
+        </li>
+        <li class="tree-node-item" id="node-1-4" style="position: relative; padding: 6px 0 6px 20px; font-size: 0.88rem; color: #334155; line-height: 1.5;">
+          <span style="font-family: ui-monospace, monospace; font-size: 0.78rem; font-weight: 700; color: #64748b; margin-right: 6px;">node-1-4</span>
+          <span style="font-weight: 600; color: #0f172a;">Dual-Clutch Emergency Override & Adapters</span>
+          <span style="display: inline-block; font-size: 0.70rem; font-weight: 600; padding: 1px 6px; border-radius: 3px; background: #f1f5f9; color: #475569; border: 1px solid #cbd5e1; margin-left: 6px;">
+            Verified (Tier A)
+          </span>
+           <a href="/en/adapters" target="_blank" rel="noopener noreferrer" aria-label="Dual-Clutch Emergency Override & Adapters (opens in a new tab)" style="color: #2563eb; font-weight: 600; text-decoration: underline; margin-left: 8px; font-size: 0.80rem;">Details &#8599;</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</details>
+<details class="tree-branch" id="node-2" open style="margin-bottom: 16px; border: 1px solid #cbd5e1; border-radius: 8px; background: #ffffff; overflow: hidden;">
+  <summary style="padding: 12px 16px; background: #f8fafc; font-weight: 700; font-size: 1.05rem; color: #0f172a; cursor: pointer; display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #e2e8f0;">
+    <span>🌳 2 Measurement & Geometry</span>
+    <span style="font-size: 0.75rem; font-weight: 600; padding: 2px 8px; border-radius: 4px; background: #0284c715; color: #0284c7; border: 1px solid #0284c740;">
+      Verified (Tier B)
+    </span>
+  </summary>
+  <div style="padding: 14px 18px;">
+    <p style="margin: 0 0 12px; font-size: 0.86rem; color: #475569;">
+      <b>Core Scope: </b>Measure 5 core dimensions. Strike pocket depth unacquired, field check required.
+    </p>
+    <div style="overflow-x: auto;">
+      <ul class="tree-node-list" style="list-style: none; padding-left: 20px; margin: 0; position: relative;">
+        <li class="tree-node-item" id="node-2-1" style="position: relative; padding: 6px 0 6px 20px; font-size: 0.88rem; color: #334155; line-height: 1.5;">
+          <span style="font-family: ui-monospace, monospace; font-size: 0.78rem; font-weight: 700; color: #64748b; margin-right: 6px;">node-2-1</span>
+          <span style="font-weight: 600; color: #0f172a;">Cylinder Half-Lengths (A / B)</span>
+          <span style="display: inline-block; font-size: 0.70rem; font-weight: 600; padding: 1px 6px; border-radius: 3px; background: #f1f5f9; color: #475569; border: 1px solid #cbd5e1; margin-left: 6px;">
+            Verified (Tier A)
+          </span>
+           <a href="/en/dimension-reference#euro-cylinder" target="_blank" rel="noopener noreferrer" aria-label="Cylinder Half-Lengths (A / B) (opens in a new tab)" style="color: #2563eb; font-weight: 600; text-decoration: underline; margin-left: 8px; font-size: 0.80rem;">Details &#8599;</a>
+        </li>
+        <li class="tree-node-item" id="node-2-2" style="position: relative; padding: 6px 0 6px 20px; font-size: 0.88rem; color: #334155; line-height: 1.5;">
+          <span style="font-family: ui-monospace, monospace; font-size: 0.78rem; font-weight: 700; color: #64748b; margin-right: 6px;">node-2-2</span>
+          <span style="font-weight: 600; color: #0f172a;">Thumbturn Diameter & Projection</span>
+          <span style="display: inline-block; font-size: 0.70rem; font-weight: 600; padding: 1px 6px; border-radius: 3px; background: #f1f5f9; color: #475569; border: 1px solid #cbd5e1; margin-left: 6px;">
+            Verified (Tier B)
+          </span>
+           <a href="/en/dimension-reference#euro-cylinder" target="_blank" rel="noopener noreferrer" aria-label="Thumbturn Diameter & Projection (opens in a new tab)" style="color: #2563eb; font-weight: 600; text-decoration: underline; margin-left: 8px; font-size: 0.80rem;">Details &#8599;</a>
+        </li>
+        <li class="tree-node-item" id="node-2-3" style="position: relative; padding: 6px 0 6px 20px; font-size: 0.88rem; color: #334155; line-height: 1.5;">
+          <span style="font-family: ui-monospace, monospace; font-size: 0.78rem; font-weight: 700; color: #64748b; margin-right: 6px;">node-2-3</span>
+          <span style="font-weight: 600; color: #0f172a;">Backset & Centre Distance (UK PZ Pending)</span>
+          <span style="display: inline-block; font-size: 0.70rem; font-weight: 600; padding: 1px 6px; border-radius: 3px; background: #f1f5f9; color: #475569; border: 1px solid #cbd5e1; margin-left: 6px;">
+            Needs Review (Tier E)
+          </span>
+           <a href="/en/dimension-reference#multipoint" target="_blank" rel="noopener noreferrer" aria-label="Backset & Centre Distance (UK PZ Pending) (opens in a new tab)" style="color: #2563eb; font-weight: 600; text-decoration: underline; margin-left: 8px; font-size: 0.80rem;">Details &#8599;</a>
+        </li>
+        <li class="tree-node-item" id="node-2-4" style="position: relative; padding: 6px 0 6px 20px; font-size: 0.88rem; color: #334155; line-height: 1.5;">
+          <span style="font-family: ui-monospace, monospace; font-size: 0.78rem; font-weight: 700; color: #64748b; margin-right: 6px;">node-2-4</span>
+          <span style="font-weight: 600; color: #0f172a;">Strike Box (Pocket Depth Unacquired, Latch Width)</span>
+          <span style="display: inline-block; font-size: 0.70rem; font-weight: 600; padding: 1px 6px; border-radius: 3px; background: #f1f5f9; color: #475569; border: 1px solid #cbd5e1; margin-left: 6px;">
+            Unacquired (Tier E)
+          </span>
+           <a href="/en/dimension-reference#strike-box" target="_blank" rel="noopener noreferrer" aria-label="Strike Box (Pocket Depth Unacquired, Latch Width) (opens in a new tab)" style="color: #2563eb; font-weight: 600; text-decoration: underline; margin-left: 8px; font-size: 0.80rem;">Details &#8599;</a>
+        </li>
+        <li class="tree-node-item" id="node-2-5" style="position: relative; padding: 6px 0 6px 20px; font-size: 0.88rem; color: #334155; line-height: 1.5;">
+          <span style="font-family: ui-monospace, monospace; font-size: 0.78rem; font-weight: 700; color: #64748b; margin-right: 6px;">node-2-5</span>
+          <span style="font-weight: 600; color: #0f172a;">Door-to-Frame Clearance Gap</span>
+          <span style="display: inline-block; font-size: 0.70rem; font-weight: 600; padding: 1px 6px; border-radius: 3px; background: #f1f5f9; color: #475569; border: 1px solid #cbd5e1; margin-left: 6px;">
+            Verified (Tier B)
+          </span>
+           <a href="/en/dimension-reference#strike-box" target="_blank" rel="noopener noreferrer" aria-label="Door-to-Frame Clearance Gap (opens in a new tab)" style="color: #2563eb; font-weight: 600; text-decoration: underline; margin-left: 8px; font-size: 0.80rem;">Details &#8599;</a>
+        </li>
+        <li class="tree-node-item" id="node-2-6" style="position: relative; padding: 6px 0 6px 20px; font-size: 0.88rem; color: #334155; line-height: 1.5;">
+          <span style="font-family: ui-monospace, monospace; font-size: 0.78rem; font-weight: 700; color: #64748b; margin-right: 6px;">node-2-6</span>
+          <span style="font-weight: 600; color: #0f172a;">Measurement Templates & Data Sheet</span>
+          <span style="display: inline-block; font-size: 0.70rem; font-weight: 600; padding: 1px 6px; border-radius: 3px; background: #f1f5f9; color: #475569; border: 1px solid #cbd5e1; margin-left: 6px;">
+            Verified (Tier B)
+          </span>
+           <a href="/en/measure" target="_blank" rel="noopener noreferrer" aria-label="Measurement Templates & Data Sheet (opens in a new tab)" style="color: #2563eb; font-weight: 600; text-decoration: underline; margin-left: 8px; font-size: 0.80rem;">Details &#8599;</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</details>
+<details class="tree-branch" id="node-3" open style="margin-bottom: 16px; border: 1px solid #cbd5e1; border-radius: 8px; background: #ffffff; overflow: hidden;">
+  <summary style="padding: 12px 16px; background: #f8fafc; font-weight: 700; font-size: 1.05rem; color: #0f172a; cursor: pointer; display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #e2e8f0;">
+    <span>🌳 3 Torque & Mechanical Power</span>
+    <span style="font-size: 0.75rem; font-weight: 600; padding: 2px 8px; border-radius: 4px; background: #0284c715; color: #0284c7; border: 1px solid #0284c740;">
+      Verified (Tier B)
+    </span>
+  </summary>
+  <div style="padding: 14px 18px;">
+    <p style="margin: 0 0 12px; font-size: 0.86rem; color: #475569;">
+      <b>Core Scope: </b>Standard torque 1.2-2.0 N·m. Warped door torque unacquired, use 4-step diagnostic.
+    </p>
+    <div style="overflow-x: auto;">
+      <ul class="tree-node-list" style="list-style: none; padding-left: 20px; margin: 0; position: relative;">
+        <li class="tree-node-item" id="node-3-1" style="position: relative; padding: 6px 0 6px 20px; font-size: 0.88rem; color: #334155; line-height: 1.5;">
+          <span style="font-family: ui-monospace, monospace; font-size: 0.78rem; font-weight: 700; color: #64748b; margin-right: 6px;">node-3-1</span>
+          <span style="font-weight: 600; color: #0f172a;">Torque Benchmarks (EN 12209 / OEM Ratings)</span>
+          <span style="display: inline-block; font-size: 0.70rem; font-weight: 600; padding: 1px 6px; border-radius: 3px; background: #f1f5f9; color: #475569; border: 1px solid #cbd5e1; margin-left: 6px;">
+            Verified (Tier A)
+          </span>
+           <a href="/en/design-guide#branch-3" target="_blank" rel="noopener noreferrer" aria-label="Torque Benchmarks (EN 12209 / OEM Ratings) (opens in a new tab)" style="color: #2563eb; font-weight: 600; text-decoration: underline; margin-left: 8px; font-size: 0.80rem;">Details &#8599;</a>
+        </li>
+        <li class="tree-node-item" id="node-3-2" style="position: relative; padding: 6px 0 6px 20px; font-size: 0.88rem; color: #334155; line-height: 1.5;">
+          <span style="font-family: ui-monospace, monospace; font-size: 0.78rem; font-weight: 700; color: #64748b; margin-right: 6px;">node-3-2</span>
+          <span style="font-weight: 600; color: #0f172a;">Locksmith 4-Step Jamming Diagnostics</span>
+          <span style="display: inline-block; font-size: 0.70rem; font-weight: 600; padding: 1px 6px; border-radius: 3px; background: #f1f5f9; color: #475569; border: 1px solid #cbd5e1; margin-left: 6px;">
+            Verified (Tier C)
+          </span>
+           <a href="/en/design-guide#branch-3" target="_blank" rel="noopener noreferrer" aria-label="Locksmith 4-Step Jamming Diagnostics (opens in a new tab)" style="color: #2563eb; font-weight: 600; text-decoration: underline; margin-left: 8px; font-size: 0.80rem;">Details &#8599;</a>
+        </li>
+        <li class="tree-node-item" id="node-3-3" style="position: relative; padding: 6px 0 6px 20px; font-size: 0.88rem; color: #334155; line-height: 1.5;">
+          <span style="font-family: ui-monospace, monospace; font-size: 0.78rem; font-weight: 700; color: #64748b; margin-right: 6px;">node-3-3</span>
+          <span style="font-weight: 600; color: #0f172a;">Stroke, Rotations & Action Time (360/720 deg)</span>
+          <span style="display: inline-block; font-size: 0.70rem; font-weight: 600; padding: 1px 6px; border-radius: 3px; background: #f1f5f9; color: #475569; border: 1px solid #cbd5e1; margin-left: 6px;">
+            Verified (Tier C)
+          </span>
+           <a href="/en/tedee-2022-smart-locks-compared" target="_blank" rel="noopener noreferrer" aria-label="Stroke, Rotations & Action Time (360/720 deg) (opens in a new tab)" style="color: #2563eb; font-weight: 600; text-decoration: underline; margin-left: 8px; font-size: 0.80rem;">Details &#8599;</a>
+        </li>
+        <li class="tree-node-item" id="node-3-4" style="position: relative; padding: 6px 0 6px 20px; font-size: 0.88rem; color: #334155; line-height: 1.5;">
+          <span style="font-family: ui-monospace, monospace; font-size: 0.78rem; font-weight: 700; color: #64748b; margin-right: 6px;">node-3-4</span>
+          <span style="font-weight: 600; color: #0f172a;">Manual Escape & Physical Key Override</span>
+          <span style="display: inline-block; font-size: 0.70rem; font-weight: 600; padding: 1px 6px; border-radius: 3px; background: #f1f5f9; color: #475569; border: 1px solid #cbd5e1; margin-left: 6px;">
+            Verified (Tier A)
+          </span>
+           <a href="/en/patent-avoidance#clutch-disconnect" target="_blank" rel="noopener noreferrer" aria-label="Manual Escape & Physical Key Override (opens in a new tab)" style="color: #2563eb; font-weight: 600; text-decoration: underline; margin-left: 8px; font-size: 0.80rem;">Details &#8599;</a>
+        </li>
+        <li class="tree-node-item" id="node-3-5" style="position: relative; padding: 6px 0 6px 20px; font-size: 0.88rem; color: #334155; line-height: 1.5;">
+          <span style="font-family: ui-monospace, monospace; font-size: 0.78rem; font-weight: 700; color: #64748b; margin-right: 6px;">node-3-5</span>
+          <span style="font-weight: 600; color: #0f172a;">Multipoint Handle-Lifting Prerequisite</span>
+          <span style="display: inline-block; font-size: 0.70rem; font-weight: 600; padding: 1px 6px; border-radius: 3px; background: #f1f5f9; color: #475569; border: 1px solid #cbd5e1; margin-left: 6px;">
+            Verified (Tier B)
+          </span>
+           <a href="/en/design-guide#branch-1" target="_blank" rel="noopener noreferrer" aria-label="Multipoint Handle-Lifting Prerequisite (opens in a new tab)" style="color: #2563eb; font-weight: 600; text-decoration: underline; margin-left: 8px; font-size: 0.80rem;">Details &#8599;</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</details>
+<details class="tree-branch" id="node-4" open style="margin-bottom: 16px; border: 1px solid #cbd5e1; border-radius: 8px; background: #ffffff; overflow: hidden;">
+  <summary style="padding: 12px 16px; background: #f8fafc; font-weight: 700; font-size: 1.05rem; color: #0f172a; cursor: pointer; display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #e2e8f0;">
+    <span>🌳 4 Electromechanical Sizing</span>
+    <span style="font-size: 0.75rem; font-weight: 600; padding: 2px 8px; border-radius: 4px; background: #0284c715; color: #0284c7; border: 1px solid #0284c740;">
+      Engineering Hypothesis (Tier D)
+    </span>
+  </summary>
+  <div style="padding: 14px 18px;">
+    <p style="margin: 0 0 12px; font-size: 0.86rem; color: #475569;">
+      <b>Core Scope: </b>1S supply, 35% efficiency models. Kelvin shunt and output shaft magnetic encoder.
+    </p>
+    <div style="overflow-x: auto;">
+      <ul class="tree-node-list" style="list-style: none; padding-left: 20px; margin: 0; position: relative;">
+        <li class="tree-node-item" id="node-4-1" style="position: relative; padding: 6px 0 6px 20px; font-size: 0.88rem; color: #334155; line-height: 1.5;">
+          <span style="font-family: ui-monospace, monospace; font-size: 0.78rem; font-weight: 700; color: #64748b; margin-right: 6px;">node-4-1</span>
+          <span style="font-weight: 600; color: #0f172a;">Motor Sizing & Gear Reduction Ratio</span>
+          <span style="display: inline-block; font-size: 0.70rem; font-weight: 600; padding: 1px 6px; border-radius: 3px; background: #f1f5f9; color: #475569; border: 1px solid #cbd5e1; margin-left: 6px;">
+            Engineering Hypothesis (Tier D)
+          </span>
+           <a href="/en/design-guide#branch-4" target="_blank" rel="noopener noreferrer" aria-label="Motor Sizing & Gear Reduction Ratio (opens in a new tab)" style="color: #2563eb; font-weight: 600; text-decoration: underline; margin-left: 8px; font-size: 0.80rem;">Details &#8599;</a>
+        </li>
+        <li class="tree-node-item" id="node-4-2" style="position: relative; padding: 6px 0 6px 20px; font-size: 0.88rem; color: #334155; line-height: 1.5;">
+          <span style="font-family: ui-monospace, monospace; font-size: 0.78rem; font-weight: 700; color: #64748b; margin-right: 6px;">node-4-2</span>
+          <span style="font-weight: 600; color: #0f172a;">1S Lithium / Dry Cell Discharge Limits</span>
+          <span style="display: inline-block; font-size: 0.70rem; font-weight: 600; padding: 1px 6px; border-radius: 3px; background: #f1f5f9; color: #475569; border: 1px solid #cbd5e1; margin-left: 6px;">
+            Engineering Hypothesis (Tier D)
+          </span>
+           <a href="/en/design-guide#branch-4" target="_blank" rel="noopener noreferrer" aria-label="1S Lithium / Dry Cell Discharge Limits (opens in a new tab)" style="color: #2563eb; font-weight: 600; text-decoration: underline; margin-left: 8px; font-size: 0.80rem;">Details &#8599;</a>
+        </li>
+        <li class="tree-node-item" id="node-4-3" style="position: relative; padding: 6px 0 6px 20px; font-size: 0.88rem; color: #334155; line-height: 1.5;">
+          <span style="font-family: ui-monospace, monospace; font-size: 0.78rem; font-weight: 700; color: #64748b; margin-right: 6px;">node-4-3</span>
+          <span style="font-weight: 600; color: #0f172a;">H-Bridge Driver & Hardware Fault Latching</span>
+          <span style="display: inline-block; font-size: 0.70rem; font-weight: 600; padding: 1px 6px; border-radius: 3px; background: #f1f5f9; color: #475569; border: 1px solid #cbd5e1; margin-left: 6px;">
+            Engineering Hypothesis (Tier D)
+          </span>
+           <a href="/en/drive-protection#protection-principles" target="_blank" rel="noopener noreferrer" aria-label="H-Bridge Driver & Hardware Fault Latching (opens in a new tab)" style="color: #2563eb; font-weight: 600; text-decoration: underline; margin-left: 8px; font-size: 0.80rem;">Details &#8599;</a>
+        </li>
+        <li class="tree-node-item" id="node-4-4" style="position: relative; padding: 6px 0 6px 20px; font-size: 0.88rem; color: #334155; line-height: 1.5;">
+          <span style="font-family: ui-monospace, monospace; font-size: 0.78rem; font-weight: 700; color: #64748b; margin-right: 6px;">node-4-4</span>
+          <span style="font-weight: 600; color: #0f172a;">Kelvin Shunt & Loaded Voltage Sensing</span>
+          <span style="display: inline-block; font-size: 0.70rem; font-weight: 600; padding: 1px 6px; border-radius: 3px; background: #f1f5f9; color: #475569; border: 1px solid #cbd5e1; margin-left: 6px;">
+            Engineering Hypothesis (Tier D)
+          </span>
+           <a href="/en/design-guide#branch-4" target="_blank" rel="noopener noreferrer" aria-label="Kelvin Shunt & Loaded Voltage Sensing (opens in a new tab)" style="color: #2563eb; font-weight: 600; text-decoration: underline; margin-left: 8px; font-size: 0.80rem;">Details &#8599;</a>
+        </li>
+        <li class="tree-node-item" id="node-4-5" style="position: relative; padding: 6px 0 6px 20px; font-size: 0.88rem; color: #334155; line-height: 1.5;">
+          <span style="font-family: ui-monospace, monospace; font-size: 0.78rem; font-weight: 700; color: #64748b; margin-right: 6px;">node-4-5</span>
+          <span style="font-weight: 600; color: #0f172a;">Output-Shaft Magnetic Absolute Encoder</span>
+          <span style="display: inline-block; font-size: 0.70rem; font-weight: 600; padding: 1px 6px; border-radius: 3px; background: #f1f5f9; color: #475569; border: 1px solid #cbd5e1; margin-left: 6px;">
+            Verified (Tier B)
+          </span>
+           <a href="/en/design-guide#branch-4" target="_blank" rel="noopener noreferrer" aria-label="Output-Shaft Magnetic Absolute Encoder (opens in a new tab)" style="color: #2563eb; font-weight: 600; text-decoration: underline; margin-left: 8px; font-size: 0.80rem;">Details &#8599;</a>
+        </li>
+        <li class="tree-node-item" id="node-4-6" style="position: relative; padding: 6px 0 6px 20px; font-size: 0.88rem; color: #334155; line-height: 1.5;">
+          <span style="font-family: ui-monospace, monospace; font-size: 0.78rem; font-weight: 700; color: #64748b; margin-right: 6px;">node-4-6</span>
+          <span style="font-weight: 600; color: #0f172a;">Power Budget & Battery Life Estimation</span>
+          <span style="display: inline-block; font-size: 0.70rem; font-weight: 600; padding: 1px 6px; border-radius: 3px; background: #f1f5f9; color: #475569; border: 1px solid #cbd5e1; margin-left: 6px;">
+            Engineering Hypothesis (Tier D)
+          </span>
+           <a href="/en/frame-module#power-budget" target="_blank" rel="noopener noreferrer" aria-label="Power Budget & Battery Life Estimation (opens in a new tab)" style="color: #2563eb; font-weight: 600; text-decoration: underline; margin-left: 8px; font-size: 0.80rem;">Details &#8599;</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</details>
+<details class="tree-branch" id="node-5" open style="margin-bottom: 16px; border: 1px solid #cbd5e1; border-radius: 8px; background: #ffffff; overflow: hidden;">
+  <summary style="padding: 12px 16px; background: #f8fafc; font-weight: 700; font-size: 1.05rem; color: #0f172a; cursor: pointer; display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #e2e8f0;">
+    <span>🌳 5 State Sensing & Strike Module</span>
+    <span style="font-size: 0.75rem; font-weight: 600; padding: 2px 8px; border-radius: 4px; background: #0284c715; color: #0284c7; border: 1px solid #0284c740;">
+      Engineering Hypothesis (Tier D)
+    </span>
+  </summary>
+  <div style="padding: 14px 18px;">
+    <p style="margin: 0 0 12px; font-size: 0.86rem; color: #475569;">
+      <b>Core Scope: </b>True state truth table: door closed vs deadbolt engaged. Report unverified when offline.
+    </p>
+    <div style="overflow-x: auto;">
+      <ul class="tree-node-list" style="list-style: none; padding-left: 20px; margin: 0; position: relative;">
+        <li class="tree-node-item" id="node-5-1" style="position: relative; padding: 6px 0 6px 20px; font-size: 0.88rem; color: #334155; line-height: 1.5;">
+          <span style="font-family: ui-monospace, monospace; font-size: 0.78rem; font-weight: 700; color: #64748b; margin-right: 6px;">node-5-1</span>
+          <span style="font-weight: 600; color: #0f172a;">4D State Truth Table (Actuator/Door/Bolt/Handle)</span>
+          <span style="display: inline-block; font-size: 0.70rem; font-weight: 600; padding: 1px 6px; border-radius: 3px; background: #f1f5f9; color: #475569; border: 1px solid #cbd5e1; margin-left: 6px;">
+            Engineering Hypothesis (Tier D)
+          </span>
+           <a href="/en/state-sensing#truth-table" target="_blank" rel="noopener noreferrer" aria-label="4D State Truth Table (Actuator/Door/Bolt/Handle) (opens in a new tab)" style="color: #2563eb; font-weight: 600; text-decoration: underline; margin-left: 8px; font-size: 0.80rem;">Details &#8599;</a>
+        </li>
+        <li class="tree-node-item" id="node-5-2" style="position: relative; padding: 6px 0 6px 20px; font-size: 0.88rem; color: #334155; line-height: 1.5;">
+          <span style="font-family: ui-monospace, monospace; font-size: 0.78rem; font-weight: 700; color: #64748b; margin-right: 6px;">node-5-2</span>
+          <span style="font-weight: 600; color: #0f172a;">Strike Pocket Sensor Modality Comparison</span>
+          <span style="display: inline-block; font-size: 0.70rem; font-weight: 600; padding: 1px 6px; border-radius: 3px; background: #f1f5f9; color: #475569; border: 1px solid #cbd5e1; margin-left: 6px;">
+            Engineering Hypothesis (Tier D)
+          </span>
+           <a href="/en/state-sensing#sensor-comparison" target="_blank" rel="noopener noreferrer" aria-label="Strike Pocket Sensor Modality Comparison (opens in a new tab)" style="color: #2563eb; font-weight: 600; text-decoration: underline; margin-left: 8px; font-size: 0.80rem;">Details &#8599;</a>
+        </li>
+        <li class="tree-node-item" id="node-5-3" style="position: relative; padding: 6px 0 6px 20px; font-size: 0.88rem; color: #334155; line-height: 1.5;">
+          <span style="font-family: ui-monospace, monospace; font-size: 0.78rem; font-weight: 700; color: #64748b; margin-right: 6px;">node-5-3</span>
+          <span style="font-weight: 600; color: #0f172a;">FPC Ribbon Routing & Rebate Validation Plan</span>
+          <span style="display: inline-block; font-size: 0.70rem; font-weight: 600; padding: 1px 6px; border-radius: 3px; background: #f1f5f9; color: #475569; border: 1px solid #cbd5e1; margin-left: 6px;">
+            Needs Review (Tier D)
+          </span>
+           <a href="/en/state-sensing#fpc-validation-plan" target="_blank" rel="noopener noreferrer" aria-label="FPC Ribbon Routing & Rebate Validation Plan (opens in a new tab)" style="color: #2563eb; font-weight: 600; text-decoration: underline; margin-left: 8px; font-size: 0.80rem;">Details &#8599;</a>
+        </li>
+        <li class="tree-node-item" id="node-5-4" style="position: relative; padding: 6px 0 6px 20px; font-size: 0.88rem; color: #334155; line-height: 1.5;">
+          <span style="font-family: ui-monospace, monospace; font-size: 0.78rem; font-weight: 700; color: #64748b; margin-right: 6px;">node-5-4</span>
+          <span style="font-weight: 600; color: #0f172a;">Frame Module Power & Microwatt Budgeting</span>
+          <span style="display: inline-block; font-size: 0.70rem; font-weight: 600; padding: 1px 6px; border-radius: 3px; background: #f1f5f9; color: #475569; border: 1px solid #cbd5e1; margin-left: 6px;">
+            Engineering Hypothesis (Tier D)
+          </span>
+           <a href="/en/frame-module#power-budget" target="_blank" rel="noopener noreferrer" aria-label="Frame Module Power & Microwatt Budgeting (opens in a new tab)" style="color: #2563eb; font-weight: 600; text-decoration: underline; margin-left: 8px; font-size: 0.80rem;">Details &#8599;</a>
+        </li>
+        <li class="tree-node-item" id="node-5-5" style="position: relative; padding: 6px 0 6px 20px; font-size: 0.88rem; color: #334155; line-height: 1.5;">
+          <span style="font-family: ui-monospace, monospace; font-size: 0.78rem; font-weight: 700; color: #64748b; margin-right: 6px;">node-5-5</span>
+          <span style="font-weight: 600; color: #0f172a;">Report Inferred Lock or Unverified Offline</span>
+          <span style="display: inline-block; font-size: 0.70rem; font-weight: 600; padding: 1px 6px; border-radius: 3px; background: #f1f5f9; color: #475569; border: 1px solid #cbd5e1; margin-left: 6px;">
+            Verified (Tier B)
+          </span>
+           <a href="/en/field-issues#fl-04" target="_blank" rel="noopener noreferrer" aria-label="Report Inferred Lock or Unverified Offline (opens in a new tab)" style="color: #2563eb; font-weight: 600; text-decoration: underline; margin-left: 8px; font-size: 0.80rem;">Details &#8599;</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</details>
+<details class="tree-branch" id="node-6" open style="margin-bottom: 16px; border: 1px solid #cbd5e1; border-radius: 8px; background: #ffffff; overflow: hidden;">
+  <summary style="padding: 12px 16px; background: #f8fafc; font-weight: 700; font-size: 1.05rem; color: #0f172a; cursor: pointer; display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #e2e8f0;">
+    <span>🌳 6 Wireless & Software Stack</span>
+    <span style="font-size: 0.75rem; font-weight: 600; padding: 2px 8px; border-radius: 4px; background: #0284c715; color: #0284c7; border: 1px solid #0284c740;">
+      Verified (Tier B)
+    </span>
+  </summary>
+  <div style="padding: 14px 18px;">
+    <p style="margin: 0 0 12px; font-size: 0.86rem; color: #475569;">
+      <b>Core Scope: </b>Lock-to-jamb handshake, Matter-over-Thread prerequisites, bounded calibration.
+    </p>
+    <div style="overflow-x: auto;">
+      <ul class="tree-node-list" style="list-style: none; padding-left: 20px; margin: 0; position: relative;">
+        <li class="tree-node-item" id="node-6-1" style="position: relative; padding: 6px 0 6px 20px; font-size: 0.88rem; color: #334155; line-height: 1.5;">
+          <span style="font-family: ui-monospace, monospace; font-size: 0.78rem; font-weight: 700; color: #64748b; margin-right: 6px;">node-6-1</span>
+          <span style="font-weight: 600; color: #0f172a;">Lock-to-Frame Near-Field Wireless Handshake</span>
+          <span style="display: inline-block; font-size: 0.70rem; font-weight: 600; padding: 1px 6px; border-radius: 3px; background: #f1f5f9; color: #475569; border: 1px solid #cbd5e1; margin-left: 6px;">
+            Engineering Hypothesis (Tier D)
+          </span>
+           <a href="/en/frame-module#wireless-handshake" target="_blank" rel="noopener noreferrer" aria-label="Lock-to-Frame Near-Field Wireless Handshake (opens in a new tab)" style="color: #2563eb; font-weight: 600; text-decoration: underline; margin-left: 8px; font-size: 0.80rem;">Details &#8599;</a>
+        </li>
+        <li class="tree-node-item" id="node-6-2" style="position: relative; padding: 6px 0 6px 20px; font-size: 0.88rem; color: #334155; line-height: 1.5;">
+          <span style="font-family: ui-monospace, monospace; font-size: 0.78rem; font-weight: 700; color: #64748b; margin-right: 6px;">node-6-2</span>
+          <span style="font-weight: 600; color: #0f172a;">BLE, Thread, Matter Pathway</span>
+          <span style="display: inline-block; font-size: 0.70rem; font-weight: 600; padding: 1px 6px; border-radius: 3px; background: #f1f5f9; color: #475569; border: 1px solid #cbd5e1; margin-left: 6px;">
+            Verified (Tier B)
+          </span>
+           <a href="/en/design-guide#branch-5" target="_blank" rel="noopener noreferrer" aria-label="BLE, Thread, Matter Pathway (opens in a new tab)" style="color: #2563eb; font-weight: 600; text-decoration: underline; margin-left: 8px; font-size: 0.80rem;">Details &#8599;</a>
+        </li>
+        <li class="tree-node-item" id="node-6-3" style="position: relative; padding: 6px 0 6px 20px; font-size: 0.88rem; color: #334155; line-height: 1.5;">
+          <span style="font-family: ui-monospace, monospace; font-size: 0.78rem; font-weight: 700; color: #64748b; margin-right: 6px;">node-6-3</span>
+          <span style="font-weight: 600; color: #0f172a;">Adjacent Hardware Retrofit Cross-Domain Survey</span>
+          <span style="display: inline-block; font-size: 0.70rem; font-weight: 600; padding: 1px 6px; border-radius: 3px; background: #f1f5f9; color: #475569; border: 1px solid #cbd5e1; margin-left: 6px;">
+            Verified (Tier B)
+          </span>
+           <a href="/en/adjacent-products" target="_blank" rel="noopener noreferrer" aria-label="Adjacent Hardware Retrofit Cross-Domain Survey (opens in a new tab)" style="color: #2563eb; font-weight: 600; text-decoration: underline; margin-left: 8px; font-size: 0.80rem;">Details &#8599;</a>
+        </li>
+        <li class="tree-node-item" id="node-6-4" style="position: relative; padding: 6px 0 6px 20px; font-size: 0.88rem; color: #334155; line-height: 1.5;">
+          <span style="font-family: ui-monospace, monospace; font-size: 0.78rem; font-weight: 700; color: #64748b; margin-right: 6px;">node-6-4</span>
+          <span style="font-weight: 600; color: #0f172a;">OTA & Bounded Auto-Calibration</span>
+          <span style="display: inline-block; font-size: 0.70rem; font-weight: 600; padding: 1px 6px; border-radius: 3px; background: #f1f5f9; color: #475569; border: 1px solid #cbd5e1; margin-left: 6px;">
+            Verified (Tier B)
+          </span>
+           <a href="/en/design-guide#branch-4" target="_blank" rel="noopener noreferrer" aria-label="OTA & Bounded Auto-Calibration (opens in a new tab)" style="color: #2563eb; font-weight: 600; text-decoration: underline; margin-left: 8px; font-size: 0.80rem;">Details &#8599;</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</details>
+<details class="tree-branch" id="node-7" open style="margin-bottom: 16px; border: 1px solid #cbd5e1; border-radius: 8px; background: #ffffff; overflow: hidden;">
+  <summary style="padding: 12px 16px; background: #f8fafc; font-weight: 700; font-size: 1.05rem; color: #0f172a; cursor: pointer; display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #e2e8f0;">
+    <span>🌳 7 Safety & Market Compliance</span>
+    <span style="font-size: 0.75rem; font-weight: 600; padding: 2px 8px; border-radius: 4px; background: #0284c715; color: #0284c7; border: 1px solid #0284c740;">
+      Verified (Tier A)
+    </span>
+  </summary>
+  <div style="padding: 14px 18px;">
+    <p style="margin: 0 0 12px; font-size: 0.86rem; color: #475569;">
+      <b>Core Scope: </b>Mandatory RED cybersecurity, CRA compliance, 2027 user-replaceable battery rule.
+    </p>
+    <div style="overflow-x: auto;">
+      <ul class="tree-node-list" style="list-style: none; padding-left: 20px; margin: 0; position: relative;">
+        <li class="tree-node-item" id="node-7-1" style="position: relative; padding: 6px 0 6px 20px; font-size: 0.88rem; color: #334155; line-height: 1.5;">
+          <span style="font-family: ui-monospace, monospace; font-size: 0.78rem; font-weight: 700; color: #64748b; margin-right: 6px;">node-7-1</span>
+          <span style="font-weight: 600; color: #0f172a;">RED + EN 18031 Cybersecurity</span>
+          <span style="display: inline-block; font-size: 0.70rem; font-weight: 600; padding: 1px 6px; border-radius: 3px; background: #f1f5f9; color: #475569; border: 1px solid #cbd5e1; margin-left: 6px;">
+            Verified (Tier A)
+          </span>
+           <a href="/en/design-guide#branch-5" target="_blank" rel="noopener noreferrer" aria-label="RED + EN 18031 Cybersecurity (opens in a new tab)" style="color: #2563eb; font-weight: 600; text-decoration: underline; margin-left: 8px; font-size: 0.80rem;">Details &#8599;</a>
+        </li>
+        <li class="tree-node-item" id="node-7-2" style="position: relative; padding: 6px 0 6px 20px; font-size: 0.88rem; color: #334155; line-height: 1.5;">
+          <span style="font-family: ui-monospace, monospace; font-size: 0.78rem; font-weight: 700; color: #64748b; margin-right: 6px;">node-7-2</span>
+          <span style="font-weight: 600; color: #0f172a;">EU Cyber Resilience Act (CRA) Class I</span>
+          <span style="display: inline-block; font-size: 0.70rem; font-weight: 600; padding: 1px 6px; border-radius: 3px; background: #f1f5f9; color: #475569; border: 1px solid #cbd5e1; margin-left: 6px;">
+            Verified (Tier A)
+          </span>
+           <a href="/en/design-guide#branch-5" target="_blank" rel="noopener noreferrer" aria-label="EU Cyber Resilience Act (CRA) Class I (opens in a new tab)" style="color: #2563eb; font-weight: 600; text-decoration: underline; margin-left: 8px; font-size: 0.80rem;">Details &#8599;</a>
+        </li>
+        <li class="tree-node-item" id="node-7-3" style="position: relative; padding: 6px 0 6px 20px; font-size: 0.88rem; color: #334155; line-height: 1.5;">
+          <span style="font-family: ui-monospace, monospace; font-size: 0.78rem; font-weight: 700; color: #64748b; margin-right: 6px;">node-7-3</span>
+          <span style="font-weight: 600; color: #0f172a;">Battery Mandates (UN 38.3 / Removability)</span>
+          <span style="display: inline-block; font-size: 0.70rem; font-weight: 600; padding: 1px 6px; border-radius: 3px; background: #f1f5f9; color: #475569; border: 1px solid #cbd5e1; margin-left: 6px;">
+            Verified (Tier A)
+          </span>
+           <a href="/en/design-guide#branch-5" target="_blank" rel="noopener noreferrer" aria-label="Battery Mandates (UN 38.3 / Removability) (opens in a new tab)" style="color: #2563eb; font-weight: 600; text-decoration: underline; margin-left: 8px; font-size: 0.80rem;">Details &#8599;</a>
+        </li>
+        <li class="tree-node-item" id="node-7-4" style="position: relative; padding: 6px 0 6px 20px; font-size: 0.88rem; color: #334155; line-height: 1.5;">
+          <span style="font-family: ui-monospace, monospace; font-size: 0.78rem; font-weight: 700; color: #64748b; margin-right: 6px;">node-7-4</span>
+          <span style="font-weight: 600; color: #0f172a;">EN 12209 / EN 16867 Fire & Escape</span>
+          <span style="display: inline-block; font-size: 0.70rem; font-weight: 600; padding: 1px 6px; border-radius: 3px; background: #f1f5f9; color: #475569; border: 1px solid #cbd5e1; margin-left: 6px;">
+            Verified (Tier A)
+          </span>
+           <a href="/en/euro-locks-overview#safety-alert" target="_blank" rel="noopener noreferrer" aria-label="EN 12209 / EN 16867 Fire & Escape (opens in a new tab)" style="color: #2563eb; font-weight: 600; text-decoration: underline; margin-left: 8px; font-size: 0.80rem;">Details &#8599;</a>
+        </li>
+        <li class="tree-node-item" id="node-7-5" style="position: relative; padding: 6px 0 6px 20px; font-size: 0.88rem; color: #334155; line-height: 1.5;">
+          <span style="font-family: ui-monospace, monospace; font-size: 0.78rem; font-weight: 700; color: #64748b; margin-right: 6px;">node-7-5</span>
+          <span style="font-weight: 600; color: #0f172a;">Privacy & Anti-Leak Safeguards</span>
+          <span style="display: inline-block; font-size: 0.70rem; font-weight: 600; padding: 1px 6px; border-radius: 3px; background: #f1f5f9; color: #475569; border: 1px solid #cbd5e1; margin-left: 6px;">
+            Verified (Tier A)
+          </span>
+           <a href="/en/sources-confidence" target="_blank" rel="noopener noreferrer" aria-label="Privacy & Anti-Leak Safeguards (opens in a new tab)" style="color: #2563eb; font-weight: 600; text-decoration: underline; margin-left: 8px; font-size: 0.80rem;">Details &#8599;</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</details>
+<details class="tree-branch" id="node-8" open style="margin-bottom: 16px; border: 1px solid #cbd5e1; border-radius: 8px; background: #ffffff; overflow: hidden;">
+  <summary style="padding: 12px 16px; background: #f8fafc; font-weight: 700; font-size: 1.05rem; color: #0f172a; cursor: pointer; display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #e2e8f0;">
+    <span>🌳 8 Verification & Data</span>
+    <span style="font-size: 0.75rem; font-weight: 600; padding: 2px 8px; border-radius: 4px; background: #0284c715; color: #0284c7; border: 1px solid #0284c740;">
+      Verified (Tier A)
+    </span>
+  </summary>
+  <div style="padding: 14px 18px;">
+    <p style="margin: 0 0 12px; font-size: 0.86rem; color: #475569;">
+      <b>Core Scope: </b>Test matrix, confidence tiers, unverified list, and direct feedback flow.
+    </p>
+    <div style="overflow-x: auto;">
+      <ul class="tree-node-list" style="list-style: none; padding-left: 20px; margin: 0; position: relative;">
+        <li class="tree-node-item" id="node-8-1" style="position: relative; padding: 6px 0 6px 20px; font-size: 0.88rem; color: #334155; line-height: 1.5;">
+          <span style="font-family: ui-monospace, monospace; font-size: 0.78rem; font-weight: 700; color: #64748b; margin-right: 6px;">node-8-1</span>
+          <span style="font-weight: 600; color: #0f172a;">Bench Protection Principles (TI DRV8213)</span>
+          <span style="display: inline-block; font-size: 0.70rem; font-weight: 600; padding: 1px 6px; border-radius: 3px; background: #f1f5f9; color: #475569; border: 1px solid #cbd5e1; margin-left: 6px;">
+            Engineering Hypothesis (Tier D)
+          </span>
+           <a href="/en/drive-protection#bench-candidate" target="_blank" rel="noopener noreferrer" aria-label="Bench Protection Principles (TI DRV8213) (opens in a new tab)" style="color: #2563eb; font-weight: 600; text-decoration: underline; margin-left: 8px; font-size: 0.80rem;">Details &#8599;</a>
+        </li>
+        <li class="tree-node-item" id="node-8-2" style="position: relative; padding: 6px 0 6px 20px; font-size: 0.88rem; color: #334155; line-height: 1.5;">
+          <span style="font-family: ui-monospace, monospace; font-size: 0.78rem; font-weight: 700; color: #64748b; margin-right: 6px;">node-8-2</span>
+          <span style="font-weight: 600; color: #0f172a;">Data Sources & Confidence Tiers</span>
+          <span style="display: inline-block; font-size: 0.70rem; font-weight: 600; padding: 1px 6px; border-radius: 3px; background: #f1f5f9; color: #475569; border: 1px solid #cbd5e1; margin-left: 6px;">
+            Verified (Tier A)
+          </span>
+           <a href="/en/sources-confidence" target="_blank" rel="noopener noreferrer" aria-label="Data Sources & Confidence Tiers (opens in a new tab)" style="color: #2563eb; font-weight: 600; text-decoration: underline; margin-left: 8px; font-size: 0.80rem;">Details &#8599;</a>
+        </li>
+        <li class="tree-node-item" id="node-8-3" style="position: relative; padding: 6px 0 6px 20px; font-size: 0.88rem; color: #334155; line-height: 1.5;">
+          <span style="font-family: ui-monospace, monospace; font-size: 0.78rem; font-weight: 700; color: #64748b; margin-right: 6px;">node-8-3</span>
+          <span style="font-weight: 600; color: #0f172a;">Unverified Items & Field Pending List</span>
+          <span style="display: inline-block; font-size: 0.70rem; font-weight: 600; padding: 1px 6px; border-radius: 3px; background: #f1f5f9; color: #475569; border: 1px solid #cbd5e1; margin-left: 6px;">
+            Verified (Tier A)
+          </span>
+           <a href="/en/sources-confidence#pages-status-summary" target="_blank" rel="noopener noreferrer" aria-label="Unverified Items & Field Pending List (opens in a new tab)" style="color: #2563eb; font-weight: 600; text-decoration: underline; margin-left: 8px; font-size: 0.80rem;">Details &#8599;</a>
+        </li>
+        <li class="tree-node-item" id="node-8-4" style="position: relative; padding: 6px 0 6px 20px; font-size: 0.88rem; color: #334155; line-height: 1.5;">
+          <span style="font-family: ui-monospace, monospace; font-size: 0.78rem; font-weight: 700; color: #64748b; margin-right: 6px;">node-8-4</span>
+          <span style="font-weight: 600; color: #0f172a;">Submit Specs & Engineering Feedback</span>
+          <span style="display: inline-block; font-size: 0.70rem; font-weight: 600; padding: 1px 6px; border-radius: 3px; background: #f1f5f9; color: #475569; border: 1px solid #cbd5e1; margin-left: 6px;">
+            Verified (Tier A)
+          </span>
+           <a href="#feedback" target="_blank" rel="noopener noreferrer" aria-label="Submit Specs & Engineering Feedback (opens in a new tab)" style="color: #2563eb; font-weight: 600; text-decoration: underline; margin-left: 8px; font-size: 0.80rem;">Details &#8599;</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</details></div>
 </div>
-</div>
-<section class="retrofit-branch-card" id="node-0" style="margin-bottom: 20px; border: 1px solid #e2e8f0; border-radius: 8px; background: #fff; overflow: hidden;">
-<div style="background: #f1f5f9; padding: 12px 16px; border-bottom: 1px solid #e2e8f0; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px;">
-<h3 style="margin: 0; font-size: 1.05rem; font-weight: 700; color: #0f172a;">0 Scope & Boundaries</h3>
-<span style="font-size: 0.75rem; font-weight: 600; padding: 2px 8px; border-radius: 4px; background: #15803d15; color: #15803d; border: 1px solid #15803d40;">Verified (Tier A)</span>
-</div>
-<div style="padding: 14px 16px;">
-<p style="margin: 0 0 12px; font-size: 0.86rem; color: #334155;"><b>Key Scope: </b>Defines feasible retrofit domain. No one-size-fits-all claims. Panic/fire exits unsupported.</p>
-<ul style="margin: 0; padding-left: 20px; font-size: 0.85rem; color: #475569; display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 10px;">
-<li id="node-0-1" style="line-height: 1.5;"><a href="/en/design-guide#branch-1" style="color: #2563eb; text-decoration: underline; font-weight: 500;">Supported vs Unsupported Scope</a><span style="font-size: 0.70rem; font-weight: 600; padding: 1px 6px; border-radius: 3px; background: #15803d15; color: #15803d; border: 1px solid #15803d40; margin-left: 6px;">Verified (Tier A)</span></li>
-<li id="node-0-2" style="line-height: 1.5;"><a href="/en/design-guide#branch-1" style="color: #2563eb; text-decoration: underline; font-weight: 500;">Panic & Fire Doors (Unsupported, Review Needed)</a><span style="font-size: 0.70rem; font-weight: 600; padding: 1px 6px; border-radius: 3px; background: #15803d15; color: #15803d; border: 1px solid #15803d40; margin-left: 6px;">Verified (Tier A)</span></li>
-<li id="node-0-3" style="line-height: 1.5;"><a href="/en/patent-avoidance" style="color: #2563eb; text-decoration: underline; font-weight: 500;">Global Diversity & Reversibility</a><span style="font-size: 0.70rem; font-weight: 600; padding: 1px 6px; border-radius: 3px; background: #0284c715; color: #0284c7; border: 1px solid #0284c740; margin-left: 6px;">Verified (Tier B)</span></li>
-</ul>
-</div>
-</section>
-<section class="retrofit-branch-card" id="node-1" style="margin-bottom: 20px; border: 1px solid #e2e8f0; border-radius: 8px; background: #fff; overflow: hidden;">
-<div style="background: #f1f5f9; padding: 12px 16px; border-bottom: 1px solid #e2e8f0; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px;">
-<h3 style="margin: 0; font-size: 1.05rem; font-weight: 700; color: #0f172a;">1 Lock Identification</h3>
-<span style="font-size: 0.75rem; font-weight: 600; padding: 2px 8px; border-radius: 4px; background: #15803d15; color: #15803d; border: 1px solid #15803d40;">Verified (Tier A)</span>
-</div>
-<div style="padding: 14px 16px;">
-<p style="margin: 0 0 12px; font-size: 0.86rem; color: #334155;"><b>Key Scope: </b>Identify cylinder profile and mortise kinematics before selecting actuators.</p>
-<ul style="margin: 0; padding-left: 20px; font-size: 0.85rem; color: #475569; display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 10px;">
-<li id="node-1-1" style="line-height: 1.5;"><a href="/en/euro-locks-overview" style="color: #2563eb; text-decoration: underline; font-weight: 500;">Cylinder Types (Euro, Nordic, Swiss RZ, UK Oval)</a><a href="/en/sources/src-din-18252" style="margin-left: 6px; font-size: 0.68rem; font-family: monospace; color: #2563eb; text-decoration: underline;" title="fact-cylinder-euro-profile">[cylinder-euro-profile]</a><span style="font-size: 0.70rem; font-weight: 600; padding: 1px 6px; border-radius: 3px; background: #15803d15; color: #15803d; border: 1px solid #15803d40; margin-left: 6px;">Verified (Tier A)</span></li>
-<li id="node-1-2" style="line-height: 1.5;"><a href="/en/euro-locks-overview" style="color: #2563eb; text-decoration: underline; font-weight: 500;">Lock Case Types (Single, Multipoint, Auto, Nightlatch, 5-Lever)</a><a href="/en/sources/src-en-12209" style="margin-left: 6px; font-size: 0.68rem; font-family: monospace; color: #2563eb; text-decoration: underline;" title="fact-mpl-handle-lift-prerequisite">[mpl-handle-lift-prerequisite]</a><span style="font-size: 0.70rem; font-weight: 600; padding: 1px 6px; border-radius: 3px; background: #0284c715; color: #0284c7; border: 1px solid #0284c740; margin-left: 6px;">Verified (Tier B)</span></li>
-<li id="node-1-3" style="line-height: 1.5;"><a href="/en/measure" style="color: #2563eb; text-decoration: underline; font-weight: 500;">Door Leaf & Stile (Wood, uPVC, Narrow Aluminum)</a><span style="font-size: 0.70rem; font-weight: 600; padding: 1px 6px; border-radius: 3px; background: #0284c715; color: #0284c7; border: 1px solid #0284c740; margin-left: 6px;">Verified (Tier B)</span></li>
-<li id="node-1-4" style="line-height: 1.5;"><a href="/en/adapters" style="color: #2563eb; text-decoration: underline; font-weight: 500;">Dual-Clutch Emergency Override & Adapters</a><span style="font-size: 0.70rem; font-weight: 600; padding: 1px 6px; border-radius: 3px; background: #15803d15; color: #15803d; border: 1px solid #15803d40; margin-left: 6px;">Verified (Tier A)</span></li>
-</ul>
-</div>
-</section>
-<section class="retrofit-branch-card" id="node-2" style="margin-bottom: 20px; border: 1px solid #e2e8f0; border-radius: 8px; background: #fff; overflow: hidden;">
-<div style="background: #f1f5f9; padding: 12px 16px; border-bottom: 1px solid #e2e8f0; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px;">
-<h3 style="margin: 0; font-size: 1.05rem; font-weight: 700; color: #0f172a;">2 Measurement & Geometry</h3>
-<span style="font-size: 0.75rem; font-weight: 600; padding: 2px 8px; border-radius: 4px; background: #0284c715; color: #0284c7; border: 1px solid #0284c740;">Verified (Tier B)</span>
-</div>
-<div style="padding: 14px 16px;">
-<p style="margin: 0 0 12px; font-size: 0.86rem; color: #334155;"><b>Key Scope: </b>Measure 5 core dimensions. Strike pocket depth unacquired, field check required.</p>
-<ul style="margin: 0; padding-left: 20px; font-size: 0.85rem; color: #475569; display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 10px;">
-<li id="node-2-1" style="line-height: 1.5;"><a href="/en/design-guide#branch-2" style="color: #2563eb; text-decoration: underline; font-weight: 500;">Cylinder Half-Lengths (A / B)</a><a href="/en/sources/src-nuki-spec" style="margin-left: 6px; font-size: 0.68rem; font-family: monospace; color: #2563eb; text-decoration: underline;" title="fact-cylinder-exposure-clamp">[cylinder-exposure-clamp]</a><span style="font-size: 0.70rem; font-weight: 600; padding: 1px 6px; border-radius: 3px; background: #15803d15; color: #15803d; border: 1px solid #15803d40; margin-left: 6px;">Verified (Tier A)</span></li>
-<li id="node-2-2" style="line-height: 1.5;"><a href="/en/design-guide#branch-2" style="color: #2563eb; text-decoration: underline; font-weight: 500;">Thumbturn Diameter & Projection</a><a href="/en/sources/src-tedee-2022" style="margin-left: 6px; font-size: 0.68rem; font-family: monospace; color: #2563eb; text-decoration: underline;" title="fact-knob-outer-diameter">[knob-outer-diameter]</a><span style="font-size: 0.70rem; font-weight: 600; padding: 1px 6px; border-radius: 3px; background: #0284c715; color: #0284c7; border: 1px solid #0284c740; margin-left: 6px;">Verified (Tier B)</span></li>
-<li id="node-2-3" style="line-height: 1.5;"><a href="/en/design-guide#branch-2" style="color: #2563eb; text-decoration: underline; font-weight: 500;">Backset & Centre Distance (UK PZ Pending)</a><a href="/en/sources/src-field-measurement" style="margin-left: 6px; font-size: 0.68rem; font-family: monospace; color: #2563eb; text-decoration: underline;" title="fact-pz-multipoint-uk-pending">[pz-multipoint-uk-pending]</a><span style="font-size: 0.70rem; font-weight: 600; padding: 1px 6px; border-radius: 3px; background: #dc262615; color: #dc2626; border: 1px solid #dc262640; margin-left: 6px;">Pending (Tier E)</span></li>
-<li id="node-2-4" style="line-height: 1.5;"><a href="/en/design-guide#branch-2" style="color: #2563eb; text-decoration: underline; font-weight: 500;">Strike Box (Pocket Depth Unacquired, Latch Width)</a><a href="/en/sources/src-field-measurement" style="margin-left: 6px; font-size: 0.68rem; font-family: monospace; color: #2563eb; text-decoration: underline;" title="fact-strike-pocket-depth-pending">[strike-pocket-depth-pending]</a><span style="font-size: 0.70rem; font-weight: 600; padding: 1px 6px; border-radius: 3px; background: #dc262615; color: #dc2626; border: 1px solid #dc262640; margin-left: 6px;">Unacquired (Tier E)</span></li>
-<li id="node-2-5" style="line-height: 1.5;"><a href="/en/design-guide#branch-2" style="color: #2563eb; text-decoration: underline; font-weight: 500;">Door-to-Frame Clearance Gap</a><a href="/en/sources/src-din-18251" style="margin-left: 6px; font-size: 0.68rem; font-family: monospace; color: #2563eb; text-decoration: underline;" title="fact-door-gap-clearance">[door-gap-clearance]</a><span style="font-size: 0.70rem; font-weight: 600; padding: 1px 6px; border-radius: 3px; background: #0284c715; color: #0284c7; border: 1px solid #0284c740; margin-left: 6px;">Verified (Tier B)</span></li>
-<li id="node-2-6" style="line-height: 1.5;"><a href="/en/measure" style="color: #2563eb; text-decoration: underline; font-weight: 500;">Measurement Templates & Data Sheet</a><span style="font-size: 0.70rem; font-weight: 600; padding: 1px 6px; border-radius: 3px; background: #0284c715; color: #0284c7; border: 1px solid #0284c740; margin-left: 6px;">Verified (Tier B)</span></li>
-</ul>
-</div>
-</section>
-<section class="retrofit-branch-card" id="node-3" style="margin-bottom: 20px; border: 1px solid #e2e8f0; border-radius: 8px; background: #fff; overflow: hidden;">
-<div style="background: #f1f5f9; padding: 12px 16px; border-bottom: 1px solid #e2e8f0; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px;">
-<h3 style="margin: 0; font-size: 1.05rem; font-weight: 700; color: #0f172a;">3 Torque & Mechanical Power</h3>
-<span style="font-size: 0.75rem; font-weight: 600; padding: 2px 8px; border-radius: 4px; background: #0284c715; color: #0284c7; border: 1px solid #0284c740;">Verified (Tier B)</span>
-</div>
-<div style="padding: 14px 16px;">
-<p style="margin: 0 0 12px; font-size: 0.86rem; color: #334155;"><b>Key Scope: </b>Standard torque 1.2-2.0 N·m. Warped door torque unacquired, use 4-step diagnostic.</p>
-<ul style="margin: 0; padding-left: 20px; font-size: 0.85rem; color: #475569; display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 10px;">
-<li id="node-3-1" style="line-height: 1.5;"><a href="/en/design-guide#branch-3" style="color: #2563eb; text-decoration: underline; font-weight: 500;">Torque Benchmarks (EN 12209 / OEM Ratings)</a><a href="/en/sources/src-en-12209" style="margin-left: 6px; font-size: 0.68rem; font-family: monospace; color: #2563eb; text-decoration: underline;" title="fact-torque-en12209-key-max">[torque-en12209-key-max]</a><span style="font-size: 0.70rem; font-weight: 600; padding: 1px 6px; border-radius: 3px; background: #15803d15; color: #15803d; border: 1px solid #15803d40; margin-left: 6px;">Verified (Tier A)</span></li>
-<li id="node-3-2" style="line-height: 1.5;"><a href="/en/design-guide#branch-3" style="color: #2563eb; text-decoration: underline; font-weight: 500;">Locksmith 4-Step Jamming Diagnostics</a><span style="font-size: 0.70rem; font-weight: 600; padding: 1px 6px; border-radius: 3px; background: #47556915; color: #475569; border: 1px solid #47556940; margin-left: 6px;">Verified (Tier C)</span></li>
-<li id="node-3-3" style="line-height: 1.5;"><a href="/en/tedee-2022-smart-locks-compared" style="color: #2563eb; text-decoration: underline; font-weight: 500;">Stroke, Rotations & Action Time (360/720 deg)</a><span style="font-size: 0.70rem; font-weight: 600; padding: 1px 6px; border-radius: 3px; background: #47556915; color: #475569; border: 1px solid #47556940; margin-left: 6px;">Verified (Tier C)</span></li>
-<li id="node-3-4" style="line-height: 1.5;"><a href="/en/patent-avoidance#clutch-disconnect" style="color: #2563eb; text-decoration: underline; font-weight: 500;">Manual Escape & Physical Key Override</a><span style="font-size: 0.70rem; font-weight: 600; padding: 1px 6px; border-radius: 3px; background: #15803d15; color: #15803d; border: 1px solid #15803d40; margin-left: 6px;">Verified (Tier A)</span></li>
-<li id="node-3-5" style="line-height: 1.5;"><a href="/en/design-guide#branch-1" style="color: #2563eb; text-decoration: underline; font-weight: 500;">Multipoint Handle-Lifting Prerequisite</a><a href="/en/sources/src-en-12209" style="margin-left: 6px; font-size: 0.68rem; font-family: monospace; color: #2563eb; text-decoration: underline;" title="fact-mpl-handle-lift-prerequisite">[mpl-handle-lift-prerequisite]</a><span style="font-size: 0.70rem; font-weight: 600; padding: 1px 6px; border-radius: 3px; background: #0284c715; color: #0284c7; border: 1px solid #0284c740; margin-left: 6px;">Verified (Tier B)</span></li>
-</ul>
-</div>
-</section>
-<section class="retrofit-branch-card" id="node-4" style="margin-bottom: 20px; border: 1px solid #e2e8f0; border-radius: 8px; background: #fff; overflow: hidden;">
-<div style="background: #f1f5f9; padding: 12px 16px; border-bottom: 1px solid #e2e8f0; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px;">
-<h3 style="margin: 0; font-size: 1.05rem; font-weight: 700; color: #0f172a;">4 Electromechanical Sizing</h3>
-<span style="font-size: 0.75rem; font-weight: 600; padding: 2px 8px; border-radius: 4px; background: #d9770615; color: #d97706; border: 1px solid #d9770640;">Engineering Hypothesis (Tier D)</span>
-</div>
-<div style="padding: 14px 16px;">
-<p style="margin: 0 0 12px; font-size: 0.86rem; color: #334155;"><b>Key Scope: </b>1S supply, 35% efficiency models. Kelvin shunt and output shaft magnetic encoder.</p>
-<ul style="margin: 0; padding-left: 20px; font-size: 0.85rem; color: #475569; display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 10px;">
-<li id="node-4-1" style="line-height: 1.5;"><a href="/en/design-guide#branch-4" style="color: #2563eb; text-decoration: underline; font-weight: 500;">Motor Sizing & Gear Reduction Ratio</a><a href="/en/sources/src-current-estimate-formula" style="margin-left: 6px; font-size: 0.68rem; font-family: monospace; color: #2563eb; text-decoration: underline;" title="fact-current-calc-single-point-basic">[current-calc-single-point-basic]</a><span style="font-size: 0.70rem; font-weight: 600; padding: 1px 6px; border-radius: 3px; background: #d9770615; color: #d97706; border: 1px solid #d9770640; margin-left: 6px;">Engineering Hypothesis (Tier D)</span></li>
-<li id="node-4-2" style="line-height: 1.5;"><a href="/en/design-guide#branch-4" style="color: #2563eb; text-decoration: underline; font-weight: 500;">1S Lithium / Dry Cell Discharge Limits</a><a href="/en/sources/src-current-estimate-formula" style="margin-left: 6px; font-size: 0.68rem; font-family: monospace; color: #2563eb; text-decoration: underline;" title="fact-current-calc-high-torque-resistant">[current-calc-high-torque-resistant]</a><span style="font-size: 0.70rem; font-weight: 600; padding: 1px 6px; border-radius: 3px; background: #d9770615; color: #d97706; border: 1px solid #d9770640; margin-left: 6px;">Engineering Hypothesis (Tier D)</span></li>
-<li id="node-4-3" style="line-height: 1.5;"><a href="/en/design-guide#branch-4" style="color: #2563eb; text-decoration: underline; font-weight: 500;">H-Bridge Driver & Hardware Fault Latching</a><span style="font-size: 0.70rem; font-weight: 600; padding: 1px 6px; border-radius: 3px; background: #0284c715; color: #0284c7; border: 1px solid #0284c740; margin-left: 6px;">Verified (Tier B)</span></li>
-<li id="node-4-4" style="line-height: 1.5;"><a href="/en/design-guide#branch-4" style="color: #2563eb; text-decoration: underline; font-weight: 500;">Kelvin Shunt & Loaded Voltage Sensing</a><span style="font-size: 0.70rem; font-weight: 600; padding: 1px 6px; border-radius: 3px; background: #d9770615; color: #d97706; border: 1px solid #d9770640; margin-left: 6px;">Engineering Hypothesis (Tier D)</span></li>
-<li id="node-4-5" style="line-height: 1.5;"><a href="/en/design-guide#branch-4" style="color: #2563eb; text-decoration: underline; font-weight: 500;">Output-Shaft Magnetic Absolute Encoder</a><span style="font-size: 0.70rem; font-weight: 600; padding: 1px 6px; border-radius: 3px; background: #0284c715; color: #0284c7; border: 1px solid #0284c740; margin-left: 6px;">Verified (Tier B)</span></li>
-<li id="node-4-6" style="line-height: 1.5;"><span style="color: #64748b;">Power Budget & Battery Life (Pending Build)</span><span style="font-size: 0.70rem; font-weight: 600; padding: 1px 6px; border-radius: 3px; background: #d9770615; color: #d97706; border: 1px solid #d9770640; margin-left: 6px;">Pending Build (Tier D)</span></li>
-</ul>
-</div>
-</section>
-<section class="retrofit-branch-card" id="node-5" style="margin-bottom: 20px; border: 1px solid #e2e8f0; border-radius: 8px; background: #fff; overflow: hidden;">
-<div style="background: #f1f5f9; padding: 12px 16px; border-bottom: 1px solid #e2e8f0; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px;">
-<h3 style="margin: 0; font-size: 1.05rem; font-weight: 700; color: #0f172a;">5 State Sensing & Strike Module</h3>
-<span style="font-size: 0.75rem; font-weight: 600; padding: 2px 8px; border-radius: 4px; background: #d9770615; color: #d97706; border: 1px solid #d9770640;">Engineering Hypothesis (Tier D)</span>
-</div>
-<div style="padding: 14px 16px;">
-<p style="margin: 0 0 12px; font-size: 0.86rem; color: #334155;"><b>Key Scope: </b>True state truth table: door closed vs deadbolt engaged. Report unverified when offline.</p>
-<ul style="margin: 0; padding-left: 20px; font-size: 0.85rem; color: #475569; display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 10px;">
-<li id="node-5-1" style="line-height: 1.5;"><span style="color: #64748b;">Truth Table: Shaft, Position, Strike, Lift (Pending Build)</span><span style="font-size: 0.70rem; font-weight: 600; padding: 1px 6px; border-radius: 3px; background: #d9770615; color: #d97706; border: 1px solid #d9770640; margin-left: 6px;">Pending Build (Tier D)</span></li>
-<li id="node-5-2" style="line-height: 1.5;"><span style="color: #64748b;">Bolt Engagement Sensing Options (Pending Build)</span><span style="font-size: 0.70rem; font-weight: 600; padding: 1px 6px; border-radius: 3px; background: #d9770615; color: #d97706; border: 1px solid #d9770640; margin-left: 6px;">Pending Build (Tier D)</span></li>
-<li id="node-5-3" style="line-height: 1.5;"><span style="color: #64748b;">FPC Tail & Strike Pocket Durability (Pending Build)</span><span style="font-size: 0.70rem; font-weight: 600; padding: 1px 6px; border-radius: 3px; background: #d9770615; color: #d97706; border: 1px solid #d9770640; margin-left: 6px;">Pending Build (Tier D)</span></li>
-<li id="node-5-4" style="line-height: 1.5;"><span style="color: #64748b;">Jamb Module Power & Lifespan (Pending Build)</span><span style="font-size: 0.70rem; font-weight: 600; padding: 1px 6px; border-radius: 3px; background: #d9770615; color: #d97706; border: 1px solid #d9770640; margin-left: 6px;">Pending Build (Tier D)</span></li>
-<li id="node-5-5" style="line-height: 1.5;"><a href="/en/field-issues#fl-04" style="color: #2563eb; text-decoration: underline; font-weight: 500;">Report Inferred Lock or Unverified Offline</a><span style="font-size: 0.70rem; font-weight: 600; padding: 1px 6px; border-radius: 3px; background: #0284c715; color: #0284c7; border: 1px solid #0284c740; margin-left: 6px;">Verified (Tier B)</span></li>
-</ul>
-</div>
-</section>
-<section class="retrofit-branch-card" id="node-6" style="margin-bottom: 20px; border: 1px solid #e2e8f0; border-radius: 8px; background: #fff; overflow: hidden;">
-<div style="background: #f1f5f9; padding: 12px 16px; border-bottom: 1px solid #e2e8f0; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px;">
-<h3 style="margin: 0; font-size: 1.05rem; font-weight: 700; color: #0f172a;">6 Wireless & Software Stack</h3>
-<span style="font-size: 0.75rem; font-weight: 600; padding: 2px 8px; border-radius: 4px; background: #0284c715; color: #0284c7; border: 1px solid #0284c740;">Verified (Tier B)</span>
-</div>
-<div style="padding: 14px 16px;">
-<p style="margin: 0 0 12px; font-size: 0.86rem; color: #334155;"><b>Key Scope: </b>Lock-to-jamb handshake, Matter-over-Thread prerequisites, bounded calibration.</p>
-<ul style="margin: 0; padding-left: 20px; font-size: 0.85rem; color: #475569; display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 10px;">
-<li id="node-6-1" style="line-height: 1.5;"><span style="color: #64748b;">Lock & Strike Module Handshake (Pending Build)</span><span style="font-size: 0.70rem; font-weight: 600; padding: 1px 6px; border-radius: 3px; background: #d9770615; color: #d97706; border: 1px solid #d9770640; margin-left: 6px;">Pending Build (Tier D)</span></li>
-<li id="node-6-2" style="line-height: 1.5;"><a href="/en/design-guide#branch-5" style="color: #2563eb; text-decoration: underline; font-weight: 500;">BLE, Thread, Matter Pathway</a><span style="font-size: 0.70rem; font-weight: 600; padding: 1px 6px; border-radius: 3px; background: #0284c715; color: #0284c7; border: 1px solid #0284c740; margin-left: 6px;">Verified (Tier B)</span></li>
-<li id="node-6-3" style="line-height: 1.5;"><span style="color: #64748b;">Commercial Ecosystems (Pending Build)</span><span style="font-size: 0.70rem; font-weight: 600; padding: 1px 6px; border-radius: 3px; background: #d9770615; color: #d97706; border: 1px solid #d9770640; margin-left: 6px;">Pending Build (Tier D)</span></li>
-<li id="node-6-4" style="line-height: 1.5;"><a href="/en/design-guide#branch-4" style="color: #2563eb; text-decoration: underline; font-weight: 500;">OTA & Bounded Auto-Calibration</a><span style="font-size: 0.70rem; font-weight: 600; padding: 1px 6px; border-radius: 3px; background: #0284c715; color: #0284c7; border: 1px solid #0284c740; margin-left: 6px;">Verified (Tier B)</span></li>
-</ul>
-</div>
-</section>
-<section class="retrofit-branch-card" id="node-7" style="margin-bottom: 20px; border: 1px solid #e2e8f0; border-radius: 8px; background: #fff; overflow: hidden;">
-<div style="background: #f1f5f9; padding: 12px 16px; border-bottom: 1px solid #e2e8f0; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px;">
-<h3 style="margin: 0; font-size: 1.05rem; font-weight: 700; color: #0f172a;">7 Safety & Market Compliance</h3>
-<span style="font-size: 0.75rem; font-weight: 600; padding: 2px 8px; border-radius: 4px; background: #15803d15; color: #15803d; border: 1px solid #15803d40;">Verified (Tier A)</span>
-</div>
-<div style="padding: 14px 16px;">
-<p style="margin: 0 0 12px; font-size: 0.86rem; color: #334155;"><b>Key Scope: </b>Mandatory RED cybersecurity, CRA compliance, 2027 user-replaceable battery rule.</p>
-<ul style="margin: 0; padding-left: 20px; font-size: 0.85rem; color: #475569; display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 10px;">
-<li id="node-7-1" style="line-height: 1.5;"><a href="/en/design-guide#branch-5" style="color: #2563eb; text-decoration: underline; font-weight: 500;">RED + EN 18031 Cybersecurity</a><a href="/en/sources/src-eu-red-cybersecurity" style="margin-left: 6px; font-size: 0.68rem; font-family: monospace; color: #2563eb; text-decoration: underline;" title="fact-compliance-red-cybersecurity">[compliance-red-cybersecurity]</a><span style="font-size: 0.70rem; font-weight: 600; padding: 1px 6px; border-radius: 3px; background: #15803d15; color: #15803d; border: 1px solid #15803d40; margin-left: 6px;">Verified (Tier A)</span></li>
-<li id="node-7-2" style="line-height: 1.5;"><a href="/en/design-guide#branch-5" style="color: #2563eb; text-decoration: underline; font-weight: 500;">EU Cyber Resilience Act (CRA) Class I</a><a href="/en/sources/src-eu-cra-regulation" style="margin-left: 6px; font-size: 0.68rem; font-family: monospace; color: #2563eb; text-decoration: underline;" title="fact-compliance-eu-cra-class1">[compliance-eu-cra-class1]</a><span style="font-size: 0.70rem; font-weight: 600; padding: 1px 6px; border-radius: 3px; background: #15803d15; color: #15803d; border: 1px solid #15803d40; margin-left: 6px;">Verified (Tier A)</span></li>
-<li id="node-7-3" style="line-height: 1.5;"><a href="/en/design-guide#branch-5" style="color: #2563eb; text-decoration: underline; font-weight: 500;">Battery Mandates (UN 38.3 / Removability)</a><a href="/en/sources/src-eu-battery-regulation" style="margin-left: 6px; font-size: 0.68rem; font-family: monospace; color: #2563eb; text-decoration: underline;" title="fact-compliance-battery-removability">[compliance-battery-removability]</a><span style="font-size: 0.70rem; font-weight: 600; padding: 1px 6px; border-radius: 3px; background: #15803d15; color: #15803d; border: 1px solid #15803d40; margin-left: 6px;">Verified (Tier A)</span></li>
-<li id="node-7-4" style="line-height: 1.5;"><a href="/en/euro-locks-overview#safety-alert" style="color: #2563eb; text-decoration: underline; font-weight: 500;">EN 12209 / EN 16867 Fire & Escape</a><a href="/en/sources/src-en-179-1125" style="margin-left: 6px; font-size: 0.68rem; font-family: monospace; color: #2563eb; text-decoration: underline;" title="fact-compliance-panic-egress-en179">[compliance-panic-egress-en179]</a><span style="font-size: 0.70rem; font-weight: 600; padding: 1px 6px; border-radius: 3px; background: #15803d15; color: #15803d; border: 1px solid #15803d40; margin-left: 6px;">Verified (Tier A)</span></li>
-<li id="node-7-5" style="line-height: 1.5;"><a href="/en/sources-confidence" style="color: #2563eb; text-decoration: underline; font-weight: 500;">Privacy & Anti-Leak Safeguards</a><span style="font-size: 0.70rem; font-weight: 600; padding: 1px 6px; border-radius: 3px; background: #15803d15; color: #15803d; border: 1px solid #15803d40; margin-left: 6px;">Verified (Tier A)</span></li>
-</ul>
-</div>
-</section>
-<section class="retrofit-branch-card" id="node-8" style="margin-bottom: 20px; border: 1px solid #e2e8f0; border-radius: 8px; background: #fff; overflow: hidden;">
-<div style="background: #f1f5f9; padding: 12px 16px; border-bottom: 1px solid #e2e8f0; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px;">
-<h3 style="margin: 0; font-size: 1.05rem; font-weight: 700; color: #0f172a;">8 Verification & Data</h3>
-<span style="font-size: 0.75rem; font-weight: 600; padding: 2px 8px; border-radius: 4px; background: #15803d15; color: #15803d; border: 1px solid #15803d40;">Verified (Tier A)</span>
-</div>
-<div style="padding: 14px 16px;">
-<p style="margin: 0 0 12px; font-size: 0.86rem; color: #334155;"><b>Key Scope: </b>Test matrix, confidence tiers, unverified list, and direct feedback flow.</p>
-<ul style="margin: 0; padding-left: 20px; font-size: 0.85rem; color: #475569; display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 10px;">
-<li id="node-8-1" style="line-height: 1.5;"><span style="color: #64748b;">Bench & Field Test Checklist (Pending Build)</span><span style="font-size: 0.70rem; font-weight: 600; padding: 1px 6px; border-radius: 3px; background: #d9770615; color: #d97706; border: 1px solid #d9770640; margin-left: 6px;">Pending Build (Tier D)</span></li>
-<li id="node-8-2" style="line-height: 1.5;"><a href="/en/sources-confidence" style="color: #2563eb; text-decoration: underline; font-weight: 500;">Data Sources & Confidence Tiers</a><span style="font-size: 0.70rem; font-weight: 600; padding: 1px 6px; border-radius: 3px; background: #15803d15; color: #15803d; border: 1px solid #15803d40; margin-left: 6px;">Verified (Tier A)</span></li>
-<li id="node-8-3" style="line-height: 1.5;"><a href="/en/sources-confidence#pages-status-summary" style="color: #2563eb; text-decoration: underline; font-weight: 500;">Unverified Items & Field Pending List</a><span style="font-size: 0.70rem; font-weight: 600; padding: 1px 6px; border-radius: 3px; background: #15803d15; color: #15803d; border: 1px solid #15803d40; margin-left: 6px;">Verified (Tier A)</span></li>
-<li id="node-8-4" style="line-height: 1.5;"><a href="#feedback" style="color: #2563eb; text-decoration: underline; font-weight: 500;">Submit Specs & Engineering Feedback</a><span style="font-size: 0.70rem; font-weight: 600; padding: 1px 6px; border-radius: 3px; background: #15803d15; color: #15803d; border: 1px solid #15803d40; margin-left: 6px;">Verified (Tier A)</span></li>
-</ul>
-</div>
-</section>
-</div>
+
+<script>
+  (function() {
+    var btn = document.getElementById('copy-tree-btn');
+    var status = document.getElementById('copy-tree-status');
+    if (btn) {
+      btn.addEventListener('click', function() {
+        fetch('/data/retrofit-index.txt')
+          .then(function(r) { return r.text(); })
+          .then(function(txt) {
+            navigator.clipboard.writeText(txt).then(function() {
+              if (status) {
+                status.textContent = 'Text tree copied!';
+                setTimeout(function() { status.textContent = ''; }, 3000);
+              }
+            });
+          })
+          .catch(function() {
+            window.open('/data/retrofit-index.txt', '_blank');
+          });
+      });
+    }
+  })();
+</script>

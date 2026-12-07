@@ -157,8 +157,8 @@
           "zh": "锁芯 A/B 半长",
           "en": "Cylinder Half-Lengths (A / B)"
         },
-        "link": "/zh/design-guide#branch-2",
-        "linkEn": "/en/design-guide#branch-2",
+        "link": "/zh/dimension-reference#euro-cylinder",
+        "linkEn": "/en/dimension-reference#euro-cylinder",
         "status": {
           "zh": "已核实",
           "en": "Verified"
@@ -172,8 +172,8 @@
           "zh": "旋钮直径与外凸高度",
           "en": "Thumbturn Diameter & Projection"
         },
-        "link": "/zh/design-guide#branch-2",
-        "linkEn": "/en/design-guide#branch-2",
+        "link": "/zh/dimension-reference#euro-cylinder",
+        "linkEn": "/en/dimension-reference#euro-cylinder",
         "status": {
           "zh": "已核实",
           "en": "Verified"
@@ -187,11 +187,11 @@
           "zh": "背距与中心距 (英国多点PZ待核实测)",
           "en": "Backset & Centre Distance (UK PZ Pending)"
         },
-        "link": "/zh/design-guide#branch-2",
-        "linkEn": "/en/design-guide#branch-2",
+        "link": "/zh/dimension-reference#multipoint",
+        "linkEn": "/en/dimension-reference#multipoint",
         "status": {
           "zh": "待核",
-          "en": "Pending"
+          "en": "Needs Review"
         },
         "tier": "E",
         "fact_id": "fact-pz-multipoint-uk-pending"
@@ -202,8 +202,8 @@
           "zh": "扣盒 (口袋深度未获取实测/锁舌宽)",
           "en": "Strike Box (Pocket Depth Unacquired, Latch Width)"
         },
-        "link": "/zh/design-guide#branch-2",
-        "linkEn": "/en/design-guide#branch-2",
+        "link": "/zh/dimension-reference#strike-box",
+        "linkEn": "/en/dimension-reference#strike-box",
         "status": {
           "zh": "未获取",
           "en": "Unacquired"
@@ -217,8 +217,8 @@
           "zh": "门缝净间隙",
           "en": "Door-to-Frame Clearance Gap"
         },
-        "link": "/zh/design-guide#branch-2",
-        "linkEn": "/en/design-guide#branch-2",
+        "link": "/zh/dimension-reference#strike-box",
+        "linkEn": "/en/dimension-reference#strike-box",
         "status": {
           "zh": "已核实",
           "en": "Verified"
@@ -384,13 +384,13 @@
           "zh": "驱动与硬件锁存过流保护",
           "en": "H-Bridge Driver & Hardware Fault Latching"
         },
-        "link": "/zh/design-guide#branch-4",
-        "linkEn": "/en/design-guide#branch-4",
+        "link": "/zh/drive-protection#protection-principles",
+        "linkEn": "/en/drive-protection#protection-principles",
         "status": {
-          "zh": "已核实",
-          "en": "Verified"
+          "zh": "工程假设",
+          "en": "Engineering Hypothesis"
         },
-        "tier": "B"
+        "tier": "D"
       },
       {
         "id": "node-4-4",
@@ -423,14 +423,16 @@
       {
         "id": "node-4-6",
         "name": {
-          "zh": "功耗预算与续航估算 (待建)",
-          "en": "Power Budget & Battery Life (Pending Build)"
+          "zh": "功耗预算与续航估算",
+          "en": "Power Budget & Battery Life Estimation"
         },
         "status": {
-          "zh": "待建",
-          "en": "Pending Build"
+          "zh": "工程假设",
+          "en": "Engineering Hypothesis"
         },
-        "tier": "D"
+        "tier": "D",
+        "link": "/zh/frame-module#power-budget",
+        "linkEn": "/en/frame-module#power-budget"
       }
     ]
   },
@@ -453,50 +455,58 @@
       {
         "id": "node-5-1",
         "name": {
-          "zh": "状态真值表 (输出轴/门位/入扣/抬把手) (待建)",
-          "en": "Truth Table: Shaft, Position, Strike, Lift (Pending Build)"
+          "zh": "四维状态真值表 (轴位/门位/入扣/抬把手)",
+          "en": "4D State Truth Table (Actuator/Door/Bolt/Handle)"
         },
         "status": {
-          "zh": "待建",
-          "en": "Pending Build"
+          "zh": "工程假设",
+          "en": "Engineering Hypothesis"
         },
-        "tier": "D"
+        "tier": "D",
+        "link": "/zh/state-sensing#truth-table",
+        "linkEn": "/en/state-sensing#truth-table"
       },
       {
         "id": "node-5-2",
         "name": {
-          "zh": "入扣传感方案 (微动/探针/磁力) (待建)",
-          "en": "Bolt Engagement Sensing Options (Pending Build)"
+          "zh": "入扣传感方案对比 (微动/探针/压力/电感)",
+          "en": "Strike Pocket Sensor Modality Comparison"
         },
         "status": {
-          "zh": "待建",
-          "en": "Pending Build"
+          "zh": "工程假设",
+          "en": "Engineering Hypothesis"
         },
-        "tier": "D"
+        "tier": "D",
+        "link": "/zh/state-sensing#sensor-comparison",
+        "linkEn": "/en/state-sensing#sensor-comparison"
       },
       {
         "id": "node-5-3",
         "name": {
-          "zh": "薄膜 FPC 尾巴与扣盒耐久 (待建)",
-          "en": "FPC Tail & Strike Pocket Durability (Pending Build)"
+          "zh": "薄膜 FPC 尾巴与门缝应力验证计划",
+          "en": "FPC Ribbon Routing & Rebate Validation Plan"
         },
         "status": {
-          "zh": "待建",
-          "en": "Pending Build"
+          "zh": "待核",
+          "en": "Needs Review"
         },
-        "tier": "D"
+        "tier": "D",
+        "link": "/zh/state-sensing#fpc-validation-plan",
+        "linkEn": "/en/state-sensing#fpc-validation-plan"
       },
       {
         "id": "node-5-4",
         "name": {
-          "zh": "门框模块供电与续航 (待建)",
-          "en": "Jamb Module Power & Lifespan (Pending Build)"
+          "zh": "门框模块供电与微瓦功耗方法",
+          "en": "Frame Module Power & Microwatt Budgeting"
         },
         "status": {
-          "zh": "待建",
-          "en": "Pending Build"
+          "zh": "工程假设",
+          "en": "Engineering Hypothesis"
         },
-        "tier": "D"
+        "tier": "D",
+        "link": "/zh/frame-module#power-budget",
+        "linkEn": "/en/frame-module#power-budget"
       },
       {
         "id": "node-5-5",
@@ -533,14 +543,16 @@
       {
         "id": "node-6-1",
         "name": {
-          "zh": "门锁与门框模块近场握手 (待建)",
-          "en": "Lock & Strike Module Handshake (Pending Build)"
+          "zh": "门锁与门框模块近场无线握手",
+          "en": "Lock-to-Frame Near-Field Wireless Handshake"
         },
         "status": {
-          "zh": "待建",
-          "en": "Pending Build"
+          "zh": "工程假设",
+          "en": "Engineering Hypothesis"
         },
-        "tier": "D"
+        "tier": "D",
+        "link": "/zh/frame-module#wireless-handshake",
+        "linkEn": "/en/frame-module#wireless-handshake"
       },
       {
         "id": "node-6-2",
@@ -559,14 +571,16 @@
       {
         "id": "node-6-3",
         "name": {
-          "zh": "第三方商业生态生态类型 (待建)",
-          "en": "Commercial Ecosystems (Pending Build)"
+          "zh": "相邻五金领域加装改造跨界调研",
+          "en": "Adjacent Hardware Retrofit Cross-Domain Survey"
         },
         "status": {
-          "zh": "待建",
-          "en": "Pending Build"
+          "zh": "已核实",
+          "en": "Verified"
         },
-        "tier": "D"
+        "tier": "B",
+        "link": "/zh/adjacent-products",
+        "linkEn": "/en/adjacent-products"
       },
       {
         "id": "node-6-4",
@@ -695,14 +709,16 @@
       {
         "id": "node-8-1",
         "name": {
-          "zh": "台架与现场测试清单 (待建)",
-          "en": "Bench & Field Test Checklist (Pending Build)"
+          "zh": "台架保护原则与验证清单 (TI DRV8213)",
+          "en": "Bench Protection Principles (TI DRV8213)"
         },
         "status": {
-          "zh": "待建",
-          "en": "Pending Build"
+          "zh": "工程假设",
+          "en": "Engineering Hypothesis"
         },
-        "tier": "D"
+        "tier": "D",
+        "link": "/zh/drive-protection#bench-candidate",
+        "linkEn": "/en/drive-protection#bench-candidate"
       },
       {
         "id": "node-8-2",

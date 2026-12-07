@@ -2034,6 +2034,12 @@ function build() {
 
   write('data/search-index.json', JSON.stringify(searchIndex));
 
+  // Copy or write data/retrofit-index.txt if exists
+  if (existsSync(join(ROOT, 'content/data/retrofit-index.txt'))) {
+    write('data/retrofit-index.txt', readFileSync(join(ROOT, 'content/data/retrofit-index.txt'), 'utf8'));
+  }
+
+
   write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
 ${pagesMeta.map(({ lang, slug, path }) => {

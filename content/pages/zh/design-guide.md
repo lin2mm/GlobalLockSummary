@@ -36,25 +36,25 @@ lang: "zh"
         <tbody>
           <tr>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-weight: 600;">A. 欧标圆柱 + 单点插芯</td>
-            <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">DIN 18251 / 18252 (17×33mm) <a href="/zh/euro-locks-catalog" style="color: #2563eb; text-decoration: underline; font-weight: 600; font-size: 0.80rem; margin-left: 6px;">详情 →</a></td>
+            <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">DIN 18251 / 18252 (17×33mm) <a href="/zh/euro-locks-catalog" target="_blank" rel="noopener noreferrer" aria-label=" style="color: #2563eb; text-decoration: underline; font-weight: 600; font-size: 0.80rem; margin-left: 6px;" (在新标签页打开)"> style="color: #2563eb; text-decoration: underline; font-weight: 600; font-size: 0.80rem; margin-left: 6px;" ↗</a></td>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">转动 360°/720° 伸缩方舌；无需抬把手</td>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0; color: #166534;">✅ 原生支持；内旋钮夹爪或替换式智能锁芯</td>
           </tr>
           <tr>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-weight: 600;">B. 多点联动锁 (MPL)</td>
-            <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">uPVC / 复合门 (Winkhaus, FUHR) <a href="/zh/multipoint-locks" style="color: #2563eb; text-decoration: underline; font-weight: 600; font-size: 0.80rem; margin-left: 6px;">详情 →</a></td>
+            <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">uPVC / 复合门 (Winkhaus, FUHR) <a href="/zh/multipoint-locks" target="_blank" rel="noopener noreferrer" aria-label=" style="color: #2563eb; text-decoration: underline; font-weight: 600; font-size: 0.80rem; margin-left: 6px;" (在新标签页打开)"> style="color: #2563eb; text-decoration: underline; font-weight: 600; font-size: 0.80rem; margin-left: 6px;" ↗</a></td>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">必须先人手上抬把手；中央入扣不代表锁点全到位</td>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0; color: #854d0e;">⚠️ 条件支持；电机仅锁定凸轮，人手必须抬把手</td>
           </tr>
           <tr>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-weight: 600;">C. 非欧标圆柱体</td>
-            <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">北欧椭圆、瑞士 RZ Ø22、英标椭圆 <a href="/zh/locks/nordic-oval-cylinder" style="color: #2563eb; text-decoration: underline; font-size: 0.80rem; margin-left: 4px;">北欧详情 →</a> <a href="/zh/locks/swiss-round-cylinder" style="color: #2563eb; text-decoration: underline; font-size: 0.80rem; margin-left: 4px;">瑞士详情 →</a> <a href="/zh/locks/uk-oval-cylinder" style="color: #2563eb; text-decoration: underline; font-size: 0.80rem; margin-left: 4px;">英标(待核) →</a></td>
+            <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">北欧椭圆、瑞士 RZ Ø22、英标椭圆 <a href="/zh/locks/nordic-oval-cylinder" target="_blank" rel="noopener noreferrer" aria-label=" style="color: #2563eb; text-decoration: underline; font-size: 0.80rem; margin-left: 4px;" (在新标签页打开)"> style="color: #2563eb; text-decoration: underline; font-size: 0.80rem; margin-left: 4px;" ↗</a> <a href="/zh/locks/swiss-round-cylinder" target="_blank" rel="noopener noreferrer" aria-label=" style="color: #2563eb; text-decoration: underline; font-size: 0.80rem; margin-left: 4px;" (在新标签页打开)"> style="color: #2563eb; text-decoration: underline; font-size: 0.80rem; margin-left: 4px;" ↗</a> <a href="/zh/locks/uk-oval-cylinder" target="_blank" rel="noopener noreferrer" aria-label=" style="color: #2563eb; text-decoration: underline; font-size: 0.80rem; margin-left: 4px;" (在新标签页打开)"> style="color: #2563eb; text-decoration: underline; font-size: 0.80rem; margin-left: 4px;" ↗</a></td>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">截面与定位螺孔不同；独立传动扁尾轴</td>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0; color: #166534;">✅ 需专用转接套件；靠专用底板与尾轴套筒适配</td>
           </tr>
           <tr style="background: #fef2f2;">
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-weight: 600; color: #991b1b;">专项排除 (一律暂不支持)</td>
-            <td style="padding: 8px 10px; border: 1px solid #e2e8f0; color: #991b1b;">英式 5 拨杆、外装夜闩、自动多点、逃生/防火门 <a href="/zh/euro-locks-overview#safety-alert" style="color: #2563eb; text-decoration: underline; font-weight: 600; font-size: 0.80rem; margin-left: 6px;">安全警示 →</a></td>
+            <td style="padding: 8px 10px; border: 1px solid #e2e8f0; color: #991b1b;">英式 5 拨杆、外装夜闩、自动多点、逃生/防火门 <a href="/zh/euro-locks-overview#safety-alert" target="_blank" rel="noopener noreferrer" aria-label=" style="color: #2563eb; text-decoration: underline; font-weight: 600; font-size: 0.80rem; margin-left: 6px;" (在新标签页打开)"> style="color: #2563eb; text-decoration: underline; font-weight: 600; font-size: 0.80rem; margin-left: 6px;" ↗</a></td>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0; color: #991b1b;">无锁芯孔/纯杠杆、强力反冲弹簧、大行程高阻力或破坏法规</td>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0; color: #991b1b; font-weight: 600;">❌ 暂不支持；不支持直接后装，需单独专项工程评估</td>
           </tr>
@@ -95,19 +95,19 @@ lang: "zh"
         <tbody>
           <tr>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-weight: 600;">1. 锁芯内外半长 (A / B)</td>
-            <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">以 M5 螺钉孔为中心；内侧 A + 外侧 B (如 30/30, 35/45 mm) <a href="/zh/measure#3-锁芯长度" style="color: #2563eb; text-decoration: underline; font-weight: 600; font-size: 0.80rem; margin-left: 6px;">详情 →</a></td>
+            <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">以 M5 螺钉孔为中心；内侧 A + 外侧 B (如 30/30, 35/45 mm) <a href="/zh/dimension-reference#euro-cylinder" target="_blank" rel="noopener noreferrer" aria-label=" style="color: #2563eb; text-decoration: underline; font-weight: 600; font-size: 0.80rem; margin-left: 6px;" (在新标签页打开)"> style="color: #2563eb; text-decoration: underline; font-weight: 600; font-size: 0.80rem; margin-left: 6px;" ↗</a></td>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">内侧凸出需 ≥3mm（夹持）或 ≤1mm（平贴背胶）</td>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0; color: #15803d; font-weight: 600;">A 级 (DIN 18252)</td>
           </tr>
           <tr>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-weight: 600;">2. 旋钮外径与外凸高</td>
-            <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">旋钮外径 Ø28–34 mm；外凸高度通常 18–28 mm <a href="/zh/measure#5-方轴" style="color: #2563eb; text-decoration: underline; font-weight: 600; font-size: 0.80rem; margin-left: 6px;">详情 →</a></td>
+            <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">旋钮外径 Ø28–34 mm；外凸高度通常 18–28 mm <a href="/zh/dimension-reference#euro-mortise" target="_blank" rel="noopener noreferrer" aria-label=" style="color: #2563eb; text-decoration: underline; font-weight: 600; font-size: 0.80rem; margin-left: 6px;" (在新标签页打开)"> style="color: #2563eb; text-decoration: underline; font-weight: 600; font-size: 0.80rem; margin-left: 6px;" ↗</a></td>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">内侧夹爪必须包裹外缘并不发生打滑干涉</td>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0; color: #0284c7; font-weight: 600;">B 级 (厂商实测)</td>
           </tr>
           <tr>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-weight: 600;">3. 背距与中心距 (Backset & PZ)</td>
-            <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">背距 35/45/55/65 mm；中心距 PZ 72/92 mm（英国多点未获取，需实测） <a href="/zh/measure#1-背距" style="color: #2563eb; text-decoration: underline; font-weight: 600; font-size: 0.80rem; margin-left: 6px;">量背距 →</a> <a href="/zh/multipoint-locks#pz-pending-note" style="color: #2563eb; text-decoration: underline; font-weight: 600; font-size: 0.80rem; margin-left: 6px;">PZ待核 →</a></td>
+            <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">背距 35/45/55/65 mm；中心距 PZ 72/92 mm（英国多点未获取，需实测） <a href="/zh/dimension-reference#euro-mortise" target="_blank" rel="noopener noreferrer" aria-label=" style="color: #2563eb; text-decoration: underline; font-weight: 600; font-size: 0.80rem; margin-left: 6px;" (在新标签页打开)"> style="color: #2563eb; text-decoration: underline; font-weight: 600; font-size: 0.80rem; margin-left: 6px;" ↗</a> <a href="/zh/dimension-reference#multipoint" target="_blank" rel="noopener noreferrer" aria-label=" style="color: #2563eb; text-decoration: underline; font-weight: 600; font-size: 0.80rem; margin-left: 6px;" (在新标签页打开)"> style="color: #2563eb; text-decoration: underline; font-weight: 600; font-size: 0.80rem; margin-left: 6px;" ↗</a></td>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">窄背距 (<40mm) 极易导致电机外壳与门框碰擦</td>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0; color: #d97706; font-weight: 600;">B 级 (DIN) / E 级待核</td>
           </tr>
@@ -119,7 +119,7 @@ lang: "zh"
           </tr>
           <tr>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-weight: 600;">5. 门缝净间隙 (Door Gap)</td>
-            <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">门扇与门框间隙通常要求 2.5–4.5 mm <a href="/zh/measure#6-门厚" style="color: #2563eb; text-decoration: underline; font-weight: 600; font-size: 0.80rem; margin-left: 6px;">详情 →</a></td>
+            <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">门扇与门框间隙通常要求 2.5–4.5 mm <a href="/zh/dimension-reference#strike-box" target="_blank" rel="noopener noreferrer" aria-label=" style="color: #2563eb; text-decoration: underline; font-weight: 600; font-size: 0.80rem; margin-left: 6px;" (在新标签页打开)"> style="color: #2563eb; text-decoration: underline; font-weight: 600; font-size: 0.80rem; margin-left: 6px;" ↗</a></td>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">间隙过小或下沉导致锁舌擦框，转动阻力剧增</td>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0; color: #15803d; font-weight: 600;">A 级 (工程标准)</td>
           </tr>
@@ -128,7 +128,7 @@ lang: "zh"
     </div>
 
     <div style="font-size: 0.85rem; color: #1d4ed8; margin-bottom: 8px;">
-      🔗 推荐工具：工程师上门实测登记请下载并打印 <a href="/zh/measure" style="text-decoration: underline; font-weight: 600;">五金测量向导页</a> 与 <a href="/assets/templates/lock_measurement_template.csv" style="text-decoration: underline; font-weight: 600;">26 项欧洲现场实测模版 (.CSV)</a>。
+      🔗 推荐工具：工程师上门实测登记请下载并打印 <a href="/zh/measure" target="_blank" rel="noopener noreferrer" aria-label=" style="text-decoration: underline; font-weight: 600;" (在新标签页打开)"> style="text-decoration: underline; font-weight: 600;" ↗</a> 与 <a href="/assets/templates/lock_measurement_template.csv" target="_blank" rel="noopener noreferrer" aria-label=" style="text-decoration: underline; font-weight: 600;" (在新标签页打开)"> style="text-decoration: underline; font-weight: 600;" ↗</a>。
     </div>
 
     <details style="background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 6px; padding: 10px 14px; font-size: 0.85rem; color: #475569;">
@@ -161,37 +161,37 @@ lang: "zh"
         <tbody>
           <tr>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-weight: 600;">EN 12209 钥匙操作最大扭矩</td>
-            <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">≤ 1.5 N·m <a href="/zh/sources/src-en-12209" style="color: #2563eb; text-decoration: underline; font-weight: 600; font-size: 0.80rem; margin-left: 6px;">来源卡 →</a></td>
+            <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">≤ 1.5 N·m <a href="/zh/sources/src-en-12209" target="_blank" rel="noopener noreferrer" aria-label=" style="color: #2563eb; text-decoration: underline; font-weight: 600; font-size: 0.80rem; margin-left: 6px;" (在新标签页打开)"> style="color: #2563eb; text-decoration: underline; font-weight: 600; font-size: 0.80rem; margin-left: 6px;" ↗</a></td>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">合格插芯锁标准工作力矩上限（最小钥匙强度 2.5 N·m）</td>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0; color: #166534;">A 级 (EN 12209 正文摘要)</td>
           </tr>
           <tr>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-weight: 600;">Nuki 官方标定扭矩</td>
-            <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">2.0 N·m <a href="/zh/tedee-2022-smart-locks-compared#tedee-matrix" style="color: #2563eb; text-decoration: underline; font-weight: 600; font-size: 0.80rem; margin-left: 6px;">详情 →</a></td>
+            <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">2.0 N·m <a href="/zh/tedee-2022-smart-locks-compared#tedee-matrix" target="_blank" rel="noopener noreferrer" aria-label=" style="color: #2563eb; text-decoration: underline; font-weight: 600; font-size: 0.80rem; margin-left: 6px;" (在新标签页打开)"> style="color: #2563eb; text-decoration: underline; font-weight: 600; font-size: 0.80rem; margin-left: 6px;" ↗</a></td>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">欧标后装锁标杆，兼顾部分胶条挤压与双圈阻力</td>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0; color: #166534;">B 级 (Nuki 官方规格)</td>
           </tr>
           <tr>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-weight: 600;">Tedee 2022 文章评测横测</td>
-            <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">≥ 1.2 N·m (Tedee 称达 1.5 N·m) <a href="/zh/tedee-2022-smart-locks-compared#tedee-matrix" style="color: #2563eb; text-decoration: underline; font-weight: 600; font-size: 0.80rem; margin-left: 6px;">详情 →</a></td>
+            <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">≥ 1.2 N·m (Tedee 称达 1.5 N·m) <a href="/zh/tedee-2022-smart-locks-compared#tedee-matrix" target="_blank" rel="noopener noreferrer" aria-label=" style="color: #2563eb; text-decoration: underline; font-weight: 600; font-size: 0.80rem; margin-left: 6px;" (在新标签页打开)"> style="color: #2563eb; text-decoration: underline; font-weight: 600; font-size: 0.80rem; margin-left: 6px;" ↗</a></td>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">横评涵盖 Tedee, Nuki, Danalock, Yale Linus</td>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0; color: #166534;">C 级 (Tedee 横评文章)</td>
           </tr>
           <tr>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-weight: 600;">Tedee GO2 官方额定扭矩</td>
-            <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">1.6 N·m <a href="/zh/tedee-2022-smart-locks-compared#tedee-matrix" style="color: #2563eb; text-decoration: underline; font-weight: 600; font-size: 0.80rem; margin-left: 6px;">详情 →</a></td>
+            <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">1.6 N·m <a href="/zh/tedee-2022-smart-locks-compared#tedee-matrix" target="_blank" rel="noopener noreferrer" aria-label=" style="color: #2563eb; text-decoration: underline; font-weight: 600; font-size: 0.80rem; margin-left: 6px;" (在新标签页打开)"> style="color: #2563eb; text-decoration: underline; font-weight: 600; font-size: 0.80rem; margin-left: 6px;" ↗</a></td>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">干电池驱动欧标旋钮专用机型</td>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0; color: #166534;">B 级 (Tedee 官方规格)</td>
           </tr>
           <tr>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-weight: 600;">某电机厂博客经验参考</td>
-            <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">闩锁 0.3–0.6；死栓 0.8–1.5 N·m <a href="/zh/torque-current-estimate#empirical-benchmarks" style="color: #2563eb; text-decoration: underline; font-weight: 600; font-size: 0.80rem; margin-left: 6px;">详情 →</a></td>
+            <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">闩锁 0.3–0.6；死栓 0.8–1.5 N·m <a href="/zh/torque-current-estimate#empirical-benchmarks" target="_blank" rel="noopener noreferrer" aria-label=" style="color: #2563eb; text-decoration: underline; font-weight: 600; font-size: 0.80rem; margin-left: 6px;" (在新标签页打开)"> style="color: #2563eb; text-decoration: underline; font-weight: 600; font-size: 0.80rem; margin-left: 6px;" ↗</a></td>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">错位时阻力更高；仅作行业规划量级参考</td>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0; color: #ca8a04;">C 级 (电机厂博客，低可信)</td>
           </tr>
           <tr style="background: #fffbeb;">
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-weight: 600;">老旧门变形/卡死实测扭矩</td>
-            <td style="padding: 8px 10px; border: 1px solid #e2e8f0; color: #b45309;">未获取 (实测待核) <a href="/zh/torque-current-estimate#empirical-benchmarks" style="color: #2563eb; text-decoration: underline; font-weight: 600; font-size: 0.80rem; margin-left: 6px;">详情 →</a></td>
+            <td style="padding: 8px 10px; border: 1px solid #e2e8f0; color: #b45309;">未获取 (实测待核) <a href="/zh/torque-current-estimate#empirical-benchmarks" target="_blank" rel="noopener noreferrer" aria-label=" style="color: #2563eb; text-decoration: underline; font-weight: 600; font-size: 0.80rem; margin-left: 6px;" (在新标签页打开)"> style="color: #2563eb; text-decoration: underline; font-weight: 600; font-size: 0.80rem; margin-left: 6px;" ↗</a></td>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">受季节温差与门扇下垂影响极大，目前无权威公开实测值</td>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0; color: #b45309; font-weight: 600;">E 级 (未获取/需实测)</td>
           </tr>
@@ -237,35 +237,35 @@ lang: "zh"
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-weight: 600;">欧标单点基础版 (1.2 N·m)</td>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">10 rpm (~6秒/圈)</td>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">1.26 W</td>
-            <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-weight: 700; color: #166534;">约 0.97 A <a href="/zh/torque-current-estimate#model-calculation-table" style="color: #2563eb; text-decoration: underline; font-weight: 600; font-size: 0.80rem; margin-left: 6px;">详情 →</a></td>
+            <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-weight: 700; color: #166534;">约 0.97 A <a href="/zh/torque-current-estimate#model-calculation-table" target="_blank" rel="noopener noreferrer" aria-label=" style="color: #2563eb; text-decoration: underline; font-weight: 600; font-size: 0.80rem; margin-left: 6px;" (在新标签页打开)"> style="color: #2563eb; text-decoration: underline; font-weight: 600; font-size: 0.80rem; margin-left: 6px;" ↗</a></td>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">速比 = 电机转速 ÷ 10 rpm | <b style="color: #d97706;">D 级 (工程假设)</b></td>
           </tr>
           <tr>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-weight: 600;">标准欧标增强版 (1.5 N·m)</td>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">10 rpm (~6秒/圈)</td>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">1.57 W</td>
-            <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-weight: 700; color: #166534;">约 1.21 A <a href="/zh/torque-current-estimate#model-calculation-table" style="color: #2563eb; text-decoration: underline; font-weight: 600; font-size: 0.80rem; margin-left: 6px;">详情 →</a></td>
+            <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-weight: 700; color: #166534;">约 1.21 A <a href="/zh/torque-current-estimate#model-calculation-table" target="_blank" rel="noopener noreferrer" aria-label=" style="color: #2563eb; text-decoration: underline; font-weight: 600; font-size: 0.80rem; margin-left: 6px;" (在新标签页打开)"> style="color: #2563eb; text-decoration: underline; font-weight: 600; font-size: 0.80rem; margin-left: 6px;" ↗</a></td>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">单点/顺畅多点推荐 | <b style="color: #d97706;">D 级 (工程假设)</b></td>
           </tr>
           <tr>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-weight: 600;">大扭矩抗阻版 (2.0 N·m)</td>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">10 rpm (~6秒/圈)</td>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">2.09 W</td>
-            <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-weight: 700; color: #854d0e;">约 1.62 A <a href="/zh/torque-current-estimate#model-calculation-table" style="color: #2563eb; text-decoration: underline; font-weight: 600; font-size: 0.80rem; margin-left: 6px;">详情 →</a></td>
+            <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-weight: 700; color: #854d0e;">约 1.62 A <a href="/zh/torque-current-estimate#model-calculation-table" target="_blank" rel="noopener noreferrer" aria-label=" style="color: #2563eb; text-decoration: underline; font-weight: 600; font-size: 0.80rem; margin-left: 6px;" (在新标签页打开)"> style="color: #2563eb; text-decoration: underline; font-weight: 600; font-size: 0.80rem; margin-left: 6px;" ↗</a></td>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">电池内阻 <120mΩ | <b style="color: #d97706;">D 级 (工程假设)</b></td>
           </tr>
           <tr>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-weight: 600;">高速开锁工况 (1.5 N·m)</td>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">20 rpm (~3秒/圈)</td>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">3.14 W</td>
-            <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-weight: 700; color: #dc2626;">约 2.43 A <a href="/zh/torque-current-estimate#model-calculation-table" style="color: #2563eb; text-decoration: underline; font-weight: 600; font-size: 0.80rem; margin-left: 6px;">详情 →</a></td>
+            <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-weight: 700; color: #dc2626;">约 2.43 A <a href="/zh/torque-current-estimate#model-calculation-table" target="_blank" rel="noopener noreferrer" aria-label=" style="color: #2563eb; text-decoration: underline; font-weight: 600; font-size: 0.80rem; margin-left: 6px;" (在新标签页打开)"> style="color: #2563eb; text-decoration: underline; font-weight: 600; font-size: 0.80rem; margin-left: 6px;" ↗</a></td>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">放电倍率 ≥2C | <b style="color: #d97706;">D 级 (工程假设)</b></td>
           </tr>
           <tr>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-weight: 600;">低速重载多点版 (3.0 N·m)</td>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">5 rpm (~12秒/圈)</td>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">1.57 W</td>
-            <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-weight: 700; color: #166534;">约 1.21 A <a href="/zh/torque-current-estimate#model-calculation-table" style="color: #2563eb; text-decoration: underline; font-weight: 600; font-size: 0.80rem; margin-left: 6px;">详情 →</a></td>
+            <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-weight: 700; color: #166534;">约 1.21 A <a href="/zh/torque-current-estimate#model-calculation-table" target="_blank" rel="noopener noreferrer" aria-label=" style="color: #2563eb; text-decoration: underline; font-weight: 600; font-size: 0.80rem; margin-left: 6px;" (在新标签页打开)"> style="color: #2563eb; text-decoration: underline; font-weight: 600; font-size: 0.80rem; margin-left: 6px;" ↗</a></td>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">大减速比 (250:1+) | <b style="color: #d97706;">D 级 (工程假设)</b></td>
           </tr>
         </tbody>
@@ -307,37 +307,37 @@ lang: "zh"
         <tbody>
           <tr>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-weight: 600;">RED + EN 18031 (网络安全)</td>
-            <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">2025 年 8 月起全面强制 <a href="/zh/retrofit-index#node-7" style="color: #2563eb; text-decoration: underline; font-weight: 600; font-size: 0.80rem; margin-left: 6px;">合规索引 →</a></td>
+            <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">2025 年 8 月起全面强制 <a href="/zh/retrofit-index#node-7" target="_blank" rel="noopener noreferrer" aria-label=" style="color: #2563eb; text-decoration: underline; font-weight: 600; font-size: 0.80rem; margin-left: 6px;" (在新标签页打开)"> style="color: #2563eb; text-decoration: underline; font-weight: 600; font-size: 0.80rem; margin-left: 6px;" ↗</a></td>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">物联网设备无线网络安全、隐私数据保护与防欺诈</td>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0; color: #166534;">强制性 CE 准入</td>
           </tr>
           <tr>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-weight: 600;">欧盟 CRA (网络韧性法案) I 类</td>
-            <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">报告义务 2026-09-11；全面适用 2027-12-11 <a href="/zh/retrofit-index#node-7" style="color: #2563eb; text-decoration: underline; font-weight: 600; font-size: 0.80rem; margin-left: 6px;">合规索引 →</a></td>
+            <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">报告义务 2026-09-11；全面适用 2027-12-11 <a href="/zh/retrofit-index#node-7" target="_blank" rel="noopener noreferrer" aria-label=" style="color: #2563eb; text-decoration: underline; font-weight: 600; font-size: 0.80rem; margin-left: 6px;" (在新标签页打开)"> style="color: #2563eb; text-decoration: underline; font-weight: 600; font-size: 0.80rem; margin-left: 6px;" ↗</a></td>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">漏洞全生命周期管理、软件 SBOM、24h 漏洞强制上报</td>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0; color: #166534;">强制性欧盟法规</td>
           </tr>
           <tr>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-weight: 600;">欧盟电池法案 (可更换要求)</td>
-            <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">2027-02-18 起强制生效 <a href="/zh/retrofit-index#node-7" style="color: #2563eb; text-decoration: underline; font-weight: 600; font-size: 0.80rem; margin-left: 6px;">合规索引 →</a></td>
+            <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">2027-02-18 起强制生效 <a href="/zh/retrofit-index#node-7" target="_blank" rel="noopener noreferrer" aria-label=" style="color: #2563eb; text-decoration: underline; font-weight: 600; font-size: 0.80rem; margin-left: 6px;" (在新标签页打开)"> style="color: #2563eb; text-decoration: underline; font-weight: 600; font-size: 0.80rem; margin-left: 6px;" ↗</a></td>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">便携式电池必须由最终用户使用市售通用工具轻松拆卸与更换</td>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0; color: #166534;">结构设计必须预留电池仓</td>
           </tr>
           <tr>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-weight: 600;">电池运输与电气安全</td>
-            <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">长期现行基准 <a href="/zh/retrofit-index#node-7" style="color: #2563eb; text-decoration: underline; font-weight: 600; font-size: 0.80rem; margin-left: 6px;">合规索引 →</a></td>
+            <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">长期现行基准 <a href="/zh/retrofit-index#node-7" target="_blank" rel="noopener noreferrer" aria-label=" style="color: #2563eb; text-decoration: underline; font-weight: 600; font-size: 0.80rem; margin-left: 6px;" (在新标签页打开)"> style="color: #2563eb; text-decoration: underline; font-weight: 600; font-size: 0.80rem; margin-left: 6px;" ↗</a></td>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">UN 38.3 锂电池运输安全，IEC 62133-2 电芯与电池组安全认证</td>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0; color: #166534;">全球通行必备</td>
           </tr>
           <tr>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-weight: 600;">Matter 生态准入路径</td>
-            <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">生态准入要求 <a href="/zh/retrofit-index#node-6" style="color: #2563eb; text-decoration: underline; font-weight: 600; font-size: 0.80rem; margin-left: 6px;">生态索引 →</a></td>
+            <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">生态准入要求 <a href="/zh/retrofit-index#node-6" target="_blank" rel="noopener noreferrer" aria-label=" style="color: #2563eb; text-decoration: underline; font-weight: 600; font-size: 0.80rem; margin-left: 6px;" (在新标签页打开)"> style="color: #2563eb; text-decoration: underline; font-weight: 600; font-size: 0.80rem; margin-left: 6px;" ↗</a></td>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">Matter-over-Thread 设备必须先通过 Thread 协议互操作认证</td>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0; color: #1d4ed8;">CSA 联盟规范</td>
           </tr>
           <tr>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-weight: 600;">EN 16867 电子机电锁芯标准</td>
-            <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">自愿性标准 <a href="/zh/retrofit-index#node-7" style="color: #2563eb; text-decoration: underline; font-weight: 600; font-size: 0.80rem; margin-left: 6px;">合规索引 →</a></td>
+            <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">自愿性标准 <a href="/zh/retrofit-index#node-7" target="_blank" rel="noopener noreferrer" aria-label=" style="color: #2563eb; text-decoration: underline; font-weight: 600; font-size: 0.80rem; margin-left: 6px;" (在新标签页打开)"> style="color: #2563eb; text-decoration: underline; font-weight: 600; font-size: 0.80rem; margin-left: 6px;" ↗</a></td>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">机电锁芯环境耐受、机械防破坏等级与钥匙卡片加密强度</td>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0; color: #475569;">自愿性认证</td>
           </tr>
