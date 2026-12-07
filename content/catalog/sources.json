@@ -239,5 +239,20 @@
       "en": "Designation for engineering parameters pending physical measurement or lack of verified public literature (Tier E unacquired/pending)."
     },
     "external_url": "https://globallocksummary.pages.dev/zh/sources-confidence"
+  },
+  {
+    "id": "src-as-4145-2",
+    "title": {
+      "zh": "AS 4145.2-2008: 门窗用锁具与五金 - 机械锁具",
+      "en": "AS 4145.2-2008: Locksets and hardware for doors and windows - Mechanical locksets"
+    },
+    "publisher": "Standards Australia",
+    "date": "2008-12",
+    "tier": "A",
+    "summary": {
+      "zh": "澳洲门窗机械锁具的核心权威标准，规定了锁具安全等级（S1-S10）、耐久等级（D1-D10）、外装夜闩（Rim Deadlatch）与插芯锁体的关键物理性能。",
+      "en": "Authoritative Australian national standard defining physical security (S1-S10) and durability (D1-D10) test protocols for mechanical locksets and rim deadlatches."
+    },
+    "external_url": "https://store.standards.org.au/product/as-4145-2-2008"
   }
 ]

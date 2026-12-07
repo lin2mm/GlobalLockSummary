@@ -7,10 +7,10 @@
  * - missing_fields: Required field 'message' is missing or < 3 chars (HTTP 400)
  * - turnstile_failed: Turnstile secret is configured but token verification failed (HTTP 403)
  * - storage_failed: D1 database query execution failed (HTTP 500)
- * - notify_failed: Webhook failed (HTTP 200, but warning notified: false, notify_status: failed_xxx)
+ * - notify_failed: Webhook failed (HTTP 200, but warning: "notify_failed", notified: false)
  *
  * Honeypot:
- * - 'website' or 'hp' field filled -> silently dropped with HTTP 200 (stored: false, notified: false)
+ * - 'website' or 'hp' field filled -> silently dropped with HTTP 200 { ok: true, stored: false }, NO ticket.
  *
  * Never logs sensitive message/contact info to server console.
  */
@@ -29,10 +29,10 @@ export async function onRequestPost(context) {
 
     const body = await request.json();
 
-    // 1. Honeypot check: Silent drop
+    // 1. Honeypot check: Silent drop without ticket
     const honeypot = String(body.website || body.hp || '').trim();
     if (honeypot) {
-      return new Response(JSON.stringify({ ok: true, stored: false, notified: false, ticket: 'GLS-BOT-DROP' }), {
+      return new Response(JSON.stringify({ ok: true, stored: false, notified: false }), {
         status: 200,
         headers: { 'Content-Type': 'application/json', 'Access-Control-Allow-Origin': '*' },
       });
@@ -52,14 +52,7 @@ export async function onRequestPost(context) {
 
     // 3. Validate required fields
     const message = String(body.message || '').trim();
-    if (!message || message.length < 3) {
-      return new Response(JSON.stringify({ ok: false, stored: false, notified: false, error: 'missing_fields' }), {
-        status: 400,
-        headers: { 'Content-Type': 'application/json', 'Access-Control-Allow-Origin': '*' },
-      });
-    }
-
-    if (message.length > 2000) {
+    if (!message || message.length < 3 || message.length > 2000) {
       return new Response(JSON.stringify({ ok: false, stored: false, notified: false, error: 'missing_fields' }), {
         status: 400,
         headers: { 'Content-Type': 'application/json', 'Access-Control-Allow-Origin': '*' },
@@ -115,6 +108,7 @@ export async function onRequestPost(context) {
     let stored = false;
     let notified = false;
     let notifyStatus = 'none';
+    let warning = null;
 
     // 5. Send Webhook notification (if configured)
     if (hasWebhook) {
@@ -137,10 +131,12 @@ export async function onRequestPost(context) {
           notifyStatus = 'delivered';
         } else {
           notifyStatus = 'failed_' + hookRes.status;
+          warning = 'notify_failed';
           console.error('Webhook notification rejected with status:', hookRes.status);
         }
       } catch (hookErr) {
         notifyStatus = 'error';
+        warning = 'notify_failed';
         console.error('Webhook notification error:', hookErr.message || hookErr);
       }
     }
@@ -162,13 +158,18 @@ export async function onRequestPost(context) {
       }
     }
 
-    // Contract: If stored is true, return ok: true. If webhook failed, notified is false (warning contract)
-    return new Response(JSON.stringify({
+    // Success response: if webhook failed, attach warning: "notify_failed"
+    const responsePayload = {
       ok: true,
       ticket,
       stored,
       notified
-    }), {
+    };
+    if (warning) {
+      responsePayload.warning = warning;
+    }
+
+    return new Response(JSON.stringify(responsePayload), {
       status: 200,
       headers: { 'Content-Type': 'application/json', 'Access-Control-Allow-Origin': '*' },
     });

@@ -3,7 +3,7 @@
  * 2. Dynamically fetches runtime config (Turnstile sitekey, formUrl) from /api/feedback-config.
  * 3. Only shows genuine success when ok: true AND stored: true.
  * 4. Gracefully falls back to local clipboard copy and dynamic external form link.
- * 5. Strictly conforms to backend error contracts: not_configured, missing_fields, turnstile_failed, storage_failed.
+ * 5. If Cloudflare backend is not configured (HTTP 503), clearly display: "接口暂未启用，请使用复制或表单链接".
  */
 (function () {
   'use strict';
@@ -160,7 +160,9 @@
         if (typeof fetch === 'undefined') {
           submitBtn.disabled = false;
           if (status) {
-            status.textContent = 'API unavailable';
+            status.textContent = isZh ? '接口暂未启用，请使用复制或表单链接' : 'API not enabled. Please use Copy or form link';
+            status.className = 'feedback__status feedback__status--err';
+            status.style.color = '#dc2626';
           }
           return;
         }
@@ -189,11 +191,10 @@
             if (textarea) textarea.value = '';
             update();
           } else {
-            var errCode = data.error || (data.stored === false ? 'storage_failed' : ('HTTP_' + result.status));
             if (status) {
               var failMsg = isZh
-                ? ('站内接口暂未就绪 [' + errCode + ']，请点击“复制反馈”或使用备用表单')
-                : ('API unavailable [' + errCode + ']. Please use "Copy" or fallback form');
+                ? '接口暂未启用，请使用复制或表单链接'
+                : 'API not enabled. Please use Copy or form link';
               status.textContent = failMsg;
               status.className = 'feedback__status feedback__status--err';
               status.style.color = '#dc2626';
@@ -204,8 +205,8 @@
           submitBtn.disabled = false;
           if (status) {
             var failMsg = isZh
-              ? '站内接口未响应，请点击“复制反馈”或使用备用表单'
-              : 'API connection error. Please use "Copy" or fallback form';
+              ? '接口暂未启用，请使用复制或表单链接'
+              : 'API not enabled. Please use Copy or form link';
             status.textContent = failMsg;
             status.className = 'feedback__status feedback__status--err';
             status.style.color = '#dc2626';

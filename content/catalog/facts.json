@@ -14,7 +14,9 @@
     },
     "tier": "A",
     "source_id": "src-din-18252",
-    "family_ids": ["euro-cylinder-mortise"],
+    "family_ids": [
+      "euro-cylinder-mortise"
+    ],
     "page_path": "/zh/euro-locks-catalog",
     "page_path_en": "/en/euro-locks-catalog",
     "anchor": "eu-19",
@@ -30,12 +32,14 @@
     "value": "长轴约 30mm 椭圆形，顶端双螺栓贯穿固定",
     "unit": "mm",
     "condition": {
-      "zh": "斯堪的纳维亚单/双椭圆锁芯，通常装于 ASSA 模块化锁体",
-      "en": "Scandinavian single/double oval cylinders on ASSA modular cases"
+      "zh": "斯堪的纳维亚单/双椭圆锁芯，通常装于 ASSA 模块化锁体（需对照标准/法规正文）",
+      "en": "Scandinavian single/double oval cylinders on ASSA modular cases (requires full-text standard verification)"
     },
-    "tier": "A",
+    "tier": "B",
     "source_id": "src-ss-312",
-    "family_ids": ["nordic-oval-cylinder"],
+    "family_ids": [
+      "nordic-oval-cylinder"
+    ],
     "page_path": "/zh/locks/nordic-oval-cylinder",
     "page_path_en": "/en/locks/nordic-oval-cylinder",
     "anchor": "measurements",
@@ -56,7 +60,9 @@
     },
     "tier": "B",
     "source_id": "src-tedee-2022",
-    "family_ids": ["swiss-round-cylinder"],
+    "family_ids": [
+      "swiss-round-cylinder"
+    ],
     "page_path": "/zh/locks/swiss-round-cylinder",
     "page_path_en": "/en/locks/swiss-round-cylinder",
     "anchor": "measurements",
@@ -77,7 +83,9 @@
     },
     "tier": "E",
     "source_id": "src-field-measurement",
-    "family_ids": ["uk-oval-cylinder"],
+    "family_ids": [
+      "uk-oval-cylinder"
+    ],
     "page_path": "/zh/locks/uk-oval-cylinder",
     "page_path_en": "/en/locks/uk-oval-cylinder",
     "anchor": "measurements",
@@ -98,7 +106,9 @@
     },
     "tier": "B",
     "source_id": "src-nuki-spec",
-    "family_ids": ["euro-cylinder-mortise"],
+    "family_ids": [
+      "euro-cylinder-mortise"
+    ],
     "page_path": "/zh/measure",
     "page_path_en": "/en/measure",
     "anchor": "3-锁芯长度",
@@ -119,7 +129,9 @@
     },
     "tier": "B",
     "source_id": "src-nuki-spec",
-    "family_ids": ["euro-cylinder-mortise"],
+    "family_ids": [
+      "euro-cylinder-mortise"
+    ],
     "page_path": "/zh/measure",
     "page_path_en": "/en/measure",
     "anchor": "3-锁芯长度",
@@ -140,7 +152,9 @@
     },
     "tier": "B",
     "source_id": "src-tedee-2022",
-    "family_ids": ["euro-cylinder-mortise"],
+    "family_ids": [
+      "euro-cylinder-mortise"
+    ],
     "page_path": "/zh/measure",
     "page_path_en": "/en/measure",
     "anchor": "5-方轴",
@@ -161,7 +175,9 @@
     },
     "tier": "B",
     "source_id": "src-tedee-2022",
-    "family_ids": ["euro-cylinder-mortise"],
+    "family_ids": [
+      "euro-cylinder-mortise"
+    ],
     "page_path": "/zh/measure",
     "page_path_en": "/en/measure",
     "anchor": "5-方轴",
@@ -182,7 +198,9 @@
     },
     "tier": "B",
     "source_id": "src-din-18251",
-    "family_ids": ["euro-cylinder-mortise"],
+    "family_ids": [
+      "euro-cylinder-mortise"
+    ],
     "page_path": "/zh/measure",
     "page_path_en": "/en/measure",
     "anchor": "1-背距",
@@ -203,7 +221,10 @@
     },
     "tier": "E",
     "source_id": "src-field-measurement",
-    "family_ids": ["multipoint-upvc", "uk-oval-cylinder"],
+    "family_ids": [
+      "multipoint-upvc",
+      "uk-oval-cylinder"
+    ],
     "page_path": "/zh/multipoint-locks",
     "page_path_en": "/en/multipoint-locks",
     "anchor": "pz-pending-note",
@@ -224,7 +245,9 @@
     },
     "tier": "E",
     "source_id": "src-field-measurement",
-    "family_ids": ["euro-cylinder-mortise"],
+    "family_ids": [
+      "euro-cylinder-mortise"
+    ],
     "page_path": "/zh/measure",
     "page_path_en": "/en/measure",
     "anchor": "4-面板",
@@ -245,7 +268,9 @@
     },
     "tier": "B",
     "source_id": "src-din-18251",
-    "family_ids": ["euro-cylinder-mortise"],
+    "family_ids": [
+      "euro-cylinder-mortise"
+    ],
     "page_path": "/zh/measure",
     "page_path_en": "/en/measure",
     "anchor": "4-面板",
@@ -261,12 +286,15 @@
     "value": "2.5 ~ 4.5",
     "unit": "mm",
     "condition": {
-      "zh": "保证锁舌顺畅伸缩且密封胶条适度压缩的标准间隙",
-      "en": "Standard clearance ensuring smooth bolt throw and weatherstrip compression"
+      "zh": "保证锁舌顺畅伸缩且密封胶条适度压缩的标准间隙（需对照标准/法规正文）",
+      "en": "Standard clearance ensuring smooth bolt throw and weatherstrip compression (requires full-text standard verification)"
     },
-    "tier": "A",
+    "tier": "B",
     "source_id": "src-din-18251",
-    "family_ids": ["euro-cylinder-mortise", "multipoint-upvc"],
+    "family_ids": [
+      "euro-cylinder-mortise",
+      "multipoint-upvc"
+    ],
     "page_path": "/zh/measure",
     "page_path_en": "/en/measure",
     "anchor": "6-门厚",
@@ -282,12 +310,14 @@
     "value": "≤ 1.5",
     "unit": "N·m",
     "condition": {
-      "zh": "标准机械插芯锁在顺畅无卡阻工况下的最大工作力矩（最低破坏强度要求为 2.5 N·m）",
-      "en": "Standard mechanical mortise lock operating torque under normal conditions (minimum key strength 2.5 N·m)"
+      "zh": "标准机械插芯锁在顺畅无卡阻工况下的最大工作力矩（最低破坏强度要求为 2.5 N·m）（需对照标准/法规正文）",
+      "en": "Standard mechanical mortise lock operating torque under normal conditions (minimum key strength 2.5 N·m) (requires full-text standard verification)"
     },
-    "tier": "A",
+    "tier": "B",
     "source_id": "src-en-12209",
-    "family_ids": ["euro-cylinder-mortise"],
+    "family_ids": [
+      "euro-cylinder-mortise"
+    ],
     "page_path": "/zh/euro-locks-overview",
     "page_path_en": "/en/euro-locks-overview",
     "anchor": "retrofit-matrix",
@@ -308,7 +338,9 @@
     },
     "tier": "B",
     "source_id": "src-nuki-spec",
-    "family_ids": ["euro-cylinder-mortise"],
+    "family_ids": [
+      "euro-cylinder-mortise"
+    ],
     "page_path": "/zh/tedee-2022-smart-locks-compared",
     "page_path_en": "/en/tedee-2022-smart-locks-compared",
     "anchor": "tedee-matrix",
@@ -329,7 +361,9 @@
     },
     "tier": "C",
     "source_id": "src-tedee-2022",
-    "family_ids": ["euro-cylinder-mortise"],
+    "family_ids": [
+      "euro-cylinder-mortise"
+    ],
     "page_path": "/zh/tedee-2022-smart-locks-compared",
     "page_path_en": "/en/tedee-2022-smart-locks-compared",
     "anchor": "tedee-matrix",
@@ -350,7 +384,9 @@
     },
     "tier": "B",
     "source_id": "src-tedee-spec",
-    "family_ids": ["euro-cylinder-mortise"],
+    "family_ids": [
+      "euro-cylinder-mortise"
+    ],
     "page_path": "/zh/tedee-2022-smart-locks-compared",
     "page_path_en": "/en/tedee-2022-smart-locks-compared",
     "anchor": "tedee-matrix",
@@ -371,7 +407,9 @@
     },
     "tier": "C",
     "source_id": "src-motor-blog-ref",
-    "family_ids": ["euro-cylinder-mortise"],
+    "family_ids": [
+      "euro-cylinder-mortise"
+    ],
     "page_path": "/zh/torque-current-estimate",
     "page_path_en": "/en/torque-current-estimate",
     "anchor": "empirical-benchmarks",
@@ -392,7 +430,10 @@
     },
     "tier": "E",
     "source_id": "src-field-measurement",
-    "family_ids": ["euro-cylinder-mortise", "multipoint-upvc"],
+    "family_ids": [
+      "euro-cylinder-mortise",
+      "multipoint-upvc"
+    ],
     "page_path": "/zh/torque-current-estimate",
     "page_path_en": "/en/torque-current-estimate",
     "anchor": "empirical-benchmarks",
@@ -408,12 +449,14 @@
     "value": "电机仅驱动凸轮锁止，严禁直接电机驱动多点锁点连杆",
     "unit": "状态特征",
     "condition": {
-      "zh": "抬把手型多点锁（uPVC / 复合门 / Winkhaus / FUHR）",
-      "en": "Lever-operated multipoint locks (uPVC / composite / Winkhaus / FUHR)"
+      "zh": "抬把手型多点锁（uPVC / 复合门 / Winkhaus / FUHR）（需对照标准/法规正文）",
+      "en": "Lever-operated multipoint locks (uPVC / composite / Winkhaus / FUHR) (requires full-text standard verification)"
     },
-    "tier": "A",
+    "tier": "B",
     "source_id": "src-en-12209",
-    "family_ids": ["multipoint-upvc"],
+    "family_ids": [
+      "multipoint-upvc"
+    ],
     "page_path": "/zh/multipoint-locks",
     "page_path_en": "/en/multipoint-locks",
     "anchor": "handle-lift-kinematics",
@@ -434,7 +477,9 @@
     },
     "tier": "D",
     "source_id": "src-current-estimate-formula",
-    "family_ids": ["euro-cylinder-mortise"],
+    "family_ids": [
+      "euro-cylinder-mortise"
+    ],
     "page_path": "/zh/torque-current-estimate",
     "page_path_en": "/en/torque-current-estimate",
     "anchor": "model-calculation-table",
@@ -455,7 +500,10 @@
     },
     "tier": "D",
     "source_id": "src-current-estimate-formula",
-    "family_ids": ["euro-cylinder-mortise", "multipoint-upvc"],
+    "family_ids": [
+      "euro-cylinder-mortise",
+      "multipoint-upvc"
+    ],
     "page_path": "/zh/torque-current-estimate",
     "page_path_en": "/en/torque-current-estimate",
     "anchor": "model-calculation-table",
@@ -476,7 +524,9 @@
     },
     "tier": "D",
     "source_id": "src-current-estimate-formula",
-    "family_ids": ["euro-cylinder-mortise"],
+    "family_ids": [
+      "euro-cylinder-mortise"
+    ],
     "page_path": "/zh/torque-current-estimate",
     "page_path_en": "/en/torque-current-estimate",
     "anchor": "model-calculation-table",
@@ -497,7 +547,9 @@
     },
     "tier": "D",
     "source_id": "src-current-estimate-formula",
-    "family_ids": ["euro-cylinder-mortise"],
+    "family_ids": [
+      "euro-cylinder-mortise"
+    ],
     "page_path": "/zh/torque-current-estimate",
     "page_path_en": "/en/torque-current-estimate",
     "anchor": "model-calculation-table",
@@ -518,7 +570,9 @@
     },
     "tier": "D",
     "source_id": "src-current-estimate-formula",
-    "family_ids": ["multipoint-upvc"],
+    "family_ids": [
+      "multipoint-upvc"
+    ],
     "page_path": "/zh/torque-current-estimate",
     "page_path_en": "/en/torque-current-estimate",
     "anchor": "model-calculation-table",
@@ -534,12 +588,14 @@
     "value": "2025 年 8 月起全面强制执行",
     "unit": "强制时间节点",
     "condition": {
-      "zh": "欧盟无线电设备指令 (RED) 授权法案及 EN 18031 标准系列",
-      "en": "EU Radio Equipment Directive (RED) Delegated Regulation & EN 18031 series"
+      "zh": "欧盟无线电设备指令 (RED) 授权法案及 EN 18031 标准系列（需对照标准/法规正文）",
+      "en": "EU Radio Equipment Directive (RED) Delegated Regulation & EN 18031 series (requires full-text standard verification)"
     },
-    "tier": "A",
+    "tier": "B",
     "source_id": "src-eu-red-cybersecurity",
-    "family_ids": ["euro-cylinder-mortise"],
+    "family_ids": [
+      "euro-cylinder-mortise"
+    ],
     "page_path": "/zh/retrofit-index",
     "page_path_en": "/en/retrofit-index",
     "anchor": "node-7",
@@ -555,12 +611,14 @@
     "value": "漏洞报告 2026-09-11；全面适用 2027-12-11",
     "unit": "强制时间节点",
     "condition": {
-      "zh": "欧盟 Cyber Resilience Act (Regulation (EU) 2024/2847)，智能锁列入重要产品 I 类",
-      "en": "Regulation (EU) 2024/2847, smart door locks classified under Important Class I"
+      "zh": "欧盟 Cyber Resilience Act (Regulation (EU) 2024/2847)，智能锁列入重要产品 I 类（需对照标准/法规正文）",
+      "en": "Regulation (EU) 2024/2847, smart door locks classified under Important Class I (requires full-text standard verification)"
     },
-    "tier": "A",
+    "tier": "B",
     "source_id": "src-eu-cra-regulation",
-    "family_ids": ["euro-cylinder-mortise"],
+    "family_ids": [
+      "euro-cylinder-mortise"
+    ],
     "page_path": "/zh/retrofit-index",
     "page_path_en": "/en/retrofit-index",
     "anchor": "node-7",
@@ -576,12 +634,14 @@
     "value": "2027 年 2 月 18 日起强制生效",
     "unit": "强制时间节点",
     "condition": {
-      "zh": "Regulation (EU) 2023/1542 第 11 条，终端用户使用市售通用工具即可无损拆卸与更换",
-      "en": "Regulation (EU) 2023/1542 Article 11, end-user replaceable with commercial tools"
+      "zh": "Regulation (EU) 2023/1542 第 11 条，终端用户使用市售通用工具即可无损拆卸与更换（需对照标准/法规正文）",
+      "en": "Regulation (EU) 2023/1542 Article 11, end-user replaceable with commercial tools (requires full-text standard verification)"
     },
-    "tier": "A",
+    "tier": "B",
     "source_id": "src-eu-battery-regulation",
-    "family_ids": ["euro-cylinder-mortise"],
+    "family_ids": [
+      "euro-cylinder-mortise"
+    ],
     "page_path": "/zh/retrofit-index",
     "page_path_en": "/en/retrofit-index",
     "anchor": "node-7",
@@ -597,12 +657,14 @@
     "value": "UN 38.3 + IEC 62133-2 强制通行",
     "unit": "安全规范",
     "condition": {
-      "zh": "全球出海含锂电池智能门锁空运、海运及整机电气安全必备认证",
-      "en": "Mandatory transport testing and safety certification for battery-powered smart hardware"
+      "zh": "全球出海含锂电池智能门锁空运、海运及整机电气安全必备认证（需对照标准/法规正文）",
+      "en": "Mandatory transport testing and safety certification for battery-powered smart hardware (requires full-text standard verification)"
     },
-    "tier": "A",
+    "tier": "B",
     "source_id": "src-iec-62133-un383",
-    "family_ids": ["euro-cylinder-mortise"],
+    "family_ids": [
+      "euro-cylinder-mortise"
+    ],
     "page_path": "/zh/retrofit-index",
     "page_path_en": "/en/retrofit-index",
     "anchor": "node-7",
@@ -618,12 +680,14 @@
     "value": "严禁破坏机械瞬时退舌开门与阻碍闭门器完全闭合",
     "unit": "强制安全警示",
     "condition": {
-      "zh": "EN 179 / EN 1125 紧急疏散通道门与 EN 1634-1 防火防烟门",
-      "en": "EN 179 / EN 1125 emergency egress and EN 1634-1 fire/smoke resistance assemblies"
+      "zh": "EN 179 / EN 1125 紧急疏散通道门与 EN 1634-1 防火防烟门（需对照标准/法规正文）",
+      "en": "EN 179 / EN 1125 emergency egress and EN 1634-1 fire/smoke resistance assemblies (requires full-text standard verification)"
     },
-    "tier": "A",
+    "tier": "B",
     "source_id": "src-en-179-1125",
-    "family_ids": ["euro-cylinder-mortise"],
+    "family_ids": [
+      "euro-cylinder-mortise"
+    ],
     "page_path": "/zh/euro-locks-overview",
     "page_path_en": "/en/euro-locks-overview",
     "anchor": "safety-alert",
