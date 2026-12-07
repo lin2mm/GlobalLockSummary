@@ -304,17 +304,17 @@
     "fact_id": "fact-torque-en12209-key-max",
     "topic": "torque_mechanical",
     "name": {
-      "zh": "EN 12209 规定钥匙操作最大允许力矩",
-      "en": "EN 12209 Maximum Operating Torque with Key"
+      "zh": "锁芯钥匙操作最大力矩 (EN 1303 分级表 / 需对照 EN 12209 正文)",
+      "en": "Key Operating Torque Benchmark (EN 1303 classification / Needs EN 12209 text check)"
     },
     "value": "≤ 1.5",
     "unit": "N·m",
     "condition": {
-      "zh": "标准机械插芯锁在顺畅无卡阻工况下的最大工作力矩（最低破坏强度要求为 2.5 N·m）（需对照标准/法规正文）",
-      "en": "Standard mechanical mortise lock operating torque under normal conditions (minimum key strength 2.5 N·m) (requires full-text standard verification)"
+      "zh": "EN 1303 锁芯扭矩测试要求为 ≤ 1.5 N·m；EN 12209 锁体整机操作扭矩待对照正文复核",
+      "en": "EN 1303 cylinder test specifies ≤ 1.5 N·m; EN 12209 full mortise operating torque pending standard text verification"
     },
     "tier": "B",
-    "source_id": "src-en-12209",
+    "source_id": "src-en-1303",
     "family_ids": [
       "euro-cylinder-mortise"
     ],
