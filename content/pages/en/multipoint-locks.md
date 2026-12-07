@@ -39,18 +39,48 @@ slug: "multipoint-locks.html"
 
 <div style="background: #ffffff; border: 1px solid #e2e8f0; border-radius: 8px; padding: 20px; margin-bottom: 24px;">
   <h3 style="margin-top: 0; font-size: 1.1rem; color: #0f172a;">Kinematic Sequence Diagram</h3>
-  <div style="font-family: monospace; font-size: 0.82rem; background: #0f172a; color: #e2e8f0; padding: 16px; border-radius: 6px; overflow-x: auto; line-height: 1.45;">
-+-------------------------------------------------------------+
-|               Multipoint Lock (MPL) Kinematics              |
-+-------------------------------------------------------------+
-[Door Closes] --&gt; [User Manually Lifts Handle (~45deg)] --&gt; [Hooks Engaged]
-                         | (Overcomes Weatherstrip Compression)
-                         v
-             [Retrofit Smart Motor Turns Cam]
-                         | (Requires only 1.2 - 1.5 N*m)
-                         v
-             [Cam Deadlocks Internal Gearbox] --&gt; [Fully Secured State]
-  </div>
+  <!-- Multipoint Kinematic Sequence SVG Flowchart (P3) -->
+<div style="background: #ffffff; border: 1px solid #cbd5e1; border-radius: 8px; padding: 20px; margin-bottom: 20px; text-align: center;">
+  <svg viewBox="0 0 760 140" style="max-width: 100%; height: auto;" xmlns="http://www.w3.org/2000/svg">
+    <title>Multipoint Lock Kinematic Sequence Flowchart</title>
+    <desc>Five-stage operational sequence for multipoint locks: door closure, manual handle lift, motor rotation, deadbolt extension, and multi-sensor state confirmation.</desc>
+    <!-- Step 1 -->
+    <rect x="10" y="30" width="130" height="70" rx="6" fill="#f8fafc" stroke="#64748b" stroke-width="1.5"/>
+    <text x="75" y="60" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="700" fill="#0f172a">Step 1</text>
+    <text x="75" y="80" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#475569">Door Closure</text>
+    <line x1="140" y1="65" x2="160" y2="65" stroke="#0284c7" stroke-width="2"/>
+    <!-- Step 2 -->
+    <rect x="160" y="30" width="130" height="70" rx="6" fill="#f8fafc" stroke="#64748b" stroke-width="1.5"/>
+    <text x="225" y="60" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="700" fill="#0f172a">Step 2</text>
+    <text x="225" y="80" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#475569">Manual Lift</text>
+    <line x1="290" y1="65" x2="310" y2="65" stroke="#0284c7" stroke-width="2"/>
+    <!-- Step 3 -->
+    <rect x="310" y="30" width="130" height="70" rx="6" fill="#f8fafc" stroke="#64748b" stroke-width="1.5"/>
+    <text x="375" y="60" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="700" fill="#0f172a">Step 3</text>
+    <text x="375" y="80" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#475569">Motor Turn</text>
+    <line x1="440" y1="65" x2="460" y2="65" stroke="#0284c7" stroke-width="2"/>
+    <!-- Step 4 -->
+    <rect x="460" y="30" width="130" height="70" rx="6" fill="#f8fafc" stroke="#64748b" stroke-width="1.5"/>
+    <text x="525" y="60" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="700" fill="#0f172a">Step 4</text>
+    <text x="525" y="80" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#475569">Bolt Extension</text>
+    <line x1="590" y1="65" x2="610" y2="65" stroke="#0284c7" stroke-width="2"/>
+    <!-- Step 5 -->
+    <rect x="610" y="30" width="140" height="70" rx="6" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+    <text x="680" y="60" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="700" fill="#1e40af">Step 5</text>
+    <text x="680" y="80" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#1e40af">Multi-Sensor Check</text>
+  </svg>
+</div>
+
+<div style="background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 6px; padding: 14px 18px; margin-bottom: 24px;">
+  <h4 style="margin: 0 0 10px; font-size: 0.95rem; color: #0f172a;">Multipoint Operational Sequence Neutral Guide</h4>
+  <ol style="margin: 0; padding-left: 20px; font-size: 0.88rem; color: #334155; line-height: 1.7;">
+    <li><b>Door Closure:</b> Latch engages strike plate to align leaf.</li>
+    <li><b>Manual Handle Lift:</b> Human work throws secondary rollers/hooks along the door edge.</li>
+    <li><b>Motor Drive:</b> Smart actuator turns cylinder cam, blocking transmission rods from reversing.</li>
+    <li><b>Deadbolt Extension:</b> Central deadbolt penetrates frame strike pocket.</li>
+    <li><b>Multi-Sensor State Assertion:</b> Secure locking assertion requires multiple sensor inputs; <b>a single strike sensor cannot verify that auxiliary locking points are fully engaged</b>.</li>
+  </ol>
+</div>
   <p style="font-size: 0.88rem; color: #475569; margin-top: 12px; line-height: 1.6;">
     <b>Critical Engineering Note:</b> The central latch entering the strike does not indicate that peripheral hooks are seated. Attempting to turn the smart lock motor without lifting the lever will stall the motor against the unengaged locking gates.
   </p>
