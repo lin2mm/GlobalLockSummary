@@ -1321,8 +1321,20 @@ function renderGalleryCard(item, lang) {
   const isZh = lang === 'zh';
   const title = (item.title && (item.title[lang] || item.title.en || item.title.zh)) || item.id;
   const regionLabel = (lang === 'zh' ? item.regionZh || item.region : item.regionEn || item.region) || '';
-  const statusClass = item.status === 'R1' ? 'gallery-card__status--r1' : (item.status === 'R2' ? 'gallery-card__status--r2' : 'gallery-card__status--r0');
-  const statusText = (lang === 'zh' ? item.statusZh || item.status : item.statusEn || item.status) || 'R0';
+  // P7 & P17: 4 accessible confidence/audit tiers (color + icon + text)
+  let statusBadgeHtml = '';
+  const itemStatus = String(item.status || '').toLowerCase();
+  const itemTier = String(item.tierClass || '').toUpperCase();
+
+  if (itemStatus === 'verified' || itemTier.includes('A') || itemTier.includes('B') || itemTier === 'MAINSTREAM') {
+    statusBadgeHtml = `<span class="gallery-card__status" style="background: #f0fdf4; color: #166534; border: 1px solid #bbf7d0; font-weight: 700; font-size: 0.72rem; padding: 2px 8px; border-radius: 4px; display: inline-flex; align-items: center; gap: 4px;"><span style="width: 6px; height: 6px; border-radius: 50%; background: #16a34a;"></span>${isZh ? '已核实' : 'Verified'}</span>`;
+  } else if (itemStatus === 'needs-review' || itemTier.includes('C')) {
+    statusBadgeHtml = `<span class="gallery-card__status" style="background: #fefce8; color: #854d0e; border: 1px solid #fef08a; font-weight: 700; font-size: 0.72rem; padding: 2px 8px; border-radius: 4px; display: inline-flex; align-items: center; gap: 4px;"><span style="width: 6px; height: 6px; border-radius: 50%; background: #ca8a04;"></span>${isZh ? '待核' : 'Needs Review'}</span>`;
+  } else if (itemTier.includes('D')) {
+    statusBadgeHtml = `<span class="gallery-card__status" style="background: #eff6ff; color: #1e40af; border: 1px solid #bfdbfe; font-weight: 700; font-size: 0.72rem; padding: 2px 8px; border-radius: 4px; display: inline-flex; align-items: center; gap: 4px;"><span style="width: 6px; height: 6px; border-radius: 50%; background: #2563eb;"></span>${isZh ? '工程假设' : 'Hypothesis'}</span>`;
+  } else {
+    statusBadgeHtml = `<span class="gallery-card__status" style="background: #f8fafc; color: #475569; border: 1px dashed #cbd5e1; font-weight: 700; font-size: 0.72rem; padding: 2px 8px; border-radius: 4px; display: inline-flex; align-items: center; gap: 4px;"><span style="width: 6px; height: 6px; border-radius: 50%; background: #64748b;"></span>${isZh ? '未获取' : 'Unacquired'}</span>`;
+  }
 
   const searchText = `${item.id} ${title} ${regionLabel} ${lang === 'zh' ? item.features || '' : (item.featuresEn || item.features || '')}`.toLowerCase();
   const hasFamily = !!item.familyId;
@@ -1355,7 +1367,7 @@ function renderGalleryCard(item, lang) {
                 ? `<span style="background: #0B1D47; color: #ffffff; font-size: 0.68rem; font-weight: 700; padding: 2px 7px; border-radius: 3px; letter-spacing: 0.03em; box-shadow: 0 1px 3px rgba(0,0,0,0.2);">★ ${isZh ? '已核实' : 'VERIFIED'}</span>` 
                 : `<span style="background: #e2e8f0; color: #475569; font-size: 0.65rem; font-weight: 600; padding: 2px 6px; border-radius: 3px; border: 1px solid #cbd5e1;">${isZh ? '已核实' : 'VERIFIED'}</span>`)}
         </div>
-        <span class="gallery-card__status ${statusClass}">${escapeHtml(statusText)}</span>
+        ${statusBadgeHtml}
       </div>
     </div>
     <div class="gallery-card__body" style="padding: 14px 16px;">
