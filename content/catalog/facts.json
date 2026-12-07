@@ -196,7 +196,7 @@
       "zh": "DIN 18251 木门及窄边框型材门",
       "en": "DIN 18251 timber doors and narrow-stile profile doors"
     },
-    "tier": "B",
+    "tier": "C",
     "source_id": "src-din-18251",
     "family_ids": [
       "euro-cylinder-mortise"
@@ -266,7 +266,7 @@
       "zh": "DIN 18251 标准伸出方舌截面厚度",
       "en": "DIN 18251 standard extended deadbolt cross section"
     },
-    "tier": "B",
+    "tier": "C",
     "source_id": "src-din-18251",
     "family_ids": [
       "euro-cylinder-mortise"
@@ -289,7 +289,7 @@
       "zh": "保证锁舌顺畅伸缩且密封胶条适度压缩的标准间隙（需对照标准/法规正文）",
       "en": "Standard clearance ensuring smooth bolt throw and weatherstrip compression (requires full-text standard verification)"
     },
-    "tier": "B",
+    "tier": "C",
     "source_id": "src-din-18251",
     "family_ids": [
       "euro-cylinder-mortise",
@@ -313,7 +313,7 @@
       "zh": "EN 1303 锁芯扭矩测试要求为 ≤ 1.5 N·m；EN 12209 锁体整机操作扭矩待对照正文复核",
       "en": "EN 1303 cylinder test specifies ≤ 1.5 N·m; EN 12209 full mortise operating torque pending standard text verification"
     },
-    "tier": "B",
+    "tier": "C",
     "source_id": "src-en-1303",
     "family_ids": [
       "euro-cylinder-mortise"
@@ -452,7 +452,7 @@
       "zh": "抬把手型多点锁（uPVC / 复合门 / Winkhaus / FUHR）（需对照标准/法规正文）",
       "en": "Lever-operated multipoint locks (uPVC / composite / Winkhaus / FUHR) (requires full-text standard verification)"
     },
-    "tier": "B",
+    "tier": "C",
     "source_id": "src-en-12209",
     "family_ids": [
       "multipoint-upvc"
@@ -683,7 +683,7 @@
       "zh": "EN 179 / EN 1125 紧急疏散通道门与 EN 1634-1 防火防烟门（需对照标准/法规正文）",
       "en": "EN 179 / EN 1125 emergency egress and EN 1634-1 fire/smoke resistance assemblies (requires full-text standard verification)"
     },
-    "tier": "B",
+    "tier": "C",
     "source_id": "src-en-179-1125",
     "family_ids": [
       "euro-cylinder-mortise"

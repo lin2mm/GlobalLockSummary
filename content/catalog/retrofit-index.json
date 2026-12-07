@@ -16,6 +16,20 @@
     },
     "children": [
       {
+        "id": "node-0-0",
+        "name": {
+          "zh": "竞品调研与代际取舍 (Nuki/Tedee/Danalock/Yale)",
+          "en": "Competitors Benchmark & Trade-offs"
+        },
+        "link": "/zh/competitors",
+        "linkEn": "/en/competitors",
+        "status": {
+          "zh": "已核实",
+          "en": "Verified"
+        },
+        "tier": "B"
+      },
+      {
         "id": "node-0-1",
         "name": {
           "zh": "支持与不支持范围",

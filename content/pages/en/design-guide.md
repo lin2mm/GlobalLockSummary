@@ -17,7 +17,8 @@ lang: "en"
   <!-- Branch 1: Identify Lock -->
   <section class="guide-branch" id="branch-1" style="margin-bottom: 32px; border-bottom: 1px solid #e2e8f0; padding-bottom: 24px;">
     <h2 style="font-size: 1.1rem; color: #0f172a; border-left: 4px solid #2563eb; padding-left: 10px; margin-bottom: 12px;">
-      1. Identify the Lock: 3 Main Categories + 1 Special Exclusion Row
+      <div style="margin-bottom:12px;"><a href="/en/competitors" style="color:#2563eb; text-decoration:underline; font-weight:700;">⚡ Benchmark Pioneers: See how Nuki, Tedee, Danalock, and Yale adapt to door locks &rarr;</a></div>
+1. Identify the Lock: 3 Main Categories + 1 Special Exclusion Row
     </h2>
     <p style="font-size: 0.88rem; color: #475569; margin-bottom: 14px;">
       <b>Conclusion:</b> Retrofit feasibility begins with mechanical kinematics. Standard euro single-point locks drive via thumbturn clamps; multipoint systems strictly require manual handle lifting before locking; non-euro cylinders require specific adapters; specialty mechanisms and emergency exits are excluded from direct retrofits.

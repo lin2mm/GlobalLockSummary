@@ -1,0 +1,61 @@
+---
+title: "Yale Linus Smart Lock L2 Teardown & Retrofit Engineering Analysis"
+description: "Engineering teardown of Yale Linus Smart Lock L2: physical dimensions, mounting mechanics, powertrain torque conditions, and version iteration log."
+slug: "competitors-yale-linus-l2.html"
+lang: "en"
+---
+
+<div class="category-top-nav" style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px; padding-bottom: 12px; border-bottom: 1px solid #e2e8f0;">
+  <a class="category-top-nav__back" href="/en/competitors" style="text-decoration: none; font-size: 0.88rem; font-weight: 600; color: #0f172a;">
+    &larr; Back to Competitors Overview
+  </a>
+  <span style="font-size: 0.82rem; color: #64748b; font-family: ui-monospace, monospace;">TEARDOWN &middot; CC BY 4.0</span>
+</div>
+
+<div class="overview-header" style="background: #0f172a; color: #ffffff; padding: 24px; border-radius: 8px; margin-bottom: 24px;">
+  <div style="display: flex; align-items: center; gap: 12px; margin-bottom: 12px;">
+    <img src="/assets/img/brands/yale.svg" alt="Yale icon" width="36" height="36"/>
+    <span style="font-size: 0.82rem; font-weight: 700; color: #38bdf8; text-transform: uppercase;">
+      Yale &middot; 2nd Gen (Built-in Wi-Fi)
+    </span>
+  </div>
+  <h1 style="margin: 0 0 10px; font-size: 1.75rem; font-weight: 800; letter-spacing: -0.02em; color: #ffffff;">Yale Linus Smart Lock L2</h1>
+  <p style="margin: 0; font-size: 0.94rem; color: #cbd5e1; line-height: 1.5; max-width: 820px;">
+    Core Design Philosophy: <b>Slim vertical profile with native Wi-Fi, but 146mm height may interfere with door handle</b>
+  </p>
+</div>
+
+<h2 id="key-specs">1. Critical Specifications</h2>
+
+<div style="background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 8px; padding: 18px 20px; margin-bottom: 24px;">
+  <ul style="font-size: 0.88rem; color: #334155; line-height: 1.8; margin: 0; padding-left: 20px;">
+    <li><b>Dimensions: </b>146 &times; 52 &times; 58 mm</li>
+    <li><b>Mounting Interface: </b>Dual-wing quick clamp or high-strength adhesive plate</li>
+    <li><b>Compatible Locks: </b>Euro profile, UK oval, Scandinavian profile</li>
+    <li><b>Rated Torque: </b>≥ 1.6 N·m (Proprietary Li-ion rechargeable battery pack at 20°C)</li>
+    <li><b>Power Supply: </b>Removable custom Li-ion battery pack with USB-C</li>
+    <li><b>Connectivity: </b>Wi-Fi (Native), BLE 5.3, Matter over Thread</li>
+  </ul>
+</div>
+
+<h2 id="version-iterations">2. Version Iteration History</h2>
+
+<div style="background: #ffffff; border: 1px solid #e2e8f0; border-radius: 8px; padding: 18px 20px; margin-bottom: 24px;">
+  <ol style="font-size: 0.88rem; color: #334155; line-height: 1.8; margin: 0; padding-left: 20px;">
+    <li><b>2020 (Yale Linus L1):</b> Designed by Fuseproject, die-cast zinc, 4x AA, required external Wi-Fi Bridge</li><li><b>2024 (Yale Linus L2):</b> Native Wi-Fi, removable rechargeable battery pack, NFC, auto-timing calibration</li>
+  </ol>
+</div>
+
+<h2 id="engineering-takeaways">3. Architectural Insights &amp; Engineering Tendencies</h2>
+
+<div style="background: #f1f5f9; border-left: 4px solid #2563eb; border-radius: 0 8px 8px 0; padding: 16px 20px; margin-bottom: 24px;">
+  <ul style="font-size: 0.88rem; color: #1e293b; line-height: 1.7; margin: 0; padding-left: 20px;">
+    <li><b>Axial Clearance: </b>Axial projection above 60mm risks rebate collision; thickness reduction takes precedence.</li>
+    <li><b>Reaction Torque Counter-Lever: </b>High torques (>1.5 N·m) shear double-sided tape; rigid baseplates or screw clamping are essential.</li>
+    <li><b>Emergency Keyway Override: </b>Engineering tendency prioritizes double-clutch cylinders to eliminate lockout risks upon power failure.</li>
+  </ul>
+</div>
+
+<div style="padding: 12px 16px; background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 6px; font-size: 0.84rem; color: #475569;">
+  Official Source:  <a href="https://www.yalehome.com/uk/en/products/smart-products/smart-locks/yale-linus-smart-lock-l2" target="_blank" rel="noopener noreferrer" style="color: #2563eb; text-decoration: underline;">Yale Home UK Linus L2 Official Datasheet ↗</a>
+</div>

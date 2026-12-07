@@ -1,0 +1,288 @@
+[
+  {
+    "id": "nuki-smart-lock-ultra",
+    "brand": "Nuki",
+    "brandIcon": "/assets/img/brands/nuki.svg",
+    "model": "Smart Lock Ultra",
+    "generation": "5th Gen (Brushless)",
+    "releaseYear": 2024,
+    "dimensionsMm": {
+      "height": 95,
+      "width": 60,
+      "depth": 54
+    },
+    "mountingType": {
+      "zh": "专用内嵌微型欧标锁芯替换 (需换芯)",
+      "en": "Dedicated mini-Euro cylinder replacement"
+    },
+    "compatibleLocks": {
+      "zh": "仅限欧标锁芯体系 (配专用短锁芯)",
+      "en": "Euro profile cylinder systems only"
+    },
+    "ratedTorqueNm": {
+      "zh": "≥ 1.8 N·m (标称工作扭矩)",
+      "en": "≥ 1.8 N·m (Nominal working torque)"
+    },
+    "torqueCondition": {
+      "zh": "无刷无齿槽电机直驱减速总成实测",
+      "en": "Brushless slotless motor drive bench measurement"
+    },
+    "confidenceTier": "B",
+    "powerSupply": {
+      "zh": "内置一体化锂离子可充电电池 (磁吸充电)",
+      "en": "Integrated Li-ion rechargeable battery (magnetic cable)"
+    },
+    "connectivity": "Thread, Matter, BLE 5.0, Wi-Fi 2.4GHz",
+    "designTradeoffs": {
+      "zh": "追求极度小巧体积，放弃原钥匙插装，必须更换专用截断欧标锁芯",
+      "en": "Extreme miniaturization trades off key clamping for dedicated cylinder"
+    },
+    "versionHistory": [
+      {
+        "year": "2016",
+        "model": "Smart Lock 1.0",
+        "change": {
+          "zh": "首代 4 节 AA 电池供电，双面胶/夹具安装于原钥匙上，有刷电机塑料齿轮箱",
+          "en": "1st Gen: 4x AA batteries, clamps onto existing key, brushed motor with plastic gears"
+        }
+      },
+      {
+        "year": "2021",
+        "model": "Smart Lock 3.0 Pro",
+        "change": {
+          "zh": "集成 Wi-Fi 模块与可充电锂电池包，优化金属夹爪夹持刚度",
+          "en": "Integrated Wi-Fi, rechargeable Power Pack, reinforced metal clamp"
+        }
+      },
+      {
+        "year": "2023",
+        "model": "Smart Lock 4.0 Pro",
+        "change": {
+          "zh": "原生支持 Matter over Thread，功耗显著降低，续航延长至 6 个月",
+          "en": "Native Matter over Thread support, reduced quiescent power consumption"
+        }
+      },
+      {
+        "year": "2024",
+        "model": "Smart Lock Ultra",
+        "change": {
+          "zh": "改用无刷电机，体积缩小 60%，改为更换定制微型锁芯",
+          "en": "Brushless motor transition, 60% volume reduction, custom cylinder required"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "name": "Nuki Ultra Official Technical Specifications",
+        "url": "https://nuki.io/en/smart-lock-ultra/",
+        "tier": "B"
+      }
+    ]
+  },
+  {
+    "id": "tedee-pro",
+    "brand": "Tedee",
+    "brandIcon": "/assets/img/brands/tedee.svg",
+    "model": "Tedee PRO",
+    "generation": "Flagship (Metal Planetary)",
+    "releaseYear": 2021,
+    "dimensionsMm": {
+      "height": 45,
+      "width": 45,
+      "depth": 45
+    },
+    "mountingType": {
+      "zh": "模组化锁芯轴向锁紧螺钉或专用内旋钮轴套",
+      "en": "Modular cylinder set-screw clamping or shaft adapter"
+    },
+    "compatibleLocks": {
+      "zh": "欧标锁芯 (GERDA 模组芯)、北欧椭圆、瑞士 RZ 22mm",
+      "en": "Euro profile (GERDA modular), Nordic oval, Swiss RZ"
+    },
+    "ratedTorqueNm": {
+      "zh": "≥ 1.8 N·m (峰值堵转可达 2.2 N·m)",
+      "en": "≥ 1.8 N·m (Peak stall up to 2.2 N·m)"
+    },
+    "torqueCondition": {
+      "zh": "全金属行星减速箱，额定 12V 充放电平台",
+      "en": "All-metal planetary gearbox under 12V battery burst"
+    },
+    "confidenceTier": "B",
+    "powerSupply": {
+      "zh": "内置 3000mAh 聚合物锂电池 (Micro-USB/磁吸充电)",
+      "en": "Built-in 3000mAh LiPo rechargeable battery"
+    },
+    "connectivity": "BLE 5.0, Apple HomeKit, Bridge (Thread on GO2)",
+    "designTradeoffs": {
+      "zh": "极致 Ø45mm 圆柱体积，内部空间无法容纳干电池，电芯不可由用户徒手快速拆换",
+      "en": "Ultra-small Dia 45mm form factor prevents user-replaceable standard batteries"
+    },
+    "versionHistory": [
+      {
+        "year": "2020",
+        "model": "Tedee Lock (1st Gen)",
+        "change": {
+          "zh": "与 GERDA 合作推出模组化锁芯方案，全金属 CNC 铝合金外壳",
+          "en": "GERDA co-development with modular cylinders and all-metal CNC casing"
+        }
+      },
+      {
+        "year": "2021",
+        "model": "Tedee PRO",
+        "change": {
+          "zh": "通过 Apple HomeKit 官方认证，改进固件静音驱动曲线",
+          "en": "Apple HomeKit certification and firmware silent profile optimization"
+        }
+      },
+      {
+        "year": "2023",
+        "model": "Tedee GO",
+        "change": {
+          "zh": "转向 3 节 CR123A 干电池外装夹钥匙方案，改用工程塑料外壳降低成本",
+          "en": "Plastic housing retrofit clamping existing keys with 3x CR123A primary cells"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "name": "Tedee Official Hardware Specifications & Whitepaper",
+        "url": "https://tedee.com/product-info/tedee-pro/",
+        "tier": "B"
+      }
+    ]
+  },
+  {
+    "id": "danalock-v3",
+    "brand": "Danalock",
+    "brandIcon": "/assets/img/brands/danalock.svg",
+    "model": "Danalock V3",
+    "generation": "3rd Gen (Universal Backplate)",
+    "releaseYear": 2017,
+    "dimensionsMm": {
+      "height": 59,
+      "width": 59,
+      "depth": 65
+    },
+    "mountingType": {
+      "zh": "通用冲压金属背板紧固至锁芯贯穿螺栓孔",
+      "en": "Stamped steel baseplate secured via cylinder through-bolts"
+    },
+    "compatibleLocks": {
+      "zh": "欧标锁芯、美标 Deadbolt 扁条、北欧双螺栓椭圆",
+      "en": "Euro profile, US deadbolt tailpiece, Scandinavian oval"
+    },
+    "ratedTorqueNm": {
+      "zh": "≥ 1.5 N·m",
+      "en": "≥ 1.5 N·m"
+    },
+    "torqueCondition": {
+      "zh": "4 节 CR123A 高倍率锂原电池供电工况",
+      "en": "4x CR123A 3V high-discharge lithium primary cells"
+    },
+    "confidenceTier": "B",
+    "powerSupply": {
+      "zh": "4 节 CR123A 3V 锂原电池",
+      "en": "4x CR123A primary lithium batteries"
+    },
+    "connectivity": {
+      "zh": "BLE, Z-Wave Plus, Zigbee, Apple HomeKit (分SKU)",
+      "en": "BLE, Z-Wave Plus, Zigbee, Apple HomeKit (SKU-specific)"
+    },
+    "designTradeoffs": {
+      "zh": "金属背板刚性极高且兼容全球多孔位，但机身轴向凸出达 65mm，较易碰擦门框",
+      "en": "Rigid universal backplate, but 65mm axial projection increases door frame collision risk"
+    },
+    "versionHistory": [
+      {
+        "year": "2014",
+        "model": "Danalock V1 / V2",
+        "change": {
+          "zh": "早期圆形电动锁，多协议分离，塑料内齿轮传动",
+          "en": "Early circular actuator with plastic internal drive gears"
+        }
+      },
+      {
+        "year": "2017",
+        "model": "Danalock V3",
+        "change": {
+          "zh": "升级全金属防钻变速箱与专用硬件加密芯片 (HSM)，增加扭矩至 1.5 N·m",
+          "en": "Upgraded metal gearbox, hardware security module (HSM), torque to 1.5 N·m"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "name": "Danalock V3 Technical Product Sheet",
+        "url": "https://danalock.com/products/danalock-v3-smart-lock/",
+        "tier": "B"
+      }
+    ]
+  },
+  {
+    "id": "yale-linus-l2",
+    "brand": "Yale",
+    "brandIcon": "/assets/img/brands/yale.svg",
+    "model": "Linus Smart Lock L2",
+    "generation": "2nd Gen (Built-in Wi-Fi)",
+    "releaseYear": 2024,
+    "dimensionsMm": {
+      "height": 146,
+      "width": 52,
+      "depth": 58
+    },
+    "mountingType": {
+      "zh": "免打孔双翼快拆夹持或双面泡棉贴装底盘",
+      "en": "Dual-wing quick clamp or high-strength adhesive plate"
+    },
+    "compatibleLocks": {
+      "zh": "欧标圆柱锁芯、英国椭圆锁芯、北欧锁芯",
+      "en": "Euro profile, UK oval, Scandinavian profile"
+    },
+    "ratedTorqueNm": {
+      "zh": "≥ 1.6 N·m",
+      "en": "≥ 1.6 N·m"
+    },
+    "torqueCondition": {
+      "zh": "专有可充电锂电池包在 20°C 额定工况",
+      "en": "Proprietary Li-ion rechargeable battery pack at 20°C"
+    },
+    "confidenceTier": "B",
+    "powerSupply": {
+      "zh": "可插拔独立锂电池包 (USB-C 充电)",
+      "en": "Removable custom Li-ion battery pack with USB-C"
+    },
+    "connectivity": {
+      "zh": "Wi-Fi (内置), BLE 5.3, Matter over Thread",
+      "en": "Wi-Fi (Native), BLE 5.3, Matter over Thread"
+    },
+    "designTradeoffs": {
+      "zh": "立式长条形体量视觉修长且集成直连 Wi-Fi，但长度 146mm 易受下方门把手位置干涉",
+      "en": "Slim vertical profile with native Wi-Fi, but 146mm height may interfere with door handle"
+    },
+    "versionHistory": [
+      {
+        "year": "2020",
+        "model": "Yale Linus L1",
+        "change": {
+          "zh": "由 Fuseproject 设计，压铸锌合金外壳，4 节 AA 电池，需独立外置 Wi-Fi 网桥",
+          "en": "Designed by Fuseproject, die-cast zinc, 4x AA, required external Wi-Fi Bridge"
+        }
+      },
+      {
+        "year": "2024",
+        "model": "Yale Linus L2",
+        "change": {
+          "zh": "内置 Wi-Fi，换装专属插拔式可充电锂电池包，支持 NFC 刷卡与自动时序校准",
+          "en": "Native Wi-Fi, removable rechargeable battery pack, NFC, auto-timing calibration"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "name": "Yale Home UK Linus L2 Official Datasheet",
+        "url": "https://www.yalehome.com/uk/en/products/smart-products/smart-locks/yale-linus-smart-lock-l2",
+        "tier": "B"
+      }
+    ]
+  }
+]

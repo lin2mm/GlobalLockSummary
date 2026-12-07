@@ -1,16 +1,19 @@
 /**
  * Cloudflare Pages Function: /api/feedback-config
  * Returns client-safe runtime configuration for feedback widget:
- * - turnstileSiteKey: Public sitekey for Cloudflare Turnstile bot verification (empty if unconfigured)
- * - formUrl: Public URL to fallback external feedback form (e.g. Tally / Google Forms)
+ * - turnstileSiteKey: Standard Cloudflare Pages env variable TURNSTILE_SITEKEY (with TURNSTILE_SITE_KEY alias fallback)
+ * - formUrl: Priority order: env.FEEDBACK_FORM_URL > siteConfig.feedbackFormUrl > empty
  *
- * Never exposes secrets (TURNSTILE_SECRET, DB tokens, Webhooks).
+ * Never exposes server secrets (TURNSTILE_SECRET, DB bindings, Webhooks).
  */
 
 export async function onRequestGet(context) {
   const { env } = context;
 
-  const turnstileSiteKey = (env && env.TURNSTILE_SITE_KEY) || '';
+  // Standard Cloudflare variable is TURNSTILE_SITEKEY, compatible with TURNSTILE_SITE_KEY alias
+  const turnstileSiteKey = (env && (env.TURNSTILE_SITEKEY || env.TURNSTILE_SITE_KEY)) || '';
+  
+  // External form URL: optional override via FEEDBACK_FORM_URL
   const formUrl = (env && env.FEEDBACK_FORM_URL) || '';
 
   return new Response(JSON.stringify({

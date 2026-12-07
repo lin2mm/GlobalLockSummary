@@ -1,0 +1,61 @@
+---
+title: "Nuki Smart Lock Ultra 架构拆解与后装工程分析"
+description: "深度拆解 Nuki Smart Lock Ultra 的物理外形尺寸、安装方式透视、动力总成扭矩测试条件与版本迭代历史。"
+slug: "competitors-nuki-smart-lock-ultra.html"
+lang: "zh"
+---
+
+<div class="category-top-nav" style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px; padding-bottom: 12px; border-bottom: 1px solid #e2e8f0;">
+  <a class="category-top-nav__back" href="/zh/competitors" style="text-decoration: none; font-size: 0.88rem; font-weight: 600; color: #0f172a;">
+    ← 返回竞品对比总览
+  </a>
+  <span style="font-size: 0.82rem; color: #64748b; font-family: ui-monospace, monospace;">TEARDOWN &middot; CC BY 4.0</span>
+</div>
+
+<div class="overview-header" style="background: #0f172a; color: #ffffff; padding: 24px; border-radius: 8px; margin-bottom: 24px;">
+  <div style="display: flex; align-items: center; gap: 12px; margin-bottom: 12px;">
+    <img src="/assets/img/brands/nuki.svg" alt="Nuki icon" width="36" height="36"/>
+    <span style="font-size: 0.82rem; font-weight: 700; color: #38bdf8; text-transform: uppercase;">
+      Nuki &middot; 5th Gen (Brushless)
+    </span>
+  </div>
+  <h1 style="margin: 0 0 10px; font-size: 1.75rem; font-weight: 800; letter-spacing: -0.02em; color: #ffffff;">Nuki Smart Lock Ultra</h1>
+  <p style="margin: 0; font-size: 0.94rem; color: #cbd5e1; line-height: 1.5; max-width: 820px;">
+    设计思路：<b>追求极度小巧体积，放弃原钥匙插装，必须更换专用截断欧标锁芯</b>
+  </p>
+</div>
+
+<h2 id="key-specs">1. 关键工程指标</h2>
+
+<div style="background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 8px; padding: 18px 20px; margin-bottom: 24px;">
+  <ul style="font-size: 0.88rem; color: #334155; line-height: 1.8; margin: 0; padding-left: 20px;">
+    <li><b>物理外形尺寸：</b>95 &times; 60 &times; 54 mm</li>
+    <li><b>安装接口方式：</b>专用内嵌微型欧标锁芯替换 (需换芯)</li>
+    <li><b>适配锁具范围：</b>仅限欧标锁芯体系 (配专用短锁芯)</li>
+    <li><b>标称输出扭矩：</b>≥ 1.8 N·m (标称工作扭矩) (无刷无齿槽电机直驱减速总成实测)</li>
+    <li><b>电源与续航：</b>内置一体化锂离子可充电电池 (磁吸充电)</li>
+    <li><b>通信总线协议：</b>Thread, Matter, BLE 5.0, Wi-Fi 2.4GHz</li>
+  </ul>
+</div>
+
+<h2 id="version-iterations">2. 版本迭代历史</h2>
+
+<div style="background: #ffffff; border: 1px solid #e2e8f0; border-radius: 8px; padding: 18px 20px; margin-bottom: 24px;">
+  <ol style="font-size: 0.88rem; color: #334155; line-height: 1.8; margin: 0; padding-left: 20px;">
+    <li><b>2016 (Smart Lock 1.0):</b> 首代 4 节 AA 电池供电，双面胶/夹具安装于原钥匙上，有刷电机塑料齿轮箱</li><li><b>2021 (Smart Lock 3.0 Pro):</b> 集成 Wi-Fi 模块与可充电锂电池包，优化金属夹爪夹持刚度</li><li><b>2023 (Smart Lock 4.0 Pro):</b> 原生支持 Matter over Thread，功耗显著降低，续航延长至 6 个月</li><li><b>2024 (Smart Lock Ultra):</b> 改用无刷电机，体积缩小 60%，改为更换定制微型锁芯</li>
+  </ol>
+</div>
+
+<h2 id="engineering-takeaways">3. 对后装智能锁研发的启示 (工程倾向)</h2>
+
+<div style="background: #f1f5f9; border-left: 4px solid #2563eb; border-radius: 0 8px 8px 0; padding: 16px 20px; margin-bottom: 24px;">
+  <ul style="font-size: 0.88rem; color: #1e293b; line-height: 1.7; margin: 0; padding-left: 20px;">
+    <li><b>传动轴向深度的权衡：</b>机身凸出若大于 60mm，极易在推拉门或反向平开门打到门框，必须优先控制厚度。</li>
+    <li><b>防脱落与扭矩反作用力支点：</b>输出扭矩达 1.5 N·m 以上时，单纯依靠双面背胶极易撕裂，必须具备金属底板或螺栓机械卡位。</li>
+    <li><b>机械应急钥匙通路保留：</b>设计倾向于优先兼容带有双向应急离合器 (Danger Function) 的欧标锁芯，防止电机卡滞导致锁死室外。</li>
+  </ul>
+</div>
+
+<div style="padding: 12px 16px; background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 6px; font-size: 0.84rem; color: #475569;">
+  官方技术出处： <a href="https://nuki.io/en/smart-lock-ultra/" target="_blank" rel="noopener noreferrer" style="color: #2563eb; text-decoration: underline;">Nuki Ultra Official Technical Specifications ↗</a>
+</div>

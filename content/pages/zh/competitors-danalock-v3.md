@@ -1,0 +1,61 @@
+---
+title: "Danalock Danalock V3 架构拆解与后装工程分析"
+description: "深度拆解 Danalock Danalock V3 的物理外形尺寸、安装方式透视、动力总成扭矩测试条件与版本迭代历史。"
+slug: "competitors-danalock-v3.html"
+lang: "zh"
+---
+
+<div class="category-top-nav" style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px; padding-bottom: 12px; border-bottom: 1px solid #e2e8f0;">
+  <a class="category-top-nav__back" href="/zh/competitors" style="text-decoration: none; font-size: 0.88rem; font-weight: 600; color: #0f172a;">
+    ← 返回竞品对比总览
+  </a>
+  <span style="font-size: 0.82rem; color: #64748b; font-family: ui-monospace, monospace;">TEARDOWN &middot; CC BY 4.0</span>
+</div>
+
+<div class="overview-header" style="background: #0f172a; color: #ffffff; padding: 24px; border-radius: 8px; margin-bottom: 24px;">
+  <div style="display: flex; align-items: center; gap: 12px; margin-bottom: 12px;">
+    <img src="/assets/img/brands/danalock.svg" alt="Danalock icon" width="36" height="36"/>
+    <span style="font-size: 0.82rem; font-weight: 700; color: #38bdf8; text-transform: uppercase;">
+      Danalock &middot; 3rd Gen (Universal Backplate)
+    </span>
+  </div>
+  <h1 style="margin: 0 0 10px; font-size: 1.75rem; font-weight: 800; letter-spacing: -0.02em; color: #ffffff;">Danalock Danalock V3</h1>
+  <p style="margin: 0; font-size: 0.94rem; color: #cbd5e1; line-height: 1.5; max-width: 820px;">
+    设计思路：<b>金属背板刚性极高且兼容全球多孔位，但机身轴向凸出达 65mm，较易碰擦门框</b>
+  </p>
+</div>
+
+<h2 id="key-specs">1. 关键工程指标</h2>
+
+<div style="background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 8px; padding: 18px 20px; margin-bottom: 24px;">
+  <ul style="font-size: 0.88rem; color: #334155; line-height: 1.8; margin: 0; padding-left: 20px;">
+    <li><b>物理外形尺寸：</b>59 &times; 59 &times; 65 mm</li>
+    <li><b>安装接口方式：</b>通用冲压金属背板紧固至锁芯贯穿螺栓孔</li>
+    <li><b>适配锁具范围：</b>欧标锁芯、美标 Deadbolt 扁条、北欧双螺栓椭圆</li>
+    <li><b>标称输出扭矩：</b>≥ 1.5 N·m (4 节 CR123A 高倍率锂原电池供电工况)</li>
+    <li><b>电源与续航：</b>4 节 CR123A 3V 锂原电池</li>
+    <li><b>通信总线协议：</b>BLE, Z-Wave Plus, Zigbee, Apple HomeKit (分SKU)</li>
+  </ul>
+</div>
+
+<h2 id="version-iterations">2. 版本迭代历史</h2>
+
+<div style="background: #ffffff; border: 1px solid #e2e8f0; border-radius: 8px; padding: 18px 20px; margin-bottom: 24px;">
+  <ol style="font-size: 0.88rem; color: #334155; line-height: 1.8; margin: 0; padding-left: 20px;">
+    <li><b>2014 (Danalock V1 / V2):</b> 早期圆形电动锁，多协议分离，塑料内齿轮传动</li><li><b>2017 (Danalock V3):</b> 升级全金属防钻变速箱与专用硬件加密芯片 (HSM)，增加扭矩至 1.5 N·m</li>
+  </ol>
+</div>
+
+<h2 id="engineering-takeaways">3. 对后装智能锁研发的启示 (工程倾向)</h2>
+
+<div style="background: #f1f5f9; border-left: 4px solid #2563eb; border-radius: 0 8px 8px 0; padding: 16px 20px; margin-bottom: 24px;">
+  <ul style="font-size: 0.88rem; color: #1e293b; line-height: 1.7; margin: 0; padding-left: 20px;">
+    <li><b>传动轴向深度的权衡：</b>机身凸出若大于 60mm，极易在推拉门或反向平开门打到门框，必须优先控制厚度。</li>
+    <li><b>防脱落与扭矩反作用力支点：</b>输出扭矩达 1.5 N·m 以上时，单纯依靠双面背胶极易撕裂，必须具备金属底板或螺栓机械卡位。</li>
+    <li><b>机械应急钥匙通路保留：</b>设计倾向于优先兼容带有双向应急离合器 (Danger Function) 的欧标锁芯，防止电机卡滞导致锁死室外。</li>
+  </ul>
+</div>
+
+<div style="padding: 12px 16px; background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 6px; font-size: 0.84rem; color: #475569;">
+  官方技术出处： <a href="https://danalock.com/products/danalock-v3-smart-lock/" target="_blank" rel="noopener noreferrer" style="color: #2563eb; text-decoration: underline;">Danalock V3 Technical Product Sheet ↗</a>
+</div>

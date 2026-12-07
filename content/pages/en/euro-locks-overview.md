@@ -36,7 +36,7 @@ slug: "euro-locks-overview.html"
       <span style="font-size: 0.75rem; color: #64748b; background: #f1f5f9; padding: 3px 8px; border-radius: 4px;">Sourced From Published Literature</span>
     </div>
     <div class="diagram-wrapper" style="text-align: center; background: #ffffff; border: 1px solid #cbd5e1; border-radius: 8px; padding: 20px; box-shadow: 0 2px 6px rgba(15,23,42,0.03);">
-      <img src="/assets/img/diagrams/euro-profile-comparison.svg" alt="European cylinder cross section comparison" width="900" height="380" style="max-width: 100%; height: auto; display: inline-block;" />
+      <img src="/assets/img/diagrams/euro-profile-comparison-en.svg" alt="European cylinder cross section comparison" width="900" height="380" style="max-width: 100%; height: auto; display: inline-block;" />
       <p style="margin: 12px 0 0; font-size: 0.82rem; color: #64748b; line-height: 1.5;">
         <b>Legend &amp; Source Verification (<a href="/en/sources-confidence" style="color: #2563eb; text-decoration: underline;">View Confidence Framework &rarr;</a>):</b> 1. <b>Euro DIN Cylinder</b> profile 17x33x10 mm based on DIN 18252 / EN 1303 official standards; 2. <b>UK Oval Cylinder</b> profile 18x32 mm based on UK multipoint catalog samples; 3. <b>Swiss RZ Cylinder</b> diameter 22 mm based on ASSA ABLOY published drawings, with internal rib tolerances pending field review; 4. <b>Nordic Oval Cylinder</b> length data referenced from SimonsVoss 3061 (31mm) and SALTO DLok, cross-sectional contours omitted due to absence of verified public engineering drawings.
       </p>

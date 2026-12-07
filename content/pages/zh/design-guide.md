@@ -17,7 +17,8 @@ lang: "zh"
   <!-- 分支 1：先认锁 -->
   <section class="guide-branch" id="branch-1" style="margin-bottom: 32px; border-bottom: 1px solid #e2e8f0; padding-bottom: 24px;">
     <h2 style="font-size: 1.1rem; color: #0f172a; border-left: 4px solid #2563eb; padding-left: 10px; margin-bottom: 12px;">
-      1. 先认锁：3 大主流门锁类别 + 1 行专项排除
+      <div style="margin-bottom:12px;"><a href="/zh/competitors" style="color:#2563eb; text-decoration:underline; font-weight:700;">⚡ 研发前置：看成熟竞品 (Nuki/Tedee/Danalock/Yale) 如何适配与取舍 →</a></div>
+1. 先认锁：3 大主流门锁类别 + 1 行专项排除
     </h2>
     <p style="font-size: 0.88rem; color: #475569; margin-bottom: 14px;">
       <b>核心结论：</b>判断能否后装的第一步是识别机械机构驱动路径。欧标单点可通过夹爪或替换锁芯驱动；多点锁必须依赖人手抬把手预置锁点；非欧标需按截面选配转接法兰；专项机械锁与逃生门暂不支持直接后装。

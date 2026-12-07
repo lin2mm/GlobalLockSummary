@@ -1,0 +1,61 @@
+---
+title: "Tedee Tedee PRO 架构拆解与后装工程分析"
+description: "深度拆解 Tedee Tedee PRO 的物理外形尺寸、安装方式透视、动力总成扭矩测试条件与版本迭代历史。"
+slug: "competitors-tedee-pro.html"
+lang: "zh"
+---
+
+<div class="category-top-nav" style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px; padding-bottom: 12px; border-bottom: 1px solid #e2e8f0;">
+  <a class="category-top-nav__back" href="/zh/competitors" style="text-decoration: none; font-size: 0.88rem; font-weight: 600; color: #0f172a;">
+    ← 返回竞品对比总览
+  </a>
+  <span style="font-size: 0.82rem; color: #64748b; font-family: ui-monospace, monospace;">TEARDOWN &middot; CC BY 4.0</span>
+</div>
+
+<div class="overview-header" style="background: #0f172a; color: #ffffff; padding: 24px; border-radius: 8px; margin-bottom: 24px;">
+  <div style="display: flex; align-items: center; gap: 12px; margin-bottom: 12px;">
+    <img src="/assets/img/brands/tedee.svg" alt="Tedee icon" width="36" height="36"/>
+    <span style="font-size: 0.82rem; font-weight: 700; color: #38bdf8; text-transform: uppercase;">
+      Tedee &middot; Flagship (Metal Planetary)
+    </span>
+  </div>
+  <h1 style="margin: 0 0 10px; font-size: 1.75rem; font-weight: 800; letter-spacing: -0.02em; color: #ffffff;">Tedee Tedee PRO</h1>
+  <p style="margin: 0; font-size: 0.94rem; color: #cbd5e1; line-height: 1.5; max-width: 820px;">
+    设计思路：<b>极致 Ø45mm 圆柱体积，内部空间无法容纳干电池，电芯不可由用户徒手快速拆换</b>
+  </p>
+</div>
+
+<h2 id="key-specs">1. 关键工程指标</h2>
+
+<div style="background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 8px; padding: 18px 20px; margin-bottom: 24px;">
+  <ul style="font-size: 0.88rem; color: #334155; line-height: 1.8; margin: 0; padding-left: 20px;">
+    <li><b>物理外形尺寸：</b>45 &times; 45 &times; 45 mm</li>
+    <li><b>安装接口方式：</b>模组化锁芯轴向锁紧螺钉或专用内旋钮轴套</li>
+    <li><b>适配锁具范围：</b>欧标锁芯 (GERDA 模组芯)、北欧椭圆、瑞士 RZ 22mm</li>
+    <li><b>标称输出扭矩：</b>≥ 1.8 N·m (峰值堵转可达 2.2 N·m) (全金属行星减速箱，额定 12V 充放电平台)</li>
+    <li><b>电源与续航：</b>内置 3000mAh 聚合物锂电池 (Micro-USB/磁吸充电)</li>
+    <li><b>通信总线协议：</b>BLE 5.0, Apple HomeKit, Bridge (Thread on GO2)</li>
+  </ul>
+</div>
+
+<h2 id="version-iterations">2. 版本迭代历史</h2>
+
+<div style="background: #ffffff; border: 1px solid #e2e8f0; border-radius: 8px; padding: 18px 20px; margin-bottom: 24px;">
+  <ol style="font-size: 0.88rem; color: #334155; line-height: 1.8; margin: 0; padding-left: 20px;">
+    <li><b>2020 (Tedee Lock (1st Gen)):</b> 与 GERDA 合作推出模组化锁芯方案，全金属 CNC 铝合金外壳</li><li><b>2021 (Tedee PRO):</b> 通过 Apple HomeKit 官方认证，改进固件静音驱动曲线</li><li><b>2023 (Tedee GO):</b> 转向 3 节 CR123A 干电池外装夹钥匙方案，改用工程塑料外壳降低成本</li>
+  </ol>
+</div>
+
+<h2 id="engineering-takeaways">3. 对后装智能锁研发的启示 (工程倾向)</h2>
+
+<div style="background: #f1f5f9; border-left: 4px solid #2563eb; border-radius: 0 8px 8px 0; padding: 16px 20px; margin-bottom: 24px;">
+  <ul style="font-size: 0.88rem; color: #1e293b; line-height: 1.7; margin: 0; padding-left: 20px;">
+    <li><b>传动轴向深度的权衡：</b>机身凸出若大于 60mm，极易在推拉门或反向平开门打到门框，必须优先控制厚度。</li>
+    <li><b>防脱落与扭矩反作用力支点：</b>输出扭矩达 1.5 N·m 以上时，单纯依靠双面背胶极易撕裂，必须具备金属底板或螺栓机械卡位。</li>
+    <li><b>机械应急钥匙通路保留：</b>设计倾向于优先兼容带有双向应急离合器 (Danger Function) 的欧标锁芯，防止电机卡滞导致锁死室外。</li>
+  </ul>
+</div>
+
+<div style="padding: 12px 16px; background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 6px; font-size: 0.84rem; color: #475569;">
+  官方技术出处： <a href="https://tedee.com/product-info/tedee-pro/" target="_blank" rel="noopener noreferrer" style="color: #2563eb; text-decoration: underline;">Tedee Official Hardware Specifications & Whitepaper ↗</a>
+</div>

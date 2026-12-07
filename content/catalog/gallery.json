@@ -16422,7 +16422,7 @@
     "region": "Oceania & UK (AS/BS)",
     "regionCode": "oc",
     "block": "uk-anz",
-    "image": "/assets/img/gallery/au-11_real.jpg",
+    "image": "/assets/img/ui/no-photo.svg",
     "features": "主要观察：Bunnings 澳洲最普及零售死锁/60mm背距；主要风险：扁平尾轴打滑；最低验证：开合各3次。",
     "tierClass": "Mainstream",
     "tierBadge": {
@@ -16437,8 +16437,8 @@
       "visualClarity": "4K/HD Real Photo",
       "estimatedCtrWeight": "0.86"
     },
-    "sceneImage": "/assets/img/gallery/au-11_real.jpg",
-    "productImage": "/assets/img/gallery/au-11_real.jpg",
+    "sceneImage": "/assets/img/ui/no-photo.svg",
+    "productImage": "/assets/img/ui/no-photo.svg",
     "installationGuide": {
       "schematic": "/assets/img/gallery/au-11_real.jpg",
       "hasSchematic": false,
@@ -16611,8 +16611,8 @@
       "gearboxSpecZh": "推荐减速比 1:85 ~ 1:100；夜闩锁回弹弹簧较强，关门时自锁力矩需 ≥0.45 N·m 稳固锁舌",
       "gearboxSpecEn": "Recommended gear reduction ratio 120:1 to 180:1; planetary metal gearbox"
     },
-    "featuresZh": "主要观察：Bunnings 澳洲最普及零售死锁/60mm背距；主要风险：扁平尾轴打滑；最低验证：开合各3次。",
-    "featuresEn": "Engineering field note: AU-39 mechanism verification & retrofit compliance.",
+    "featuresZh": "暂无实拍图。Bunnings 零售常见圆盘死锁，扁平尾轴驱动。",
+    "featuresEn": "No photo available yet. Common Australian round rose deadbolt.",
     "sourceUrl": "https://www.bunnings.com.au",
     "sourceTitle": "Bunnings Australia",
     "status": "R1"
