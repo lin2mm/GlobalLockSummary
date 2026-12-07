@@ -79,7 +79,7 @@ Overseas locksmiths and hardware distributors frequently receive job tickets by 
         <td style="padding: 9px 12px; border: 1px solid #e2e8f0; color: #166534; font-weight: 700;">99% (Native)</td>
         <td style="padding: 9px 12px; border: 1px solid #e2e8f0;"><a href="/en/adapters.html#adp-04">ADP-04 Stepped Flat Cam</a></td>
       </tr>
-      <tr style="background: #f8fafc;">
+      <tr style="background: #0f172a; color: #ffffff;">
         <td style="padding: 9px 12px; border: 1px solid #e2e8f0; font-weight: 700;">Kwikset 660 / 980</td>
         <td style="padding: 9px 12px; border: 1px solid #e2e8f0;">Kwikset (ASSA ABLOY NA)</td>
         <td style="padding: 9px 12px; border: 1px solid #e2e8f0;">ANSI A156.36 Grade 2/3 Deadbolt</td>
@@ -93,7 +93,7 @@ Overseas locksmiths and hardware distributors frequently receive job tickets by 
         <td style="padding: 9px 12px; border: 1px solid #e2e8f0; color: #166534; font-weight: 700;">100% (Dual-Clutch)</td>
         <td style="padding: 9px 12px; border: 1px solid #e2e8f0;"><a href="/en/adapters.html#adp-06">ADP-06 Slim Key Clamp</a></td>
       </tr>
-      <tr style="background: #f8fafc;">
+      <tr style="background: #0f172a; color: #ffffff;">
         <td style="padding: 9px 12px; border: 1px solid #e2e8f0; font-weight: 700;">BKS PZ 88 / Livius</td>
         <td style="padding: 9px 12px; border: 1px solid #e2e8f0;">BKS (Gretsch-Unitas EU)</td>
         <td style="padding: 9px 12px; border: 1px solid #e2e8f0;">DIN 18251 / DIN EN 12209 Mortise</td>
@@ -107,7 +107,7 @@ Overseas locksmiths and hardware distributors frequently receive job tickets by 
         <td style="padding: 9px 12px; border: 1px solid #e2e8f0; color: #166534; font-weight: 700;">96% (Thumbturn Adapter)</td>
         <td style="padding: 9px 12px; border: 1px solid #e2e8f0;"><a href="/en/adapters.html#adp-03">ADP-03 Sloped Thumbturn Gripper</a></td>
       </tr>
-      <tr style="background: #f8fafc;">
+      <tr style="background: #0f172a; color: #ffffff;">
         <td style="padding: 9px 12px; border: 1px solid #e2e8f0; font-weight: 700;">GOAL LX / HD Series</td>
         <td style="padding: 9px 12px; border: 1px solid #e2e8f0;">GOAL (Japan)</td>
         <td style="padding: 9px 12px; border: 1px solid #e2e8f0;">JIS Mortise (BS 51mm / 64mm)</td>
@@ -121,7 +121,7 @@ Overseas locksmiths and hardware distributors frequently receive job tickets by 
         <td style="padding: 9px 12px; border: 1px solid #e2e8f0; color: #166534; font-weight: 700;">92% (Chuck Adapter)</td>
         <td style="padding: 9px 12px; border: 1px solid #e2e8f0;"><a href="/en/adapters.html#adp-05">ADP-05 Teardrop Knob Chuck</a></td>
       </tr>
-      <tr style="background: #f8fafc;">
+      <tr style="background: #0f172a; color: #ffffff;">
         <td style="padding: 9px 12px; border: 1px solid #e2e8f0; font-weight: 700;">Yale 85 / Traditional Nightlatch</td>
         <td style="padding: 9px 12px; border: 1px solid #e2e8f0;">Yale (ASSA ABLOY UK)</td>
         <td style="padding: 9px 12px; border: 1px solid #e2e8f0;">BS 3621 Rim Surface Deadlatch</td>

@@ -1,3 +1,11 @@
+import { execSync } from "node:child_process";
+const GIT_REV = (() => {
+  try {
+    return execSync("git rev-parse --short HEAD", { encoding: "utf8" }).trim();
+  } catch {
+    return "snapshot";
+  }
+})();
 function toPrettyUrl(str) {
   if (!str) return str;
   return str.replace(/(\/|^)index\.html$/, '$1').replace(/\.html$/, '');
@@ -83,6 +91,55 @@ export function prefixFor(path) {
  * the single place that happens — templates keep using clean "/foo" paths, and
  * the same output works on a custom domain bound at the root.
  */
+
+/**
+ * X2: Injects target="_blank" and rel="noopener noreferrer" based on site.json linkTarget configuration
+ * Exceptions: same-page anchors (#), mailto:, tel:, javascript:, language switch links
+ */
+export function applyLinkTargets(html, defaultTarget = "_blank", lang = "zh") {
+  if (!defaultTarget) return html;
+  const isZh = lang === "zh";
+  const labelText = isZh ? "在新标签页打开" : "Opens in new tab";
+  return html.replace(/<a\b([^>]*?)>/gi, (match, attrs) => {
+    const hrefMatch = attrs.match(/\bhref\s*=\s*["']([^"']*?)["']/i);
+    if (!hrefMatch) return match;
+    const href = hrefMatch[1].trim();
+
+    if (!href || href.startsWith("#") || href.startsWith("mailto:") || href.startsWith("tel:") || href.startsWith("javascript:")) {
+      return match;
+    }
+    if (/class\s*=\s*["'][^"']*?langswitch__link[^"']*?["']/i.test(attrs)) {
+      return match;
+    }
+
+    let newAttrs = attrs;
+    if (!/\btarget\s*=/i.test(newAttrs)) {
+      newAttrs += ` target="${defaultTarget}"`;
+    }
+    if (!/\brel\s*=/i.test(newAttrs)) {
+      newAttrs += ` rel="noopener noreferrer"`;
+    } else {
+      newAttrs = newAttrs.replace(/\brel\s*=\s*["']([^"']*?)["']/i, (m, oldRel) => {
+        let parts = oldRel.split(/\s+/);
+        if (!parts.includes("noopener")) parts.push("noopener");
+        if (!parts.includes("noreferrer")) parts.push("noreferrer");
+        return `rel="${parts.join(" ")}"`;
+      });
+    }
+    if (/\baria-label\s*=\s*["']([^"']*?)["']/i.test(newAttrs)) {
+      newAttrs = newAttrs.replace(/\baria-label\s*=\s*["']([^"']*?)["']/i, (m, oldAria) => {
+        if (!oldAria.includes(labelText)) {
+          return `aria-label="${oldAria} (${labelText})"`;
+        }
+        return m;
+      });
+    } else {
+      newAttrs += ` aria-label="${labelText}"`;
+    }
+    return `<a${newAttrs}>`;
+  });
+}
+
 export function rebaseLinks(html, path) {
   const prefix = prefixFor(path);
   if (!prefix) return html;
@@ -130,6 +187,7 @@ function emitPage({ lang, slug, title, description, bodyHtml, breadcrumbs = [], 
       title: title.includes(site.name) ? title : `${title} · ${site.name}`,
       description,
       lang,
+      buildMeta: GIT_REV,
       path: toPrettyUrl(canonicalPath),
       baseUrl: BASE_URL,
       site: { ...site, navigation: { [lang]: rewriteNav(site.navigation[lang], lang) } },
@@ -141,7 +199,7 @@ function emitPage({ lang, slug, title, description, bodyHtml, breadcrumbs = [], 
       toc: buildToc(headings),
     });
 
-    pagesWritten.push(write(diskPath, rebaseLinks(html, diskPath)));
+    pagesWritten.push(write(diskPath, applyLinkTargets(rebaseLinks(html, diskPath), site.linkTarget || '_blank', lang)));
     pagesMeta.push({ lang, slug, path: diskPath, canonical: canonicalPath });
   }
   return canonicalPath;
@@ -1411,7 +1469,7 @@ function galleryFragment(lang) {
     const isCoreTier1 = ['na', 'europe5', 'uk-anz', 'jp-kr'].includes(b.code);
     const cardClass = isCoreTier1 ? 'gallery-portal-card gallery-portal-card--core' : 'gallery-portal-card gallery-portal-card--secondary';
     const tierBadge = isCoreTier1 ? (isZh ? '<span class="portal-tier-pill portal-tier-pill--core">★ 核心加装基准</span>' : '<span class="portal-tier-pill portal-tier-pill--core">★ CORE BASELINE</span>') : '';
-    return `<a class="${cardClass}" href="${categoryUrl}" data-portal-target="${escapeHtml(b.code)}">
+    return `<a class="${cardClass}" href="${categoryUrl}" data-portal-target="${escapeHtml(b.code)}" target="_blank" rel="noopener noreferrer" aria-label="${isZh ? '在新标签页打开' : 'Opens in new tab'}">
       ${tierBadge}
       <div class="gallery-portal-card__media" style="position: relative; overflow: hidden; background: #f8fafc;">
         <img class="gallery-portal-card__img" src="${escapeHtml(b.hero.image)}" alt="${escapeHtml(b.title)}" loading="lazy" width="360" height="230" />
@@ -2108,7 +2166,7 @@ Sitemap: ${BASE_URL}/sitemap.xml
 
   write('llms.txt', buildLlmsTxt());
   write('llms-full.txt', buildLlmsFull());
-  write('404.html', fourOhFour());
+  write('404.html', applyLinkTargets(fourOhFour(), site.linkTarget || '_blank', DEFAULT_LANG));
   // Harmless with the Actions deploy, and required if Pages is ever switched to
   // serving a branch directly (which would otherwise run Jekyll over the output).
   write('.nojekyll', '');
@@ -2340,6 +2398,7 @@ function fourOhFour() {
     title: isZh ? '页面未找到' : 'Page not found',
     description: isZh ? '这个地址不存在。' : 'That page does not exist.',
     lang,
+    buildMeta: GIT_REV,
     path: '404.html',
     baseUrl: BASE_URL,
     site: { ...site, navigation: { [lang]: rewriteNav(site.navigation[lang], lang) } },

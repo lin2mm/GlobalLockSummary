@@ -199,7 +199,7 @@ When communicating with overseas locksmiths, architectural hardware consultants 
         <td style="padding: 8px 12px; border: 1px solid #e2e8f0;">Multiple cylinders operable by a single identical key pattern</td>
         <td style="padding: 8px 12px; border: 1px solid #e2e8f0;">Common in residential front/back doors. Retain existing core or offer rekey kit.</td>
       </tr>
-      <tr style="background: #f8fafc;">
+      <tr style="background: #0f172a; color: #ffffff;">
         <td style="padding: 8px 12px; border: 1px solid #e2e8f0; font-weight: 700;">KD</td>
         <td style="padding: 8px 12px; border: 1px solid #e2e8f0;">Keyed Different</td>
         <td style="padding: 8px 12px; border: 1px solid #e2e8f0;">Each cylinder has an independent, unique keyway pattern</td>
@@ -211,7 +211,7 @@ When communicating with overseas locksmiths, architectural hardware consultants 
         <td style="padding: 8px 12px; border: 1px solid #e2e8f0;">Hierarchy where individual tenant keys open one door, master opens all</td>
         <td style="padding: 8px 12px; border: 1px solid #e2e8f0;">Strictly prohibited to replace cylinder in multi-tenant lease. No-drill retrofit is mandatory.</td>
       </tr>
-      <tr style="background: #f8fafc;">
+      <tr style="background: #0f172a; color: #ffffff;">
         <td style="padding: 8px 12px; border: 1px solid #e2e8f0; font-weight: 700;">BS</td>
         <td style="padding: 8px 12px; border: 1px solid #e2e8f0;">Backset (Dornmaß)</td>
         <td style="padding: 8px 12px; border: 1px solid #e2e8f0;">Distance from edge of door to center of keyhole/spindle bore</td>
@@ -223,7 +223,7 @@ When communicating with overseas locksmiths, architectural hardware consultants 
         <td style="padding: 8px 12px; border: 1px solid #e2e8f0;">Center of handle spindle to center of euro cylinder round profile</td>
         <td style="padding: 8px 12px; border: 1px solid #e2e8f0;">Euro dividing line: 72mm (interior timber) vs 92mm (entrance / multipoint / fire door).</td>
       </tr>
-      <tr style="background: #f8fafc;">
+      <tr style="background: #0f172a; color: #ffffff;">
         <td style="padding: 8px 12px; border: 1px solid #e2e8f0; font-weight: 700;">US26D</td>
         <td style="padding: 8px 12px; border: 1px solid #e2e8f0;">Satin Chrome / Brushed Chrome</td>
         <td style="padding: 8px 12px; border: 1px solid #e2e8f0;">ANSI BHMA 626 Satin Chromium Plating</td>

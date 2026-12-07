@@ -49,7 +49,7 @@ slug: "tedee-2022-smart-locks-compared.html"
           <td style="padding: 10px 14px; border: 1px solid #e2e8f0; font-weight: 600;">1.5 N·m</td>
           <td style="padding: 10px 14px; border: 1px solid #e2e8f0;">4 节 CR123A 电池（最高 12 个月）</td>
         </tr>
-        <tr style="background: #f8fafc;">
+        <tr style="background: #0f172a; color: #ffffff;">
           <td style="padding: 10px 14px; border: 1px solid #e2e8f0; font-weight: 700; color: #0f172a;">Nuki Smart Lock 3.0</td>
           <td style="padding: 10px 14px; border: 1px solid #e2e8f0;">长方体 + 顶部圆形旋钮</td>
           <td style="padding: 10px 14px; border: 1px solid #e2e8f0; font-family: monospace;">110 × 60 × 60 mm</td>
@@ -65,7 +65,7 @@ slug: "tedee-2022-smart-locks-compared.html"
           <td style="padding: 10px 14px; border: 1px solid #e2e8f0; font-weight: 600; color: #059669;">1.5 ~ 1.8 N·m (宣称值)</td>
           <td style="padding: 10px 14px; border: 1px solid #e2e8f0;">内置 3000mAh 可充电锂电池（约 6-10 个月）</td>
         </tr>
-        <tr style="background: #f8fafc;">
+        <tr style="background: #0f172a; color: #ffffff;">
           <td style="padding: 10px 14px; border: 1px solid #e2e8f0; font-weight: 700; color: #0f172a;">Yale Linus</td>
           <td style="padding: 10px 14px; border: 1px solid #e2e8f0;">修长圆角长方体</td>
           <td style="padding: 10px 14px; border: 1px solid #e2e8f0; font-family: monospace;">150 × 58 × 58 mm</td>
@@ -101,7 +101,7 @@ slug: "tedee-2022-smart-locks-compared.html"
           <td style="padding: 10px 14px; border: 1px solid #e2e8f0; text-align: center; color: #16a34a; font-weight: 700;">✓ (转接板或专用芯)</td>
           <td style="padding: 10px 14px; border: 1px solid #e2e8f0; text-align: center; color: #16a34a; font-weight: 700;">✓ (直接夹/贴钥匙)</td>
         </tr>
-        <tr style="background: #f8fafc;">
+        <tr style="background: #0f172a; color: #ffffff;">
           <td style="padding: 10px 14px; border: 1px solid #e2e8f0; font-weight: 600;">欧标槽型锁芯 (无应急双向功能)</td>
           <td style="padding: 10px 14px; border: 1px solid #e2e8f0; text-align: center; color: #16a34a; font-weight: 700;">✓ (换专用锁芯)</td>
           <td style="padding: 10px 14px; border: 1px solid #e2e8f0; text-align: center; color: #dc2626; font-weight: 700;">✗ (官方严禁改装)</td>
@@ -115,7 +115,7 @@ slug: "tedee-2022-smart-locks-compared.html"
           <td style="padding: 10px 14px; border: 1px solid #e2e8f0; text-align: center; color: #16a34a; font-weight: 700;">✓ (官方北欧转接板)</td>
           <td style="padding: 10px 14px; border: 1px solid #e2e8f0; text-align: center; color: #dc2626; font-weight: 700;">✗</td>
         </tr>
-        <tr style="background: #f8fafc;">
+        <tr style="background: #0f172a; color: #ffffff;">
           <td style="padding: 10px 14px; border: 1px solid #e2e8f0; font-weight: 600;">瑞士圆柱锁芯 (Swiss Round RZ Ø22 mm)</td>
           <td style="padding: 10px 14px; border: 1px solid #e2e8f0; text-align: center; color: #dc2626; font-weight: 700;">✗</td>
           <td style="padding: 10px 14px; border: 1px solid #e2e8f0; text-align: center; color: #16a34a; font-weight: 700;">✓ (官方 RZ 转接板)</td>
@@ -129,7 +129,7 @@ slug: "tedee-2022-smart-locks-compared.html"
           <td style="padding: 10px 14px; border: 1px solid #e2e8f0; text-align: center; color: #16a34a; font-weight: 700;">✓ (官方英标转接板)</td>
           <td style="padding: 10px 14px; border: 1px solid #e2e8f0; text-align: center; color: #ca8a04; font-weight: 600;">— (依赖锁具间隙)</td>
         </tr>
-        <tr style="background: #f8fafc;">
+        <tr style="background: #0f172a; color: #ffffff;">
           <td style="padding: 10px 14px; border: 1px solid #e2e8f0; font-weight: 600;">北美单缸插销呆锁 (ANSI Deadbolt)</td>
           <td style="padding: 10px 14px; border: 1px solid #e2e8f0; text-align: center; color: #16a34a; font-weight: 700;">✓ (原生尾轴卡爪)</td>
           <td style="padding: 10px 14px; border: 1px solid #e2e8f0; text-align: center; color: #dc2626; font-weight: 700;">✗ (欧洲专用结构)</td>

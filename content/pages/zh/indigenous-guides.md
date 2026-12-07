@@ -252,7 +252,7 @@ lang: "zh"
         <td style="padding: 8px 12px; border: 1px solid #e2e8f0;">同匙系统（通开锁芯）</td>
         <td style="padding: 8px 12px; border: 1px solid #e2e8f0;">一户多门一把机械钥匙通开，换装智能锁时需保留原锁芯或同步重牙花</td>
       </tr>
-      <tr style="background: #f8fafc;">
+      <tr style="background: #0f172a; color: #ffffff;">
         <td style="padding: 8px 12px; border: 1px solid #e2e8f0; font-weight: 700;">KD</td>
         <td style="padding: 8px 12px; border: 1px solid #e2e8f0;">Keyed Different</td>
         <td style="padding: 8px 12px; border: 1px solid #e2e8f0;">异匙系统（单开独立锁芯）</td>
@@ -264,7 +264,7 @@ lang: "zh"
         <td style="padding: 8px 12px; border: 1px solid #e2e8f0;">母匙管理系统（总钥匙）</td>
         <td style="padding: 8px 12px; border: 1px solid #e2e8f0;">公寓/酒店核心体系，严禁擅自更换或钻破锁芯，必须采用免换锁无损后装方案</td>
       </tr>
-      <tr style="background: #f8fafc;">
+      <tr style="background: #0f172a; color: #ffffff;">
         <td style="padding: 8px 12px; border: 1px solid #e2e8f0; font-weight: 700;">BS</td>
         <td style="padding: 8px 12px; border: 1px solid #e2e8f0;">Backset (Dornmaß)</td>
         <td style="padding: 8px 12px; border: 1px solid #e2e8f0;">锁芯/把手中心距 (背距)</td>
@@ -276,7 +276,7 @@ lang: "zh"
         <td style="padding: 8px 12px; border: 1px solid #e2e8f0;">方轴孔与葫芦锁芯中心距</td>
         <td style="padding: 8px 12px; border: 1px solid #e2e8f0;">欧标分水岭：德系室内 72mm，外门/防火门/多点锁 92mm；法系 70mm</td>
       </tr>
-      <tr style="background: #f8fafc;">
+      <tr style="background: #0f172a; color: #ffffff;">
         <td style="padding: 8px 12px; border: 1px solid #e2e8f0; font-weight: 700;">US26D</td>
         <td style="padding: 8px 12px; border: 1px solid #e2e8f0;">Satin Chrome / Brushed Chrome</td>
         <td style="padding: 8px 12px; border: 1px solid #e2e8f0;">缎面拉丝铬表面处理</td>

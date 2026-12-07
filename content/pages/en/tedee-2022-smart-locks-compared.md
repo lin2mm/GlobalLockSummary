@@ -49,7 +49,7 @@ slug: "tedee-2022-smart-locks-compared.html"
           <td style="padding: 10px 14px; border: 1px solid #e2e8f0; font-weight: 600;">1.5 N.m</td>
           <td style="padding: 10px 14px; border: 1px solid #e2e8f0;">4x CR123A batteries (up to 12 months)</td>
         </tr>
-        <tr style="background: #f8fafc;">
+        <tr style="background: #0f172a; color: #ffffff;">
           <td style="padding: 10px 14px; border: 1px solid #e2e8f0; font-weight: 700; color: #0f172a;">Nuki Smart Lock 3.0</td>
           <td style="padding: 10px 14px; border: 1px solid #e2e8f0;">Rectangular body + turn dial</td>
           <td style="padding: 10px 14px; border: 1px solid #e2e8f0; font-family: monospace;">110 x 60 x 60 mm</td>
@@ -65,7 +65,7 @@ slug: "tedee-2022-smart-locks-compared.html"
           <td style="padding: 10px 14px; border: 1px solid #e2e8f0; font-weight: 600; color: #059669;">1.5 - 1.8 N.m</td>
           <td style="padding: 10px 14px; border: 1px solid #e2e8f0;">Built-in 3000mAh LiPo rechargeable (6-10 months)</td>
         </tr>
-        <tr style="background: #f8fafc;">
+        <tr style="background: #0f172a; color: #ffffff;">
           <td style="padding: 10px 14px; border: 1px solid #e2e8f0; font-weight: 700; color: #0f172a;">Yale Linus</td>
           <td style="padding: 10px 14px; border: 1px solid #e2e8f0;">Elongated rounded casing</td>
           <td style="padding: 10px 14px; border: 1px solid #e2e8f0; font-family: monospace;">150 x 58 x 58 mm</td>
@@ -101,7 +101,7 @@ slug: "tedee-2022-smart-locks-compared.html"
           <td style="padding: 10px 14px; border: 1px solid #e2e8f0; text-align: center; color: #16a34a; font-weight: 700;">Yes (Adapter or modular)</td>
           <td style="padding: 10px 14px; border: 1px solid #e2e8f0; text-align: center; color: #16a34a; font-weight: 700;">Yes (Direct key clamp)</td>
         </tr>
-        <tr style="background: #f8fafc;">
+        <tr style="background: #0f172a; color: #ffffff;">
           <td style="padding: 10px 14px; border: 1px solid #e2e8f0; font-weight: 600;">Euro Profile (Without Emergency Clutch)</td>
           <td style="padding: 10px 14px; border: 1px solid #e2e8f0; text-align: center; color: #16a34a; font-weight: 700;">Yes (Custom cylinder)</td>
           <td style="padding: 10px 14px; border: 1px solid #e2e8f0; text-align: center; color: #dc2626; font-weight: 700;">No (Prohibited)</td>
@@ -115,7 +115,7 @@ slug: "tedee-2022-smart-locks-compared.html"
           <td style="padding: 10px 14px; border: 1px solid #e2e8f0; text-align: center; color: #16a34a; font-weight: 700;">Yes (Nordic plate)</td>
           <td style="padding: 10px 14px; border: 1px solid #e2e8f0; text-align: center; color: #dc2626; font-weight: 700;">No</td>
         </tr>
-        <tr style="background: #f8fafc;">
+        <tr style="background: #0f172a; color: #ffffff;">
           <td style="padding: 10px 14px; border: 1px solid #e2e8f0; font-weight: 600;">Swiss Round Profile (RZ 22mm)</td>
           <td style="padding: 10px 14px; border: 1px solid #e2e8f0; text-align: center; color: #dc2626; font-weight: 700;">No</td>
           <td style="padding: 10px 14px; border: 1px solid #e2e8f0; text-align: center; color: #16a34a; font-weight: 700;">Yes (Official RZ plate)</td>
@@ -129,7 +129,7 @@ slug: "tedee-2022-smart-locks-compared.html"
           <td style="padding: 10px 14px; border: 1px solid #e2e8f0; text-align: center; color: #16a34a; font-weight: 700;">Yes (UK adapter)</td>
           <td style="padding: 10px 14px; border: 1px solid #e2e8f0; text-align: center; color: #ca8a04; font-weight: 600;">Limited</td>
         </tr>
-        <tr style="background: #f8fafc;">
+        <tr style="background: #0f172a; color: #ffffff;">
           <td style="padding: 10px 14px; border: 1px solid #e2e8f0; font-weight: 600;">North American Deadbolt (ANSI A156.36)</td>
           <td style="padding: 10px 14px; border: 1px solid #e2e8f0; text-align: center; color: #16a34a; font-weight: 700;">Yes (Native tailpiece)</td>
           <td style="padding: 10px 14px; border: 1px solid #e2e8f0; text-align: center; color: #dc2626; font-weight: 700;">No</td>

@@ -27,7 +27,7 @@ A standardized bilingual reference dictionary designed for global locksmiths, ha
         <td style="padding: 9px 12px; border: 1px solid #e2e8f0;">DIN 18251 / ANSI A156.13</td>
         <td style="padding: 9px 12px; border: 1px solid #e2e8f0;">Installed inside door stile pocket; requires precise spindle & PZ alignment.</td>
       </tr>
-      <tr style="background: #f8fafc;">
+      <tr style="background: #0f172a; color: #ffffff;">
         <td style="padding: 9px 12px; border: 1px solid #e2e8f0; font-weight: 700;">Rim Lock / Deadlatch</td>
         <td style="padding: 9px 12px; border: 1px solid #e2e8f0;">表面安装外装锁 / 夜闩</td>
         <td style="padding: 9px 12px; border: 1px solid #e2e8f0;">AS 4145.2 / BS 3621</td>
@@ -39,7 +39,7 @@ A standardized bilingual reference dictionary designed for global locksmiths, ha
         <td style="padding: 9px 12px; border: 1px solid #e2e8f0;">EN 1303 / DIN 18252</td>
         <td style="padding: 9px 12px; border: 1px solid #e2e8f0;">33mm height teardrop core; requires dual-clutch emergency function.</td>
       </tr>
-      <tr style="background: #f8fafc;">
+      <tr style="background: #0f172a; color: #ffffff;">
         <td style="padding: 9px 12px; border: 1px solid #e2e8f0; font-weight: 700;">Thumbturn</td>
         <td style="padding: 9px 12px; border: 1px solid #e2e8f0;">室内旋转旋钮 / 手扭</td>
         <td style="padding: 9px 12px; border: 1px solid #e2e8f0;">ANSI A156.36 / JIS A4702</td>
@@ -51,7 +51,7 @@ A standardized bilingual reference dictionary designed for global locksmiths, ha
         <td style="padding: 9px 12px; border: 1px solid #e2e8f0;">ANSI Deadbolt standard</td>
         <td style="padding: 9px 12px; border: 1px solid #e2e8f0;">Flat blade (4.5mm or 2.2mm) connecting outside cylinder to deadbolt cam.</td>
       </tr>
-      <tr style="background: #f8fafc;">
+      <tr style="background: #0f172a; color: #ffffff;">
         <td style="padding: 9px 12px; border: 1px solid #e2e8f0; font-weight: 700;">Spindle (Square Bar)</td>
         <td style="padding: 9px 12px; border: 1px solid #e2e8f0;">执手联动方轴 / 连杆</td>
         <td style="padding: 9px 12px; border: 1px solid #e2e8f0;">7mm (FR) / 8mm (DIN) / 9mm (Fire)</td>
@@ -63,7 +63,7 @@ A standardized bilingual reference dictionary designed for global locksmiths, ha
         <td style="padding: 9px 12px; border: 1px solid #e2e8f0;">Architectural Cover 260x65mm</td>
         <td style="padding: 9px 12px; border: 1px solid #e2e8f0;">Conceals legacy screw holes and door paint scars during retrofit upgrade.</td>
       </tr>
-      <tr style="background: #f8fafc;">
+      <tr style="background: #0f172a; color: #ffffff;">
         <td style="padding: 9px 12px; border: 1px solid #e2e8f0; font-weight: 700;">Strike Plate & Box</td>
         <td style="padding: 9px 12px; border: 1px solid #e2e8f0;">门框锁扣板与防尘扣盒</td>
         <td style="padding: 9px 12px; border: 1px solid #e2e8f0;">ANSI / DIN strike standards</td>

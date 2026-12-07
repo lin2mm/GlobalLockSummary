@@ -205,7 +205,7 @@ slug: "euro-locks-overview.html"
             <td style="padding: 10px 12px; border: 1px solid #e2e8f0; color: #16a34a; font-weight: 600;">No (Down-lever unlatch)</td>
             <td style="padding: 10px 12px; border: 1px solid #e2e8f0;">Depth 20mm min; verify complete deadbolt throw</td>
           </tr>
-          <tr style="background: #f8fafc;">
+          <tr style="background: #0f172a; color: #ffffff;">
             <td style="padding: 10px 12px; border: 1px solid #e2e8f0; font-weight: 600;">2. Euro Profile Multipoint Lock</td>
             <td style="padding: 10px 12px; border: 1px solid #e2e8f0;">Internal motor unit rotates key/thumbturn to lock cam only</td>
             <td style="padding: 10px 12px; border: 1px solid #e2e8f0;">1.5 N.m minimum (to overcome multi-point linkage binding)</td>
@@ -219,7 +219,7 @@ slug: "euro-locks-overview.html"
             <td style="padding: 10px 12px; border: 1px solid #e2e8f0; color: #dc2626; font-weight: 700;">Yes (Manual lift required)</td>
             <td style="padding: 10px 12px; border: 1px solid #e2e8f0;">Verify zero sagging in top/bottom roller pockets</td>
           </tr>
-          <tr style="background: #f8fafc;">
+          <tr style="background: #0f172a; color: #ffffff;">
             <td style="padding: 10px 12px; border: 1px solid #e2e8f0; font-weight: 600;">4. UK 5-Lever Mortice Lock</td>
             <td style="padding: 10px 12px; border: 1px solid #e2e8f0;">No exposed cylinder; add-on clamp motor incompatible; requires full replacement</td>
             <td style="padding: 10px 12px; border: 1px solid #e2e8f0;">2.0 N.m minimum (heavy lever spring pack)</td>
@@ -233,7 +233,7 @@ slug: "euro-locks-overview.html"
             <td style="padding: 10px 12px; border: 1px solid #e2e8f0; color: #16a34a; font-weight: 600;">No (Down-lever unlatch)</td>
             <td style="padding: 10px 12px; border: 1px solid #e2e8f0;">Pocket depth 20mm min; smooth strike chamfer</td>
           </tr>
-          <tr style="background: #f8fafc;">
+          <tr style="background: #0f172a; color: #ffffff;">
             <td style="padding: 10px 12px; border: 1px solid #e2e8f0; font-weight: 600;">6. Swiss Round Profile (RZ 22mm)</td>
             <td style="padding: 10px 12px; border: 1px solid #e2e8f0;">Specialized 22mm collar clamp ring; or modular replacement cylinder</td>
             <td style="padding: 10px 12px; border: 1px solid #e2e8f0;">1.2 N.m minimum (Swiss round frictional torque)</td>

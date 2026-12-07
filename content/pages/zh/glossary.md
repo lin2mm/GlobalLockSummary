@@ -27,7 +27,7 @@ lang: "zh"
         <td style="padding: 9px 12px; border: 1px solid #e2e8f0;">DIN 18251 / ANSI A156.13</td>
         <td style="padding: 9px 12px; border: 1px solid #e2e8f0;">安装于门扇内部暗槽；需要精准对齐方轴孔位与 PZ 中心距。</td>
       </tr>
-      <tr style="background: #f8fafc;">
+      <tr style="background: #0f172a; color: #ffffff;">
         <td style="padding: 9px 12px; border: 1px solid #e2e8f0; font-weight: 700;">Rim Lock / Deadlatch</td>
         <td style="padding: 9px 12px; border: 1px solid #e2e8f0;">表面安装外装锁 / 夜闩</td>
         <td style="padding: 9px 12px; border: 1px solid #e2e8f0;">AS 4145.2 / BS 3621</td>
@@ -39,7 +39,7 @@ lang: "zh"
         <td style="padding: 9px 12px; border: 1px solid #e2e8f0;">EN 1303 / DIN 18252</td>
         <td style="padding: 9px 12px; border: 1px solid #e2e8f0;">33mm 高水滴外形；后装智能锁强依赖双向离合应急功能。</td>
       </tr>
-      <tr style="background: #f8fafc;">
+      <tr style="background: #0f172a; color: #ffffff;">
         <td style="padding: 9px 12px; border: 1px solid #e2e8f0; font-weight: 700;">Thumbturn</td>
         <td style="padding: 9px 12px; border: 1px solid #e2e8f0;">室内旋转旋钮 / 手扭</td>
         <td style="padding: 9px 12px; border: 1px solid #e2e8f0;">ANSI A156.36 / JIS A4702</td>
@@ -51,7 +51,7 @@ lang: "zh"
         <td style="padding: 9px 12px; border: 1px solid #e2e8f0;">ANSI Deadbolt 标准</td>
         <td style="padding: 9px 12px; border: 1px solid #e2e8f0;">连接室外锁芯与锁舌转盘的金属扁条（4.5mm 或 2.2mm 厚度）。</td>
       </tr>
-      <tr style="background: #f8fafc;">
+      <tr style="background: #0f172a; color: #ffffff;">
         <td style="padding: 9px 12px; border: 1px solid #e2e8f0; font-weight: 700;">Spindle (Square Bar)</td>
         <td style="padding: 9px 12px; border: 1px solid #e2e8f0;">执手联动方轴 / 连杆</td>
         <td style="padding: 9px 12px; border: 1px solid #e2e8f0;">7mm (法标) / 8mm (德标) / 9mm (防火)</td>
@@ -63,7 +63,7 @@ lang: "zh"
         <td style="padding: 9px 12px; border: 1px solid #e2e8f0;">工规修饰板 260x65mm</td>
         <td style="padding: 9px 12px; border: 1px solid #e2e8f0;">用于覆盖旧机械锁拆除后残留的旧孔位与油漆痕迹（如 ADP-10）。</td>
       </tr>
-      <tr style="background: #f8fafc;">
+      <tr style="background: #0f172a; color: #ffffff;">
         <td style="padding: 9px 12px; border: 1px solid #e2e8f0; font-weight: 700;">Strike Plate & Box</td>
         <td style="padding: 9px 12px; border: 1px solid #e2e8f0;">门框锁扣板与防尘扣盒</td>
         <td style="padding: 9px 12px; border: 1px solid #e2e8f0;">ANSI / DIN 扣板标准</td>

@@ -35,7 +35,7 @@ function jsonLd(obj) {
 export function layout(opts) {
   const {
     title, description, lang = 'en', path, baseUrl, site, body,
-    breadcrumbs = [], alternates = [], jsonLdBlocks = [], extraHead = '', toc = '',
+    breadcrumbs = [], alternates = [], jsonLdBlocks = [], extraHead = '', toc = '', buildMeta = '',
   } = opts;
 
   const url = `${baseUrl}/${path}`.replace(/([^:])\/{2,}/g, '$1/');
@@ -142,6 +142,7 @@ ${alternates.map((a) => `  <link rel="alternate" hreflang="${esc(a.lang)}" href=
   <meta name="twitter:card" content="summary">
   <meta name="robots" content="index,follow,max-image-preview:large">
   <meta name="generator" content="GlobalLockSummary build">
+  <meta name="build" content="${esc(buildMeta || "")}">
   <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="/assets/css/site.css">
   <link rel="alternate" type="application/json" title="Machine-readable lock catalog" href="/data/catalog.json">

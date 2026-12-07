@@ -206,7 +206,7 @@ slug: "euro-locks-overview.html"
             <td style="padding: 10px 12px; border: 1px solid #e2e8f0; color: #16a34a; font-weight: 600;">否 (下压即开)</td>
             <td style="padding: 10px 12px; border: 1px solid #e2e8f0;">盒深 ≥20mm；确认方舌完全伸出无干涉</td>
           </tr>
-          <tr style="background: #f8fafc;">
+          <tr style="background: #0f172a; color: #ffffff;">
             <td style="padding: 10px 12px; border: 1px solid #e2e8f0; font-weight: 600;">2. 欧标锁芯 + 抬把手多点锁</td>
             <td style="padding: 10px 12px; border: 1px solid #e2e8f0;">内侧夹持锁芯；电机仅驱动锁芯凸轮上锁/解锁</td>
             <td style="padding: 10px 12px; border: 1px solid #e2e8f0;">≥ 1.5 N·m (联动机构在多点咬合时阻力偏大)</td>
@@ -220,7 +220,7 @@ slug: "euro-locks-overview.html"
             <td style="padding: 10px 12px; border: 1px solid #e2e8f0; color: #dc2626; font-weight: 700;">是 (必须人工抬把手)</td>
             <td style="padding: 10px 12px; border: 1px solid #e2e8f0;">检查顶部与底部钩舌/滚轮扣盒无下沉卡阻</td>
           </tr>
-          <tr style="background: #f8fafc;">
+          <tr style="background: #0f172a; color: #ffffff;">
             <td style="padding: 10px 12px; border: 1px solid #e2e8f0; font-weight: 600;">4. 英国 5 拨杆防盗插芯锁</td>
             <td style="padding: 10px 12px; border: 1px solid #e2e8f0;">无外露锁芯；传统后装电机无法夹持，需整体换锁</td>
             <td style="padding: 10px 12px; border: 1px solid #e2e8f0;">≥ 2.0 N·m (杠杆重型弹簧与 20mm 方舌)</td>
@@ -234,7 +234,7 @@ slug: "euro-locks-overview.html"
             <td style="padding: 10px 12px; border: 1px solid #e2e8f0; color: #16a34a; font-weight: 600;">否 (下压把手)</td>
             <td style="padding: 10px 12px; border: 1px solid #e2e8f0;">盒深 ≥20mm；配合北欧斜舌平滑倒角</td>
           </tr>
-          <tr style="background: #f8fafc;">
+          <tr style="background: #0f172a; color: #ffffff;">
             <td style="padding: 10px 12px; border: 1px solid #e2e8f0; font-weight: 600;">6. 瑞士圆柱锁芯 (RZ Ø22 mm)</td>
             <td style="padding: 10px 12px; border: 1px solid #e2e8f0;">专用 22mm 圆环夹紧套套住锁芯；或更换模块化替换芯</td>
             <td style="padding: 10px 12px; border: 1px solid #e2e8f0;">≥ 1.2 N·m (瑞士标准圆柱摩擦阻力)</td>

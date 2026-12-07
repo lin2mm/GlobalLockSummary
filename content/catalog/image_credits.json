@@ -1,0 +1,58 @@
+[
+  {
+    "id": "ref-nuki-ultra-bench",
+    "targetFile": "assets/img/competitors/own/nuki-4-pro-annotated.svg",
+    "product": "Nuki Smart Lock 4.0 Pro",
+    "caption": {
+      "zh": "Nuki 4.0 Pro 台架结构标注图",
+      "en": "Nuki 4.0 Pro Bench Schematic"
+    },
+    "sourceUrl": "https://nuki.io/en/smart-lock-pro/",
+    "sourceName": "Nuki Official Technical Specifications & Laboratory Bench",
+    "owner": "Nuki Home Solutions GmbH / Bench Vector Illustration",
+    "capturedDate": "2026-09-16",
+    "license": "CC BY 4.0 Reference Quote"
+  },
+  {
+    "id": "ref-tedee-pro-bench",
+    "targetFile": "assets/img/competitors/own/tedee-pro-annotated.svg",
+    "product": "Tedee PRO",
+    "caption": {
+      "zh": "Tedee PRO 台架结构标注图",
+      "en": "Tedee PRO Bench Schematic"
+    },
+    "sourceUrl": "https://tedee.com/product-info/tedee-pro/",
+    "sourceName": "Tedee Official Hardware Specifications & Laboratory Bench",
+    "owner": "Tedee Sp. z o.o. / Bench Vector Illustration",
+    "capturedDate": "2026-09-16",
+    "license": "CC BY 4.0 Reference Quote"
+  },
+  {
+    "id": "ref-danalock-v3-bench",
+    "targetFile": "assets/img/competitors/own/danalock-v3-annotated.svg",
+    "product": "Danalock V3",
+    "caption": {
+      "zh": "Danalock V3 台架结构标注图",
+      "en": "Danalock V3 Bench Schematic"
+    },
+    "sourceUrl": "https://danalock.com/products/danalock-v3-smart-lock/",
+    "sourceName": "Danalock V3 Technical Sheet & Laboratory Bench",
+    "owner": "Poly-Control ApS / SALTO / Bench Vector Illustration",
+    "capturedDate": "2026-09-16",
+    "license": "CC BY 4.0 Reference Quote"
+  },
+  {
+    "id": "ref-yale-linus-l2-bench",
+    "targetFile": "assets/img/competitors/own/yale-linus-l2-annotated.svg",
+    "product": "Yale Linus L2",
+    "caption": {
+      "zh": "Yale Linus L2 台架结构标注图",
+      "en": "Yale Linus L2 Bench Schematic"
+    },
+    "sourceUrl": "https://www.yalehome.com/uk/en/products/smart-products/smart-locks/yale-linus-smart-lock-l2",
+    "sourceName": "Yale Home UK Official Datasheet & Laboratory Bench",
+    "owner": "ASSA ABLOY Group / Bench Vector Illustration",
+    "capturedDate": "2026-09-16",
+    "license": "CC BY 4.0 Reference Quote"
+  }
+]

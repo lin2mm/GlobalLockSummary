@@ -29,7 +29,7 @@ lang: "en"
 ## Key Hardware Specifications
 
 <table style="width: 100%; border-collapse: collapse; font-size: 0.86rem; margin-bottom: 24px;">
-  <tr style="background: #f1f5f9;">
+  <tr style="background: #0f172a; color: #ffffff;">
     <th style="padding: 8px 10px; border: 1px solid #cbd5e1; text-align: left;">Category</th>
     <th style="padding: 8px 10px; border: 1px solid #cbd5e1; text-align: left;">Specification</th>
     <th style="padding: 8px 10px; border: 1px solid #cbd5e1; text-align: left;">Engineering Analysis</th>

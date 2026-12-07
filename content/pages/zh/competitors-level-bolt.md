@@ -29,7 +29,7 @@ lang: "zh"
 ## 核心硬件参数一览
 
 <table style="width: 100%; border-collapse: collapse; font-size: 0.86rem; margin-bottom: 24px;">
-  <tr style="background: #f1f5f9;">
+  <tr style="background: #0f172a; color: #ffffff;">
     <th style="padding: 8px 10px; border: 1px solid #cbd5e1; text-align: left;">参数类别</th>
     <th style="padding: 8px 10px; border: 1px solid #cbd5e1; text-align: left;">规格指标</th>
     <th style="padding: 8px 10px; border: 1px solid #cbd5e1; text-align: left;">工程取舍与设计解读</th>
