@@ -13983,11 +13983,11 @@
   },
   {
     "id": "UK-02",
-    "candidateId": "au_lane_security_deadbolt",
+    "candidateId": "yale_bs3621_5_lever_mortice",
     "familyId": "uk-5-lever-mortice",
     "title": {
       "zh": "Yale 经典英标 5 拨杆插芯防盗锁 (BS 3621 待核)",
-      "en": "Yale British Standard 5-Lever Mortice Deadlock (BS 3621, Pending)"
+      "en": "Yale British Standard 5-Lever Mortice Deadlock (Pending)"
     },
     "region": "United Kingdom (BS 3621)",
     "regionCode": "oc",
@@ -14184,7 +14184,7 @@
     "featuresZh": "主要观察：Bunnings 澳洲最普及零售死锁/60mm背距；主要风险：扁平尾轴打滑；最低验证：开合各3次。",
     "featuresEn": "Engineering field note: AU-39 mechanism verification & retrofit compliance.",
     "sourceUrl": "未获取",
-    "sourceTitle": "待核 (Pending field verification)",
+    "sourceTitle": "待核",
     "status": "needs-review"
   },
   {
@@ -16612,6 +16612,9 @@
       "gearboxSpecEn": "Recommended gear reduction ratio 120:1 to 180:1; planetary metal gearbox"
     },
     "featuresZh": "主要观察：Bunnings 澳洲最普及零售死锁/60mm背距；主要风险：扁平尾轴打滑；最低验证：开合各3次。",
-    "featuresEn": "Engineering field note: AU-39 mechanism verification & retrofit compliance."
+    "featuresEn": "Engineering field note: AU-39 mechanism verification & retrofit compliance.",
+    "sourceUrl": "https://www.bunnings.com.au",
+    "sourceTitle": "Bunnings Australia",
+    "status": "R1"
   }
 ]
