@@ -22,6 +22,10 @@ lang: "en"
   </p>
 </div>
 
+<div class="page-key-takeaway" style="background: #f8fafc; border-left: 4px solid #2563eb; border-radius: 0 6px 6px 0; padding: 12px 16px; margin-bottom: 20px; font-size: 0.9rem; font-weight: 600; color: #1e293b; box-shadow: 0 1px 2px rgba(0,0,0,0.03);">
+  [Key Takeaway]: Access machine-readable JSON mirrors and CSV templates for automated pipelines and offline engineering evaluation.
+</div>
+
 <h2 id="available-datasets">1. Core Dataset Download Directory</h2>
 
 <div style="overflow-x: auto; margin-bottom: 28px;">

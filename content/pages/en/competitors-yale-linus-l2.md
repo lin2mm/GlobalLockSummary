@@ -45,6 +45,25 @@ lang: "en"
   </ul>
 </div>
 
+<h2 id="installation-and-accessories">2. Installation Mechanics & Accessories</h2>
+
+<div style="background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 8px; padding: 18px 20px; margin-bottom: 24px;">
+  <p style="font-size: 0.88rem; color: #1e293b; margin-top: 0; margin-bottom: 10px;">
+    <b>Mounting Mechanics: </b>Key-turn retrofit over existing Euro key (clamp fastening requires ≥3mm projection)
+  </p>
+  <div style="font-size: 0.84rem; font-weight: 700; color: #475569; margin-bottom: 6px;">
+    📦 In-the-Box Official Content (Source: Official User Manual):
+  </div>
+  <ul style="font-size: 0.85rem; color: #334155; line-height: 1.7; margin: 0; padding-left: 20px;">
+    <li>Yale Linus L2 vertical aluminum chassis</li><li>Dedicated rechargeable Li-ion battery pack (USB-C)</li><li>Quick-mount Euro backplate (clamp and adhesive dual mode)</li><li>Yale Dot NFC credential token</li><li>Drive spindle adapter sleeves and mounting screws</li>
+  </ul>
+</div>
+
+<div style="background: #f1f5f9; border: 1px dashed #94a3b8; border-radius: 8px; padding: 16px; margin-bottom: 24px; text-align: center;">
+  <span style="font-size: 0.85rem; color: #64748b; font-weight: 600;">
+    📷 Hardware Photography: [No Own Photo Available] (Respecting copyright, no 3rd-party media copied; see official site)
+  </span>
+</div>
 <h2 id="version-iterations">2. Version Iteration History</h2>
 
 <div style="background: #ffffff; border: 1px solid #e2e8f0; border-radius: 8px; padding: 18px 20px; margin-bottom: 24px;">

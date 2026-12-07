@@ -45,6 +45,25 @@ lang: "zh"
   </ul>
 </div>
 
+<h2 id="installation-and-accessories">2. 安装方式与原厂配件清单</h2>
+
+<div style="background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 8px; padding: 18px 20px; margin-bottom: 24px;">
+  <p style="font-size: 0.88rem; color: #1e293b; margin-top: 0; margin-bottom: 10px;">
+    <b>后装机械方式：</b>保留原欧标锁芯，夹持原有物理钥匙柄 (需锁芯内侧凸出 ≥ 3mm 时螺丝紧固)
+  </p>
+  <div style="font-size: 0.84rem; font-weight: 700; color: #475569; margin-bottom: 6px;">
+    📦 官方出厂包装清单 (来源: 官方支持与包装规格说明)：
+  </div>
+  <ul style="font-size: 0.85rem; color: #334155; line-height: 1.7; margin: 0; padding-left: 20px;">
+    <li>Yale Linus L2 纵向铝合金锁具主体</li><li>专属可充放电双电芯锂电池包 (USB-C 充电)</li><li>欧标锁芯快装底板 (螺栓夹持与背胶双模式)</li><li>Yale Dot NFC 近场感应标签</li><li>机械轴心适配件与固定螺丝包</li>
+  </ul>
+</div>
+
+<div style="background: #f1f5f9; border: 1px dashed #94a3b8; border-radius: 8px; padding: 16px; margin-bottom: 24px; text-align: center;">
+  <span style="font-size: 0.85rem; color: #64748b; font-weight: 600;">
+    📷 实物照片拍摄：【暂无自有实物照】(严格遵守版权，不转存第三方媒体图片；可查看官方原厂图)
+  </span>
+</div>
 <h2 id="version-iterations">2. 版本迭代历史</h2>
 
 <div style="background: #ffffff; border: 1px solid #e2e8f0; border-radius: 8px; padding: 18px 20px; margin-bottom: 24px;">

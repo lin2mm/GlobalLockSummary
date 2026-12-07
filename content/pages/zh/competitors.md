@@ -12,6 +12,11 @@ lang: "zh"
   <span style="font-size: 0.82rem; color: #64748b; font-family: ui-monospace, monospace;">COMPETITORS-BENCHMARK &middot; CC BY 4.0</span>
 </div>
 
+<div class="step-nav-header" style="background: #0f172a; color: #ffffff; padding: 8px 16px; border-radius: 6px; margin-bottom: 16px; display: flex; justify-content: space-between; align-items: center; font-size: 0.82rem;">
+  <span style="font-weight: 700; color: #38bdf8;">第 0 步 / 共 7 步 (研发闭环流程)</span>
+  <a href="/zh/site-map" style="color: #cbd5e1; text-decoration: underline;">查看全站 7 步地图 →</a>
+</div>
+
 <div class="overview-header" style="background: #0f172a; color: #ffffff; padding: 24px; border-radius: 8px; margin-bottom: 24px;">
   <div style="display: inline-block; padding: 3px 8px; background: #1e293b; border: 1px solid #334155; border-radius: 4px; font-size: 0.72rem; font-weight: 700; color: #38bdf8; text-transform: uppercase; margin-bottom: 10px;">
     Hardware Teardown &middot; 竞品方案横评
@@ -20,6 +25,16 @@ lang: "zh"
   <p style="margin: 0; font-size: 0.94rem; color: #cbd5e1; line-height: 1.5; max-width: 820px;">
     研发后装智能锁前，必须先看成熟先驱如何解决空间、动力与锁体兼容性矛盾。本页提炼欧美四大核心品牌在物理公差、固定夹持与动力学上的关键取舍。
   </p>
+</div>
+
+<div style="background: #f8fafc; border: 1.5px solid #64748b; border-radius: 8px; padding: 14px 18px; margin-bottom: 20px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px;">
+  <div>
+    <span style="font-weight: 700; color: #0f172a; font-size: 0.92rem;">📈 查阅主流品牌企业规模与市场公开信号：</span>
+    <span style="font-size: 0.82rem; color: #475569;">官方披露营收增长、出货量、融资事件及欧洲市场测算（不设主观营收排名）</span>
+  </div>
+  <a href="/zh/market-signals" style="padding: 6px 14px; background: #0f172a; color: #ffffff; text-decoration: none; border-radius: 4px; font-size: 0.82rem; font-weight: 700;">
+    查看公开信号 →
+  </a>
 </div>
 
 <div style="background: #f0fdf4; border: 1.5px solid #22c55e; border-radius: 8px; padding: 14px 18px; margin-bottom: 20px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px;">
@@ -40,6 +55,10 @@ lang: "zh"
   <a href="/zh/competitors-timeline" style="padding: 6px 14px; background: #2563eb; color: #ffffff; text-decoration: none; border-radius: 4px; font-size: 0.82rem; font-weight: 700;">
     查看代际时间线 →
   </a>
+</div>
+
+<div class="page-key-takeaway" style="background: #f8fafc; border-left: 4px solid #2563eb; border-radius: 0 6px 6px 0; padding: 12px 16px; margin-bottom: 20px; font-size: 0.9rem; font-weight: 600; color: #1e293b; box-shadow: 0 1px 2px rgba(0,0,0,0.03);">
+  【本页重点】：掌握全球 8 大标杆品牌代际演进与结构选型，重点对比免换芯夹钥匙与换专用锁芯的工程利弊。
 </div>
 
 <h2 id="comparison-table">1. 四大品牌最新旗舰型号横向参数矩阵</h2>
@@ -190,7 +209,7 @@ lang: "zh"
   <div style="background: #ffffff; border: 1px solid #cbd5e1; border-radius: 8px; padding: 16px; text-align: center;">
     <img src="/assets/img/competitors/battery-compare-2022.zh.svg" alt="2022 标称续航对比图" style="max-width: 100%; height: auto;"/>
     <p style="font-size: 0.82rem; color: #64748b; margin-top: 8px; margin-bottom: 0;">
-      注：Tedee 原文正文声称最长达 12 个月，表格标为 6-10 个月。所有电池续航均为厂商理想自述，未计入冬季低温衰减或高阻力多点锁工况。
+      注：Tedee 原文正文对可充电电池通称最长12个月，表格标为 6-10 个月。所有电池续航均为厂商理想自述，未计入冬季低温衰减或高阻力多点锁工况。
     </p>
   </div>
 </div>
@@ -217,7 +236,7 @@ lang: "zh"
       <td style="padding: 8px; border: 1px solid #e2e8f0; font-weight: 600;">标称扭矩 (厂商自述)</td>
       <td style="padding: 8px; border: 1px solid #e2e8f0;">1.5 N·m (原文声称实测 1.2 N·m)</td>
       <td style="padding: 8px; border: 1px solid #e2e8f0;">≥ 1.2 N·m</td>
-      <td style="padding: 8px; border: 1px solid #e2e8f0;">1.8 N·m (文章称可达 1.5–2.0 N·m)</td>
+      <td style="padding: 8px; border: 1px solid #e2e8f0;">1.8 N·m (文章称可达 1.5 N·m)</td>
       <td style="padding: 8px; border: 1px solid #e2e8f0;">1.5 N·m (文章称实测 1.2 N·m)</td>
     </tr>
     <tr>
@@ -243,3 +262,9 @@ lang: "zh"
     </tr>
   </tbody>
 </table>
+
+
+<div class="step-nav-footer" style="display: flex; justify-content: space-between; align-items: center; margin-top: 36px; padding-top: 18px; border-top: 2px solid #e2e8f0; font-size: 0.88rem;">
+  <span></span>
+  <a href="/zh/design-guide" style="padding: 8px 16px; background: #2563eb; color: #ffffff; text-decoration: none; border-radius: 6px; font-weight: 600;">下一步: 1. 认锁体 (3类锁型+排他红线) &rarr;</a>
+</div>

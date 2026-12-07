@@ -14,6 +14,15 @@ lang: "en"
     </p>
   </div>
 
+<div class="step-nav-header" style="background: #0f172a; color: #ffffff; padding: 8px 16px; border-radius: 6px; margin-bottom: 16px; display: flex; justify-content: space-between; align-items: center; font-size: 0.82rem;">
+  <span style="font-weight: 700; color: #38bdf8;">Step 1 of 7 (R&D Pipeline)</span>
+  <a href="/en/site-map" style="color: #cbd5e1; text-decoration: underline;">View Full Pipeline &rarr;</a>
+</div>
+
+<div class="page-key-takeaway" style="background: #f8fafc; border-left: 4px solid #2563eb; border-radius: 0 6px 6px 0; padding: 12px 16px; margin-bottom: 20px; font-size: 0.9rem; font-weight: 600; color: #1e293b; box-shadow: 0 1px 2px rgba(0,0,0,0.03);">
+  [Key Takeaway]: Establish retrofit feasibility rules across Euro, US, and Japanese locks while avoiding non-retrofit fire and egress exclusions.
+</div>
+
   <!-- Branch 1: Identify Lock -->
   <section class="guide-branch" id="branch-1" style="margin-bottom: 32px; border-bottom: 1px solid #e2e8f0; padding-bottom: 24px;">
     <h2 style="font-size: 1.1rem; color: #0f172a; border-left: 4px solid #2563eb; padding-left: 10px; margin-bottom: 12px;">
@@ -338,7 +347,7 @@ lang: "en"
           </tr>
           <tr>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-weight: 600;">EN 16867 Mechatronic Cylinders</td>
-            <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">Voluntary standard <a href="/en/retrofit-index#node-7" target="_blank" rel="noopener noreferrer" aria-label="opens in a new tab" style="color: #2563eb; text-decoration: underline; font-weight: 600; font-size: 0.80rem; margin-left: 6px;">↗</a></td>
+            <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">Voluntary standard <a href="/en/retrofit-index#s7" target="_blank" rel="noopener noreferrer" aria-label="opens in a new tab" style="color: #2563eb; text-decoration: underline; font-weight: 600; font-size: 0.80rem; margin-left: 6px;">↗</a></td>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">Mechatronic cylinder durability, physical attack resistance, and credential security</td>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0; color: #475569;">Voluntary benchmark</td>
           </tr>
@@ -363,4 +372,10 @@ lang: "en"
     </details>
   </section>
 
+</div>
+
+
+<div class="step-nav-footer" style="display: flex; justify-content: space-between; align-items: center; margin-top: 36px; padding-top: 18px; border-top: 2px solid #e2e8f0; font-size: 0.88rem;">
+  <a href="/en/competitors" style="padding: 8px 16px; background: #f1f5f9; color: #0f172a; text-decoration: none; border-radius: 6px; font-weight: 600; border: 1px solid #cbd5e1;">&larr; Previous Step</a>
+  <a href="/en/dimension-reference" style="padding: 8px 16px; background: #2563eb; color: #ffffff; text-decoration: none; border-radius: 6px; font-weight: 600;">Next: 2. Dimension Specs &rarr;</a>
 </div>

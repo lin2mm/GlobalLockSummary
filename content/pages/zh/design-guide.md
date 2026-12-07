@@ -14,6 +14,15 @@ lang: "zh"
     </p>
   </div>
 
+<div class="step-nav-header" style="background: #0f172a; color: #ffffff; padding: 8px 16px; border-radius: 6px; margin-bottom: 16px; display: flex; justify-content: space-between; align-items: center; font-size: 0.82rem;">
+  <span style="font-weight: 700; color: #38bdf8;">第 1 步 / 共 7 步 (研发闭环流程)</span>
+  <a href="/zh/site-map" style="color: #cbd5e1; text-decoration: underline;">查看全站 7 步地图 →</a>
+</div>
+
+<div class="page-key-takeaway" style="background: #f8fafc; border-left: 4px solid #2563eb; border-radius: 0 6px 6px 0; padding: 12px 16px; margin-bottom: 20px; font-size: 0.9rem; font-weight: 600; color: #1e293b; box-shadow: 0 1px 2px rgba(0,0,0,0.03);">
+  【本页重点】：确立欧标、美标、日标三大主流锁体改装判定逻辑，坚决避开英式 5 拨杆与防火逃生门排他红线。
+</div>
+
   <!-- 分支 1：先认锁 -->
   <section class="guide-branch" id="branch-1" style="margin-bottom: 32px; border-bottom: 1px solid #e2e8f0; padding-bottom: 24px;">
     <h2 style="font-size: 1.1rem; color: #0f172a; border-left: 4px solid #2563eb; padding-left: 10px; margin-bottom: 12px;">
@@ -308,37 +317,37 @@ lang: "zh"
         <tbody>
           <tr>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-weight: 600;">RED + EN 18031 (网络安全)</td>
-            <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">2025 年 8 月起全面强制 <a href="/zh/retrofit-index#node-7" target="_blank" rel="noopener noreferrer" aria-label="在新标签页打开" style="color: #2563eb; text-decoration: underline; font-weight: 600; font-size: 0.80rem; margin-left: 6px;">↗</a></td>
+            <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">2025 年 8 月起全面强制 <a href="/zh/retrofit-index#s7" target="_blank" rel="noopener noreferrer" aria-label="在新标签页打开" style="color: #2563eb; text-decoration: underline; font-weight: 600; font-size: 0.80rem; margin-left: 6px;">↗</a></td>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">物联网设备无线网络安全、隐私数据保护与防欺诈</td>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0; color: #166534;">强制性 CE 准入</td>
           </tr>
           <tr>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-weight: 600;">欧盟 CRA (网络韧性法案) I 类</td>
-            <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">报告义务 2026-09-11；全面适用 2027-12-11 <a href="/zh/retrofit-index#node-7" target="_blank" rel="noopener noreferrer" aria-label="在新标签页打开" style="color: #2563eb; text-decoration: underline; font-weight: 600; font-size: 0.80rem; margin-left: 6px;">↗</a></td>
+            <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">报告义务 2026-09-11；全面适用 2027-12-11 <a href="/zh/retrofit-index#s7" target="_blank" rel="noopener noreferrer" aria-label="在新标签页打开" style="color: #2563eb; text-decoration: underline; font-weight: 600; font-size: 0.80rem; margin-left: 6px;">↗</a></td>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">漏洞全生命周期管理、软件 SBOM、24h 漏洞强制上报</td>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0; color: #166534;">强制性欧盟法规</td>
           </tr>
           <tr>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-weight: 600;">欧盟电池法案 (可更换要求)</td>
-            <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">2027-02-18 起强制生效 <a href="/zh/retrofit-index#node-7" target="_blank" rel="noopener noreferrer" aria-label="在新标签页打开" style="color: #2563eb; text-decoration: underline; font-weight: 600; font-size: 0.80rem; margin-left: 6px;">↗</a></td>
+            <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">2027-02-18 起强制生效 <a href="/zh/retrofit-index#s7" target="_blank" rel="noopener noreferrer" aria-label="在新标签页打开" style="color: #2563eb; text-decoration: underline; font-weight: 600; font-size: 0.80rem; margin-left: 6px;">↗</a></td>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">便携式电池必须由最终用户使用市售通用工具轻松拆卸与更换</td>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0; color: #166534;">结构设计必须预留电池仓</td>
           </tr>
           <tr>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-weight: 600;">电池运输与电气安全</td>
-            <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">长期现行基准 <a href="/zh/retrofit-index#node-7" target="_blank" rel="noopener noreferrer" aria-label="在新标签页打开" style="color: #2563eb; text-decoration: underline; font-weight: 600; font-size: 0.80rem; margin-left: 6px;">↗</a></td>
+            <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">长期现行基准 <a href="/zh/retrofit-index#s7" target="_blank" rel="noopener noreferrer" aria-label="在新标签页打开" style="color: #2563eb; text-decoration: underline; font-weight: 600; font-size: 0.80rem; margin-left: 6px;">↗</a></td>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">UN 38.3 锂电池运输安全，IEC 62133-2 电芯与电池组安全认证</td>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0; color: #166534;">全球通行必备</td>
           </tr>
           <tr>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-weight: 600;">Matter 生态准入路径</td>
-            <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">生态准入要求 <a href="/zh/retrofit-index#node-6" target="_blank" rel="noopener noreferrer" aria-label="在新标签页打开" style="color: #2563eb; text-decoration: underline; font-weight: 600; font-size: 0.80rem; margin-left: 6px;">↗</a></td>
+            <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">生态准入要求 <a href="/zh/retrofit-index#s6" target="_blank" rel="noopener noreferrer" aria-label="在新标签页打开" style="color: #2563eb; text-decoration: underline; font-weight: 600; font-size: 0.80rem; margin-left: 6px;">↗</a></td>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">Matter-over-Thread 设备必须先通过 Thread 协议互操作认证</td>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0; color: #1d4ed8;">CSA 联盟规范</td>
           </tr>
           <tr>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-weight: 600;">EN 16867 电子机电锁芯标准</td>
-            <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">自愿性标准 <a href="/zh/retrofit-index#node-7" target="_blank" rel="noopener noreferrer" aria-label="在新标签页打开" style="color: #2563eb; text-decoration: underline; font-weight: 600; font-size: 0.80rem; margin-left: 6px;">↗</a></td>
+            <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">自愿性标准 <a href="/zh/retrofit-index#s7" target="_blank" rel="noopener noreferrer" aria-label="在新标签页打开" style="color: #2563eb; text-decoration: underline; font-weight: 600; font-size: 0.80rem; margin-left: 6px;">↗</a></td>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">机电锁芯环境耐受、机械防破坏等级与钥匙卡片加密强度</td>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0; color: #475569;">自愿性认证</td>
           </tr>
@@ -363,4 +372,10 @@ lang: "zh"
     </details>
   </section>
 
+</div>
+
+
+<div class="step-nav-footer" style="display: flex; justify-content: space-between; align-items: center; margin-top: 36px; padding-top: 18px; border-top: 2px solid #e2e8f0; font-size: 0.88rem;">
+  <a href="/zh/competitors" style="padding: 8px 16px; background: #f1f5f9; color: #0f172a; text-decoration: none; border-radius: 6px; font-weight: 600; border: 1px solid #cbd5e1;">&larr; 上一步</a>
+  <a href="/zh/dimension-reference" style="padding: 8px 16px; background: #2563eb; color: #ffffff; text-decoration: none; border-radius: 6px; font-weight: 600;">下一步: 2. 查尺寸 (安装包络与公差) &rarr;</a>
 </div>

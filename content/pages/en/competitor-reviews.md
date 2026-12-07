@@ -12,6 +12,10 @@ lang: "en"
   <span style="font-size: 0.82rem; color: #64748b; font-family: ui-monospace, monospace;">REVIEWS-INDEX &middot; CC BY 4.0</span>
 </div>
 
+<div class="page-key-takeaway" style="background: #f8fafc; border-left: 4px solid #2563eb; border-radius: 0 6px 6px 0; padding: 12px 16px; margin-bottom: 20px; font-size: 0.9rem; font-weight: 600; color: #1e293b; box-shadow: 0 1px 2px rgba(0,0,0,0.03);">
+  [Key Takeaway]: Curated index of 15 external teardowns and lab audits for multi-source triangulation, never as certified official specifications.
+</div>
+
 <div class="overview-header" style="background: #0f172a; color: #ffffff; padding: 24px; border-radius: 8px; margin-bottom: 24px;">
   <div style="display: inline-block; padding: 3px 8px; background: #1e293b; border: 1px solid #334155; border-radius: 4px; font-size: 0.72rem; font-weight: 700; color: #38bdf8; text-transform: uppercase; margin-bottom: 10px;">
     Curated Literature Index &middot; Multi-Source Triangulation

@@ -12,6 +12,11 @@ lang: "en"
   <span style="font-size: 0.82rem; color: #64748b; font-family: ui-monospace, monospace;">COMPETITORS-BENCHMARK &middot; CC BY 4.0</span>
 </div>
 
+<div class="step-nav-header" style="background: #0f172a; color: #ffffff; padding: 8px 16px; border-radius: 6px; margin-bottom: 16px; display: flex; justify-content: space-between; align-items: center; font-size: 0.82rem;">
+  <span style="font-weight: 700; color: #38bdf8;">Step 0 of 7 (R&D Pipeline)</span>
+  <a href="/en/site-map" style="color: #cbd5e1; text-decoration: underline;">View Full Pipeline &rarr;</a>
+</div>
+
 <div class="overview-header" style="background: #0f172a; color: #ffffff; padding: 24px; border-radius: 8px; margin-bottom: 24px;">
   <div style="display: inline-block; padding: 3px 8px; background: #1e293b; border: 1px solid #334155; border-radius: 4px; font-size: 0.72rem; font-weight: 700; color: #38bdf8; text-transform: uppercase; margin-bottom: 10px;">
     Hardware Teardown &middot; Competitors Benchmark
@@ -20,6 +25,16 @@ lang: "en"
   <p style="margin: 0; font-size: 0.94rem; color: #cbd5e1; line-height: 1.5; max-width: 820px;">
     Before architecting a new retrofit lock, examine how pioneer brands resolved spatial constraints, powertrain torque, and cylinder compatibility. Here are the core trade-offs.
   </p>
+</div>
+
+<div style="background: #f8fafc; border: 1.5px solid #64748b; border-radius: 8px; padding: 14px 18px; margin-bottom: 20px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px;">
+  <div>
+    <span style="font-weight: 700; color: #0f172a; font-size: 0.92rem;">📈 View Enterprise Scale & Public Market Signals:</span>
+    <span style="font-size: 0.82rem; color: #475569;">Verified corporate revenue growth, deployments, and European macro estimates</span>
+  </div>
+  <a href="/en/market-signals" style="padding: 6px 14px; background: #0f172a; color: #ffffff; text-decoration: none; border-radius: 4px; font-size: 0.82rem; font-weight: 700;">
+    View Public Signals &rarr;
+  </a>
 </div>
 
 <div style="background: #f0fdf4; border: 1.5px solid #22c55e; border-radius: 8px; padding: 14px 18px; margin-bottom: 20px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px;">
@@ -40,6 +55,10 @@ lang: "en"
   <a href="/en/competitors-timeline" style="padding: 6px 14px; background: #2563eb; color: #ffffff; text-decoration: none; border-radius: 4px; font-size: 0.82rem; font-weight: 700;">
     View Iteration Timeline &rarr;
   </a>
+</div>
+
+<div class="page-key-takeaway" style="background: #f8fafc; border-left: 4px solid #2563eb; border-radius: 0 6px 6px 0; padding: 12px 16px; margin-bottom: 20px; font-size: 0.9rem; font-weight: 600; color: #1e293b; box-shadow: 0 1px 2px rgba(0,0,0,0.03);">
+  [Key Takeaway]: Evaluate generational evolution across 8 premier brands, focusing on key-turn vs dedicated cylinder retrofit trade-offs.
 </div>
 
 <h2 id="comparison-table">1. Flagship Models Engineering Specification Matrix</h2>
@@ -217,7 +236,7 @@ lang: "en"
       <td style="padding: 8px; border: 1px solid #e2e8f0; font-weight: 600;">Nominal Torque (Claimed)</td>
       <td style="padding: 8px; border: 1px solid #e2e8f0;">1.5 N·m (Article claimed 1.2 N·m tested)</td>
       <td style="padding: 8px; border: 1px solid #e2e8f0;">≥ 1.2 N·m</td>
-      <td style="padding: 8px; border: 1px solid #e2e8f0;">1.8 N·m (Article claimed up to 1.5–2.0 N·m)</td>
+      <td style="padding: 8px; border: 1px solid #e2e8f0;">1.8 N·m (Article claimed up to 1.5 N·m)</td>
       <td style="padding: 8px; border: 1px solid #e2e8f0;">1.5 N·m (Article claimed 1.2 N·m tested)</td>
     </tr>
     <tr>
@@ -243,3 +262,9 @@ lang: "en"
     </tr>
   </tbody>
 </table>
+
+
+<div class="step-nav-footer" style="display: flex; justify-content: space-between; align-items: center; margin-top: 36px; padding-top: 18px; border-top: 2px solid #e2e8f0; font-size: 0.88rem;">
+  <span></span>
+  <a href="/en/design-guide" style="padding: 8px 16px; background: #2563eb; color: #ffffff; text-decoration: none; border-radius: 6px; font-weight: 600;">Next: 1. Identify Lock &rarr;</a>
+</div>

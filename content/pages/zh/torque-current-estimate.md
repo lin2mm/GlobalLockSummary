@@ -11,6 +11,11 @@ slug: "torque-current-estimate.html"
   <span style="font-size: 0.82rem; color: #64748b; font-family: ui-monospace, monospace;">POWERTRAIN-MODEL · CC BY 4.0</span>
 </div>
 
+<div class="step-nav-header" style="background: #0f172a; color: #ffffff; padding: 8px 16px; border-radius: 6px; margin-bottom: 16px; display: flex; justify-content: space-between; align-items: center; font-size: 0.82rem;">
+  <span style="font-weight: 700; color: #38bdf8;">第 3 步 / 共 7 步 (研发闭环流程)</span>
+  <a href="/zh/site-map" style="color: #cbd5e1; text-decoration: underline;">查看全站 7 步地图 →</a>
+</div>
+
 <div class="overview-header" style="background: #0f172a; color: #ffffff; padding: 24px 24px; border-radius: 8px; margin-bottom: 24px;">
   <div style="display: inline-block; padding: 3px 8px; background: #1e293b; border: 1px solid #334155; border-radius: 4px; font-size: 0.72rem; font-weight: 700; color: #38bdf8; text-transform: uppercase; margin-bottom: 10px;">
     Engineering Hypothesis · 工程假设理论推算模型
@@ -19,6 +24,10 @@ slug: "torque-current-estimate.html"
   <p style="margin: 0; font-size: 0.94rem; color: #cbd5e1; line-height: 1.5; max-width: 820px;">
     本子页详细记录后装智能锁电机与传动机构的选型计算逻辑。本页所有推导数值<b>全量标定为 工程假设（理论推算）</b>，仅为硬件选型与电源供电方案提供量级参考，不作为绝对实测保证。
   </p>
+</div>
+
+<div class="page-key-takeaway" style="background: #f8fafc; border-left: 4px solid #2563eb; border-radius: 0 6px 6px 0; padding: 12px 16px; margin-bottom: 20px; font-size: 0.9rem; font-weight: 600; color: #1e293b; box-shadow: 0 1px 2px rgba(0,0,0,0.03);">
+  【本页重点】：建立电机在不同电池电压下的转速-扭矩-电流推导模型，预留足够过载储备以防门扇形变卡死。
 </div>
 
 <h2 id="derivation-formula">1. 动力学理论推导公式与基准假设</h2>
@@ -136,4 +145,10 @@ slug: "torque-current-estimate.html"
 
 <div style="margin-top: 24px; padding: 12px 16px; background: #f1f5f9; border-radius: 6px; font-size: 0.84rem; color: #475569;">
   相关设计分支：<a href="/zh/design-guide#branch-3" style="color: #2563eb; text-decoration: underline;">分支 3: 动力基准与力矩指标</a> · <a href="/zh/design-guide#branch-4" style="color: #2563eb; text-decoration: underline;">分支 4: 电机驱动与减速比</a> · <a href="/zh/sources-confidence" style="color: #2563eb; text-decoration: underline;">数据可信度分级体系</a>
+</div>
+
+
+<div class="step-nav-footer" style="display: flex; justify-content: space-between; align-items: center; margin-top: 36px; padding-top: 18px; border-top: 2px solid #e2e8f0; font-size: 0.88rem;">
+  <a href="/zh/dimension-reference" style="padding: 8px 16px; background: #f1f5f9; color: #0f172a; text-decoration: none; border-radius: 6px; font-weight: 600; border: 1px solid #cbd5e1;">&larr; 上一步</a>
+  <a href="/zh/state-sensing" style="padding: 8px 16px; background: #2563eb; color: #ffffff; text-decoration: none; border-radius: 6px; font-weight: 600;">下一步: 4. 配传感与门框 &rarr;</a>
 </div>

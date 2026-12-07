@@ -12,6 +12,11 @@ lang: "en"
   <span style="font-size: 0.82rem; color: #64748b; font-family: ui-monospace, monospace;">AUDIT-LOG &middot; CC BY 4.0</span>
 </div>
 
+<div class="step-nav-header" style="background: #0f172a; color: #ffffff; padding: 8px 16px; border-radius: 6px; margin-bottom: 16px; display: flex; justify-content: space-between; align-items: center; font-size: 0.82rem;">
+  <span style="font-weight: 700; color: #38bdf8;">Step 6 of 7 (R&D Pipeline)</span>
+  <a href="/en/site-map" style="color: #cbd5e1; text-decoration: underline;">View Full Pipeline &rarr;</a>
+</div>
+
 <div class="overview-header" style="background: #0f172a; color: #ffffff; padding: 24px; border-radius: 8px; margin-bottom: 24px;">
   <div style="display: inline-block; padding: 3px 8px; background: #1e293b; border: 1px solid #334155; border-radius: 4px; font-size: 0.72rem; font-weight: 700; color: #f59e0b; text-transform: uppercase; margin-bottom: 10px;">
     Engineering Transparency &middot; Honest Gaps
@@ -40,6 +45,10 @@ lang: "en"
     <div style="font-size: 1.6rem; font-weight: 800; color: #475569;">3</div>
     <div style="font-size: 0.82rem; font-weight: 600; color: #64748b;">4. OEM Factory Confirmation</div>
   </div>
+</div>
+
+<div class="page-key-takeaway" style="background: #f8fafc; border-left: 4px solid #2563eb; border-radius: 0 6px 6px 0; padding: 12px 16px; margin-bottom: 20px; font-size: 0.9rem; font-weight: 600; color: #1e293b; box-shadow: 0 1px 2px rgba(0,0,0,0.03);">
+  [Key Takeaway]: Maintain an open audit of unverified technical items and field tolerances to sustain rigorous engineering accuracy.
 </div>
 
 <h2 id="open-items-table">Four-Category Breakdown Table</h2>
@@ -96,4 +105,10 @@ lang: "en"
   <a href="#feedback" style="display: inline-block; padding: 8px 16px; background: #0f172a; color: #fff; text-decoration: none; border-radius: 4px; font-size: 0.84rem; font-weight: 600;">
     Jump to On-Page Feedback &darr;
   </a>
+</div>
+
+
+<div class="step-nav-footer" style="display: flex; justify-content: space-between; align-items: center; margin-top: 36px; padding-top: 18px; border-top: 2px solid #e2e8f0; font-size: 0.88rem;">
+  <a href="/en/drive-protection" style="padding: 8px 16px; background: #f1f5f9; color: #0f172a; text-decoration: none; border-radius: 6px; font-weight: 600; border: 1px solid #cbd5e1;">&larr; Previous Step</a>
+  <span></span>
 </div>

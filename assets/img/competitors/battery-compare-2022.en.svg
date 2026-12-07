@@ -17,7 +17,7 @@
     <!-- Tedee PRO -->
     <text x="160" y="102" text-anchor="end" fill="#1e3a8a" font-weight="600">Tedee PRO (Built-in 3000mAh)</text>
     <rect x="170" y="88" width="340" height="20" rx="4" fill="#2563eb"/>
-    <text x="520" y="103" fill="#1e3a8a" font-weight="bold">6 - 10 months (Up to 12 mos in text)</text>
+    <text x="520" y="103" fill="#1e3a8a" font-weight="bold">6 - 10 months (Up to 12 mos general claim in text)</text>
 
     <!-- Yale Linus -->
     <text x="160" y="142" text-anchor="end" fill="#0f172a" font-weight="600">Yale Linus L1 (4x AA Alkaline)</text>
