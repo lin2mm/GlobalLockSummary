@@ -184,6 +184,7 @@ ${alternates.map((a) => `  <link rel="alternate" hreflang="${esc(a.lang)}" href=
       <nav aria-label="${esc(site.footer.resourcesLabel[lang] || 'Resources')}">
         <p class="site-footer__title">${esc(site.footer.resourcesLabel[lang] || 'Resources')}</p>
         <ul class="site-footer__list">
+          <li><a href="/zh/data.html">数据与下载 (Data Hub)</a></li>
           <li><a href="/data/catalog.json">catalog.json</a></li>
           <li><a href="/llms.txt">llms.txt</a></li>
           <li><a href="/sitemap.xml">sitemap.xml</a></li>
