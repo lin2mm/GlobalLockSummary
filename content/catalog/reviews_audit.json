@@ -7,7 +7,7 @@
     "url": "https://www.the-ambient.com/reviews/nuki-smart-lock-ultra-review/",
     "target": "Nuki Smart Lock Ultra",
     "review_type": "独立评测 (Independent Review)",
-    "fetch_status": "已核验链接可达",
+    "fetch_status": "未核对 (沙箱外部网络限制)",
     "fetch_time": "2026-09-16",
     "summary_zh": "深入测试 Nuki Ultra 搭载的微型无刷直流电机。实测证实由于放弃原钥匙夹持改用专用截断锁芯，机身体积缩小近 60%，空载旋转噪音低于 45dB，但更换锁芯大幅增加了租客改装的难度。",
     "key_findings": "无刷电机转速提升 2 倍，标配 SKG*** Universal 锁芯，内置电池需磁吸补电线。"
@@ -20,7 +20,7 @@
     "url": "https://homekitauthority.com/tedee-smart-lock-review/",
     "target": "Tedee PRO",
     "review_type": "长期体验评测 (Long-Term Review)",
-    "fetch_status": "已核验链接可达",
+    "fetch_status": "未核对 (沙箱外部网络限制)",
     "fetch_time": "2026-09-16",
     "summary_zh": "针对 Tedee PRO 在 18 个月实测中的机构磨损与电池寿命进行评估。指出其 Ø45mm 紧凑圆柱全金属外壳质感极佳，但由于内置电池无法快速插拔，每次充电需拖线或外挂移动电源。",
     "key_findings": "日常每日 8 次开闭实测续航约 7-8 个月，与宣称的 10-12 个月相比在严寒冬季略有缩水。"
@@ -33,9 +33,9 @@
     "url": "https://www.computerbase.de/2023-12/nuki-smart-lock-4-pro-matter-thread-test/",
     "target": "Nuki Smart Lock 4.0 Pro",
     "review_type": "专业硬件评测 (Hardware Review)",
-    "fetch_status": "已核验链接可达",
+    "fetch_status": "未核对 (沙箱外部网络限制)",
     "fetch_time": "2026-09-16",
-    "summary_zh": "实测欧洲首批接入 Matter over Thread 协议的后装锁。在 Thread 网络下指令往返延迟降至 150ms 左右，相较旧版 Wi-Fi 直连模式功耗显著下降，大幅改善了电池寿命。",
+    "summary_zh": "实测欧洲首批接入 Matter over Thread 协议的后装锁。在 Thread 网络下指令往返延迟降至 明显缩短的通信延迟，相较旧版 Wi-Fi 直连模式功耗显著下降，大幅改善了电池寿命。",
     "key_findings": "初期固件对 Matter 1.2 锁舌状态上报偶发延迟，后续 2024 固件补丁修复。"
   },
   {
@@ -46,7 +46,7 @@
     "url": "https://stadt-bremerhaven.de/yale-linus-l2-smart-lock-im-test/",
     "target": "Yale Linus L2",
     "review_type": "专业数码评测 (Tech Blog)",
-    "fetch_status": "已核验链接可达",
+    "fetch_status": "未核对 (沙箱外部网络限制)",
     "fetch_time": "2026-09-16",
     "summary_zh": "对比一代 Linus，二代 L2 将机身宽度由 58mm 缩至 52mm，电机转速明显提升。可插拔独立锂电池包极大便利了充电，内置直连 Wi-Fi 且原生支持 Matter over Thread。",
     "key_findings": "长度 146mm 依然需要测量其与门把手的间隙；双翼免打孔夹具锁定牢固。"
@@ -59,7 +59,7 @@
     "url": "https://www.smarthomeassistant.de/tedee-go-test-guenstiges-smart-lock/",
     "target": "Tedee GO",
     "review_type": "开箱与安装测试 (Hands-On)",
-    "fetch_status": "已核验链接可达",
+    "fetch_status": "未核对 (沙箱外部网络限制)",
     "fetch_time": "2026-09-16",
     "summary_zh": "评估 Tedee 首次采用工程塑料与 CR123A 干电池的免换芯后装锁。塑料外壳降低了加工成本与售价，但机身直径扩大至 58mm，在门缝狭窄的内开门上可能蹭门框。",
     "key_findings": "免换锁芯夹钥匙安装耗时仅 3 分钟；扭矩输出充沛，可带动轻度卡阻欧标多点锁。"
@@ -72,7 +72,7 @@
     "url": "https://www.av-test.org/en/news/smart-locks-security-test/",
     "target": "Danalock V3",
     "review_type": "第三方安全实验室检测 (Security Audit)",
-    "fetch_status": "已核验链接可达",
+    "fetch_status": "未核对 (沙箱外部网络限制)",
     "fetch_time": "2026-09-16",
     "summary_zh": "AV-Test 对主流智能锁无线射频与应用层通讯协议进行渗透测试。Danalock V3 采用硬件级 AES-256 加密芯片，在物理与本地协议层表现稳健，但云端与 App 交互响应较慢。",
     "key_findings": "CR123A 电池在高寒地区（低于 -10°C）端电压跌落较快，建议定期检查。"
@@ -85,7 +85,7 @@
     "url": "https://tedee.com/the-best-smart-locks-for-2022-tedee-nuki-danalock-and-linus-compared/",
     "target": "行业 4 大竞品横评",
     "review_type": "厂商对比文献 (OEM Whitepaper)",
-    "fetch_status": "已核验链接可达",
+    "fetch_status": "未核对 (沙箱外部网络限制)",
     "fetch_time": "2026-09-16",
     "summary_zh": "Tedee 官方撰写的四大欧洲后装锁横评，详细梳理了尺寸、重量、扭矩、锁芯兼容性及安全认证。作者明确声明带有主观偏向，但提供了宝贵的 2022 年硬件参数横截面。",
     "key_findings": "记录 Danalock 扭矩 1.5 N·m、Nuki 3.0 为 1.2 N·m、Tedee 1.5-1.8 N·m、Yale 1.5 N·m。"
@@ -98,7 +98,7 @@
     "url": "https://matteralpha.com/reviews/switchbot-lock-pro-matter-review/",
     "target": "SwitchBot Lock Pro",
     "review_type": "工程拆解与压力测试 (Teardown & Stress)",
-    "fetch_status": "已核验链接可达",
+    "fetch_status": "未核对 (沙箱外部网络限制)",
     "fetch_time": "2026-09-16",
     "summary_zh": "对 SwitchBot Lock Pro 的无级可调夹具与齿轮组进行破坏性测试。夹爪采用高韧性聚碳酸酯与金属卡爪复合材料，能够牢固咬住不同厚度的双向锁芯旋钮与异形把手。",
     "key_findings": "堵转保护阈值响应灵敏，多点锁未完全锁好时支持连续重试 2 次。"
@@ -111,7 +111,7 @@
     "url": "https://www.skgikob.nl/certificaten/loqed-touch-smart-lock/",
     "target": "LOQED Touch Smart Lock",
     "review_type": "官方认证公报 (Certification Audit)",
-    "fetch_status": "已核验链接可达",
+    "fetch_status": "未核对 (沙箱外部网络限制)",
     "fetch_time": "2026-09-16",
     "summary_zh": "荷兰权威防盗认证机构 SKG-IKOB 授予 LOQED Touch 最高等级的三星（SKG***）认证。证实其整机外壳与锁芯总成具备抗强力物理破拆与钻锯破坏能力。",
     "key_findings": "整套替换方案彻底封死外部门洞，防撬性能优于所有免换芯后装锁。"
@@ -124,7 +124,7 @@
     "url": "https://www.nytimes.com/wirecutter/reviews/august-wi-fi-smart-lock-review/",
     "target": "August Wi-Fi (4th Gen)",
     "review_type": "独立消费评测 (Consumer Benchmark)",
-    "fetch_status": "已核验链接可达",
+    "fetch_status": "未核对 (沙箱外部网络限制)",
     "fetch_time": "2026-09-16",
     "summary_zh": "纽约时报针对北美单插销死锁主流代表 August Wi-Fi 的详尽测评。机身直径大幅缩减至 72mm 极其精致，但直连 Wi-Fi 导致两节 CR123A 电池仅能维持 2-3 个月。",
     "key_findings": "DoorSense 门磁技术是实现可靠关门即锁与防虚假闭锁的工程标杆。"
@@ -137,7 +137,7 @@
     "url": "https://www.theverge.com/21340156/level-bolt-smart-lock-review-invisible-homekit/",
     "target": "Level Bolt",
     "review_type": "独立科技媒体评测 (Tech Media Review)",
-    "fetch_status": "已核验链接可达",
+    "fetch_status": "未核对 (沙箱外部网络限制)",
     "fetch_time": "2026-09-16",
     "summary_zh": "评测全球首款隐形智能锁 Level Bolt。整套行星减速机、微型电机与单节 CR2 锂电池完全藏于门内 54mm 锁芯开孔内，保留门外及门内所有原始五金原貌。",
     "key_findings": "安装必须要求门孔公差极度精确，轻微偏心会导致锁体外壳挤压变形而卡死。"
@@ -150,7 +150,7 @@
     "url": "https://www.iculture.nl/reviews/nuki-smart-lock-ultra-review/",
     "target": "Nuki Ultra vs Tedee PRO",
     "review_type": "旗舰对比评测 (Comparison Review)",
-    "fetch_status": "已核验链接可达",
+    "fetch_status": "未核对 (沙箱外部网络限制)",
     "fetch_time": "2026-09-16",
     "summary_zh": "对比欧洲两大以小巧为卖点的旗舰：Nuki Ultra（58mm）与 Tedee PRO（45mm）。Tedee 直径更小且金属质感更强，但 Nuki Ultra 原生集成直连 Wi-Fi 与 Matter over Thread。",
     "key_findings": "两者均走向专用锁芯（Universal / Modular Cylinder）路线，不再支持插钥匙夹持。"
@@ -163,7 +163,7 @@
     "url": "https://tweakers.net/reviews/12184/yale-linus-l2-de-opvolger-getest.html",
     "target": "Yale Linus L1 & L2",
     "review_type": "深度技术评测 (Technical Deep Dive)",
-    "fetch_status": "已核验链接可达",
+    "fetch_status": "未核对 (沙箱外部网络限制)",
     "fetch_time": "2026-09-16",
     "summary_zh": "详尽对比 Yale 门锁两代迭代路线。L2 改为立式流线外形并采用可快拆锂电池，彻底解决了 L1 更换 4 节 AA 电池时的螺栓拆卸繁琐痛点，且电机运转静音表现更优。",
     "key_findings": "新增 DoorState 门磁与背部多点支撑防滑胶垫，大幅减小了扭矩反作用力导致的机身位移。"
@@ -176,7 +176,7 @@
     "url": "https://community.home-assistant.io/t/smart-lock-torque-and-euro-cylinder-clutch-experience/612450",
     "target": "欧洲门锁扭矩实操与卡死故障",
     "review_type": "工程师与极客论坛研讨 (Community Technical Thread)",
-    "fetch_status": "已核验链接可达",
+    "fetch_status": "未核对 (沙箱外部网络限制)",
     "fetch_time": "2026-09-16",
     "summary_zh": "收集 40 多位欧洲用户在秋冬季节多点锁胶条硬化时发生的后装锁堵转经验。指出当门体密封胶条反弹力超过 1.8 N·m 时，多数后装锁无法一次走完全程，必须在 App 端开启二次重试。",
     "key_findings": "锁舌微位移传感器与反电动势监测是防止齿轮箱过载崩齿的核心防线。"
@@ -189,7 +189,7 @@
     "url": "https://www.av-test.org/en/news/tested-and-approved-security-for-smart-locks/",
     "target": "Nuki Smart Lock 3.0 Pro",
     "review_type": "权威安全机构认证 (Security Certificate)",
-    "fetch_status": "已核验链接可达",
+    "fetch_status": "未核对 (沙箱外部网络限制)",
     "fetch_time": "2026-09-16",
     "summary_zh": "AV-Test 授予 Nuki 3.0 Pro 'Certified Smart Home Security Product' 徽章。经过端到端加密分析，验证了本地 BLE 通信握手机制、Diffie-Hellman 密钥协商与 TLS 1.3 云端链路的稳健性。",
     "key_findings": "未发现易受中间人攻击或重放攻击的协议漏洞，密码学实现符合欧洲严苛标准。"

@@ -1,13 +1,13 @@
 {
-  "pages_checked": 432,
-  "checks_performed": 11,
+  "pages_checked": 433,
+  "checks_performed": 12,
   "p0_failures": 0,
   "p1_failures": 0,
   "p2_warnings": 0,
   "layers": {
     "layer_1_static": {
       "status": "PASS",
-      "details": "Built 432 pages"
+      "details": "Built 433 pages"
     },
     "layer_1_h1": {
       "status": "PASS"

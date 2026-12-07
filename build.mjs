@@ -271,8 +271,9 @@ function rewriteNav(nav, lang = 'en') {
       label = isZh ? `${rawLabel} (${lpCount}步)` : `${rawLabel} (${lpCount} Steps)`;
       item.href = `/${lang}/#design-pipeline`;
     } else if (item.href.includes('index.html') && !item.href.includes('retrofit-index') && !item.href.includes('indigenous') && !item.href.includes('data-hub')) {
-      // 锁型总览 (全动态 74)
+      // 锁型总览 (全动态读取，指向独立图库页 /<lang>/locks/index.html)
       label = `${rawLabel} (${totalLocks})`;
+      item.href = `/${lang}/locks/index.html`;
       subItems = [
         { label: isZh ? `🇺🇸 北美标准板块 (${naCount}款)` : `🇺🇸 North America (${naCount})`, href: isZh ? '/zh/categories/na.html' : '/en/categories/na.html' },
         { label: isZh ? `🌎 拉美新兴板块 (${latamCount}款)` : `🌎 Latin America (${latamCount})`, href: isZh ? '/zh/categories/latam.html' : '/en/categories/latam.html' },
@@ -824,7 +825,7 @@ function lockPage(fam, lang) {
         <div class="lock-cluster-group" id="${c.id}" style="margin-top: 24px; padding-top: 12px; border-top: 1px dashed #cbd5e1;">
           <h3 style="margin: 0 0 14px; font-size: 1.05rem; font-weight: 800; color: #0B1D47; display: flex; align-items: center; justify-content: space-between;">
             <span>⌖ ${escapeHtml(c.name)}</span>
-            <span style="font-size: 0.72rem; font-weight: 600; color: #64748b; background: #f1f5f9; padding: 2px 8px; border-radius: 4px; border: 1px solid #e2e8f0;">${c.items.length} ${lang === 'zh' ? '款典型型号' : 'models'}</span>
+            <span style="font-size: 0.72rem; font-weight: 600; color: #64748b; background: #f1f5f9; padding: 2px 8px; border-radius: 4px; border: 1px solid #e2e8f0;">${c.items.length} ${lang === 'zh' ? '款典型型号' : (c.items.length === 1 ? 'model' : 'models')}</span>
           </h3>
           <div class="lock-detail-samples">
             ${cardsForCluster}
@@ -1490,16 +1491,16 @@ function galleryFragment(lang) {
       <div class="gallery-portal-card__body">
         <div style="display: flex; justify-content: space-between; align-items: baseline; gap: 6px; margin-bottom: 3px;">
           <h2 class="gallery-portal-card__name" style="margin: 0; font-size: 1.05rem; font-weight: 800; color: var(--th-bg, #0f172a); line-height: 1.3;">${escapeHtml(b.title)}</h2>
-          <span style="font-size: 0.70rem; color: #64748b; font-weight: 700; white-space: nowrap; background: #f1f5f9; padding: 2px 6px; border-radius: 4px; border: 1px solid var(--table-border, #e2e8f0);">${b.items.length} ${isZh ? '款' : 'models'}</span>
+          <span style="font-size: 0.70rem; color: #64748b; font-weight: 700; white-space: nowrap; background: #f1f5f9; padding: 2px 6px; border-radius: 4px; border: 1px solid var(--table-border, #e2e8f0);">${b.items.length} ${isZh ? '款' : (b.items.length === 1 ? 'model' : 'models')}</span>
         </div>
-        ${!isZh && b.titleEn ? `<div class="gallery-portal-card__suben" style="font-size: 0.74rem; font-weight: 600; color: #64748b; letter-spacing: 0.02em; margin-bottom: 6px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;" title="${escapeHtml(b.titleEn)}">${escapeHtml(b.titleEn)}</div>` : ''}
+        ${!isZh && b.standards ? `<div class="gallery-portal-card__suben" style="font-size: 0.74rem; font-weight: 600; color: #64748b; letter-spacing: 0.02em; margin-bottom: 6px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">Standards: ${escapeHtml(b.standards)}</div>` : ''}
         <div class="gallery-portal-card__baseline" style="color: #0B1D47; font-weight: 600; font-size: 0.82rem; line-height: 1.35; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; padding-top: 5px; border-top: 1px dashed var(--table-border, #e2e8f0);" title="${escapeHtml(b.hero.title.replace(/^[^：:]*[：:]/, '').trim())}">
           <span style="color: #64748b; font-weight: normal; font-size: 0.72rem;">${isZh ? '基准: ' : 'Baseline: '}</span>${escapeHtml(b.hero.title.replace(/^[^：:]*[：:]/, '').trim())}
         </div>
         ${['jp-kr', 'gcc', 'af-sa'].includes(b.code) ? `
           <div style="margin-top: 6px; padding-top: 4px; border-top: 1px dotted var(--table-border, #cbd5e1); font-size: 0.72rem; color: #b45309; display: flex; justify-content: space-between; align-items: center;">
             <span>${isZh ? '⚠️ 覆盖不足，欢迎补充' : 'Coverage limited, contributions welcome'}</span>
-            <span style="text-decoration: underline; font-weight: 600;">${isZh ? '反馈 →' : 'Feedback &rarr;'}</span>
+            <span style="text-decoration: underline; font-weight: 600; margin-left: 6px;">${isZh ? '反馈 →' : 'Feedback &rarr;'}</span>
           </div>` : ''}
       </div>
     </a>`;
@@ -1569,7 +1570,14 @@ function galleryFragment(lang) {
     </div>`;
   })();
 
+  const homeHeroHeader = `
+  <header class="home-hero" style="margin-bottom: 24px;">
+    <h1 style="font-size: 1.85rem; font-weight: 800; color: var(--th-bg, #0f172a); margin: 0 0 10px; line-height: 1.25;">${escapeHtml(h1Title)}</h1>
+    <p style="font-size: 0.95rem; color: #475569; margin: 0; line-height: 1.5; max-width: 860px;">${escapeHtml(h1Subtitle)}</p>
+  </header>`;
+
   return `
+  ${homeHeroHeader}
   ${flowBanner}
   <div class="gallery-wall gallery-wall--pure-portal">
     <div class="gallery-portal-section">
@@ -1819,12 +1827,12 @@ function build() {
           <a class="category-top-nav__back" href="${isZh ? '/zh/index.html' : '/en/index.html'}">
             ← ${isZh ? '返回全球 8 大板块' : 'Back to 8 Major Divisions'}
           </a>
-          <span class="category-top-nav__meta">${block.items.length} ${isZh ? '款实拍型号' : 'models'}</span>
+          <span class="category-top-nav__meta">${block.items.length} ${isZh ? '款实拍型号' : (block.items.length === 1 ? 'model' : 'models')}</span>
         </div>
         <div class="gallery-block__header">
           <div class="gallery-block__title-wrap">
             <h1 class="gallery-block__title">${escapeHtml(block.title)}</h1>
-            <span class="gallery-block__badge">${block.items.length} ${isZh ? '款实物样本' : 'models'}</span>
+            <span class="gallery-block__badge">${block.items.length} ${isZh ? '款实物样本' : (block.items.length === 1 ? 'model' : 'models')}</span>
           </div>
           <p class="gallery-block__subtitle">${escapeHtml(block.subtitle)}</p>
 

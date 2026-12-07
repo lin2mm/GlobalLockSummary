@@ -1,0 +1,16 @@
+Type,ID,URL,HTTP_Status,Page_Title_Or_Error
+review,rev-01,https://www.the-ambient.com/reviews/nuki-smart-lock-ultra-review/,ERROR,fetch failed
+review,rev-02,https://homekitauthority.com/tedee-smart-lock-review/,ERROR,fetch failed
+review,rev-03,https://www.computerbase.de/2023-12/nuki-smart-lock-4-pro-matter-thread-test/,ERROR,fetch failed
+review,rev-04,https://stadt-bremerhaven.de/yale-linus-l2-smart-lock-im-test/,ERROR,fetch failed
+review,rev-05,https://www.smarthomeassistant.de/tedee-go-test-guenstiges-smart-lock/,ERROR,fetch failed
+review,rev-06,https://www.av-test.org/en/news/smart-locks-security-test/,ERROR,fetch failed
+review,rev-07,https://tedee.com/the-best-smart-locks-for-2022-tedee-nuki-danalock-and-linus-compared/,ERROR,fetch failed
+review,rev-08,https://matteralpha.com/reviews/switchbot-lock-pro-matter-review/,ERROR,fetch failed
+review,rev-09,https://www.skgikob.nl/certificaten/loqed-touch-smart-lock/,ERROR,fetch failed
+review,rev-10,https://www.nytimes.com/wirecutter/reviews/august-wi-fi-smart-lock-review/,ERROR,fetch failed
+review,rev-11,https://www.theverge.com/21340156/level-bolt-smart-lock-review-invisible-homekit/,ERROR,fetch failed
+review,rev-12,https://www.iculture.nl/reviews/nuki-smart-lock-ultra-review/,ERROR,fetch failed
+review,rev-13,https://tweakers.net/reviews/12184/yale-linus-l2-de-opvolger-getest.html,ERROR,fetch failed
+review,rev-14,https://community.home-assistant.io/t/smart-lock-torque-and-euro-cylinder-clutch-experience/612450,ERROR,fetch failed
+review,rev-15,https://www.av-test.org/en/news/tested-and-approved-security-for-smart-locks/,ERROR,fetch failed
