@@ -45,25 +45,25 @@
         "href": "/en/competitors.html"
       },
       {
-        "label": "Lock Catalog (75)",
-        "href": "en/index.html"
+        "label": "Lock Catalog",
+        "href": "/en/index.html"
       },
       {
-        "label": "Field Records (41)",
-        "href": "en/field-issues.html"
+        "label": "Field Records",
+        "href": "/en/field-issues.html"
       },
       {
         "label": "Data & Sources",
         "href": "/en/sources-confidence.html"
       },
       {
-        "label": "Adapters (12)",
-        "href": "en/adapters.html"
+        "label": "Adapters",
+        "href": "/en/adapters.html"
       }
     ],
     "zh": [
       {
-        "label": "设计路径 (7步)",
+        "label": "设计路径",
         "href": "/zh/site-map.html"
       },
       {
@@ -71,20 +71,20 @@
         "href": "/zh/competitors.html"
       },
       {
-        "label": "锁型图库 (75)",
-        "href": "zh/index.html"
+        "label": "锁型图库",
+        "href": "/zh/index.html"
       },
       {
-        "label": "现场实录 (41)",
-        "href": "zh/field-issues.html"
+        "label": "现场实录",
+        "href": "/zh/field-issues.html"
       },
       {
         "label": "数据与来源",
         "href": "/zh/sources-confidence.html"
       },
       {
-        "label": "转接工具 (12)",
-        "href": "zh/adapters.html"
+        "label": "转接工具",
+        "href": "/zh/adapters.html"
       }
     ]
   },

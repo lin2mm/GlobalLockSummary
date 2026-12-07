@@ -100,7 +100,9 @@ export function applyLinkTargets(html, defaultTarget = "_blank", lang = "zh") {
   if (!defaultTarget) return html;
   const isZh = lang === "zh";
   const labelText = isZh ? "在新标签页打开" : "Opens in new tab";
-  return html.replace(/<a\b([^>]*?)>/gi, (match, attrs) => {
+  
+  // 1. Process standard <a>...</a> tags: append visually-hidden span
+  let result = html.replace(/<a\b([^>]*?)>([\s\S]*?)<\/a>/gi, (match, attrs, innerContent) => {
     const hrefMatch = attrs.match(/\bhref\s*=\s*["']([^"']*?)["']/i);
     if (!hrefMatch) return match;
     const href = hrefMatch[1].trim();
@@ -126,18 +128,21 @@ export function applyLinkTargets(html, defaultTarget = "_blank", lang = "zh") {
         return `rel="${parts.join(" ")}"`;
       });
     }
-    if (/\baria-label\s*=\s*["']([^"']*?)["']/i.test(newAttrs)) {
-      newAttrs = newAttrs.replace(/\baria-label\s*=\s*["']([^"']*?)["']/i, (m, oldAria) => {
-        if (!oldAria.includes(labelText)) {
-          return `aria-label="${oldAria} (${labelText})"`;
-        }
-        return m;
-      });
-    } else {
-      newAttrs += ` aria-label="${labelText}"`;
+
+    // Strip any destructive standalone aria-label
+    if (/\baria-label\s*=\s*["'](在新标签页打开|Opens in new tab)["']/i.test(newAttrs)) {
+      newAttrs = newAttrs.replace(/\s*\baria-label\s*=\s*["'](在新标签页打开|Opens in new tab)["']/i, '');
     }
-    return `<a${newAttrs}>`;
+
+    let newInner = innerContent;
+    if (!newInner.includes(labelText) && !newAttrs.includes(labelText)) {
+      newInner = `${innerContent}<span class="visually-hidden"> (${labelText})</span>`;
+    }
+
+    return `<a${newAttrs}>${newInner}</a>`;
   });
+
+  return result;
 }
 
 export function rebaseLinks(html, path) {
@@ -256,12 +261,15 @@ function rewriteNav(nav, lang = 'en') {
 
   const isZh = lang === 'zh';
 
+  const lpCount = (site.learningPath || []).length;
   return nav.map((item) => {
     let rawLabel = item.label.replace(/\s*\([\d\w+%/ -]+\)/g, '').trim();
     let label = rawLabel;
     let subItems = null;
 
-    if (item.href.includes('index.html') && !item.href.includes('retrofit-index') && !item.href.includes('indigenous') && !item.href.includes('data-hub')) {
+    if (item.href.includes('site-map.html') || item.href.includes('site-map')) {
+      label = isZh ? `${rawLabel} (${lpCount}步)` : `${rawLabel} (${lpCount} Steps)`;
+    } else if (item.href.includes('index.html') && !item.href.includes('retrofit-index') && !item.href.includes('indigenous') && !item.href.includes('data-hub')) {
       // 锁型总览 (全动态 74)
       label = `${rawLabel} (${totalLocks})`;
       subItems = [
@@ -1462,100 +1470,104 @@ function galleryFragment(lang) {
   const blocks = getGalleryBlocks(lang);
   if (!blocks.length) return '';
 
-  const portalCards = blocks.map((b, idx) => {
+  const coreCodes = ['europe5', 'na', 'uk-anz'];
+  const coreBlocks = blocks.filter(b => coreCodes.includes(b.code));
+  const extBlocks = blocks.filter(b => !coreCodes.includes(b.code));
+
+  const renderCard = (b, idx) => {
     const categoryUrl = `/${urlFor(lang, `categories/${b.code}.html`)}`;
     const idxBadge = idx + 1;
-    // 视觉注意力体系：Tier 1 核心基准高亮 vs 其它板块弱化
-    const isCoreTier1 = ['na', 'europe5', 'uk-anz', 'jp-kr'].includes(b.code);
+    const isCoreTier1 = coreCodes.includes(b.code);
     const cardClass = isCoreTier1 ? 'gallery-portal-card gallery-portal-card--core' : 'gallery-portal-card gallery-portal-card--secondary';
     const tierBadge = isCoreTier1 ? (isZh ? '<span class="portal-tier-pill portal-tier-pill--core">★ 核心加装基准</span>' : '<span class="portal-tier-pill portal-tier-pill--core">★ CORE BASELINE</span>') : '';
-    return `<a class="${cardClass}" href="${categoryUrl}" data-portal-target="${escapeHtml(b.code)}" target="_blank" rel="noopener noreferrer" aria-label="${isZh ? '在新标签页打开' : 'Opens in new tab'}">
+    return `<a class="${cardClass}" href="${categoryUrl}" data-portal-target="${escapeHtml(b.code)}" target="_blank" rel="noopener noreferrer">
       ${tierBadge}
-      <div class="gallery-portal-card__media" style="position: relative; overflow: hidden; background: #f8fafc;">
+      <div class="gallery-portal-card__media" style="position: relative; overflow: hidden; background: var(--table-zebra-bg, #f8fafc);">
         <img class="gallery-portal-card__img" src="${escapeHtml(b.hero.image)}" alt="${escapeHtml(b.title)}" loading="lazy" width="360" height="230" />
         <span class="gallery-portal-card__keyhint" title="${isZh ? '按数字键直达' : 'Press key'}">[${idxBadge}]</span>
       </div>
       <div class="gallery-portal-card__body">
         <div style="display: flex; justify-content: space-between; align-items: baseline; gap: 6px; margin-bottom: 3px;">
-          <h2 class="gallery-portal-card__name" style="margin: 0; font-size: 1.05rem; font-weight: 800; color: #0f172a; line-height: 1.3;">${escapeHtml(b.title)}</h2>
-          <span style="font-size: 0.70rem; color: #64748b; font-weight: 700; white-space: nowrap; background: #f1f5f9; padding: 2px 6px; border-radius: 4px; border: 1px solid #e2e8f0;">${b.items.length} ${isZh ? '款' : 'models'}</span>
+          <h2 class="gallery-portal-card__name" style="margin: 0; font-size: 1.05rem; font-weight: 800; color: var(--th-bg, #0f172a); line-height: 1.3;">${escapeHtml(b.title)}</h2>
+          <span style="font-size: 0.70rem; color: #64748b; font-weight: 700; white-space: nowrap; background: #f1f5f9; padding: 2px 6px; border-radius: 4px; border: 1px solid var(--table-border, #e2e8f0);">${b.items.length} ${isZh ? '款' : 'models'}</span>
         </div>
-        ${b.titleEn ? `<div class="gallery-portal-card__suben" style="font-size: 0.74rem; font-weight: 600; color: #64748b; letter-spacing: 0.02em; margin-bottom: 6px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;" title="${escapeHtml(b.titleEn)}">${escapeHtml(b.titleEn)}</div>` : ''}
-        <div class="gallery-portal-card__baseline" style="color: #0B1D47; font-weight: 600; font-size: 0.82rem; line-height: 1.35; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; padding-top: 5px; border-top: 1px dashed #e2e8f0;" title="${escapeHtml(b.hero.title.replace(/^[^：:]*[：:]/, '').trim())}">
+        ${!isZh && b.titleEn ? `<div class="gallery-portal-card__suben" style="font-size: 0.74rem; font-weight: 600; color: #64748b; letter-spacing: 0.02em; margin-bottom: 6px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;" title="${escapeHtml(b.titleEn)}">${escapeHtml(b.titleEn)}</div>` : ''}
+        <div class="gallery-portal-card__baseline" style="color: #0B1D47; font-weight: 600; font-size: 0.82rem; line-height: 1.35; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; padding-top: 5px; border-top: 1px dashed var(--table-border, #e2e8f0);" title="${escapeHtml(b.hero.title.replace(/^[^：:]*[：:]/, '').trim())}">
           <span style="color: #64748b; font-weight: normal; font-size: 0.72rem;">${isZh ? '基准: ' : 'Baseline: '}</span>${escapeHtml(b.hero.title.replace(/^[^：:]*[：:]/, '').trim())}
         </div>
         ${['jp-kr', 'gcc', 'af-sa'].includes(b.code) ? `
-          <div style="margin-top: 6px; padding-top: 4px; border-top: 1px dotted #cbd5e1; font-size: 0.72rem; color: #b45309; display: flex; justify-content: space-between; align-items: center;">
+          <div style="margin-top: 6px; padding-top: 4px; border-top: 1px dotted var(--table-border, #cbd5e1); font-size: 0.72rem; color: #b45309; display: flex; justify-content: space-between; align-items: center;">
             <span>${isZh ? '⚠️ 覆盖不足，欢迎补充' : 'Coverage limited, contributions welcome'}</span>
             <span style="text-decoration: underline; font-weight: 600;">${isZh ? '反馈 →' : 'Feedback &rarr;'}</span>
           </div>` : ''}
       </div>
     </a>`;
-  }).join('\n');
+  };
+
+  const coreCardsHtml = coreBlocks.map((b, i) => renderCard(b, i)).join('\n');
+  const extCardsHtml = extBlocks.map((b, i) => renderCard(b, coreBlocks.length + i)).join('\n');
+
+  const portalCards = `
+    <div style="margin-bottom: 16px;">
+      <div style="font-size: 0.94rem; font-weight: 700; color: var(--th-bg, #0f172a); margin-bottom: 12px; display: flex; align-items: center; justify-content: space-between;">
+        <span>★ ${isZh ? '核心后装研发基准板块 (欧洲为主)' : 'Core Retrofit Baseline Divisions'}</span>
+        <span style="font-size: 0.78rem; font-weight: normal; color: #64748b;">${isZh ? '重点覆盖欧标槽型、北美插销死锁与澳英多点联动' : 'Focusing on Euro DIN, North America Deadbolt, and ANZ/UK'}</span>
+      </div>
+      <div class="gallery-portal-grid">
+        ${coreCardsHtml}
+      </div>
+    </div>
+
+    <details class="extended-regions-details" style="margin-top: 24px; background: var(--table-zebra-bg, #f8fafc); border: 1px solid var(--table-border, #cbd5e1); border-radius: var(--radius, 8px); padding: 14px 18px;">
+      <summary style="font-size: 0.92rem; font-weight: 700; color: var(--th-bg, #0f172a); cursor: pointer; display: flex; align-items: center; justify-content: space-between; user-select: none;">
+        <span>🌐 ${isZh ? '更多地区 (扩展资料与非欧锁具库)' : 'Extended Geographic Divisions (Non-European Archive)'}</span>
+        <span style="font-size: 0.8rem; font-weight: normal; color: #2563eb;">${isZh ? '点击展开/收起日韩、东南亚、海湾、拉美、南亚 5 大板块' : 'Click to expand/collapse 5 regional divisions'}</span>
+      </summary>
+      <div style="margin-top: 16px;" class="gallery-portal-grid">
+        ${extCardsHtml}
+      </div>
+      <div style="margin-top: 14px; padding-top: 10px; border-top: 1px dashed var(--table-border, #cbd5e1); font-size: 0.82rem; text-align: right;">
+        <a href="/${lang}/extended-resources.html" style="color: #2563eb; font-weight: 600; text-decoration: underline;">${isZh ? '进入扩展资料库独立总览页 →' : 'View Extended Regional Archive Hub &rarr;'}</a>
+      </div>
+    </details>`;
 
   const h1Title = isZh ? '全球机械门锁开放知识库与实物图谱' : 'Open Knowledge Base & Visual Gallery of World Mechanical Door Locks';
   const h1Subtitle = isZh
     ? '面向智能锁研发与改造工程师的全球机械门锁图谱：真实门上实拍样本、关键公差尺寸、改装死穴排雷与标准开孔规范。'
     : 'Visual engineering catalog of global mechanical door locks for smart lock retrofit designers: authentic door-mounted reference photos, critical tolerances, and field pitfalls.';
 
-  const flowBanner = isZh ? `
-    <div class="home-engineer-flow" style="background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 8px; padding: 18px 20px; margin-bottom: 24px;">
-      <div style="font-size: 0.92rem; font-weight: 700; color: #0f172a; margin-bottom: 10px; display: flex; align-items: center; gap: 6px;">
-        🚀 <span>我要设计后装智能锁：</span>
+  const flowBanner = (() => {
+    const lp = site.learningPath || [];
+    const flowStepsHtml = lp.map(step => {
+      const stepTitle = isZh ? step.titleZh : step.titleEn;
+      const stepTarget = `/${lang}/${step.target}`;
+      return `<a href="${stepTarget}" style="padding: 8px 12px; background: var(--th-bg, #0f172a); color: var(--th-fg, #ffffff); text-decoration: none; border-radius: var(--radius, 6px); font-size: 0.82rem; font-weight: 600; display: inline-flex; align-items: center; gap: 6px;">
+        ${step.step}. ${escapeHtml(stepTitle)} &rarr;
+      </a>`;
+    }).join('\n        ');
+
+    return `<div class="home-engineer-flow" style="background: var(--table-zebra-bg, #f8fafc); border: 1px solid var(--table-border, #cbd5e1); border-radius: var(--radius, 8px); padding: 18px 20px; margin-bottom: 24px;">
+      <div style="font-size: 0.92rem; font-weight: 700; color: var(--th-bg, #0f172a); margin-bottom: 10px; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 10px;">
+        <span style="display: flex; align-items: center; gap: 6px;">🚀 <strong>${isZh ? '智能门锁后装研发 7 步标准闭环路径：' : 'Smart Lock Retrofit 7-Step Design Flow:'}</strong></span>
+        <a href="/${lang}/site-map.html" style="font-size: 0.82rem; color: #2563eb; font-weight: 600; text-decoration: underline;">${isZh ? '全站地图与索引树 →' : 'Site Map &amp; Index Tree &rarr;'}</a>
       </div>
-      <div style="display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 12px;">
-        <a href="/zh/competitors" style="padding: 8px 14px; background: #334155; color: #ffffff; text-decoration: none; border-radius: 6px; font-size: 0.84rem; font-weight: 600; display: inline-flex; align-items: center; gap: 6px;">
-          0. 先看竞品 (4大品牌) →
-        </a>
-        <a href="/zh/design-guide" style="padding: 8px 14px; background: #0f172a; color: #ffffff; text-decoration: none; border-radius: 6px; font-size: 0.84rem; font-weight: 600; display: inline-flex; align-items: center; gap: 6px;">
-          1. 认锁 (3类+1专项) →
-        </a>
-        <a href="/zh/measure" style="padding: 8px 16px; background: #2563eb; color: #ffffff; text-decoration: none; border-radius: 6px; font-size: 0.84rem; font-weight: 600; display: inline-flex; align-items: center; gap: 6px;">
-          2. 量尺寸 (量5个数) →
-        </a>
-        <a href="/zh/design-guide#branch-3" style="padding: 8px 16px; background: #0891b2; color: #ffffff; text-decoration: none; border-radius: 6px; font-size: 0.84rem; font-weight: 600; display: inline-flex; align-items: center; gap: 6px;">
-          3. 算扭矩 (动力基准) →
-        </a>
+      <div style="display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 12px;">
+        ${flowStepsHtml}
       </div>
-      <div style="display: flex; gap: 16px; font-size: 0.82rem; flex-wrap: wrap; border-top: 1px dashed #cbd5e1; padding-top: 10px;">
-        <span>🌳 全景索引：<a href="/zh/retrofit-index" style="color: #2563eb; font-weight: 600; text-decoration: underline;">改装设计全景索引树 (9大分支) →</a></span>
-        <span>📐 数据可信度：<a href="/zh/sources-confidence" style="color: #2563eb; font-weight: 600; text-decoration: underline;">A/B/C/D/E 5级分级规范 →</a></span>
-      </div>
-    </div>` : `
-    <div class="home-engineer-flow" style="background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 8px; padding: 18px 20px; margin-bottom: 24px;">
-      <div style="font-size: 0.92rem; font-weight: 700; color: #0f172a; margin-bottom: 10px; display: flex; align-items: center; gap: 6px;">
-        🚀 <span>Design a Retrofit Smart Lock:</span>
-      </div>
-      <div style="display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 12px;">
-        <a href="/en/competitors" style="padding: 8px 14px; background: #334155; color: #ffffff; text-decoration: none; border-radius: 6px; font-size: 0.84rem; font-weight: 600; display: inline-flex; align-items: center; gap: 6px;">
-          0. Competitors (4 Brands) &rarr;
-        </a>
-        <a href="/en/design-guide" style="padding: 8px 14px; background: #0f172a; color: #ffffff; text-decoration: none; border-radius: 6px; font-size: 0.84rem; font-weight: 600; display: inline-flex; align-items: center; gap: 6px;">
-          1. Identify Lock (3 Types + 1 Exclusion) &rarr;
-        </a>
-        <a href="/en/measure" style="padding: 8px 16px; background: #2563eb; color: #ffffff; text-decoration: none; border-radius: 6px; font-size: 0.84rem; font-weight: 600; display: inline-flex; align-items: center; gap: 6px;">
-          2. Measure 5 Dimensions &rarr;
-        </a>
-        <a href="/en/design-guide#branch-3" style="padding: 8px 16px; background: #0891b2; color: #ffffff; text-decoration: none; border-radius: 6px; font-size: 0.84rem; font-weight: 600; display: inline-flex; align-items: center; gap: 6px;">
-          3. Calculate Torque (Benchmarks) &rarr;
-        </a>
-      </div>
-      <div style="display: flex; gap: 16px; font-size: 0.82rem; flex-wrap: wrap; border-top: 1px dashed #cbd5e1; padding-top: 10px;">
-        <span>🌳 Architecture Tree: <a href="/en/retrofit-index" style="color: #2563eb; font-weight: 600; text-decoration: underline;">Retrofit Master Index (9 Branches) &rarr;</a></span>
-        <span>📐 Data Confidence: <a href="/en/sources-confidence" style="color: #2563eb; font-weight: 600; text-decoration: underline;">5-Tier Framework &rarr;</a></span>
+      <div style="display: flex; gap: 16px; font-size: 0.82rem; flex-wrap: wrap; border-top: 1px dashed var(--table-border, #cbd5e1); padding-top: 10px; align-items: center;">
+        <span>🌳 <a href="/${lang}/site-map.html" style="color: #2563eb; font-weight: 600; text-decoration: underline;">${isZh ? '全站地图 (可折叠索引树)' : 'Site Map &amp; Collapsible Tree'} →</a></span>
+        <span>🔍 <a href="/${lang}/search.html" style="color: #2563eb; font-weight: 600; text-decoration: underline;">${isZh ? '搜索工程规范与参数' : 'Search Specifications'} →</a></span>
+        <span>📐 <a href="/${lang}/sources-confidence.html" style="color: #2563eb; font-weight: 600; text-decoration: underline;">${isZh ? '来源可信度四档规范' : 'Source Confidence Standards'} →</a></span>
+        <span>📦 <a href="/${lang}/extended-resources.html" style="color: #475569; font-weight: 600; text-decoration: underline;">${isZh ? '非欧扩展资料库' : 'Extended Regional Archive'} →</a></span>
       </div>
     </div>`;
+  })();
 
-  return `<header class="home-hero" style="margin-bottom: 24px;">
-    <h1 style="font-size: 1.85rem; font-weight: 800; color: #0f172a; margin: 0 0 10px; line-height: 1.25;">${h1Title}</h1>
-    <p style="font-size: 0.95rem; color: #475569; margin: 0; line-height: 1.5; max-width: 860px;">${h1Subtitle}</p>
-  </header>
+  return `
   ${flowBanner}
   <div class="gallery-wall gallery-wall--pure-portal">
     <div class="gallery-portal-section">
-      <div class="gallery-portal-grid">
-        ${portalCards}
-      </div>
+      ${portalCards}
     </div>
   </div>
   <script src="/assets/js/portal-shortcuts.js" defer></script>`;
@@ -1653,7 +1665,13 @@ function build() {
 
       const isHomePage = slug === 'index.html';
       const hasLeadingH1 = html.trim().startsWith('<h1') || html.includes('<h1');
-      const bodyHtmlContent = isHomePage ? html : (hasLeadingH1 ? html : `<h1>${formatBilingualHeading(title)}</h1>\n${html}`);
+      // Ensure no invalid <p><header> nesting on home page
+      let cleanHtml = html;
+      if (isHomePage) {
+        cleanHtml = cleanHtml.replace(/^<p>\s*(<header[\s\S]*?<\/header>)\s*<\/p>/i, '$1');
+        cleanHtml = cleanHtml.replace(/^<p>\s*(<header[\s\S]*?<\/header>)/i, '$1');
+      }
+      const bodyHtmlContent = isHomePage ? cleanHtml : (hasLeadingH1 ? cleanHtml : `<h1>${formatBilingualHeading(title)}</h1>\n${cleanHtml}`);
 
       emitPage({
         lang,

@@ -29,11 +29,41 @@
     "sourceUrl": "https://nuki.io/en/about-us/",
     "subpage": "competitors-nuki-smart-lock-ultra.html",
     "milestones": [
-      { "year": 2014, "event": { "zh": "在奥地利格拉茨创立 (初创名为 Noki)", "en": "Founded in Graz, Austria (originally Noki)" } },
-      { "year": 2016, "event": { "zh": "完成 Kickstarter 众筹并交付初代智能锁", "en": "Completed Kickstarter crowdfunding and delivered 1st gen lock" } },
-      { "year": 2021, "event": { "zh": "发布 Nuki 3.0 Pro，内置 Wi-Fi 与金属旋钮", "en": "Launched Nuki 3.0 Pro with built-in Wi-Fi & metal dial" } },
-      { "year": 2023, "event": { "zh": "发布 Nuki 4.0 Pro，原生集成 Matter-over-Thread", "en": "Launched Nuki 4.0 Pro with native Matter-over-Thread" } },
-      { "year": 2024, "event": { "zh": "发布 Nuki Ultra 无刷电机超紧凑微型锁，标配通用锁芯", "en": "Announced Nuki Ultra with brushless motor & universal cylinder" } }
+      {
+        "year": 2014,
+        "event": {
+          "zh": "在奥地利格拉茨创立 (初创名为 Noki)",
+          "en": "Founded in Graz, Austria (originally Noki)"
+        }
+      },
+      {
+        "year": 2016,
+        "event": {
+          "zh": "完成 Kickstarter 众筹并交付初代智能锁",
+          "en": "Completed Kickstarter crowdfunding and delivered 1st gen lock"
+        }
+      },
+      {
+        "year": 2021,
+        "event": {
+          "zh": "发布 Nuki 3.0 Pro，内置 Wi-Fi 与金属旋钮",
+          "en": "Launched Nuki 3.0 Pro with built-in Wi-Fi & metal dial"
+        }
+      },
+      {
+        "year": 2023,
+        "event": {
+          "zh": "发布 Nuki 4.0 Pro，原生集成 Matter-over-Thread",
+          "en": "Launched Nuki 4.0 Pro with native Matter-over-Thread"
+        }
+      },
+      {
+        "year": 2024,
+        "event": {
+          "zh": "发布 Nuki Ultra 无刷电机超紧凑微型锁，标配通用锁芯",
+          "en": "Announced Nuki Ultra with brushless motor & universal cylinder"
+        }
+      }
     ]
   },
   {
@@ -49,8 +79,9 @@
     "cityEn": "Warsaw",
     "foundedYear": 2017,
     "ownership": {
-      "zh": "波兰百年机械门锁巨头 GERDA (持股控股) 与微软云/IoT 伙伴 Predica (现 SoftwareOne) 设立的合资企业 (Joint Venture)",
-      "en": "Joint Venture between Polish lock manufacturer GERDA and IoT tech company Predica (SoftwareOne)"
+      "zh": "波兰锁具制造商 GERDA 参股企业，微软技术伙伴联合创立",
+      "en": "Joint enterprise involving GERDA and Microsoft IoT partner team",
+      "sourceUrl": "https://tedee.com/about-us/"
     },
     "markets": {
       "zh": "欧洲 (中东欧、北欧、西欧高端门禁市场)",
@@ -65,11 +96,38 @@
     "sourceUrl": "https://www.predicagroup.com/blog/predica-gerda-tedee-lock-launch/",
     "subpage": "competitors-tedee-pro.html",
     "milestones": [
-      { "year": 2017, "event": { "zh": "GERDA 与 Predica IoT 团队启动合资研发项目", "en": "GERDA & Predica initiated joint smart access venture" } },
-      { "year": 2020, "event": { "zh": "正式推出 ⌀45mm 全球最紧凑 Tedee PRO 铝合金智能锁", "en": "Launched world's smallest ⌀45mm Tedee PRO smart lock" } },
-      { "year": 2023, "event": { "zh": "推出无需换锁芯的入门款 Tedee GO (CR123A 供电)", "en": "Introduced retrofit-friendly Tedee GO powered by CR123A" } },
-      { "year": 2025, "event": { "zh": "发布 Tedee GO2，并全量推送 Matter-over-Thread 固件", "en": "Announced Tedee GO2 and enabled Matter-over-Thread rollout" } }
-    ]
+      {
+        "year": 2017,
+        "event": {
+          "zh": "GERDA 与 Predica IoT 团队启动合资研发项目",
+          "en": "GERDA & Predica initiated joint smart access venture"
+        }
+      },
+      {
+        "year": 2020,
+        "event": {
+          "zh": "正式推出 ⌀45mm 全球最紧凑 Tedee PRO 铝合金智能锁",
+          "en": "Launched world's smallest ⌀45mm Tedee PRO smart lock"
+        }
+      },
+      {
+        "year": 2023,
+        "event": {
+          "zh": "推出无需换锁芯的入门款 Tedee GO (CR123A 供电)",
+          "en": "Introduced retrofit-friendly Tedee GO powered by CR123A"
+        }
+      },
+      {
+        "year": 2025,
+        "event": {
+          "zh": "发布 Tedee GO2，并全量推送 Matter-over-Thread 固件",
+          "en": "Announced Tedee GO2 and enabled Matter-over-Thread rollout"
+        }
+      }
+    ],
+    "dimensionsMm": "待核 (官方产品页未标注具体毫米尺寸)",
+    "weightGrams": "待核",
+    "battery": "内置可充电锂电池（官方标称单次充电可用 6–10 个月）"
   },
   {
     "id": "yale",
@@ -100,10 +158,34 @@
     "sourceUrl": "https://www.assaabloy.com/en/about-us/our-brands/yale",
     "subpage": "competitors-yale-linus-l2.html",
     "milestones": [
-      { "year": 1840, "event": { "zh": "Linus Yale Sr. 发明针弹子锁", "en": "Linus Yale Sr. invented the pin tumbler lock" } },
-      { "year": 2000, "event": { "zh": "ASSA ABLOY 集团全面收购 Yale 品牌", "en": "ASSA ABLOY acquired Yale" } },
-      { "year": 2020, "event": { "zh": "推出面向欧洲后装市场的 Yale Linus L1 智能锁", "en": "Launched Yale Linus L1 for European retrofit doors" } },
-      { "year": 2024, "event": { "zh": "发布 Linus L2，工业设计重构，内置 Wi-Fi 与快拆锂电", "en": "Released Linus L2 designed by Bould Design with built-in Wi-Fi" } }
+      {
+        "year": 1840,
+        "event": {
+          "zh": "Linus Yale Sr. 发明针弹子锁",
+          "en": "Linus Yale Sr. invented the pin tumbler lock"
+        }
+      },
+      {
+        "year": 2000,
+        "event": {
+          "zh": "ASSA ABLOY 集团全面收购 Yale 品牌",
+          "en": "ASSA ABLOY acquired Yale"
+        }
+      },
+      {
+        "year": 2020,
+        "event": {
+          "zh": "推出面向欧洲后装市场的 Yale Linus L1 智能锁",
+          "en": "Launched Yale Linus L1 for European retrofit doors"
+        }
+      },
+      {
+        "year": 2024,
+        "event": {
+          "zh": "发布 Linus L2，工业设计重构，内置 Wi-Fi 与快拆锂电",
+          "en": "Released Linus L2 designed by Bould Design with built-in Wi-Fi"
+        }
+      }
     ]
   },
   {
@@ -119,8 +201,9 @@
     "cityEn": "Harlev",
     "foundedYear": 2003,
     "ownership": {
-      "zh": "西班牙国际智能门禁集团 SALTO Systems 战略投资并持有重要少数股权 (significant equity share)",
-      "en": "Strategic equity investment from SALTO Systems S.L. (significant equity share)"
+      "zh": "SALTO Systems 于 2017-06-20 战略投资收购 Poly-Control ApS 重要股权份额 (significant equity share)",
+      "en": "SALTO Systems announced the purchase of a significant equity share in Poly-Control ApS on 2017-06-20",
+      "sourceUrl": "https://danalock.com/wp-content/uploads/press/press_releases/salto-systems-invests-in-danalock.pdf"
     },
     "markets": {
       "zh": "欧洲 (北欧、西欧商用与公寓租赁短租市场)",
@@ -135,10 +218,34 @@
     "sourceUrl": "https://danalock.com/wp-content/uploads/press/press_releases/salto-systems-invests-in-danalock.pdf",
     "subpage": "competitors-danalock-v3.html",
     "milestones": [
-      { "year": 2003, "event": { "zh": "Poly-Control 成立于丹麦，专注门禁控制", "en": "Poly-Control founded in Denmark for access control" } },
-      { "year": 2014, "event": { "zh": "推出初代 Danalock V1 智能后装锁", "en": "Launched Danalock V1 smart retrofit lock" } },
-      { "year": 2017, "event": { "zh": "发布 Danalock V3；同年获得 SALTO Systems 战略股权投资", "en": "Released Danalock V3; SALTO acquired significant equity share" } },
-      { "year": 2021, "event": { "zh": "推出支持 Apple HomeKit 与 Zigbee 3.0 的升级固件版本", "en": "Rolled out Apple HomeKit & Zigbee 3.0 upgraded variants" } }
+      {
+        "year": 2003,
+        "event": {
+          "zh": "Poly-Control 成立于丹麦，专注门禁控制",
+          "en": "Poly-Control founded in Denmark for access control"
+        }
+      },
+      {
+        "year": 2014,
+        "event": {
+          "zh": "推出初代 Danalock V1 智能后装锁",
+          "en": "Launched Danalock V1 smart retrofit lock"
+        }
+      },
+      {
+        "year": 2017,
+        "event": {
+          "zh": "发布 Danalock V3；同年获得 SALTO Systems 战略股权投资",
+          "en": "Released Danalock V3; SALTO acquired significant equity share"
+        }
+      },
+      {
+        "year": 2021,
+        "event": {
+          "zh": "推出支持 Apple HomeKit 与 Zigbee 3.0 的升级固件版本",
+          "en": "Rolled out Apple HomeKit & Zigbee 3.0 upgraded variants"
+        }
+      }
     ]
   },
   {
@@ -171,10 +278,34 @@
     "sourceUrl": "https://www.switch-bot.com/pages/about-us",
     "subpage": "competitors-switchbot-lock-pro.html",
     "milestones": [
-      { "year": 2016, "event": { "zh": "卧安科技成立并推出初代 SwitchBot Bot 开关机器人", "en": "Woan Technology founded and launched SwitchBot Bot" } },
-      { "year": 2022, "event": { "zh": "发布初代 SwitchBot Lock，针对日本 MIWA/GOAL 旋钮免打孔加装", "en": "Released 1st gen SwitchBot Lock targeting Japanese turn-knobs" } },
-      { "year": 2023, "event": { "zh": "发布 SwitchBot Lock Pro，升级全铝合金机身与自适应夹具", "en": "Launched SwitchBot Lock Pro with aluminum alloy body" } },
-      { "year": 2024, "event": { "zh": "通过 Hub 2 全面打通 Matter 协议接入 Apple Home", "en": "Integrated Matter via Hub 2 for seamless Apple Home control" } }
+      {
+        "year": 2016,
+        "event": {
+          "zh": "卧安科技成立并推出初代 SwitchBot Bot 开关机器人",
+          "en": "Woan Technology founded and launched SwitchBot Bot"
+        }
+      },
+      {
+        "year": 2022,
+        "event": {
+          "zh": "发布初代 SwitchBot Lock，针对日本 MIWA/GOAL 旋钮免打孔加装",
+          "en": "Released 1st gen SwitchBot Lock targeting Japanese turn-knobs"
+        }
+      },
+      {
+        "year": 2023,
+        "event": {
+          "zh": "发布 SwitchBot Lock Pro，升级全铝合金机身与自适应夹具",
+          "en": "Launched SwitchBot Lock Pro with aluminum alloy body"
+        }
+      },
+      {
+        "year": 2024,
+        "event": {
+          "zh": "通过 Hub 2 全面打通 Matter 协议接入 Apple Home",
+          "en": "Integrated Matter via Hub 2 for seamless Apple Home control"
+        }
+      }
     ]
   },
   {
@@ -206,9 +337,27 @@
     "sourceUrl": "https://loqed.com/en/about-us/",
     "subpage": "competitors-loqed-touch.html",
     "milestones": [
-      { "year": 2016, "event": { "zh": "在荷兰阿姆斯特丹创立，专注彻底告别钥匙的门锁方案", "en": "Founded in Amsterdam, focused on completely keyless locks" } },
-      { "year": 2021, "event": { "zh": "正式出货 LOQED Touch Smart Lock，荣获 SKG*** 最高防盗认证", "en": "Shipped LOQED Touch Smart Lock with highest SKG*** security rating" } },
-      { "year": 2023, "event": { "zh": "拓展德法及北欧市场，强化大扭矩驱动多点联动锁体能力", "en": "Expanded to Germany/France with 2.0 N·m heavy multipoint drive" } }
+      {
+        "year": 2016,
+        "event": {
+          "zh": "在荷兰阿姆斯特丹创立，专注彻底告别钥匙的门锁方案",
+          "en": "Founded in Amsterdam, focused on completely keyless locks"
+        }
+      },
+      {
+        "year": 2021,
+        "event": {
+          "zh": "正式出货 LOQED Touch Smart Lock，荣获 SKG*** 最高防盗认证",
+          "en": "Shipped LOQED Touch Smart Lock with highest SKG*** security rating"
+        }
+      },
+      {
+        "year": 2023,
+        "event": {
+          "zh": "拓展德法及北欧市场，强化大扭矩驱动多点联动锁体能力",
+          "en": "Expanded to Germany/France with 2.0 N·m heavy multipoint drive"
+        }
+      }
     ]
   },
   {
@@ -240,11 +389,41 @@
     "sourceUrl": "https://august.com/pages/about-us",
     "subpage": "competitors-august-wifi.html",
     "milestones": [
-      { "year": 2012, "event": { "zh": "Yves Béhar 与 Jason Johnson 联合创立 August", "en": "Founded by Yves Béhar & Jason Johnson in San Francisco" } },
-      { "year": 2014, "event": { "zh": "推出初代经典圆形 August Smart Lock，开创北美免换芯后装锁", "en": "Launched 1st gen August Smart Lock, creating retrofit deadbolt category" } },
-      { "year": 2017, "event": { "zh": "ASSA ABLOY 集团宣布全面收购 August Home", "en": "ASSA ABLOY acquired August Home" } },
-      { "year": 2020, "event": { "zh": "推出体积缩减 45% 的第 4 代 August Wi-Fi Smart Lock", "en": "Released 4th gen August Wi-Fi Smart Lock with 45% smaller profile" } },
-      { "year": 2023, "event": { "zh": "作为反垄断资产重组一部分，随 Yale 北美业务转让至 Fortune Brands", "en": "Divested alongside Yale US/Canada to Fortune Brands Innovations" } }
+      {
+        "year": 2012,
+        "event": {
+          "zh": "Yves Béhar 与 Jason Johnson 联合创立 August",
+          "en": "Founded by Yves Béhar & Jason Johnson in San Francisco"
+        }
+      },
+      {
+        "year": 2014,
+        "event": {
+          "zh": "推出初代经典圆形 August Smart Lock，开创北美免换芯后装锁",
+          "en": "Launched 1st gen August Smart Lock, creating retrofit deadbolt category"
+        }
+      },
+      {
+        "year": 2017,
+        "event": {
+          "zh": "ASSA ABLOY 集团宣布全面收购 August Home",
+          "en": "ASSA ABLOY acquired August Home"
+        }
+      },
+      {
+        "year": 2020,
+        "event": {
+          "zh": "推出体积缩减 45% 的第 4 代 August Wi-Fi Smart Lock",
+          "en": "Released 4th gen August Wi-Fi Smart Lock with 45% smaller profile"
+        }
+      },
+      {
+        "year": 2023,
+        "event": {
+          "zh": "作为反垄断资产重组一部分，随 Yale 北美业务转让至 Fortune Brands",
+          "en": "Divested alongside Yale US/Canada to Fortune Brands Innovations"
+        }
+      }
     ]
   },
   {
@@ -276,9 +455,27 @@
     "sourceUrl": "https://level.co/about",
     "subpage": "competitors-level-bolt.html",
     "milestones": [
-      { "year": 2016, "event": { "zh": "前苹果硬件总监 John Martin 与 Ken Hosum 联合创立", "en": "Founded by ex-Apple leaders John Martin & Ken Hosum" } },
-      { "year": 2020, "event": { "zh": "发布全球首款完全隐藏在门孔内的智能锁 Level Bolt", "en": "Unveiled Level Bolt, the first invisible in-door smart lock" } },
-      { "year": 2022, "event": { "zh": "推出首款入驻 Apple Store 的 Apple HomeKey 旗舰门锁 Level Lock+", "en": "Launched Level Lock+ with Apple HomeKey support in Apple Stores" } }
+      {
+        "year": 2016,
+        "event": {
+          "zh": "前苹果硬件总监 John Martin 与 Ken Hosum 联合创立",
+          "en": "Founded by ex-Apple leaders John Martin & Ken Hosum"
+        }
+      },
+      {
+        "year": 2020,
+        "event": {
+          "zh": "发布全球首款完全隐藏在门孔内的智能锁 Level Bolt",
+          "en": "Unveiled Level Bolt, the first invisible in-door smart lock"
+        }
+      },
+      {
+        "year": 2022,
+        "event": {
+          "zh": "推出首款入驻 Apple Store 的 Apple HomeKey 旗舰门锁 Level Lock+",
+          "en": "Launched Level Lock+ with Apple HomeKey support in Apple Stores"
+        }
+      }
     ]
   }
 ]

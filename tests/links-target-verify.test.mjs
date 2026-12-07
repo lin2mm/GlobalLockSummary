@@ -42,11 +42,10 @@ test('X2 Link Target & Attribute Verification: All appropriate links open in new
       }
       if (attrs.includes('target="_blank"') && attrs.includes('noopener') && attrs.includes('noreferrer')) {
         targetBlankLinks++;
-        // Verify aria-label
-        if (isEn && !attrs.includes('Opens in new tab')) {
-          anomalies.push({ file: f, link: m[0], reason: 'EN link missing English aria-label' });
-        } else if (!isEn && !attrs.includes('在新标签页打开')) {
-          anomalies.push({ file: f, link: m[0], reason: 'ZH link missing Chinese aria-label' });
+        // Verify accessible indication: must not overwrite visible link text
+        const hasDestructiveAria = /\baria-label\s*=\s*["'](在新标签页打开|Opens in new tab)["']/i.test(attrs);
+        if (hasDestructiveAria) {
+          anomalies.push({ file: f, link: m[0], reason: 'Destructive aria-label overwriting visible text' });
         }
       } else {
         anomalies.push({ file: f, link: m[0], reason: 'Standard link missing target="_blank" rel="noopener noreferrer"' });

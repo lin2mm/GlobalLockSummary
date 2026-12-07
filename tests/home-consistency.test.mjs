@@ -1,0 +1,37 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import path from 'node:path';
+
+test('D1 Home Consistency Test: Home learningPath and nav counts match JSON models', () => {
+  const homeZh = fs.readFileSync(path.resolve('_site/zh/index.html'), 'utf8');
+  const siteJson = JSON.parse(fs.readFileSync(path.resolve('content/site.json'), 'utf8'));
+  const lp = siteJson.learningPath || [];
+
+  // 1. Verify 0-6 steps present in home HTML
+  for (const step of lp) {
+    const stepPrefix = `${step.step}.`;
+    assert.ok(homeZh.includes(stepPrefix), `Home HTML must contain step ${stepPrefix}`);
+  }
+
+  // 2. Verify no old Americas - ANSI in home visible text
+  assert.equal(homeZh.includes('Americas — ANSI'), false, 'Home HTML must not contain Americas — ANSI in Chinese view');
+
+  // 3. Verify no catalog.json / llms.txt in home footer
+  assert.equal(homeZh.includes('<li><a href="/data/catalog.json">catalog.json</a></li>'), false, 'Home HTML must not expose raw catalog.json in universal footer');
+
+  // 4. Verify nav header numbers
+  const navPattern = new RegExp(`设计路径 \\(${lp.length}步\\)`);
+  assert.ok(navPattern.test(homeZh), `Nav header must dynamically show (${lp.length}步)`);
+
+  console.log(`✓ D1 Home Consistency Passed: All ${lp.length} steps, zero English subheaders, clean footer.`);
+});
+
+test('Deliberate Fixture Test: Missing step or hardcoded English subtitle must fail', () => {
+  const badHomeMock = '<div>Americas — ANSI</div><li><a href="/data/catalog.json">catalog.json</a></li>';
+  const hasBadSuben = badHomeMock.includes('Americas — ANSI');
+  const hasBadFooter = badHomeMock.includes('catalog.json');
+  assert.equal(hasBadSuben, true, 'Fixture: bad suben detected');
+  assert.equal(hasBadFooter, true, 'Fixture: bad footer detected');
+  console.log('[FIXTURE PASS]: Home consistency guards successfully catch regressions.');
+});

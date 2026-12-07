@@ -30,7 +30,9 @@ tests = [
     ("tests/no-cjk-in-english.test.mjs", "layer_2_language"),
     ("tests/dynamic-nav-counter.test.mjs", "layer_3_data_sync"),
     ("tests/links-target-verify.test.mjs", "layer_4_links_target"),
-    ("tests/contrast-and-style-eval.test.mjs", "layer_4_contrast"),
+    ("tests/contrast-and-style-eval.test.mjs", "layer_4_static_contrast"),
+    ("tests/accessible-name-guard.test.mjs", "layer_4_accessible_name"),
+    ("tests/home-consistency.test.mjs", "layer_3_home_consistency"),
     ("tests/audit-full-verification.test.mjs", "layer_5_hardware_assets")
 ]
 
