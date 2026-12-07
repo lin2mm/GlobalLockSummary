@@ -22,6 +22,16 @@ lang: "zh"
   </p>
 </div>
 
+<div style="background: #eff6ff; border: 1.5px solid #3b82f6; border-radius: 8px; padding: 14px 18px; margin-bottom: 20px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px;">
+  <div>
+    <span style="font-weight: 700; color: #1e40af; font-size: 0.92rem;">📅 查阅产品完整代际演进与上市时间线：</span>
+    <span style="font-size: 0.82rem; color: #475569;">覆盖各品牌从初代到最新代的后装类型与变化要点</span>
+  </div>
+  <a href="/zh/competitors-timeline" style="padding: 6px 14px; background: #2563eb; color: #ffffff; text-decoration: none; border-radius: 4px; font-size: 0.82rem; font-weight: 700;">
+    查看代际时间线 →
+  </a>
+</div>
+
 <h2 id="comparison-table">1. 四大品牌最新旗舰型号横向参数矩阵</h2>
 
 <div style="overflow-x: auto; margin-bottom: 32px;">
@@ -51,7 +61,7 @@ lang: "zh"
             </div>
           </div>
         </td>
-        <td style="padding: 10px 12px; border: 1px solid #e2e8f0; font-family: ui-monospace, monospace; font-size: 0.80rem;">95 &times; 60 &times; 54 mm</td>
+        <td style="padding: 10px 12px; border: 1px solid #e2e8f0; font-family: ui-monospace, monospace; font-size: 0.80rem;">95 × 60 × 54 mm</td>
         <td style="padding: 10px 12px; border: 1px solid #e2e8f0; font-size: 0.82rem;">专用内嵌微型欧标锁芯替换 (需换芯)</td>
         <td style="padding: 10px 12px; border: 1px solid #e2e8f0; font-size: 0.82rem;">仅限欧标锁芯体系 (配专用短锁芯)</td>
         <td style="padding: 10px 12px; border: 1px solid #e2e8f0; font-size: 0.82rem; font-weight: 600; color: #0f172a;">≥ 1.8 N·m (标称工作扭矩)</td>
@@ -72,7 +82,7 @@ lang: "zh"
             </div>
           </div>
         </td>
-        <td style="padding: 10px 12px; border: 1px solid #e2e8f0; font-family: ui-monospace, monospace; font-size: 0.80rem;">45 &times; 45 &times; 45 mm</td>
+        <td style="padding: 10px 12px; border: 1px solid #e2e8f0; font-family: ui-monospace, monospace; font-size: 0.80rem;">45 × 45 × 45 mm</td>
         <td style="padding: 10px 12px; border: 1px solid #e2e8f0; font-size: 0.82rem;">模组化锁芯轴向锁紧螺钉或专用内旋钮轴套</td>
         <td style="padding: 10px 12px; border: 1px solid #e2e8f0; font-size: 0.82rem;">欧标锁芯 (GERDA 模组芯)、北欧椭圆、瑞士 RZ 22mm</td>
         <td style="padding: 10px 12px; border: 1px solid #e2e8f0; font-size: 0.82rem; font-weight: 600; color: #0f172a;">≥ 1.8 N·m (峰值堵转可达 2.2 N·m)</td>
@@ -93,7 +103,7 @@ lang: "zh"
             </div>
           </div>
         </td>
-        <td style="padding: 10px 12px; border: 1px solid #e2e8f0; font-family: ui-monospace, monospace; font-size: 0.80rem;">59 &times; 59 &times; 65 mm</td>
+        <td style="padding: 10px 12px; border: 1px solid #e2e8f0; font-family: ui-monospace, monospace; font-size: 0.80rem;">59 × 59 × 65 mm</td>
         <td style="padding: 10px 12px; border: 1px solid #e2e8f0; font-size: 0.82rem;">通用冲压金属背板紧固至锁芯贯穿螺栓孔</td>
         <td style="padding: 10px 12px; border: 1px solid #e2e8f0; font-size: 0.82rem;">欧标锁芯、美标 Deadbolt 扁条、北欧双螺栓椭圆</td>
         <td style="padding: 10px 12px; border: 1px solid #e2e8f0; font-size: 0.82rem; font-weight: 600; color: #0f172a;">≥ 1.5 N·m</td>
@@ -114,7 +124,7 @@ lang: "zh"
             </div>
           </div>
         </td>
-        <td style="padding: 10px 12px; border: 1px solid #e2e8f0; font-family: ui-monospace, monospace; font-size: 0.80rem;">146 &times; 52 &times; 58 mm</td>
+        <td style="padding: 10px 12px; border: 1px solid #e2e8f0; font-family: ui-monospace, monospace; font-size: 0.80rem;">146 × 52 × 58 mm</td>
         <td style="padding: 10px 12px; border: 1px solid #e2e8f0; font-size: 0.82rem;">免打孔双翼快拆夹持或双面泡棉贴装底盘</td>
         <td style="padding: 10px 12px; border: 1px solid #e2e8f0; font-size: 0.82rem;">欧标圆柱锁芯、英国椭圆锁芯、北欧锁芯</td>
         <td style="padding: 10px 12px; border: 1px solid #e2e8f0; font-size: 0.82rem; font-weight: 600; color: #0f172a;">≥ 1.6 N·m</td>

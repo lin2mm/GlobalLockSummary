@@ -22,6 +22,16 @@ lang: "en"
   </p>
 </div>
 
+<div style="background: #eff6ff; border: 1.5px solid #3b82f6; border-radius: 8px; padding: 14px 18px; margin-bottom: 20px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px;">
+  <div>
+    <span style="font-weight: 700; color: #1e40af; font-size: 0.92rem;">📅 Explore Product Evolution Timeline & Launch Dates:</span>
+    <span style="font-size: 0.82rem; color: #475569;">Tracing retrofit mounting types and key iterations from Gen 1 to present</span>
+  </div>
+  <a href="/en/competitors-timeline" style="padding: 6px 14px; background: #2563eb; color: #ffffff; text-decoration: none; border-radius: 4px; font-size: 0.82rem; font-weight: 700;">
+    View Iteration Timeline &rarr;
+  </a>
+</div>
+
 <h2 id="comparison-table">1. Flagship Models Engineering Specification Matrix</h2>
 
 <div style="overflow-x: auto; margin-bottom: 32px;">
@@ -29,7 +39,7 @@ lang: "en"
     <thead>
       <tr style="background: #0f172a; color: #ffffff;">
         <th style="padding: 10px 12px; border: 1px solid #334155;">Brand &amp; Model</th>
-        <th style="padding: 10px 12px; border: 1px solid #334155;">Dimensions (H&times;W&times;D)</th>
+        <th style="padding: 10px 12px; border: 1px solid #334155;">Dimensions (H×W×D)</th>
         <th style="padding: 10px 12px; border: 1px solid #334155;">Mounting Interface</th>
         <th style="padding: 10px 12px; border: 1px solid #334155;">Target Systems</th>
         <th style="padding: 10px 12px; border: 1px solid #334155;">Rated Torque</th>
@@ -51,7 +61,7 @@ lang: "en"
             </div>
           </div>
         </td>
-        <td style="padding: 10px 12px; border: 1px solid #e2e8f0; font-family: ui-monospace, monospace; font-size: 0.80rem;">95 &times; 60 &times; 54 mm</td>
+        <td style="padding: 10px 12px; border: 1px solid #e2e8f0; font-family: ui-monospace, monospace; font-size: 0.80rem;">95 × 60 × 54 mm</td>
         <td style="padding: 10px 12px; border: 1px solid #e2e8f0; font-size: 0.82rem;">Dedicated mini-Euro cylinder replacement</td>
         <td style="padding: 10px 12px; border: 1px solid #e2e8f0; font-size: 0.82rem;">Euro profile cylinder systems only</td>
         <td style="padding: 10px 12px; border: 1px solid #e2e8f0; font-size: 0.82rem; font-weight: 600; color: #0f172a;">≥ 1.8 N·m (Nominal working torque)</td>
@@ -72,7 +82,7 @@ lang: "en"
             </div>
           </div>
         </td>
-        <td style="padding: 10px 12px; border: 1px solid #e2e8f0; font-family: ui-monospace, monospace; font-size: 0.80rem;">45 &times; 45 &times; 45 mm</td>
+        <td style="padding: 10px 12px; border: 1px solid #e2e8f0; font-family: ui-monospace, monospace; font-size: 0.80rem;">45 × 45 × 45 mm</td>
         <td style="padding: 10px 12px; border: 1px solid #e2e8f0; font-size: 0.82rem;">Modular cylinder set-screw clamping or shaft adapter</td>
         <td style="padding: 10px 12px; border: 1px solid #e2e8f0; font-size: 0.82rem;">Euro profile (GERDA modular), Nordic oval, Swiss RZ</td>
         <td style="padding: 10px 12px; border: 1px solid #e2e8f0; font-size: 0.82rem; font-weight: 600; color: #0f172a;">≥ 1.8 N·m (Peak stall up to 2.2 N·m)</td>
@@ -93,7 +103,7 @@ lang: "en"
             </div>
           </div>
         </td>
-        <td style="padding: 10px 12px; border: 1px solid #e2e8f0; font-family: ui-monospace, monospace; font-size: 0.80rem;">59 &times; 59 &times; 65 mm</td>
+        <td style="padding: 10px 12px; border: 1px solid #e2e8f0; font-family: ui-monospace, monospace; font-size: 0.80rem;">59 × 59 × 65 mm</td>
         <td style="padding: 10px 12px; border: 1px solid #e2e8f0; font-size: 0.82rem;">Stamped steel baseplate secured via cylinder through-bolts</td>
         <td style="padding: 10px 12px; border: 1px solid #e2e8f0; font-size: 0.82rem;">Euro profile, US deadbolt tailpiece, Scandinavian oval</td>
         <td style="padding: 10px 12px; border: 1px solid #e2e8f0; font-size: 0.82rem; font-weight: 600; color: #0f172a;">≥ 1.5 N·m</td>
@@ -114,7 +124,7 @@ lang: "en"
             </div>
           </div>
         </td>
-        <td style="padding: 10px 12px; border: 1px solid #e2e8f0; font-family: ui-monospace, monospace; font-size: 0.80rem;">146 &times; 52 &times; 58 mm</td>
+        <td style="padding: 10px 12px; border: 1px solid #e2e8f0; font-family: ui-monospace, monospace; font-size: 0.80rem;">146 × 52 × 58 mm</td>
         <td style="padding: 10px 12px; border: 1px solid #e2e8f0; font-size: 0.82rem;">Dual-wing quick clamp or high-strength adhesive plate</td>
         <td style="padding: 10px 12px; border: 1px solid #e2e8f0; font-size: 0.82rem;">Euro profile, UK oval, Scandinavian profile</td>
         <td style="padding: 10px 12px; border: 1px solid #e2e8f0; font-size: 0.82rem; font-weight: 600; color: #0f172a;">≥ 1.6 N·m</td>

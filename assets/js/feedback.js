@@ -184,6 +184,7 @@
           if (data.ok && data.stored) {
             if (status) {
               var succMsg = isZh ? '提交成功！工单号：' : 'Submitted successfully! Ticket: ';
+              if (data.notified === false) { succMsg += ' (' + (isZh ? '已记录入库，通知未配置' : 'Stored in DB, notification pending') + ')'; }
               status.textContent = succMsg + (data.ticket || '');
               status.className = 'feedback__status feedback__status--ok';
               status.style.color = '#16a34a';

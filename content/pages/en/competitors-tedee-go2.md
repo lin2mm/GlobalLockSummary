@@ -1,0 +1,61 @@
+---
+title: "Tedee Tedee GO2 Architecture Teardown & Retrofit Analysis"
+description: "In-depth engineering teardown of Tedee Tedee GO2, covering physical dimensions, mounting mechanics, torque benchmark conditions, and generational evolution."
+slug: "competitors-tedee-go2.html"
+lang: "en"
+---
+
+<div class="category-top-nav" style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px; padding-bottom: 12px; border-bottom: 1px solid #e2e8f0;">
+  <a class="category-top-nav__back" href="/en/competitors" style="text-decoration: none; font-size: 0.88rem; font-weight: 600; color: #0f172a;">
+    &larr; Back to Competitor Overview
+  </a>
+  <span style="font-size: 0.82rem; color: #64748b; font-family: ui-monospace, monospace;">TEARDOWN &middot; CC BY 4.0</span>
+</div>
+
+<div class="overview-header" style="background: #0f172a; color: #ffffff; padding: 24px; border-radius: 8px; margin-bottom: 24px;">
+  <div style="display: flex; align-items: center; gap: 12px; margin-bottom: 12px;">
+    <img src="/assets/img/brands/tedee.svg" alt="Tedee icon" width="36" height="36"/>
+    <span style="font-size: 0.82rem; font-weight: 700; color: #38bdf8; text-transform: uppercase;">
+      Tedee · Native Matter-over-Thread Key-Turn Retrofit
+    </span>
+  </div>
+  <h1 style="margin: 0 0 10px; font-size: 1.75rem; font-weight: 800; letter-spacing: -0.02em; color: #ffffff;">Tedee Tedee GO2</h1>
+  <p style="margin: 0; font-size: 0.94rem; color: #cbd5e1; line-height: 1.5; max-width: 820px;">
+    Design Philosophy: <b>Preserves GO compact polymer architecture while integrating native Matter over Thread without proprietary bridge</b>
+  </p>
+</div>
+
+<h2 id="key-specs">1. Key Engineering Specifications</h2>
+
+<div style="background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 8px; padding: 18px 20px; margin-bottom: 24px;">
+  <ul style="font-size: 0.88rem; color: #334155; line-height: 1.8; margin: 0; padding-left: 20px;">
+    <li><b>Physical Dimensions:</b> 57 × 63 × 67 mm</li>
+    <li><b>Mounting Interface:</b> Key-turn retrofit over existing Euro profile cylinder and key</li>
+    <li><b>Lock Compatibility:</b> Euro profile cylinders with emergency clutch (key bow thickness ≤ 4mm)</li>
+    <li><b>Nominal Torque:</b> ≥ 1.6 N·m (optimized low-noise planetary gear train & current sensing)</li>
+    <li><b>Power & Battery Life:</b> 3x CR123A 3V primary lithium batteries</li>
+    <li><b>Radio Protocols:</b> Matter over Thread (native), BLE 5.3</li>
+  </ul>
+</div>
+
+<h2 id="version-iterations">2. Generational Evolution History</h2>
+
+<div style="background: #ffffff; border: 1px solid #e2e8f0; border-radius: 8px; padding: 18px 20px; margin-bottom: 24px;">
+  <ol style="font-size: 0.88rem; color: #334155; line-height: 1.8; margin: 0; padding-left: 20px;">
+    <li><b>2024-03 (Tedee GO2 Premiere):</b> First European native Matter 1.2 battery-operated key-turn smart lock</li>
+  </ol>
+</div>
+
+<h2 id="engineering-takeaways">3. Retrofit Engineering Implications</h2>
+
+<div style="background: #f1f5f9; border-left: 4px solid #2563eb; border-radius: 0 8px 8px 0; padding: 16px 20px; margin-bottom: 24px;">
+  <ul style="font-size: 0.88rem; color: #1e293b; line-height: 1.7; margin: 0; padding-left: 20px;">
+    <li><b>Axial Depth vs Clearance:</b> Body projection exceeding 60mm risks striking narrow frame rebates on inward swinging doors.</li>
+    <li><b>Torque Reaction Anchorage:</b> At torques above 1.5 N·m, adhesive tape alone degrades under thermal/shear cycles; metal base clamping is required.</li>
+    <li><b>Emergency Key Bypass:</b> System architecture favors cylinders with dual-clutch emergency function (Danger Function) to prevent lockouts during motor stall.</li>
+  </ul>
+</div>
+
+<div style="padding: 12px 16px; background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 6px; font-size: 0.84rem; color: #475569;">
+  Official Source: <a href="https://tedee.com/product-info/tedee-go2/" target="_blank" rel="noopener noreferrer" style="color: #2563eb; text-decoration: underline;">Tedee GO2 Official Announcement & Technical Specifications &nearr;</a>
+</div>
