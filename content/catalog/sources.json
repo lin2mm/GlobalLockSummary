@@ -366,5 +366,50 @@
       "en": "Manufacturer specifications documenting deadbolt tailpiece adapters, DoorSense magnetic door position sensing, and thumbturn retrofit architecture."
     },
     "external_url": "https://august.com/"
+  },
+  {
+    "id": "src-bs-3621",
+    "title": {
+      "zh": "英国标准 BS 3621: 防盗插芯锁与夜闩锁五金技术规范",
+      "en": "BS 3621: Thief Resistant Lock Assemblies - Key Operated Mortice and Rim"
+    },
+    "publisher": "BSI Group",
+    "date": "2017-06",
+    "tier": "A",
+    "summary": {
+      "zh": "规定了单点防盗锁具必须具备至少 5 个防拨杠杆片、锁舌全行程伸出量 ≥ 20 mm，以及抗钻抗锯测试要求。",
+      "en": "Specifies minimum 5 levers, ≥ 20mm bolt throw, anti-drill and anti-saw protection for thief-resistant deadlocks."
+    },
+    "external_url": "https://knowledge.bsigroup.com/products/thief-resistant-lock-assemblies-key-operated-specification"
+  },
+  {
+    "id": "src-pas-24",
+    "title": {
+      "zh": "英国标准 PAS 24: 门窗总成增强防盗性能技术规范 (多点锁基准)",
+      "en": "PAS 24: Enhanced Security Performance Requirements for Doorsets and Windows"
+    },
+    "publisher": "BSI Group",
+    "date": "2022-09",
+    "tier": "A",
+    "summary": {
+      "zh": "英国入户门和多点联动锁总成的核心防盗与抗物理攻击检验标准，英国建筑法规 Approved Document Q 采纳准则。",
+      "en": "Core UK standard for enhanced security door assemblies and multipoint locks cited by UK Building Regulations Approved Document Q."
+    },
+    "external_url": "https://knowledge.bsigroup.com/products/enhanced-security-performance-requirements-for-doorsets-and-windows-in-the-uk"
+  },
+  {
+    "id": "src-era-catalog",
+    "title": {
+      "zh": "ERA Home Security 英国多点联动锁与锁体官方工程选型手册",
+      "en": "ERA Home Security Architectural Hardware Multipoint Technical Catalog"
+    },
+    "publisher": "ERA Home Security (UK)",
+    "date": "2023-01",
+    "tier": "B",
+    "summary": {
+      "zh": "列出了英国零售与工装市场主流的 92mm PZ、35mm/45mm 背距多点齿轮盒尺寸配合参数。",
+      "en": "Engineering manual specifying 92mm PZ centers, 35mm/45mm backset dimensions for UK residential composite doors."
+    },
+    "external_url": "https://www.erahomesecurity.com/"
   }
 ]
