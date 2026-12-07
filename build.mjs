@@ -2177,10 +2177,15 @@ function buildLlmsTxt() {
     'measure.html': lang === 'zh' ? '测量' : 'Measure',
     'photo.html': lang === 'zh' ? '拍照量尺寸' : 'Photo measuring',
     'euro-locks-overview.html': lang === 'zh' ? '欧洲锁型统计与图片总览' : 'European Locks Overview & Statistics',
+    'design-guide.html': lang === 'zh' ? '后装设计参考指南' : 'Retrofit Design Guide',
+    'sources-confidence.html': lang === 'zh' ? '数据来源与可信度分级体系' : 'Sources & Confidence Framework',
+    'retrofit-index.html': lang === 'zh' ? '后装智能锁改装设计全景索引树' : 'Retrofit Master Index Tree',
+    'multipoint-locks.html': lang === 'zh' ? '多点联动锁机制与后装条件' : 'Multipoint Locks Kinematics',
+    'torque-current-estimate.html': lang === 'zh' ? '电机扭矩与工作电流理论推导' : 'Torque & Current Estimation Model',
     'euro-locks-catalog.html': lang === 'zh' ? '欧洲 22 款实物锁型实拍图谱' : 'European 22 Physical Lock Models Catalog',
     'tedee-2022-smart-locks-compared.html': lang === 'zh' ? 'Tedee 2022 智能锁对比整理' : 'Tedee 2022 Smart Locks Comparison Matrix',
   };
-  for (const slug of ['identify.html', 'measure.html', 'photo.html', 'euro-locks-overview.html', 'design-guide.html', 'sources-confidence.html', 'retrofit-index.html', 'euro-locks-catalog.html', 'tedee-2022-smart-locks-compared.html']) {
+  for (const slug of ['identify.html', 'measure.html', 'photo.html', 'euro-locks-overview.html', 'design-guide.html', 'sources-confidence.html', 'retrofit-index.html', 'multipoint-locks.html', 'torque-current-estimate.html', 'euro-locks-catalog.html', 'tedee-2022-smart-locks-compared.html']) {
     if (existsFor(lang, slug)) {
       const prettyPath = toPrettyUrl(`/${urlFor(lang, slug)}`);
       L.push(`- [${entryLabels[slug]}](${prettyPath}): ${lang === 'zh' ? '欧洲锁型实拍图谱、1:1 剖面图与尺寸兼容矩阵' : 'European lock catalog, proportional schematics and compatibility matrix'}`);
