@@ -218,7 +218,7 @@ lang: "en"
       4. Engineering Assumptions: Kinematics, Electrical &amp; Control Architecture
     </h2>
     <p style="font-size: 0.88rem; color: #475569; margin-bottom: 14px;">
-      <b>Conclusion:</b> Assuming a 1S lithium power source (3.7 V nominal), 35% total powertrain efficiency, and target output speed of 10 rpm (~6 seconds per revolution). Mechanical power follows $P = \tau \times \omega$. Kelvin current sensing and hardware latching are mandatory to avoid motor burnouts under door jams.
+      <b>Conclusion:</b> Assuming a 1S lithium power source (3.7 V nominal), 35% total powertrain efficiency, and target output speed of 10 rpm (~6 seconds per revolution). Mechanical power follows $P = \tau \times &omega;$. Kelvin current sensing and hardware latching are mandatory to avoid motor burnouts under door jams.
     </p>
 
     <div style="overflow-x: auto; margin-bottom: 14px;">

@@ -218,7 +218,7 @@ lang: "zh"
       4. 怎么设计：动力学、电路与控制工程假设
     </h2>
     <p style="font-size: 0.88rem; color: #475569; margin-bottom: 14px;">
-      <b>核心结论：</b>设定 1S 供电（3.7 V 标称）、传动链总效率 35%、目标转速 10 rpm（一圈约 6 秒）。根据 $P = \tau \times \omega$，设计电流与速比如下表所示；必须在电路中设立 Kelvin 电流采样与硬件锁存防烧保护，遇卡阻报错位而非死拧。
+      <b>核心结论：</b>设定 1S 供电（3.7 V 标称）、传动链总效率 35%、目标转速 10 rpm（一圈约 6 秒）。根据 $P = \tau \times &omega;$，设计电流与速比如下表所示；必须在电路中设立 Kelvin 电流采样与硬件锁存防烧保护，遇卡阻报错位而非死拧。
     </p>
 
     <div style="overflow-x: auto; margin-bottom: 14px;">
