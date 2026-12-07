@@ -38,7 +38,7 @@ slug: "euro-locks-overview.html"
     <div class="diagram-wrapper" style="text-align: center; background: #ffffff; border: 1px solid #cbd5e1; border-radius: 8px; padding: 20px; box-shadow: 0 2px 6px rgba(15,23,42,0.03);">
       <img src="/assets/img/diagrams/euro-profile-comparison.svg" alt="欧洲典型锁芯截面尺寸对比图 (1:1 同比例示意图)" width="900" height="380" style="max-width: 100%; height: auto; display: inline-block;" />
       <p style="margin: 12px 0 0; font-size: 0.82rem; color: #64748b; line-height: 1.5;">
-        <b>图例说明与数据来源：</b>1. <b>Euro DIN 锁芯</b> 截面 17×33×10 mm 依据 DIN 18252 / EN 1303 标准图纸绘制（高可信度）；2. <b>UK 椭圆锁芯</b> 截面 18×32 mm 依据英国多点五金厂技术手册绘制（标定为市场典型示例）；3. <b>Swiss RZ 圆柱锁芯</b> 直径 Ø22 mm 依据 ASSA ABLOY 公开图纸绘制，部分工程标注含义待核；4. <b>北欧锁芯 (Nordic Oval)</b> 长度数据来自 SimonsVoss 3061 (31mm) 与 SALTO DLok，其精确截面外轮廓无公开图纸，本示意图严格不予臆造截面。
+        <b>图例说明与数据来源 (<a href="/zh/sources-confidence" style="color: #2563eb; text-decoration: underline;">查阅数据可信度分级体系 →</a>)：</b>1. <b>Euro DIN 锁芯</b> 截面 17×33×10 mm 依据 DIN 18252 / EN 1303 标准图纸绘制（高可信度）；2. <b>UK 椭圆锁芯</b> 截面 18×32 mm 依据英国多点五金厂技术手册绘制（标定为市场典型示例）；3. <b>Swiss RZ 圆柱锁芯</b> 直径 Ø22 mm 依据 ASSA ABLOY 公开图纸绘制，部分工程标注含义待核；4. <b>北欧锁芯 (Nordic Oval)</b> 长度数据来自 SimonsVoss 3061 (31mm) 与 SALTO DLok，其精确截面外轮廓无公开图纸，本示意图严格不予臆造截面。
       </p>
     </div>
   </div>

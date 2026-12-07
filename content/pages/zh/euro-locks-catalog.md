@@ -36,7 +36,7 @@ slug: "euro-locks-catalog.html"
           <div><b>所属区域:</b> Continental Europe (DIN/EN)</div>
           <div><b>锁族归属:</b> <code>euro-cylinder-mortise</code></div>
           <div><b>关键参数:</b> ⌖ DIN 水滴外露高度标准为 3mm 或 5mm · ⎔ 40mm ~ 65mm (欧标入户木门与复合门)</div>
-          <div><b>图谱可信度:</b> <span style="color: #059669; font-weight: 600;">受检实拍样本 (Verified)</span></div>
+          <div><b>图谱可信度 (<a href="/zh/sources-confidence" style="color: #2563eb; text-decoration: underline;">分级说明</a>):</b> <span style="color: #059669; font-weight: 600;">受检实拍样本 (Verified)</span></div>
         </div>
       </div>
       <div style="border-top: 1px solid #f1f5f9; padding-top: 8px; display: flex; justify-content: space-between; align-items: center;">
@@ -59,7 +59,7 @@ slug: "euro-locks-catalog.html"
           <div><b>所属区域:</b> Continental Europe (DIN/EN)</div>
           <div><b>锁族归属:</b> <code>euro-cylinder-mortise</code></div>
           <div><b>关键参数:</b> ⌖ DIN 水滴外露高度标准为 3mm 或 5mm · ⎔ 40mm ~ 65mm (欧标入户木门与复合门)</div>
-          <div><b>图谱可信度:</b> <span style="color: #059669; font-weight: 600;">受检实拍样本 (Verified)</span></div>
+          <div><b>图谱可信度 (<a href="/zh/sources-confidence" style="color: #2563eb; text-decoration: underline;">分级说明</a>):</b> <span style="color: #059669; font-weight: 600;">受检实拍样本 (Verified)</span></div>
         </div>
       </div>
       <div style="border-top: 1px solid #f1f5f9; padding-top: 8px; display: flex; justify-content: space-between; align-items: center;">
@@ -82,7 +82,7 @@ slug: "euro-locks-catalog.html"
           <div><b>所属区域:</b> Continental Europe (DIN/EN)</div>
           <div><b>锁族归属:</b> <code>euro-cylinder-mortise</code></div>
           <div><b>关键参数:</b> ⌖ DIN 水滴外露高度标准为 3mm 或 5mm · ⎔ 40mm ~ 65mm (欧标入户木门与复合门)</div>
-          <div><b>图谱可信度:</b> <span style="color: #059669; font-weight: 600;">受检实拍样本 (Verified)</span></div>
+          <div><b>图谱可信度 (<a href="/zh/sources-confidence" style="color: #2563eb; text-decoration: underline;">分级说明</a>):</b> <span style="color: #059669; font-weight: 600;">受检实拍样本 (Verified)</span></div>
         </div>
       </div>
       <div style="border-top: 1px solid #f1f5f9; padding-top: 8px; display: flex; justify-content: space-between; align-items: center;">
@@ -105,7 +105,7 @@ slug: "euro-locks-catalog.html"
           <div><b>所属区域:</b> Continental Europe (DIN/EN)</div>
           <div><b>锁族归属:</b> <code>euro-cylinder-mortise</code></div>
           <div><b>关键参数:</b> ⌖ DIN 水滴外露高度标准为 3mm 或 5mm · ⎔ 40mm ~ 65mm (欧标入户木门与复合门)</div>
-          <div><b>图谱可信度:</b> <span style="color: #059669; font-weight: 600;">受检实拍样本 (Verified)</span></div>
+          <div><b>图谱可信度 (<a href="/zh/sources-confidence" style="color: #2563eb; text-decoration: underline;">分级说明</a>):</b> <span style="color: #059669; font-weight: 600;">受检实拍样本 (Verified)</span></div>
         </div>
       </div>
       <div style="border-top: 1px solid #f1f5f9; padding-top: 8px; display: flex; justify-content: space-between; align-items: center;">
@@ -128,7 +128,7 @@ slug: "euro-locks-catalog.html"
           <div><b>所属区域:</b> Continental Europe (DIN/EN)</div>
           <div><b>锁族归属:</b> <code>multipoint-upvc</code></div>
           <div><b>关键参数:</b> ⌖ DIN 水滴外露高度标准为 3mm 或 5mm · ⎔ 40mm ~ 65mm (欧标入户木门与复合门)</div>
-          <div><b>图谱可信度:</b> <span style="color: #059669; font-weight: 600;">受检实拍样本 (Verified)</span></div>
+          <div><b>图谱可信度 (<a href="/zh/sources-confidence" style="color: #2563eb; text-decoration: underline;">分级说明</a>):</b> <span style="color: #059669; font-weight: 600;">受检实拍样本 (Verified)</span></div>
         </div>
       </div>
       <div style="border-top: 1px solid #f1f5f9; padding-top: 8px; display: flex; justify-content: space-between; align-items: center;">
@@ -151,7 +151,7 @@ slug: "euro-locks-catalog.html"
           <div><b>所属区域:</b> Continental Europe (DIN 18251-3)</div>
           <div><b>锁族归属:</b> <code>multipoint-upvc</code></div>
           <div><b>关键参数:</b> ⌖ DIN 水滴外露高度标准为 3mm 或 5mm · ⎔ 40mm ~ 65mm (欧标入户木门与复合门)</div>
-          <div><b>图谱可信度:</b> <span style="color: #059669; font-weight: 600;">受检实拍样本 (Verified)</span></div>
+          <div><b>图谱可信度 (<a href="/zh/sources-confidence" style="color: #2563eb; text-decoration: underline;">分级说明</a>):</b> <span style="color: #059669; font-weight: 600;">受检实拍样本 (Verified)</span></div>
         </div>
       </div>
       <div style="border-top: 1px solid #f1f5f9; padding-top: 8px; display: flex; justify-content: space-between; align-items: center;">
@@ -174,7 +174,7 @@ slug: "euro-locks-catalog.html"
           <div><b>所属区域:</b> Continental Europe (Italy / Southern Europe)</div>
           <div><b>锁族归属:</b> <code>rim-nightlatch</code></div>
           <div><b>关键参数:</b> ⌖ DIN 水滴外露高度标准为 3mm 或 5mm · ⎔ 40mm ~ 65mm (欧标入户木门与复合门)</div>
-          <div><b>图谱可信度:</b> <span style="color: #059669; font-weight: 600;">受检实拍样本 (Verified)</span></div>
+          <div><b>图谱可信度 (<a href="/zh/sources-confidence" style="color: #2563eb; text-decoration: underline;">分级说明</a>):</b> <span style="color: #059669; font-weight: 600;">受检实拍样本 (Verified)</span></div>
         </div>
       </div>
       <div style="border-top: 1px solid #f1f5f9; padding-top: 8px; display: flex; justify-content: space-between; align-items: center;">
@@ -197,7 +197,7 @@ slug: "euro-locks-catalog.html"
           <div><b>所属区域:</b> United Kingdom (BS 3621)</div>
           <div><b>锁族归属:</b> <code>uk-5-lever-mortice</code></div>
           <div><b>关键参数:</b> ⌖ Lockwood 001 旋钮高度 28mm · ⎔ 35mm ~ 50mm (澳洲标准实木大门)</div>
-          <div><b>图谱可信度:</b> <span style="color: #059669; font-weight: 600;">受检实拍样本 (Verified)</span></div>
+          <div><b>图谱可信度 (<a href="/zh/sources-confidence" style="color: #2563eb; text-decoration: underline;">分级说明</a>):</b> <span style="color: #059669; font-weight: 600;">受检实拍样本 (Verified)</span></div>
         </div>
       </div>
       <div style="border-top: 1px solid #f1f5f9; padding-top: 8px; display: flex; justify-content: space-between; align-items: center;">
@@ -220,7 +220,7 @@ slug: "euro-locks-catalog.html"
           <div><b>所属区域:</b> United Kingdom (BS 3621)</div>
           <div><b>锁族归属:</b> <code>uk-5-lever-mortice</code></div>
           <div><b>关键参数:</b> ⌖ Lockwood 001 旋钮高度 28mm · ⎔ 35mm ~ 50mm (澳洲标准实木大门)</div>
-          <div><b>图谱可信度:</b> <span style="color: #059669; font-weight: 600;">受检实拍样本 (Verified)</span></div>
+          <div><b>图谱可信度 (<a href="/zh/sources-confidence" style="color: #2563eb; text-decoration: underline;">分级说明</a>):</b> <span style="color: #059669; font-weight: 600;">受检实拍样本 (Verified)</span></div>
         </div>
       </div>
       <div style="border-top: 1px solid #f1f5f9; padding-top: 8px; display: flex; justify-content: space-between; align-items: center;">
@@ -243,7 +243,7 @@ slug: "euro-locks-catalog.html"
           <div><b>所属区域:</b> Continental Europe (DIN/EN)</div>
           <div><b>锁族归属:</b> <code>euro-cylinder-mortise</code></div>
           <div><b>关键参数:</b> ⌖ DIN 水滴外露高度标准为 3mm 或 5mm · ⎔ 40mm ~ 65mm (欧标入户木门与复合门)</div>
-          <div><b>图谱可信度:</b> <span style="color: #059669; font-weight: 600;">受检实拍样本 (Verified)</span></div>
+          <div><b>图谱可信度 (<a href="/zh/sources-confidence" style="color: #2563eb; text-decoration: underline;">分级说明</a>):</b> <span style="color: #059669; font-weight: 600;">受检实拍样本 (Verified)</span></div>
         </div>
       </div>
       <div style="border-top: 1px solid #f1f5f9; padding-top: 8px; display: flex; justify-content: space-between; align-items: center;">
@@ -266,7 +266,7 @@ slug: "euro-locks-catalog.html"
           <div><b>所属区域:</b> Continental Europe (DIN 18252)</div>
           <div><b>锁族归属:</b> <code>euro-cylinder-mortise</code></div>
           <div><b>关键参数:</b> ⌖ DIN 水滴外露高度标准为 3mm 或 5mm · ⎔ 40mm ~ 65mm (欧标入户木门与复合门)</div>
-          <div><b>图谱可信度:</b> <span style="color: #64748b; font-weight: 600;">暂无实拍图 (待一线采集)</span></div>
+          <div><b>图谱可信度 (<a href="/zh/sources-confidence" style="color: #2563eb; text-decoration: underline;">分级说明</a>):</b> <span style="color: #64748b; font-weight: 600;">暂无实拍图 (待一线采集)</span></div>
         </div>
       </div>
       <div style="border-top: 1px solid #f1f5f9; padding-top: 8px; display: flex; justify-content: space-between; align-items: center;">
@@ -289,7 +289,7 @@ slug: "euro-locks-catalog.html"
           <div><b>所属区域:</b> Continental Europe (Austria / Germany)</div>
           <div><b>锁族归属:</b> <code>euro-cylinder-mortise</code></div>
           <div><b>关键参数:</b> ⌖ DIN 水滴外露高度标准为 3mm 或 5mm · ⎔ 40mm ~ 65mm (欧标入户木门与复合门)</div>
-          <div><b>图谱可信度:</b> <span style="color: #64748b; font-weight: 600;">暂无实拍图 (待一线采集)</span></div>
+          <div><b>图谱可信度 (<a href="/zh/sources-confidence" style="color: #2563eb; text-decoration: underline;">分级说明</a>):</b> <span style="color: #64748b; font-weight: 600;">暂无实拍图 (待一线采集)</span></div>
         </div>
       </div>
       <div style="border-top: 1px solid #f1f5f9; padding-top: 8px; display: flex; justify-content: space-between; align-items: center;">
@@ -312,7 +312,7 @@ slug: "euro-locks-catalog.html"
           <div><b>所属区域:</b> Continental Europe (France / Belgium)</div>
           <div><b>锁族归属:</b> <code>euro-cylinder-mortise</code></div>
           <div><b>关键参数:</b> ⌖ DIN 水滴外露高度标准为 3mm 或 5mm · ⎔ 40mm ~ 65mm (欧标入户木门与复合门)</div>
-          <div><b>图谱可信度:</b> <span style="color: #64748b; font-weight: 600;">暂无实拍图 (待一线采集)</span></div>
+          <div><b>图谱可信度 (<a href="/zh/sources-confidence" style="color: #2563eb; text-decoration: underline;">分级说明</a>):</b> <span style="color: #64748b; font-weight: 600;">暂无实拍图 (待一线采集)</span></div>
         </div>
       </div>
       <div style="border-top: 1px solid #f1f5f9; padding-top: 8px; display: flex; justify-content: space-between; align-items: center;">
@@ -335,7 +335,7 @@ slug: "euro-locks-catalog.html"
           <div><b>所属区域:</b> Continental Europe (Italy / Spain)</div>
           <div><b>锁族归属:</b> <code>euro-cylinder-mortise</code></div>
           <div><b>关键参数:</b> ⌖ DIN 水滴外露高度标准为 3mm 或 5mm · ⎔ 40mm ~ 65mm (欧标入户木门与复合门)</div>
-          <div><b>图谱可信度:</b> <span style="color: #059669; font-weight: 600;">受检实拍样本 (Verified)</span></div>
+          <div><b>图谱可信度 (<a href="/zh/sources-confidence" style="color: #2563eb; text-decoration: underline;">分级说明</a>):</b> <span style="color: #059669; font-weight: 600;">受检实拍样本 (Verified)</span></div>
         </div>
       </div>
       <div style="border-top: 1px solid #f1f5f9; padding-top: 8px; display: flex; justify-content: space-between; align-items: center;">
@@ -358,7 +358,7 @@ slug: "euro-locks-catalog.html"
           <div><b>所属区域:</b> United Kingdom (BS 3621)</div>
           <div><b>锁族归属:</b> <code>uk-5-lever-mortice</code></div>
           <div><b>关键参数:</b> ⌖ Lockwood 001 旋钮高度 28mm · ⎔ 35mm ~ 50mm (澳洲标准实木大门)</div>
-          <div><b>图谱可信度:</b> <span style="color: #059669; font-weight: 600;">受检实拍样本 (Verified)</span></div>
+          <div><b>图谱可信度 (<a href="/zh/sources-confidence" style="color: #2563eb; text-decoration: underline;">分级说明</a>):</b> <span style="color: #059669; font-weight: 600;">受检实拍样本 (Verified)</span></div>
         </div>
       </div>
       <div style="border-top: 1px solid #f1f5f9; padding-top: 8px; display: flex; justify-content: space-between; align-items: center;">
@@ -381,7 +381,7 @@ slug: "euro-locks-catalog.html"
           <div><b>所属区域:</b> Europe (DIN/EN)</div>
           <div><b>锁族归属:</b> <code>euro-cylinder-mortise</code></div>
           <div><b>关键参数:</b> ⌖ DIN 水滴外露高度标准为 3mm 或 5mm · ⎔ 40mm ~ 65mm (欧标入户木门与复合门)</div>
-          <div><b>图谱可信度:</b> <span style="color: #64748b; font-weight: 600;">暂无实拍图 (待一线采集)</span></div>
+          <div><b>图谱可信度 (<a href="/zh/sources-confidence" style="color: #2563eb; text-decoration: underline;">分级说明</a>):</b> <span style="color: #64748b; font-weight: 600;">暂无实拍图 (待一线采集)</span></div>
         </div>
       </div>
       <div style="border-top: 1px solid #f1f5f9; padding-top: 8px; display: flex; justify-content: space-between; align-items: center;">
@@ -404,7 +404,7 @@ slug: "euro-locks-catalog.html"
           <div><b>所属区域:</b> Europe (DIN/EN)</div>
           <div><b>锁族归属:</b> <code>euro-cylinder-mortise</code></div>
           <div><b>关键参数:</b> ⌖ DIN 水滴外露高度标准为 3mm 或 5mm · ⎔ 40mm ~ 65mm (欧标入户木门与复合门)</div>
-          <div><b>图谱可信度:</b> <span style="color: #64748b; font-weight: 600;">暂无实拍图 (待一线采集)</span></div>
+          <div><b>图谱可信度 (<a href="/zh/sources-confidence" style="color: #2563eb; text-decoration: underline;">分级说明</a>):</b> <span style="color: #64748b; font-weight: 600;">暂无实拍图 (待一线采集)</span></div>
         </div>
       </div>
       <div style="border-top: 1px solid #f1f5f9; padding-top: 8px; display: flex; justify-content: space-between; align-items: center;">
@@ -427,7 +427,7 @@ slug: "euro-locks-catalog.html"
           <div><b>所属区域:</b> Europe (DIN/EN)</div>
           <div><b>锁族归属:</b> <code>euro-cylinder-mortise</code></div>
           <div><b>关键参数:</b> ⌖ DIN 水滴外露高度标准为 3mm 或 5mm · ⎔ 40mm ~ 65mm (欧标入户木门与复合门)</div>
-          <div><b>图谱可信度:</b> <span style="color: #64748b; font-weight: 600;">暂无实拍图 (待一线采集)</span></div>
+          <div><b>图谱可信度 (<a href="/zh/sources-confidence" style="color: #2563eb; text-decoration: underline;">分级说明</a>):</b> <span style="color: #64748b; font-weight: 600;">暂无实拍图 (待一线采集)</span></div>
         </div>
       </div>
       <div style="border-top: 1px solid #f1f5f9; padding-top: 8px; display: flex; justify-content: space-between; align-items: center;">
@@ -450,7 +450,7 @@ slug: "euro-locks-catalog.html"
           <div><b>所属区域:</b> Europe (DIN/EN)</div>
           <div><b>锁族归属:</b> <code>euro-cylinder-mortise</code></div>
           <div><b>关键参数:</b> ⌖ DIN 水滴外露高度标准为 3mm 或 5mm · ⎔ 40mm ~ 65mm (欧标入户木门与复合门)</div>
-          <div><b>图谱可信度:</b> <span style="color: #64748b; font-weight: 600;">暂无实拍图 (待一线采集)</span></div>
+          <div><b>图谱可信度 (<a href="/zh/sources-confidence" style="color: #2563eb; text-decoration: underline;">分级说明</a>):</b> <span style="color: #64748b; font-weight: 600;">暂无实拍图 (待一线采集)</span></div>
         </div>
       </div>
       <div style="border-top: 1px solid #f1f5f9; padding-top: 8px; display: flex; justify-content: space-between; align-items: center;">
@@ -473,7 +473,7 @@ slug: "euro-locks-catalog.html"
           <div><b>所属区域:</b> United Kingdom (BS 3621)</div>
           <div><b>锁族归属:</b> <code>uk-5-lever-mortice</code></div>
           <div><b>关键参数:</b> ⌖ Lockwood 001 旋钮高度 28mm · ⎔ 35mm ~ 50mm (澳洲标准实木大门)</div>
-          <div><b>图谱可信度:</b> <span style="color: #64748b; font-weight: 600;">暂无实拍图 (待一线采集)</span></div>
+          <div><b>图谱可信度 (<a href="/zh/sources-confidence" style="color: #2563eb; text-decoration: underline;">分级说明</a>):</b> <span style="color: #64748b; font-weight: 600;">暂无实拍图 (待一线采集)</span></div>
         </div>
       </div>
       <div style="border-top: 1px solid #f1f5f9; padding-top: 8px; display: flex; justify-content: space-between; align-items: center;">
@@ -496,7 +496,7 @@ slug: "euro-locks-catalog.html"
           <div><b>所属区域:</b> United Kingdom (BS 3621)</div>
           <div><b>锁族归属:</b> <code>uk-5-lever-mortice</code></div>
           <div><b>关键参数:</b> ⌖ Lockwood 001 旋钮高度 28mm · ⎔ 35mm ~ 50mm (澳洲标准实木大门)</div>
-          <div><b>图谱可信度:</b> <span style="color: #64748b; font-weight: 600;">暂无实拍图 (待一线采集)</span></div>
+          <div><b>图谱可信度 (<a href="/zh/sources-confidence" style="color: #2563eb; text-decoration: underline;">分级说明</a>):</b> <span style="color: #64748b; font-weight: 600;">暂无实拍图 (待一线采集)</span></div>
         </div>
       </div>
       <div style="border-top: 1px solid #f1f5f9; padding-top: 8px; display: flex; justify-content: space-between; align-items: center;">
@@ -519,7 +519,7 @@ slug: "euro-locks-catalog.html"
           <div><b>所属区域:</b> United Kingdom (BS 3621)</div>
           <div><b>锁族归属:</b> <code>uk-5-lever-mortice</code></div>
           <div><b>关键参数:</b> ⌖ Lockwood 001 旋钮高度 28mm · ⎔ 35mm ~ 50mm (澳洲标准实木大门)</div>
-          <div><b>图谱可信度:</b> <span style="color: #64748b; font-weight: 600;">暂无实拍图 (待一线采集)</span></div>
+          <div><b>图谱可信度 (<a href="/zh/sources-confidence" style="color: #2563eb; text-decoration: underline;">分级说明</a>):</b> <span style="color: #64748b; font-weight: 600;">暂无实拍图 (待一线采集)</span></div>
         </div>
       </div>
       <div style="border-top: 1px solid #f1f5f9; padding-top: 8px; display: flex; justify-content: space-between; align-items: center;">
