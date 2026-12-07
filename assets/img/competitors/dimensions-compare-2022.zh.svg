@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 320" width="100%" height="auto">
+  <rect width="900" height="320" fill="#f8fafc" rx="8"/>
+  <text x="450" y="32" font-size="16" font-family="system-ui, sans-serif" font-weight="bold" fill="#0f172a" text-anchor="middle">2022 年主流后装智能锁尺寸与深度对比 (按比例自绘示意)</text>
+  <text x="450" y="52" font-size="11" font-family="system-ui, sans-serif" fill="#64748b" text-anchor="middle">数据采集: 2022-03-17 来源: Tedee 2022 横评博文 [二手参考·厂商自述]</text>
+  
+  <!-- Danalock V3: 59/60 x 68 mm -->
+  <g transform="translate(60, 80)">
+    <rect x="25" y="40" width="70" height="80" rx="35" fill="#e2e8f0" stroke="#0284c7" stroke-width="2"/>
+    <circle cx="60" cy="80" r="18" fill="#38bdf8"/>
+    <text x="60" y="145" font-size="13" font-family="system-ui, sans-serif" font-weight="bold" fill="#0f172a" text-anchor="middle">Danalock V3</text>
+    <text x="60" y="165" font-size="11" font-family="system-ui, sans-serif" fill="#475569" text-anchor="middle">外径: Ø59/60 mm</text>
+    <text x="60" y="180" font-size="11" font-family="system-ui, sans-serif" fill="#dc2626" text-anchor="middle">机身深度: 68 mm</text>
+    <text x="60" y="198" font-size="9" font-family="system-ui, sans-serif" fill="#64748b" text-anchor="middle">(原文正文写60/表格写59)</text>
+  </g>
+
+  <!-- Nuki 3.0: 110 x 60 x 60 mm -->
+  <g transform="translate(260, 80)">
+    <rect x="25" y="10" width="70" height="130" rx="12" fill="#e2e8f0" stroke="#0f172a" stroke-width="2"/>
+    <circle cx="60" cy="50" r="24" fill="#64748b"/>
+    <text x="60" y="165" font-size="13" font-family="system-ui, sans-serif" font-weight="bold" fill="#0f172a" text-anchor="middle">Nuki 3.0</text>
+    <text x="60" y="185" font-size="11" font-family="system-ui, sans-serif" fill="#475569" text-anchor="middle">高 110 × 宽 60 mm</text>
+    <text x="60" y="200" font-size="11" font-family="system-ui, sans-serif" fill="#dc2626" text-anchor="middle">机身深度: 60 mm</text>
+  </g>
+
+  <!-- Tedee PRO: 45 x 55 mm -->
+  <g transform="translate(480, 80)">
+    <rect x="32" y="55" width="56" height="68" rx="28" fill="#e0f2fe" stroke="#2563eb" stroke-width="2.5"/>
+    <circle cx="60" cy="89" r="14" fill="#2563eb"/>
+    <text x="60" y="145" font-size="13" font-family="system-ui, sans-serif" font-weight="bold" fill="#1e3a8a" text-anchor="middle">Tedee PRO</text>
+    <text x="60" y="165" font-size="11" font-family="system-ui, sans-serif" fill="#475569" text-anchor="middle">外径: Ø45 mm</text>
+    <text x="60" y="180" font-size="11" font-family="system-ui, sans-serif" fill="#16a34a" text-anchor="middle">机身深度: 55 mm</text>
+    <text x="60" y="198" font-size="9" font-family="system-ui, sans-serif" fill="#64748b" text-anchor="middle">(体积最紧凑，凸出最小)</text>
+  </g>
+
+  <!-- Yale Linus L1: 150 x 58 x 58 mm -->
+  <g transform="translate(680, 70)">
+    <rect x="25" y="0" width="70" height="155" rx="14" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+    <circle cx="60" cy="45" r="22" fill="#d97706"/>
+    <text x="60" y="175" font-size="13" font-family="system-ui, sans-serif" font-weight="bold" fill="#0f172a" text-anchor="middle">Yale Linus L1</text>
+    <text x="60" y="195" font-size="11" font-family="system-ui, sans-serif" fill="#475569" text-anchor="middle">高 150 × 宽 58 mm</text>
+    <text x="60" y="210" font-size="11" font-family="system-ui, sans-serif" fill="#dc2626" text-anchor="middle">机身深度: 58 mm</text>
+  </g>
+</svg>

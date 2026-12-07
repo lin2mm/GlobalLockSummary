@@ -25,6 +25,13 @@ lang: "en"
   </p>
 </div>
 
+<div style="background: #eff6ff; border: 1px solid #bfdbfe; border-radius: 6px; padding: 10px 14px; margin-bottom: 20px; font-size: 0.84rem;">
+  📊 View 2022 Cross-Benchmark Historical Snapshot (Dimensions, Compatibility Matrix, Battery Life):
+  <a href="/en/competitors#tedee-2022-snapshot" style="color: #2563eb; text-decoration: underline; font-weight: 600; margin-left: 6px;">
+    View 2022 Benchmark Snapshot &rarr;
+  </a>
+</div>
+
 <h2 id="key-specs">1. Key Engineering Specifications</h2>
 
 <div style="background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 8px; padding: 18px 20px; margin-bottom: 24px;">

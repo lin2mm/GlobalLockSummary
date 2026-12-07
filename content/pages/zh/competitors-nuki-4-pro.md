@@ -25,6 +25,13 @@ lang: "zh"
   </p>
 </div>
 
+<div style="background: #eff6ff; border: 1px solid #bfdbfe; border-radius: 6px; padding: 10px 14px; margin-bottom: 20px; font-size: 0.84rem;">
+  📊 查阅 2022 年横向对比历史数据（含尺寸对比图、锁芯兼容矩阵与续航条形图）：
+  <a href="/zh/competitors#tedee-2022-snapshot" style="color: #2563eb; text-decoration: underline; font-weight: 600; margin-left: 6px;">
+    查看 2022 竞品横向对比快照 →
+  </a>
+</div>
+
 <h2 id="key-specs">1. 关键工程指标</h2>
 
 <div style="background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 8px; padding: 18px 20px; margin-bottom: 24px;">
