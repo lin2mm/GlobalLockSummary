@@ -5,7 +5,10 @@
     "generations": [
       {
         "id": "nuki-1",
-        "name": "Nuki Smart Lock 1.0",
+        "name": {
+          "zh": "Nuki Smart Lock 1.0",
+          "en": "Nuki Smart Lock 1.0"
+        },
         "release": "2016-06",
         "releaseSource": {
           "zh": "Nuki Official Kickstarter & Press Archive (2016)",
@@ -43,7 +46,10 @@
       },
       {
         "id": "nuki-2",
-        "name": "Nuki Smart Lock 2.0",
+        "name": {
+          "zh": "Nuki Smart Lock 2.0",
+          "en": "Nuki Smart Lock 2.0"
+        },
         "release": "2018-11",
         "releaseSource": {
           "zh": "Nuki Official Product Release Notes (2018)",
@@ -81,7 +87,10 @@
       },
       {
         "id": "nuki-3-pro",
-        "name": "Nuki Smart Lock 3.0 Pro",
+        "name": {
+          "zh": "Nuki Smart Lock 3.0 Pro",
+          "en": "Nuki Smart Lock 3.0 Pro"
+        },
         "release": "2021-11",
         "releaseSource": {
           "zh": "Nuki Official Announcement (Nov 2021)",
@@ -119,7 +128,10 @@
       },
       {
         "id": "nuki-4-pro",
-        "name": "Nuki Smart Lock 4.0 Pro",
+        "name": {
+          "zh": "Nuki Smart Lock 4.0 Pro",
+          "en": "Nuki Smart Lock 4.0 Pro"
+        },
         "release": "2023-11",
         "releaseSource": {
           "zh": "Nuki Press Release (Nov 2023) [注: 固件 Matter 1.2 认证于 2024 初全面推送]",
@@ -157,7 +169,10 @@
       },
       {
         "id": "nuki-ultra",
-        "name": "Nuki Smart Lock Ultra",
+        "name": {
+          "zh": "Nuki Smart Lock Ultra",
+          "en": "Nuki Smart Lock Ultra"
+        },
         "release": "2024-09",
         "releaseSource": {
           "zh": "Nuki IFA Berlin 2024 Official Launch Announcement (Sep 2024)",
@@ -168,8 +183,8 @@
           "en": "Replaces cylinder with custom Universal Cylinder"
         },
         "dimensionsMm": {
-          "zh": "58 × 58 × 54 mm (主体圆柱体净尺寸，不含外饰圈)",
-          "en": "58 × 58 × 54 mm (net cylinder body, excluding trim ring)"
+          "zh": "⌀57 × 58 mm (机身净重约 250g，标配 SKG*** Universal Cylinder)",
+          "en": "⌀57 × 58 mm (net weight 250g, bundled with SKG*** Universal Cylinder)"
         },
         "dimensionSource": "Nuki Ultra Official Support Spec (58mm diameter circular body)",
         "torque": {
@@ -195,22 +210,31 @@
       },
       {
         "id": "nuki-go",
-        "name": "Nuki Smart Lock Go / Entry",
-        "release": "待核 (未获取公开上市记录)",
+        "name": {
+          "zh": "Nuki Smart Lock Go / Entry",
+          "en": "Nuki Smart Lock Go / Entry"
+        },
+        "release": {
+          "zh": "待核 (未获取公开上市记录)",
+          "en": "Pending verification (No official public release record)"
+        },
         "releaseSource": {
           "zh": "官方产品线规划检索无对应独立硬件条目 (待核)",
           "en": "No independent hardware release found in official product lines (Pending verification)"
         },
         "mountingType": {
           "zh": "未获取 (暂无官方硬件发布)",
-          "en": "Not available (no official hardware launch)"
+          "en": "Not available"
         },
         "dimensionsMm": {
           "zh": "未获取",
           "en": "Not available"
         },
         "dimensionSource": "Pending official release",
-        "torque": "未获取",
+        "torque": {
+          "zh": "未获取",
+          "en": "Not available"
+        },
         "torqueCondition": {
           "zh": "未获取",
           "en": "Not available"
@@ -236,19 +260,22 @@
     "generations": [
       {
         "id": "tedee-pro",
-        "name": "Tedee PRO",
+        "name": {
+          "zh": "Tedee PRO",
+          "en": "Tedee PRO"
+        },
         "release": "2020-06",
         "releaseSource": {
           "zh": "Tedee Official Press & GERDA Announcement (Jun 2020) [注: Apple HomeKit 固件于 2021 上半年获得官方认证]",
-          "en": "Tedee Official Press & GERDA Announcement (Jun 2020) [注: Apple HomeKit 固件于 2021 上半年获得官方认证]"
+          "en": "Tedee Official Press & GERDA Announcement (Jun 2020) [Note: Apple HomeKit firmware officially certified in 2021]"
         },
         "mountingType": {
           "zh": "更换专用模组化欧标锁芯 (GERDA 模组芯) 或轴套适配器",
           "en": "Replaces cylinder with GERDA modular cylinder or adapter"
         },
         "dimensionsMm": {
-          "zh": "45 × 45 × 45 mm (净圆柱体)",
-          "en": "45 × 45 × 45 mm (净圆柱体)"
+          "zh": "⌀45 × 54 mm (净重约 196g，内置 3000 mAh 锂聚合物电芯)",
+          "en": "⌀45 × 54 mm (net weight 196g, built-in 3000 mAh LiPo battery)"
         },
         "dimensionSource": "Tedee PRO Official Datasheet",
         "torque": {
@@ -274,7 +301,10 @@
       },
       {
         "id": "tedee-go",
-        "name": "Tedee GO",
+        "name": {
+          "zh": "Tedee GO",
+          "en": "Tedee GO"
+        },
         "release": "2023-06",
         "releaseSource": {
           "zh": "Tedee Official Launch Blog (Jun 2023)",
@@ -312,7 +342,10 @@
       },
       {
         "id": "tedee-go2",
-        "name": "Tedee GO2",
+        "name": {
+          "zh": "Tedee GO2",
+          "en": "Tedee GO2"
+        },
         "release": "2025-03",
         "releaseSource": {
           "zh": "Tedee Official Product Announcement & Pre-order (Mar 2025)",
@@ -356,7 +389,10 @@
     "generations": [
       {
         "id": "yale-linus-l1",
-        "name": "Yale Linus Smart Lock (L1)",
+        "name": {
+          "zh": "Yale Linus Smart Lock (L1)",
+          "en": "Yale Linus Smart Lock (L1)"
+        },
         "release": "2020-09",
         "releaseSource": {
           "zh": "ASSA ABLOY Press Release (Sep 2020)",
@@ -394,11 +430,14 @@
       },
       {
         "id": "yale-linus-l2",
-        "name": "Yale Linus Smart Lock L2",
+        "name": {
+          "zh": "Yale Linus Smart Lock L2",
+          "en": "Yale Linus Smart Lock L2"
+        },
         "release": "2024-03",
         "releaseSource": {
           "zh": "Yale Home Official Launch (Mar 2024) [注: 北美部分渠道上市报道为 2024 年末]",
-          "en": "Yale Home Official Launch (Mar 2024) [注: 北美部分渠道上市报道为 2024 年末]"
+          "en": "Yale Home Official Launch (Mar 2024) [Note: North American channels reported availability in late 2024]"
         },
         "mountingType": {
           "zh": "保留原锁芯 (双翼快拆金属夹具)",
@@ -438,7 +477,10 @@
     "generations": [
       {
         "id": "danalock-v2",
-        "name": "Danalock V2 (Circle / Square)",
+        "name": {
+          "zh": "Danalock V2 (Circle / Square)",
+          "en": "Danalock V2 (Circle / Square)"
+        },
         "release": "2015-03",
         "releaseSource": {
           "zh": "Danalock CES & CeBIT Archival Coverage (2015)",
@@ -476,7 +518,10 @@
       },
       {
         "id": "danalock-v3",
-        "name": "Danalock V3",
+        "name": {
+          "zh": "Danalock V3",
+          "en": "Danalock V3"
+        },
         "release": "2017-09",
         "releaseSource": {
           "zh": "Poly-Control Danalock V3 Official IFA Release (Sep 2017)",
@@ -521,7 +566,10 @@
     "generations": [
       {
         "id": "switchbot-lock",
-        "name": "SwitchBot Lock (初代外挂锁)",
+        "name": {
+          "zh": "SwitchBot Lock (初代外挂锁)",
+          "en": "SwitchBot Lock (1st Gen Retrofit)"
+        },
         "release": "2022-01",
         "releaseSource": {
           "zh": "SwitchBot Official Press Release & CES 2022 (Jan 2022) [FCC ID: 2AKXB-W1601700]",
@@ -536,7 +584,10 @@
           "en": "111.6 × 59 × 73.2 mm (ABS engineering plastic chassis)"
         },
         "dimensionSource": "SwitchBot Official Specification Sheet",
-        "torque": "≥ 1.0 N·m (标称峰值)",
+        "torque": {
+          "zh": "≥ 1.0 N·m (标称峰值)",
+          "en": "≥ 1.0 N·m (Nominal peak torque)"
+        },
         "torqueCondition": {
           "zh": "2 节 3V CR123A 电池额定工况",
           "en": "2x 3V CR123A battery rated condition"
@@ -552,11 +603,18 @@
         "keyChanges": {
           "zh": "多卡爪自适应底座，支持欧标钥匙与美标旋钮，高度依赖双面背胶固定",
           "en": "Multi-adapter cradle supporting Euro keys and US turnknobs, heavily reliant on adhesive mounting"
+        },
+        "torqueNm": {
+          "zh": "≥ 1.0 N·m (标称峰值)",
+          "en": "≥ 1.0 N·m (Nominal peak torque)"
         }
       },
       {
         "id": "switchbot-lock-pro",
-        "name": "SwitchBot Lock Pro (铝合金微调款)",
+        "name": {
+          "zh": "SwitchBot Lock Pro (铝合金微调款)",
+          "en": "SwitchBot Lock Pro (Aluminum Alloy)"
+        },
         "release": "2024-03",
         "releaseSource": {
           "zh": "SwitchBot Official Product Launch & IFA 2024 (Mar 2024)",
@@ -571,7 +629,10 @@
           "en": "120 × 59 × 83.9 mm (aluminum-magnesium alloy body + physical button)"
         },
         "dimensionSource": "SwitchBot Lock Pro User Manual",
-        "torque": "≥ 1.6 N·m (提升高阻力锁体驱动能力)",
+        "torque": {
+          "zh": "≥ 1.6 N·m (提升高阻力锁体驱动能力)",
+          "en": "≥ 1.6 N·m (Enhanced torque for stiff latches)"
+        },
         "torqueCondition": {
           "zh": "4 节 AA 电池或专属双回路双电芯锂电池包",
           "en": "4x AA batteries or optional Dual Power Pack"
@@ -587,6 +648,10 @@
         "keyChanges": {
           "zh": "金属快装底板，支持一键快开 Quick Key，动力提升并支持双电池包不间断供电",
           "en": "Metal quick-mount bracket, Quick Key single click unlock, dual power battery backup"
+        },
+        "torqueNm": {
+          "zh": "≥ 1.6 N·m (提升高阻力锁体驱动能力)",
+          "en": "≥ 1.6 N·m (Enhanced torque for stiff latches/mechanisms)"
         }
       }
     ]
@@ -598,7 +663,10 @@
     "generations": [
       {
         "id": "loqed-touch-smart-lock",
-        "name": "LOQED Touch Smart Lock",
+        "name": {
+          "zh": "LOQED Touch Smart Lock",
+          "en": "LOQED Touch Smart Lock"
+        },
         "release": "2021-02",
         "releaseSource": {
           "zh": "LOQED Official Launch & SKG*** Certification Record (Feb 2021)",
@@ -613,7 +681,10 @@
           "en": "Indoor: 284 × 60 × 29 mm; Outdoor: 51 × 51 × 11 mm"
         },
         "dimensionSource": "LOQED Touch Installation Guide & SKG Certificate",
-        "torque": "≥ 2.0 N·m (专为驱动欧洲重型三点/五点多点联动锁体设计)",
+        "torque": {
+          "zh": "≥ 2.0 N·m (专为驱动欧洲重型三点/五点多点联动锁体设计)",
+          "en": "≥ 2.0 N·m (Engineered for heavy European multipoint locks)"
+        },
         "torqueCondition": {
           "zh": "8 节 AA 碱性电池满载额定驱动",
           "en": "8x AA alkaline fresh cells under multipoint load"
@@ -629,6 +700,10 @@
         "keyChanges": {
           "zh": "彻底无钥匙设计 (100% Keyless)，通过 SKG 3星最高防盗认证，支持电容触控与防拖拽离合",
           "en": "100% keyless design, SKG 3-star high security certification, capacitive touch entry"
+        },
+        "torqueNm": {
+          "zh": "≥ 2.0 N·m (专为驱动欧洲重型三点/五点多点联动锁体设计)",
+          "en": "≥ 2.0 N·m (Engineered to drive heavy European 3-point/5-point multipoint locks)"
         }
       }
     ]
@@ -642,7 +717,10 @@
     "generations": [
       {
         "id": "august-smart-lock-1st",
-        "name": "August Smart Lock (1st Gen)",
+        "name": {
+          "zh": "August Smart Lock (1st Gen)",
+          "en": "August Smart Lock (1st Gen)"
+        },
         "release": "2014-05",
         "releaseSource": {
           "zh": "August Home Press Release & Yves Béhar Launch (May 2014)",
@@ -657,7 +735,10 @@
           "en": "86 × 86 × 56 mm (Ø86mm round metal chassis)"
         },
         "dimensionSource": "August Smart Lock 1st Gen Manual",
-        "torque": "待核 (未公布标准实验室工况值)",
+        "torque": {
+          "zh": "待核 (未公布标准实验室工况值)",
+          "en": "Pending verification (Lab metrics not publicly disclosed)"
+        },
         "torqueCondition": {
           "zh": "4 节 AA 电池 (官方仅标称适用北美标准死栓)",
           "en": "4x AA batteries (rated for standard ANSI Grade 1/2 deadbolts)"
@@ -673,11 +754,18 @@
         "keyChanges": {
           "zh": "开创北美内旋钮无钥匙后装形态，铝合金旋转外圈",
           "en": "Pioneered North American interior thumbturn retrofit form factor"
+        },
+        "torqueNm": {
+          "zh": "待核 (未公布标准实验室工况值)",
+          "en": "Pending verification (Standard lab test metrics not publicly disclosed)"
         }
       },
       {
         "id": "august-wi-fi-4th",
-        "name": "August Wi-Fi Smart Lock (4th Gen)",
+        "name": {
+          "zh": "August Wi-Fi Smart Lock (4th Gen)",
+          "en": "August Wi-Fi Smart Lock (4th Gen)"
+        },
         "release": "2020-05",
         "releaseSource": {
           "zh": "August Home Official Press Release (May 2020)",
@@ -692,7 +780,10 @@
           "en": "72 × 72 × 54 mm (45% volume reduction vs 3rd gen)"
         },
         "dimensionSource": "August Wi-Fi Smart Lock Datasheet",
-        "torque": "待核 (未公布标准实验室工况值)",
+        "torque": {
+          "zh": "待核 (未公布标准实验室工况值)",
+          "en": "Pending verification (Lab metrics not publicly disclosed)"
+        },
         "torqueCondition": {
           "zh": "2 节 CR123A 锂电池",
           "en": "2x CR123A lithium batteries"
@@ -708,6 +799,10 @@
         "keyChanges": {
           "zh": "体积缩减 45%，内置 Wi-Fi，改用 2 节 CR123A 锂电池供电",
           "en": "45% smaller chassis, built-in Wi-Fi, powered by 2x CR123A lithium cells"
+        },
+        "torqueNm": {
+          "zh": "待核 (未公布标准实验室工况值)",
+          "en": "Pending verification (Standard lab test metrics not publicly disclosed)"
         }
       }
     ]
@@ -721,7 +816,10 @@
     "generations": [
       {
         "id": "level-bolt",
-        "name": "Level Bolt (初代隐形锁芯体)",
+        "name": {
+          "zh": "Level Bolt (初代隐形锁芯体)",
+          "en": "Level Bolt (Invisible In-Bore Lock)"
+        },
         "release": "2020-06",
         "releaseSource": {
           "zh": "Level Home Official Launch (Jun 2020) [FCC ID: 2ATY4-C-D11]",
@@ -736,7 +834,10 @@
           "en": "Concealed inside ANSI 54mm door bore (zero exterior profile added)"
         },
         "dimensionSource": "Level Bolt Technical Datasheet",
-        "torque": "待核 (未公布标准实验室工况值)",
+        "torque": {
+          "zh": "待核 (未公布标准实验室工况值)",
+          "en": "Pending verification (Lab metrics not publicly disclosed)"
+        },
         "torqueCondition": {
           "zh": "1 节 CR2 锂电池置于方舌内部",
           "en": "1x CR2 lithium battery inside deadbolt bolt"
@@ -752,6 +853,10 @@
         "keyChanges": {
           "zh": "全球首款将电机、电池与蓝牙完全隐藏进门扇与方舌内部的隐形后装锁",
           "en": "World's first completely invisible smart lock concealed entirely inside door bore"
+        },
+        "torqueNm": {
+          "zh": "待核 (未公布标准实验室工况值)",
+          "en": "Pending verification (Standard lab test metrics not publicly disclosed)"
         }
       }
     ]

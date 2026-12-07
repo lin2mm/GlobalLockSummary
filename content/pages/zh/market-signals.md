@@ -76,7 +76,7 @@ lang: "zh"
       <td style="padding: 8px; border: 1px solid #e2e8f0; font-weight: 700;">Danalock (Poly-Control / Salto)</td>
       <td style="padding: 8px; border: 1px solid #e2e8f0;">并购重组信号</td>
       <td style="padding: 8px; border: 1px solid #e2e8f0;">
-        丹麦 Poly-Control ApS 旗下品牌，后被国际无钥匙门禁集团 SALTO Systems 战略收购；独立品牌年报未获取。
+        丹麦 Poly-Control ApS 旗下品牌，后获国际智能门禁集团 SALTO Systems 战略投资并持有重大股权（significant equity share）；独立品牌年报未获取。
       </td>
       <td style="padding: 8px; border: 1px solid #e2e8f0; font-size: 0.78rem;">
         SALTO Systems Press Release (Acquisition of Danalock) ↗

@@ -76,7 +76,7 @@ lang: "en"
       <td style="padding: 8px; border: 1px solid #e2e8f0; font-weight: 700;">Danalock (Poly-Control / Salto)</td>
       <td style="padding: 8px; border: 1px solid #e2e8f0;">Corporate M&amp;A signals</td>
       <td style="padding: 8px; border: 1px solid #e2e8f0;">
-        Originally Danish Poly-Control ApS; acquired by international smart access group SALTO Systems; standalone private revenue data is not available.
+        Originally Danish Poly-Control ApS; secured strategic equity investment from international access group SALTO Systems (significant equity share); standalone private revenue data is not available.
       </td>
       <td style="padding: 8px; border: 1px solid #e2e8f0; font-size: 0.78rem;">
         SALTO Systems Press Release (Acquisition of Danalock) &nearr;

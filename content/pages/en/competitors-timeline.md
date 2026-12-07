@@ -7,15 +7,7 @@
   </div>
 </div>
 
-<div class="page-key-takeaway" style="background: #f8fafc; border-left: 4px solid #2563eb; border-radius: 0 6px 6px 0; padding: 12px 16px; margin-bottom: 20px; font-size: 0.9rem; font-weight: 600; color: #1e293b; box-shadow: 0 1px 2px rgba(0,0,0,0.03);">
-  [Key Takeaway]: Trace verified launch dates from first-generation to flagships, maintaining strict separation between Euro profile and US deadbolts.
-</div>
-
 ## Brand Iteration Roadmap (By Region & Mechanism)
-
-<div style="background: #ffffff; border: 1px solid #cbd5e1; border-radius: 8px; padding: 16px; margin-bottom: 24px; text-align: center;">
-  <img src="/assets/img/competitors/timeline-roadmap.en.svg" alt="Global Premier Smart Lock Brand Iteration Timeline" style="max-width: 100%; height: auto;"/>
-</div>
 
 ```
 [Euro Profile & Global Retrofit Evolution]
@@ -86,15 +78,15 @@
       <td style="padding: 8px; border: 1px solid #e2e8f0;"><b>Nuki Smart Lock Ultra</b><br><a href="/en/competitors-nuki-smart-lock-ultra" target="_blank" rel="noopener noreferrer" style="font-size: 0.76rem; color: #2563eb; text-decoration: underline;">[View Sub-page &nearr;]</a></td>
       <td style="padding: 8px; border: 1px solid #e2e8f0;"><span style="background: #e0f2fe; color: #0369a1; padding: 2px 6px; border-radius: 4px; font-weight: 600;">2024-09</span></td>
       <td style="padding: 8px; border: 1px solid #e2e8f0;">Replaces cylinder with custom Universal Cylinder</td>
-      <td style="padding: 8px; border: 1px solid #e2e8f0;">58 × 58 × 54 mm (net cylinder body, excluding trim ring)</td>
+      <td style="padding: 8px; border: 1px solid #e2e8f0;">⌀57 × 58 mm (net weight 250g, bundled with SKG*** Universal Cylinder)</td>
       <td style="padding: 8px; border: 1px solid #e2e8f0;">≥ 1.8 N·m (Brushless slotless motor drive bench measurement)</td>
       <td style="padding: 8px; border: 1px solid #e2e8f0;">Built-in rechargeable Li-ion battery (magnetic dock)<br><span style="color: #64748b;">Thread, Matter, Wi-Fi, BLE 5.0</span></td>
       <td style="padding: 8px; border: 1px solid #e2e8f0;">Brushless motor, compact 58mm diameter, requires custom modular cylinder</td>
     </tr>
     <tr style="border-bottom: 1px solid #e2e8f0; font-size: 0.85rem;">
       <td style="padding: 8px; border: 1px solid #e2e8f0;"><b>Nuki Smart Lock Go / Entry</b></td>
-      <td style="padding: 8px; border: 1px solid #e2e8f0;"><span style="background: #e0f2fe; color: #0369a1; padding: 2px 6px; border-radius: 4px; font-weight: 600;">Pending verification (No official public launch record)</span></td>
-      <td style="padding: 8px; border: 1px solid #e2e8f0;">Not available (no official hardware launch)</td>
+      <td style="padding: 8px; border: 1px solid #e2e8f0;"><span style="background: #e0f2fe; color: #0369a1; padding: 2px 6px; border-radius: 4px; font-weight: 600;">Pending verification (No official public release record)</span></td>
+      <td style="padding: 8px; border: 1px solid #e2e8f0;">Not available</td>
       <td style="padding: 8px; border: 1px solid #e2e8f0;">Not available</td>
       <td style="padding: 8px; border: 1px solid #e2e8f0;">Not available (Not available)</td>
       <td style="padding: 8px; border: 1px solid #e2e8f0;">Not available<br><span style="color: #64748b;">Not available</span></td>
@@ -167,7 +159,7 @@
   <div style="font-size: 0.82rem; color: #475569; margin-bottom: 8px;"><b>Source: </b>Nuki IFA Berlin 2024 Official Launch Announcement (Sep 2024)</div>
   <ul style="margin: 0; padding-left: 20px; font-size: 0.85rem; color: #334155; line-height: 1.6;">
     <li><b>Mounting: </b>Replaces cylinder with custom Universal Cylinder</li>
-    <li><b>Dimensions: </b>58 × 58 × 54 mm (net cylinder body, excluding trim ring)</li>
+    <li><b>Dimensions: </b>⌀57 × 58 mm (net weight 250g, bundled with SKG*** Universal Cylinder)</li>
     <li><b>Power: </b>Built-in rechargeable Li-ion battery (magnetic dock) &middot; <b>Radio: </b>Thread, Matter, Wi-Fi, BLE 5.0</li>
     <li><b>Key Evolution: </b>Brushless motor, compact 58mm diameter, requires custom modular cylinder</li>
   </ul>
@@ -176,11 +168,11 @@
 <div style="border-left: 4px solid #3b82f6; background: #ffffff; padding: 14px 18px; margin-bottom: 16px; box-shadow: 0 1px 3px rgba(0,0,0,0.05); border-radius: 0 8px 8px 0;">
   <div style="display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 6px;">
     <span style="font-weight: 700; color: #1e3a8a; font-size: 1.05rem;">Nuki Smart Lock Go / Entry</span>
-    <span style="font-size: 0.82rem; color: #0284c7; font-weight: 600;">Launch: Pending verification (No official public launch record)</span>
+    <span style="font-size: 0.82rem; color: #0284c7; font-weight: 600;">Launch: Pending verification (No official public release record)</span>
   </div>
   <div style="font-size: 0.82rem; color: #475569; margin-bottom: 8px;"><b>Source: </b>No independent hardware release found in official product lines (Pending verification)</div>
   <ul style="margin: 0; padding-left: 20px; font-size: 0.85rem; color: #334155; line-height: 1.6;">
-    <li><b>Mounting: </b>Not available (no official hardware launch)</li>
+    <li><b>Mounting: </b>Not available</li>
     <li><b>Dimensions: </b>Not available</li>
     <li><b>Power: </b>Not available &middot; <b>Radio: </b>Not available</li>
     <li><b>Key Evolution: </b>Industry rumor of entry-level SKU; no official hardware released to date</li>
@@ -206,7 +198,7 @@
       <td style="padding: 8px; border: 1px solid #e2e8f0;"><b>Tedee PRO</b><br><a href="/en/competitors-tedee-pro" target="_blank" rel="noopener noreferrer" style="font-size: 0.76rem; color: #2563eb; text-decoration: underline;">[View Sub-page &nearr;]</a></td>
       <td style="padding: 8px; border: 1px solid #e2e8f0;"><span style="background: #e0f2fe; color: #0369a1; padding: 2px 6px; border-radius: 4px; font-weight: 600;">2020-06</span></td>
       <td style="padding: 8px; border: 1px solid #e2e8f0;">Replaces cylinder with GERDA modular cylinder or adapter</td>
-      <td style="padding: 8px; border: 1px solid #e2e8f0;">45 × 45 × 45 mm (net cylinder body)</td>
+      <td style="padding: 8px; border: 1px solid #e2e8f0;">⌀45 × 54 mm (net weight 196g, built-in 3000 mAh LiPo battery)</td>
       <td style="padding: 8px; border: 1px solid #e2e8f0;">≥ 1.8 N·m (peak stall 2.2 N·m) (All-metal planetary gearbox under 12V battery burst)</td>
       <td style="padding: 8px; border: 1px solid #e2e8f0;">Built-in 3000mAh Li-Po battery (Micro-USB/magnetic dock)<br><span style="color: #64748b;">BLE 5.0, Apple HomeKit</span></td>
       <td style="padding: 8px; border: 1px solid #e2e8f0;">World smallest 45mm diameter cylinder, all-metal planetary gearbox</td>
@@ -237,10 +229,10 @@
     <span style="font-weight: 700; color: #1e3a8a; font-size: 1.05rem;">Tedee PRO</span>
     <span style="font-size: 0.82rem; color: #0284c7; font-weight: 600;">Launch: 2020-06</span>
   </div>
-  <div style="font-size: 0.82rem; color: #475569; margin-bottom: 8px;"><b>Source: </b>Tedee Official Press & GERDA Announcement (Jun 2020) [Note: Apple HomeKit firmware certified in H1 2021]</div>
+  <div style="font-size: 0.82rem; color: #475569; margin-bottom: 8px;"><b>Source: </b>Tedee Official Press & GERDA Announcement (Jun 2020) [Note: Apple HomeKit firmware officially certified in 2021]</div>
   <ul style="margin: 0; padding-left: 20px; font-size: 0.85rem; color: #334155; line-height: 1.6;">
     <li><b>Mounting: </b>Replaces cylinder with GERDA modular cylinder or adapter</li>
-    <li><b>Dimensions: </b>45 × 45 × 45 mm (net cylinder body)</li>
+    <li><b>Dimensions: </b>⌀45 × 54 mm (net weight 196g, built-in 3000 mAh LiPo battery)</li>
     <li><b>Power: </b>Built-in 3000mAh Li-Po battery (Micro-USB/magnetic dock) &middot; <b>Radio: </b>BLE 5.0, Apple HomeKit</li>
     <li><b>Key Evolution: </b>World smallest 45mm diameter cylinder, all-metal planetary gearbox</li>
   </ul>
@@ -329,7 +321,7 @@
     <span style="font-weight: 700; color: #1e3a8a; font-size: 1.05rem;">Yale Linus Smart Lock L2</span>
     <span style="font-size: 0.82rem; color: #0284c7; font-weight: 600;">Launch: 2024-03</span>
   </div>
-  <div style="font-size: 0.82rem; color: #475569; margin-bottom: 8px;"><b>Source: </b>Yale Home Official Launch (Mar 2024) [Note: Reported in select North American channels in late 2024]</div>
+  <div style="font-size: 0.82rem; color: #475569; margin-bottom: 8px;"><b>Source: </b>Yale Home Official Launch (Mar 2024) [Note: North American channels reported availability in late 2024]</div>
   <ul style="margin: 0; padding-left: 20px; font-size: 0.85rem; color: #334155; line-height: 1.6;">
     <li><b>Mounting: </b>Clamps onto existing key with dual-wing lock</li>
     <li><b>Dimensions: </b>146 × 52 × 58 mm</li>
@@ -422,7 +414,7 @@
       <td style="padding: 8px; border: 1px solid #e2e8f0;"><span style="background: #e0f2fe; color: #0369a1; padding: 2px 6px; border-radius: 4px; font-weight: 600;">2022-01</span></td>
       <td style="padding: 8px; border: 1px solid #e2e8f0;">Key-turn / thumbturn retrofit via 3M VHB adhesive and multi-adapter clamp</td>
       <td style="padding: 8px; border: 1px solid #e2e8f0;">111.6 × 59 × 73.2 mm (ABS engineering plastic chassis)</td>
-      <td style="padding: 8px; border: 1px solid #e2e8f0;">≥ 1.0 N·m (nominal peak) (2x 3V CR123A battery rated condition)</td>
+      <td style="padding: 8px; border: 1px solid #e2e8f0;">≥ 1.0 N·m (Nominal peak torque) (2x 3V CR123A battery rated condition)</td>
       <td style="padding: 8px; border: 1px solid #e2e8f0;">2x CR123A lithium batteries (nominal 6 months)<br><span style="color: #64748b;">BLE 5.0 (supports SwitchBot Hub bridge)</span></td>
       <td style="padding: 8px; border: 1px solid #e2e8f0;">Multi-adapter cradle supporting Euro keys and US turnknobs, heavily reliant on adhesive mounting</td>
     </tr>
@@ -431,7 +423,7 @@
       <td style="padding: 8px; border: 1px solid #e2e8f0;"><span style="background: #e0f2fe; color: #0369a1; padding: 2px 6px; border-radius: 4px; font-weight: 600;">2024-03</span></td>
       <td style="padding: 8px; border: 1px solid #e2e8f0;">Key-turn retrofit with dual aluminum clamp screws or adhesive</td>
       <td style="padding: 8px; border: 1px solid #e2e8f0;">120 × 59 × 83.9 mm (aluminum-magnesium alloy body + physical button)</td>
-      <td style="padding: 8px; border: 1px solid #e2e8f0;">≥ 1.6 N·m (enhanced high-resistance mortise drive) (4x AA batteries or optional Dual Power Pack)</td>
+      <td style="padding: 8px; border: 1px solid #e2e8f0;">≥ 1.6 N·m (Enhanced torque for stiff latches) (4x AA batteries or optional Dual Power Pack)</td>
       <td style="padding: 8px; border: 1px solid #e2e8f0;">4x AA batteries (or optional USB-C Dual Power Pack)<br><span style="color: #64748b;">Matter over Thread (via Hub 2), BLE 5.0</span></td>
       <td style="padding: 8px; border: 1px solid #e2e8f0;">Metal quick-mount bracket, Quick Key single click unlock, dual power battery backup</td>
     </tr>
@@ -486,7 +478,7 @@
       <td style="padding: 8px; border: 1px solid #e2e8f0;"><span style="background: #e0f2fe; color: #0369a1; padding: 2px 6px; border-radius: 4px; font-weight: 600;">2021-02</span></td>
       <td style="padding: 8px; border: 1px solid #e2e8f0;">Replaces Euro cylinder and full inner/outer escutcheon assembly (SKG*** certified)</td>
       <td style="padding: 8px; border: 1px solid #e2e8f0;">Indoor: 284 × 60 × 29 mm; Outdoor: 51 × 51 × 11 mm</td>
-      <td style="padding: 8px; border: 1px solid #e2e8f0;">≥ 2.0 N·m (designed for heavy European 3-point/5-point multipoint locks) (8x AA alkaline fresh cells under multipoint load)</td>
+      <td style="padding: 8px; border: 1px solid #e2e8f0;">≥ 2.0 N·m (Engineered for heavy European multipoint locks) (8x AA alkaline fresh cells under multipoint load)</td>
       <td style="padding: 8px; border: 1px solid #e2e8f0;">8x AA batteries (nominal 9-12 months)<br><span style="color: #64748b;">Built-in Wi-Fi 2.4GHz, BLE 5.0</span></td>
       <td style="padding: 8px; border: 1px solid #e2e8f0;">100% keyless design, SKG 3-star high security certification, capacitive touch entry</td>
     </tr>
@@ -529,7 +521,7 @@
       <td style="padding: 8px; border: 1px solid #e2e8f0;"><span style="background: #e0f2fe; color: #0369a1; padding: 2px 6px; border-radius: 4px; font-weight: 600;">2014-05</span></td>
       <td style="padding: 8px; border: 1px solid #e2e8f0;">Replaces thumbturn on standard North American deadbolt tailpiece</td>
       <td style="padding: 8px; border: 1px solid #e2e8f0;">86 × 86 × 56 mm (Ø86mm round metal chassis)</td>
-      <td style="padding: 8px; border: 1px solid #e2e8f0;">Pending verification (standard lab conditions not published) (4x AA batteries (rated for standard ANSI Grade 1/2 deadbolts))</td>
+      <td style="padding: 8px; border: 1px solid #e2e8f0;">Pending verification (Lab metrics not publicly disclosed) (4x AA batteries (rated for standard ANSI Grade 1/2 deadbolts))</td>
       <td style="padding: 8px; border: 1px solid #e2e8f0;">4x AA alkaline batteries<br><span style="color: #64748b;">BLE 4.0 (requires external Wi-Fi Connect bridge)</span></td>
       <td style="padding: 8px; border: 1px solid #e2e8f0;">Pioneered North American interior thumbturn retrofit form factor</td>
     </tr>
@@ -538,7 +530,7 @@
       <td style="padding: 8px; border: 1px solid #e2e8f0;"><span style="background: #e0f2fe; color: #0369a1; padding: 2px 6px; border-radius: 4px; font-weight: 600;">2020-05</span></td>
       <td style="padding: 8px; border: 1px solid #e2e8f0;">Replaces interior thumbturn over deadbolt tailpiece</td>
       <td style="padding: 8px; border: 1px solid #e2e8f0;">72 × 72 × 54 mm (45% volume reduction vs 3rd gen)</td>
-      <td style="padding: 8px; border: 1px solid #e2e8f0;">Pending verification (standard lab conditions not published) (2x CR123A lithium batteries)</td>
+      <td style="padding: 8px; border: 1px solid #e2e8f0;">Pending verification (Lab metrics not publicly disclosed) (2x CR123A lithium batteries)</td>
       <td style="padding: 8px; border: 1px solid #e2e8f0;">2x CR123A 3V lithium batteries<br><span style="color: #64748b;">Built-in Wi-Fi (no bridge required), BLE 5.0</span></td>
       <td style="padding: 8px; border: 1px solid #e2e8f0;">45% smaller chassis, built-in Wi-Fi, powered by 2x CR123A lithium cells</td>
     </tr>
@@ -591,11 +583,11 @@
   </thead>
   <tbody>
     <tr style="border-bottom: 1px solid #e2e8f0; font-size: 0.85rem;">
-      <td style="padding: 8px; border: 1px solid #e2e8f0;"><b>Level Bolt (1st Gen Invisible Bolt)</b></td>
+      <td style="padding: 8px; border: 1px solid #e2e8f0;"><b>Level Bolt (Invisible In-Bore Lock)</b></td>
       <td style="padding: 8px; border: 1px solid #e2e8f0;"><span style="background: #e0f2fe; color: #0369a1; padding: 2px 6px; border-radius: 4px; font-weight: 600;">2020-06</span></td>
       <td style="padding: 8px; border: 1px solid #e2e8f0;">Replaces interior deadbolt gearbox and bolt (preserves exterior housing)</td>
       <td style="padding: 8px; border: 1px solid #e2e8f0;">Concealed inside ANSI 54mm door bore (zero exterior profile added)</td>
-      <td style="padding: 8px; border: 1px solid #e2e8f0;">Pending verification (standard lab conditions not published) (1x CR2 lithium battery inside deadbolt bolt)</td>
+      <td style="padding: 8px; border: 1px solid #e2e8f0;">Pending verification (Lab metrics not publicly disclosed) (1x CR2 lithium battery inside deadbolt bolt)</td>
       <td style="padding: 8px; border: 1px solid #e2e8f0;">1x CR2 3V lithium battery (housed inside deadbolt bolt)<br><span style="color: #64748b;">BLE 5.0, Apple HomeKit</span></td>
       <td style="padding: 8px; border: 1px solid #e2e8f0;">World's first completely invisible smart lock concealed entirely inside door bore</td>
     </tr>
@@ -604,7 +596,7 @@
 
 <div style="border-left: 4px solid #3b82f6; background: #ffffff; padding: 14px 18px; margin-bottom: 16px; box-shadow: 0 1px 3px rgba(0,0,0,0.05); border-radius: 0 8px 8px 0;">
   <div style="display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 6px;">
-    <span style="font-weight: 700; color: #1e3a8a; font-size: 1.05rem;">Level Bolt (1st Gen Invisible Bolt)</span>
+    <span style="font-weight: 700; color: #1e3a8a; font-size: 1.05rem;">Level Bolt (Invisible In-Bore Lock)</span>
     <span style="font-size: 0.82rem; color: #0284c7; font-weight: 600;">Launch: 2020-06</span>
   </div>
   <div style="font-size: 0.82rem; color: #475569; margin-bottom: 8px;"><b>Source: </b>Level Home Official Launch (Jun 2020) [FCC ID: 2ATY4-C-D11]</div>

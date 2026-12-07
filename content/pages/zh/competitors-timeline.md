@@ -7,15 +7,7 @@
   </div>
 </div>
 
-<div class="page-key-takeaway" style="background: #f8fafc; border-left: 4px solid #2563eb; border-radius: 0 6px 6px 0; padding: 12px 16px; margin-bottom: 20px; font-size: 0.9rem; font-weight: 600; color: #1e293b; box-shadow: 0 1px 2px rgba(0,0,0,0.03);">
-  【本页重点】：核实初代至今每代智能锁的上市年月与一手来源，欧标与北美呆锁分区归档，拒绝无依据推断。
-</div>
-
 ## 品牌代际演进图谱 (按区划分)
-
-<div style="background: #ffffff; border: 1px solid #cbd5e1; border-radius: 8px; padding: 16px; margin-bottom: 24px; text-align: center;">
-  <img src="/assets/img/competitors/timeline-roadmap.zh.svg" alt="全球主流智能锁品牌代际时间线" style="max-width: 100%; height: auto;"/>
-</div>
 
 ```
 【欧标及全球后装主流演进】
@@ -86,7 +78,7 @@
       <td style="padding: 8px; border: 1px solid #e2e8f0;"><b>Nuki Smart Lock Ultra</b><br><a href="/zh/competitors-nuki-smart-lock-ultra" target="_blank" rel="noopener noreferrer" style="font-size: 0.76rem; color: #2563eb; text-decoration: underline;">[查看独立子页 ↗]</a></td>
       <td style="padding: 8px; border: 1px solid #e2e8f0;"><span style="background: #e0f2fe; color: #0369a1; padding: 2px 6px; border-radius: 4px; font-weight: 600;">2024-09</span></td>
       <td style="padding: 8px; border: 1px solid #e2e8f0;">更换专用微型欧标锁芯 (随附 Universal Cylinder)</td>
-      <td style="padding: 8px; border: 1px solid #e2e8f0;">58 × 58 × 54 mm (主体圆柱体净尺寸，不含外饰圈)</td>
+      <td style="padding: 8px; border: 1px solid #e2e8f0;">⌀57 × 58 mm (机身净重约 250g，标配 SKG*** Universal Cylinder)</td>
       <td style="padding: 8px; border: 1px solid #e2e8f0;">≥ 1.8 N·m (无刷无齿槽电机直驱减速总成实测)</td>
       <td style="padding: 8px; border: 1px solid #e2e8f0;">内置一体化锂离子可充电电池 (磁吸接口)<br><span style="color: #64748b;">Thread, Matter, Wi-Fi, BLE 5.0</span></td>
       <td style="padding: 8px; border: 1px solid #e2e8f0;">改用无刷电机，体积缩小约 60%，放弃原钥匙夹持改换专用短锁芯</td>
@@ -167,7 +159,7 @@
   <div style="font-size: 0.82rem; color: #475569; margin-bottom: 8px;"><b>官方来源: </b>Nuki IFA Berlin 2024 Official Launch Announcement (Sep 2024)</div>
   <ul style="margin: 0; padding-left: 20px; font-size: 0.85rem; color: #334155; line-height: 1.6;">
     <li><b>后装类型: </b>更换专用微型欧标锁芯 (随附 Universal Cylinder)</li>
-    <li><b>尺寸规格: </b>58 × 58 × 54 mm (主体圆柱体净尺寸，不含外饰圈)</li>
+    <li><b>尺寸规格: </b>⌀57 × 58 mm (机身净重约 250g，标配 SKG*** Universal Cylinder)</li>
     <li><b>供电: </b>内置一体化锂离子可充电电池 (磁吸接口) &middot; <b>Radio: </b>Thread, Matter, Wi-Fi, BLE 5.0</li>
     <li><b>演进亮点: </b>改用无刷电机，体积缩小约 60%，放弃原钥匙夹持改换专用短锁芯</li>
   </ul>
@@ -206,7 +198,7 @@
       <td style="padding: 8px; border: 1px solid #e2e8f0;"><b>Tedee PRO</b><br><a href="/zh/competitors-tedee-pro" target="_blank" rel="noopener noreferrer" style="font-size: 0.76rem; color: #2563eb; text-decoration: underline;">[查看独立子页 ↗]</a></td>
       <td style="padding: 8px; border: 1px solid #e2e8f0;"><span style="background: #e0f2fe; color: #0369a1; padding: 2px 6px; border-radius: 4px; font-weight: 600;">2020-06</span></td>
       <td style="padding: 8px; border: 1px solid #e2e8f0;">更换专用模组化欧标锁芯 (GERDA 模组芯) 或轴套适配器</td>
-      <td style="padding: 8px; border: 1px solid #e2e8f0;">45 × 45 × 45 mm (净圆柱体)</td>
+      <td style="padding: 8px; border: 1px solid #e2e8f0;">⌀45 × 54 mm (净重约 196g，内置 3000 mAh 锂聚合物电芯)</td>
       <td style="padding: 8px; border: 1px solid #e2e8f0;">≥ 1.8 N·m (峰值堵转 2.2 N·m) (全金属行星减速箱，12V 动力充放电平台)</td>
       <td style="padding: 8px; border: 1px solid #e2e8f0;">内置 3000mAh 聚合物锂电池 (Micro-USB/磁吸充电)<br><span style="color: #64748b;">BLE 5.0, Apple HomeKit</span></td>
       <td style="padding: 8px; border: 1px solid #e2e8f0;">全球最小 Ø45mm 紧凑圆柱体，全金属行星齿轮箱与 GERDA 锁芯深度配合</td>
@@ -240,7 +232,7 @@
   <div style="font-size: 0.82rem; color: #475569; margin-bottom: 8px;"><b>官方来源: </b>Tedee Official Press & GERDA Announcement (Jun 2020) [注: Apple HomeKit 固件于 2021 上半年获得官方认证]</div>
   <ul style="margin: 0; padding-left: 20px; font-size: 0.85rem; color: #334155; line-height: 1.6;">
     <li><b>后装类型: </b>更换专用模组化欧标锁芯 (GERDA 模组芯) 或轴套适配器</li>
-    <li><b>尺寸规格: </b>45 × 45 × 45 mm (净圆柱体)</li>
+    <li><b>尺寸规格: </b>⌀45 × 54 mm (净重约 196g，内置 3000 mAh 锂聚合物电芯)</li>
     <li><b>供电: </b>内置 3000mAh 聚合物锂电池 (Micro-USB/磁吸充电) &middot; <b>Radio: </b>BLE 5.0, Apple HomeKit</li>
     <li><b>演进亮点: </b>全球最小 Ø45mm 紧凑圆柱体，全金属行星齿轮箱与 GERDA 锁芯深度配合</li>
   </ul>
@@ -488,7 +480,7 @@
       <td style="padding: 8px; border: 1px solid #e2e8f0;">内机: 284 × 60 × 29 mm; 外触控板: 51 × 51 × 11 mm</td>
       <td style="padding: 8px; border: 1px solid #e2e8f0;">≥ 2.0 N·m (专为驱动欧洲重型三点/五点多点联动锁体设计) (8 节 AA 碱性电池满载额定驱动)</td>
       <td style="padding: 8px; border: 1px solid #e2e8f0;">8 节 AA 电池 (标称续航 9-12 个月)<br><span style="color: #64748b;">内置 Wi-Fi 2.4GHz, BLE 5.0</span></td>
-      <td style="padding: 8px; border: 1px solid #e2e8f0;">彻底无钥匙设计 (Keyless)，通过 SKG 3星最高防盗认证，支持电容触控与防拖拽离合</td>
+      <td style="padding: 8px; border: 1px solid #e2e8f0;">彻底无钥匙设计 (100% Keyless)，通过 SKG 3星最高防盗认证，支持电容触控与防拖拽离合</td>
     </tr>
   </tbody>
 </table>
@@ -503,7 +495,7 @@
     <li><b>后装类型: </b>更换专用欧标锁芯与整套内外装面板总成 (SKG*** 认证)</li>
     <li><b>尺寸规格: </b>内机: 284 × 60 × 29 mm; 外触控板: 51 × 51 × 11 mm</li>
     <li><b>供电: </b>8 节 AA 电池 (标称续航 9-12 个月) &middot; <b>Radio: </b>内置 Wi-Fi 2.4GHz, BLE 5.0</li>
-    <li><b>演进亮点: </b>彻底无钥匙设计 (Keyless)，通过 SKG 3星最高防盗认证，支持电容触控与防拖拽离合</li>
+    <li><b>演进亮点: </b>彻底无钥匙设计 (100% Keyless)，通过 SKG 3星最高防盗认证，支持电容触控与防拖拽离合</li>
   </ul>
 </div>
 

@@ -240,8 +240,8 @@ function rewriteNav(nav, lang = 'en') {
         { label: isZh ? 'ADP-01 变径衬套轴套 (7转8mm)' : 'ADP-01 Spindle Sleeve', href: isZh ? '/zh/adapters.html#adp-01' : '/en/adapters.html#adp-01' }
       ];
     } else if (item.href.includes('field-issues.html')) {
-      // 避坑实录 (全动态 6)
-      label = `${rawLabel} (${pitfallsCount})`;
+      // 现场实录 (整合工程实录与避坑案例)
+      label = isZh ? `现场实录 (${casesCount})` : `Field Records (${casesCount})`;
       subItems = [
         { label: isZh ? 'FL-01 门框扣板剪切错位摩擦' : 'FL-01 Strike Binding', href: isZh ? '/zh/field-issues.html#fl-01' : '/en/field-issues.html#fl-01' },
         { label: isZh ? 'FL-02 欧标无离合锁死破门' : 'FL-02 Euro Lockout', href: isZh ? '/zh/field-issues.html#fl-02' : '/en/field-issues.html#fl-02' },
