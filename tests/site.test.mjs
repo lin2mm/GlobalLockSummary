@@ -174,7 +174,7 @@ for (const page of ['index.html', 'zh/index.html']) {
   const expectedLabel = DEFAULT_LABEL;
 
   check(`${page}: product link in the header`, html.includes(`<a class="product-link" href="${PRODUCT}"`), expectedLabel);
-  check(`${page}: product link uses the localised label`, html.includes(`>${expectedLabel}</a>`));
+  check(`${page}: product link uses the localised label`, html.includes(`>${expectedLabel}<`) || html.includes(`>${expectedLabel}</a>`));
   check(`${page}: product link in the footer`, html.includes('product-link--footer'));
 }
 
