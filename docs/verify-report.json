@@ -1,0 +1,37 @@
+{
+  "pages_checked": 432,
+  "checks_performed": 8,
+  "p0_failures": 0,
+  "p1_failures": 0,
+  "p2_warnings": 0,
+  "layers": {
+    "layer_1_static": {
+      "status": "PASS",
+      "details": "Built 432 pages"
+    },
+    "layer_1_h1": {
+      "status": "PASS"
+    },
+    "layer_1_placeholders": {
+      "status": "PASS"
+    },
+    "layer_6_privacy": {
+      "status": "PASS"
+    },
+    "layer_2_language": {
+      "status": "PASS"
+    },
+    "layer_3_data_sync": {
+      "status": "PASS"
+    },
+    "layer_4_links_target": {
+      "status": "PASS"
+    },
+    "layer_4_contrast": {
+      "status": "PASS"
+    },
+    "layer_5_hardware_assets": {
+      "status": "PASS"
+    }
+  }
+}

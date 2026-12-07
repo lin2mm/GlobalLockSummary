@@ -1,0 +1,92 @@
+import re
+
+with open('content/pages/en/competitors-timeline.md', 'r', encoding='utf-8') as f:
+    c = f.read()
+
+replacements = [
+    ("(含原装旋钮总成)", "(including original knob assembly)"),
+    ("(主体圆柱体净尺寸，不含外饰圈)", "(net cylinder body, excluding trim ring)"),
+    ("4 节 AA 电池", "4x AA batteries"),
+    ("4 节 AA 碱性电池", "4x AA alkaline batteries"),
+    ("2 节 CR123A 3V 锂电池", "2x CR123A 3V lithium batteries"),
+    ("1 节 CR2 3V 锂电池 (隐藏安装在伸缩方舌内)", "1x CR2 3V lithium battery (concealed inside deadbolt)"),
+    ("8 节 AA 电池 (标称续航 9-12 个月)", "8x AA batteries (nominal 9-12 months)"),
+    ("4 节 AA 电池 (或专属 USB-C 双锂电池包)", "4x AA batteries (or optional USB-C Dual Power Pack)"),
+    ("2 节 CR123A 锂电池 (标称续航 6 个月)", "2x CR123A lithium batteries (nominal 6 months)"),
+    ("保留原锁芯 (夹持/贴装原有钥匙)", "Key-turn retrofit over existing Euro cylinder and key"),
+    ("保留原锁芯 (夹持原有物理钥匙)", "Key-turn retrofit over existing Euro cylinder and key"),
+    ("保留原锁芯 (3M VHB 背胶贴装，多种旋钮配件夹持)", "Key-turn / thumbturn retrofit via 3M VHB adhesive and multi-adapter clamp"),
+    ("保留原锁芯 (铝合金双夹片螺栓锁紧 / 背胶固定)", "Key-turn retrofit with dual aluminum clamp screws or adhesive"),
+    ("更换专用欧标锁芯与整套内外装面板总成 (SKG*** 认证)", "Replaces Euro cylinder and full escutcheon assembly (SKG*** certified)"),
+    ("北美呆锁尾轴替换内旋钮 (Tailpiece retrofit)", "Replaces thumbturn on standard North American deadbolt tailpiece"),
+    ("替换北美呆锁内部机芯与方舌 (原装外壳完全保留)", "Replaces interior deadbolt gearbox and bolt (preserves exterior housing)"),
+    ("未获取 (暂无官方硬件发布)", "Not available (no official hardware launch)"),
+    ("官方产品线规划检索无对应独立硬件条目 (待核)", "No independent hardware release found in official product lines (Pending verification)"),
+    ("业内传闻入门级型号，截至当前官方未发布正式产品", "Industry rumor of entry-level SKU; no official hardware released to date"),
+    ("多卡爪自适应底座，支持欧标钥匙与美标旋钮，高度依赖双面背胶固定", "Multi-adapter cradle supporting Euro keys and US turnknobs, heavily reliant on adhesive"),
+    ("金属快装底板，支持一键快开 Quick Key，动力提升并支持双电池包不间断供电", "Metal quick-mount bracket, Quick Key single click unlock, dual power battery backup"),
+    ("彻底无钥匙设计 (100% Keyless)，通过 SKG 3星最高防盗认证，支持电容触控与防拖拽离合", "100% keyless design, SKG 3-star high security certification, capacitive touch entry"),
+    ("开创北美内旋钮无钥匙后装形态，铝合金旋转外圈", "Pioneered North American interior thumbturn retrofit form factor"),
+    ("体积缩减 45%，内置 Wi-Fi，改用 2 节 CR123A 锂电池供电", "45% smaller chassis, built-in Wi-Fi, powered by 2x CR123A lithium cells"),
+    ("全球首款将电机、电池与蓝牙完全隐藏进门扇与方舌内部的隐形后装锁", "World's first completely invisible smart lock concealed entirely inside door bore"),
+    ("111.6 × 59 × 73.2 mm (ABS 工程塑料机身)", "111.6 × 59 × 73.2 mm (ABS engineering plastic chassis)"),
+    ("120 × 59 × 83.9 mm (铝镁合金机身 + 实体按键)", "120 × 59 × 83.9 mm (aluminum-magnesium alloy body + physical button)"),
+    ("内机: 284 × 60 × 29 mm; 外触控板: 51 × 51 × 11 mm", "Indoor: 284 × 60 × 29 mm; Outdoor: 51 × 51 × 11 mm"),
+    ("86 × 86 × 56 mm (Ø86mm 圆形金属机身)", "86 × 86 × 56 mm (Ø86mm round metal chassis)"),
+    ("72 × 72 × 54 mm (较上一代体积缩减 45%)", "72 × 72 × 54 mm (45% volume reduction vs 3rd gen)"),
+    ("隐藏于 ANSI 54mm 门孔内 (外露零增量)", "Concealed inside ANSI 54mm door bore (zero exterior profile added)"),
+    ("≥ 1.0 N·m (标称峰值)", "≥ 1.0 N·m (nominal peak)"),
+    ("≥ 1.6 N·m (提升高阻力锁体驱动能力)", "≥ 1.6 N·m (enhanced high-resistance mortise drive)"),
+    ("≥ 2.0 N·m (专为驱动欧洲重型三点/五点多点联动锁体设计)", "≥ 2.0 N·m (designed for heavy European 3-point/5-point multipoint locks)"),
+    ("待核 (未公布标准实验室工况值)", "Pending verification (standard lab conditions not published)"),
+    ("2 节 3V CR123A 电池额定工况", "2x 3V CR123A battery rated condition"),
+    ("4 节 AA 电池或专属双回路双电芯锂电池包", "4x AA batteries or optional Dual Power Pack"),
+    ("8 节 AA 碱性电池满载额定驱动", "8x AA alkaline fresh cells under multipoint load"),
+    ("4 节 AA 电池 (官方仅标称适用北美标准死栓)", "4x AA batteries (rated for standard ANSI deadbolts)"),
+    ("2 节 CR123A 锂电池", "2x CR123A lithium batteries"),
+    ("1 节 CR2 锂电池置于方舌内部", "1x CR2 lithium battery inside deadbolt bolt"),
+    ("待核", "Pending verification"),
+    ("未获取", "Not available"),
+    ("净圆柱体", "net cylinder body"),
+    ("[注: 固件于 2021 上半年获得官方认证]", "[Note: Firmware certified in H1 2021]"),
+    ("[注: 北美部分渠道上市报道为 2024 年末]", "[Note: Reported in select North American channels in late 2024]"),
+    ("[注: 固件 Matter 1.2 认证于 2024 初全面推送]", "[Note: Matter 1.2 firmware rolled out in early 2024]"),
+    ("[注: Apple HomeKit 固件于 2021 上半年获得官方认证]", "[Note: Apple HomeKit firmware certified in H1 2021]"),
+    ("[注: 仅在波兰等欧洲局部市场限量发售]", "[Note: Limited launch in select European markets like Poland]"),
+    ("[注: 丹麦 Poly-Control 官方发售]", "[Note: Official Poly-Control Denmark launch]"),
+    ("[注: 正式引入 Zigbee 3.0 与 HomeKit 认证版本]", "[Note: Formally introduced Zigbee 3.0 and HomeKit certified SKUs]"),
+    ("峰值堵转 2.2 N·m", "peak stall 2.2 N·m"),
+    ("4 节 AA 碱性电池满电测定", "4x AA alkaline fresh cells"),
+    ("4 节 AA 电池满电", "4x AA batteries"),
+    ("专有 Power Pack 锂电池包额定输出", "Rechargeable Power Pack rated output"),
+    ("Power Pack 锂电额定平台", "Power Pack rated output"),
+    ("无刷无齿槽电机直驱减速总成实测", "Brushless slotless motor drive bench measurement"),
+    ("首款面向欧标锁芯的免换芯后装锁，双向离合物理钥匙穿透", "First no-replacement retrofit for Euro cylinders"),
+    ("升级 BLE 5.0，原生支持 Apple HomeKit，附带外置门磁传感器", "BLE 5.0 upgrade, native Apple HomeKit chip, door magnet sensor"),
+    ("内置直连 Wi-Fi 与标配 Power Pack 充电电池，金属旋钮外圈", "Built-in Wi-Fi, included Power Pack, stainless steel knob ring"),
+    ("原生支持 Matter over Thread 生态，大幅降低待机底噪功耗", "Native Matter over Thread support, reduced idle power draw"),
+    ("改用无刷电机，体积缩小约 60%，放弃原钥匙夹持改换专用短锁芯", "Brushless motor, compact 58mm diameter, requires custom modular cylinder"),
+    ("专为免换芯租房用户打造，保留 Tedee 流畅电机控制算法与极小转动惯量", "Engineered for renters with no-tool installation while preserving Tedee motor algorithms"),
+    ("原生升级 Matter over Thread 硬件芯片组，增强跨生态直连体验", "Native Matter over Thread silicon upgrade for cross-ecosystem direct connectivity"),
+    ("欧洲首批原生集成 Matter 1.2 标准的干电池欧标外挂锁", "First European native Matter 1.2 battery-operated key-turn smart lock"),
+    ("首次划分基础版与 Pro 版，Pro 版加入拉丝不锈钢旋钮与内置 Wi-Fi", "Introduced dual-tier strategy with stainless steel knob ring and built-in Wi-Fi on Pro"),
+    ("完善静音电机转速控制固件", "Optimized motor speed ramping curve to reduce audible noise"),
+    ("全球首款原生支持 Matter over Thread 的后装欧标智能锁", "World's first retrofit Euro cylinder smart lock with native Matter over Thread support"),
+    ("正式推送支持门锁把手状态上报与电池精细电量监测", "Rolled out lock latch/handle state reporting and detailed battery percentage telemetry"),
+    ("全金属行星减速箱，极小转动惯量，支持 GERDA 模组锁芯替换", "All-metal planetary gearbox, minimal moment of inertia, GERDA modular cylinder support"),
+    ("通过 Apple HomeKit 官方认证，改进固件静音驱动曲线", "Apple HomeKit official certification, improved silent motor profile"),
+    ("推出针对欧洲入户门的纵向长条机身与机械离合手柄", "Introduced elongated vertical body and mechanical clutch lever for European doors"),
+    ("全面升级内置 Wi-Fi 与 Matter 协议，取消独立外置 Connect 网桥", "Upgraded with built-in Wi-Fi and Matter protocol, eliminating standalone Connect bridge"),
+    ("早期后装智能锁探路型号，圆柱外形与机械旋钮助力", "Early retrofit pioneer, cylindrical form factor and mechanical knob assist"),
+    ("强化扭矩输出至 1.5 N·m，推出多种射频协议独立硬件版本", "Enhanced torque to 1.5 N·m, launched dedicated RF protocol hardware editions"),
+]
+
+for src, dst in replacements:
+    c = c.replace(src, dst)
+
+cjk = re.findall(r'[\u4e00-\u9fff]', c)
+print('Remaining CJK in en timeline:', len(cjk), set(cjk))
+
+with open('content/pages/en/competitors-timeline.md', 'w', encoding='utf-8') as f:
+    f.write(c)
+
