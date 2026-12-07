@@ -33,7 +33,7 @@ slug: "multipoint-locks.html"
     <b>Physical Constraint:</b> Typical retrofit actuators (e.g. Nuki, Tedee, Danalock) only rotate the cylinder cam and cannot produce the massive torque (15&ndash;30 N&middot;m) needed to throw top and bottom hooks against compression gaskets. The user must manually lift the lever (~45&deg;) to engage rods before the motor turns the cam to deadlock the gearbox.
   </div>
   <div style="font-size: 0.80rem; color: #64748b;">
-    <b>Source:</b> Cited from Source Card <a href="/en/sources/src-en-12209" style="color: #2563eb; text-decoration: underline;">src-en-12209 (EN 12209 Building Hardware Standard)</a>
+    <b>Source:</b> Cited from Source Card <a href="/en/sources/src-en-12209" style="color: #2563eb; text-decoration: underline;">EN 12209 Mechanical Locks (Standard Check Required)</a>
   </div>
 </div>
 
@@ -98,7 +98,7 @@ slug: "multipoint-locks.html"
     <b>Status Note:</b> While industry experience indicates 92 mm PZ is the dominant standard on British composite doors (ERA, Yale, Fullex), 68 mm, 70 mm, and twin-spindle (92/62 mm) variants remain active. Strict adherence to our empirical policy marks exact distributions as pending physical sample measurements.
   </div>
   <div style="font-size: 0.80rem; color: #64748b;">
-    <b>Source:</b> Cited from Source Card <a href="/en/sources/src-field-measurement" style="color: #2563eb; text-decoration: underline;">src-field-measurement (Field Measurement Protocol)</a>
+    <b>Source:</b> Cited from Source Card <a href="/en/sources/src-field-measurement" style="color: #2563eb; text-decoration: underline;">Field Measurement Protocol (Pending)</a>
   </div>
 </div>
 

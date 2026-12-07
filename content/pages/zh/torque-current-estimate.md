@@ -1,6 +1,6 @@
 ---
 title: "电机扭矩、转速与工作电流工程估算模型 (Torque & Current Estimate)"
-description: "阐述后装智能门锁电机动力学估算模型：基于 3.7V 锂电池供电与综合传动效率 η=35% 的工作电流推导、五大典型工况力矩与减速比假设（全标 Tier D 级工程假设）。"
+description: "阐述后装智能门锁电机动力学估算模型：基于 3.7V 锂电池供电与综合传动效率 η=35% 的工作电流推导、五大典型工况力矩与减速比假设（全标 工程假设工程假设）。"
 slug: "torque-current-estimate.html"
 ---
 
@@ -13,11 +13,11 @@ slug: "torque-current-estimate.html"
 
 <div class="overview-header" style="background: #0f172a; color: #ffffff; padding: 24px 24px; border-radius: 8px; margin-bottom: 24px;">
   <div style="display: inline-block; padding: 3px 8px; background: #1e293b; border: 1px solid #334155; border-radius: 4px; font-size: 0.72rem; font-weight: 700; color: #38bdf8; text-transform: uppercase; margin-bottom: 10px;">
-    Engineering Hypothesis · Tier D 级理论推算模型
+    Engineering Hypothesis · 工程假设理论推算模型
   </div>
   <h1 style="margin: 0 0 10px; font-size: 1.75rem; font-weight: 800; letter-spacing: -0.02em; color: #ffffff;">电机扭矩、转速与工作电流理论推导模型</h1>
   <p style="margin: 0; font-size: 0.94rem; color: #cbd5e1; line-height: 1.5; max-width: 820px;">
-    本子页详细记录后装智能锁电机与传动机构的选型计算逻辑。本页所有推导数值<b>全量标定为 Tier D 级（工程假设/理论推算）</b>，仅为硬件选型与电源供电方案提供量级参考，不作为绝对实测保证。
+    本子页详细记录后装智能锁电机与传动机构的选型计算逻辑。本页所有推导数值<b>全量标定为 工程假设（理论推算）</b>，仅为硬件选型与电源供电方案提供量级参考，不作为绝对实测保证。
   </p>
 </div>
 
@@ -35,11 +35,11 @@ slug: "torque-current-estimate.html"
     <b>基准工程假设参数：</b><br/>
     1. 供电电压基准：$$V_{\text{bat}} = 3.7\,\text{V}$$（标称锂聚合物或 18650/14500 锂电池带载中值平台）。<br/>
     2. 综合动力总成效率：$$\eta_{\text{total}} = 35\%$$（包含有刷/无刷电机自身电磁效率约 60% 与多级微型行星/正齿轮减速箱机械传动效率约 55%~60% 的链式乘积）。<br/>
-    3. 可信度定级：<b>全量标定为 Tier D 级（工程假设）</b>。引用来源卡：<a href="/zh/sources/src-current-estimate-formula" style="color: #2563eb; text-decoration: underline;">src-current-estimate-formula</a>。
+    3. 可信度定级：<b>全量标定为 工程假设</b>。引用来源卡：<a href="/zh/sources/src-current-estimate-formula" style="color: #2563eb; text-decoration: underline;">src-current-estimate-formula</a>。
   </div>
 </div>
 
-<h2 id="model-calculation-table">2. 五大典型工况推导结果速查表 (事实卡区块)</h2>
+<h2 id="model-calculation-table">2. 五大典型工况推导结果速查表 (工程参数区块)</h2>
 
 <div style="overflow-x: auto; margin-bottom: 24px;">
   <table style="width: 100%; border-collapse: collapse; font-size: 0.84rem; text-align: left; background: #ffffff; border: 1px solid #cbd5e1;">
@@ -50,7 +50,7 @@ slug: "torque-current-estimate.html"
         <th style="padding: 8px 10px; border: 1px solid #cbd5e1;">转速 (rpm)</th>
         <th style="padding: 8px 10px; border: 1px solid #cbd5e1;">机械功率 (W)</th>
         <th style="padding: 8px 10px; border: 1px solid #cbd5e1;">3.7V / η=35% 估算电流</th>
-        <th style="padding: 8px 10px; border: 1px solid #cbd5e1;">事实卡编号与可信度</th>
+        <th style="padding: 8px 10px; border: 1px solid #cbd5e1;">参数性质与可信度</th>
       </tr>
     </thead>
     <tbody>
@@ -60,7 +60,7 @@ slug: "torque-current-estimate.html"
         <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">10 rpm (~6s/圈)</td>
         <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">1.26 W</td>
         <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-weight: 700; color: #0f172a;">约 0.97 A</td>
-        <td style="padding: 8px 10px; border: 1px solid #e2e8f0;"><code>fact-current-calc-single-point-basic</code> <b style="color: #d97706;">[Tier D]</b></td>
+        <td style="padding: 8px 10px; border: 1px solid #e2e8f0;"><span style="font-size:0.75rem; color:#64748b; font-weight:600;">工程计算模型</span> <b style="color: #d97706;">[Tier D]</b></td>
       </tr>
       <tr>
         <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-weight: 600;">标准欧标增强版</td>
@@ -68,7 +68,7 @@ slug: "torque-current-estimate.html"
         <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">10 rpm (~6s/圈)</td>
         <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">1.57 W</td>
         <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-weight: 700; color: #0f172a;">约 1.21 A</td>
-        <td style="padding: 8px 10px; border: 1px solid #e2e8f0;"><code>fact-current-calc-euro-enhanced</code> <b style="color: #d97706;">[Tier D]</b></td>
+        <td style="padding: 8px 10px; border: 1px solid #e2e8f0;"><span style="font-size:0.75rem; color:#64748b; font-weight:600;">工程计算模型</span> <b style="color: #d97706;">[Tier D]</b></td>
       </tr>
       <tr>
         <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-weight: 600;">大扭矩抗阻版</td>
@@ -76,7 +76,7 @@ slug: "torque-current-estimate.html"
         <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">10 rpm (~6s/圈)</td>
         <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">2.09 W</td>
         <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-weight: 700; color: #0f172a;">约 1.62 A</td>
-        <td style="padding: 8px 10px; border: 1px solid #e2e8f0;"><code>fact-current-calc-high-torque-resistant</code> <b style="color: #d97706;">[Tier D]</b></td>
+        <td style="padding: 8px 10px; border: 1px solid #e2e8f0;"><span style="font-size:0.75rem; color:#64748b; font-weight:600;">工程计算模型</span> <b style="color: #d97706;">[Tier D]</b></td>
       </tr>
       <tr>
         <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-weight: 600;">高速开锁工况</td>
@@ -84,7 +84,7 @@ slug: "torque-current-estimate.html"
         <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">20 rpm (~3s/圈)</td>
         <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">3.14 W</td>
         <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-weight: 700; color: #0f172a;">约 2.43 A</td>
-        <td style="padding: 8px 10px; border: 1px solid #e2e8f0;"><code>fact-current-calc-high-speed-cycle</code> <b style="color: #d97706;">[Tier D]</b></td>
+        <td style="padding: 8px 10px; border: 1px solid #e2e8f0;"><span style="font-size:0.75rem; color:#64748b; font-weight:600;">工程计算模型</span> <b style="color: #d97706;">[Tier D]</b></td>
       </tr>
       <tr>
         <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-weight: 600;">低速重载多点版</td>
@@ -92,7 +92,7 @@ slug: "torque-current-estimate.html"
         <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">5 rpm (~12s/圈)</td>
         <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">1.57 W</td>
         <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-weight: 700; color: #0f172a;">约 1.21 A</td>
-        <td style="padding: 8px 10px; border: 1px solid #e2e8f0;"><code>fact-current-calc-low-speed-heavy-mpl</code> <b style="color: #d97706;">[Tier D]</b></td>
+        <td style="padding: 8px 10px; border: 1px solid #e2e8f0;"><span style="font-size:0.75rem; color:#64748b; font-weight:600;">工程计算模型</span> <b style="color: #d97706;">[Tier D]</b></td>
       </tr>
     </tbody>
   </table>

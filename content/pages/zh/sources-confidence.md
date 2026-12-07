@@ -15,54 +15,71 @@ lang: "zh"
   </div>
 
   <!-- 分级定义表 -->
+  <!-- 分级定义表 (P7 四档可信度设计) -->
   <section id="tier-definitions" style="margin-bottom: 32px; border-bottom: 1px solid #e2e8f0; padding-bottom: 24px;">
     <h2 style="font-size: 1.1rem; color: #0f172a; border-left: 4px solid #2563eb; padding-left: 10px; margin-bottom: 12px;">
-      1. 可信度 5 级分级标准与工程用途界限
+      1. 四档工程数据可信度分级体系
     </h2>
-    <p style="font-size: 0.88rem; color: #475569; margin-bottom: 14px;">
-      <b>核心结论：</b>A 级可直接用于数控开模与安规审核；B 级适用于公称配合；C/D 级仅用于方案论证与初步功率选型；E 级严禁作为设计依据，必须在现场取得实测样板。
+    <p style="font-size: 0.88rem; color: #475569; margin-bottom: 16px;">
+      前端展示采用四档颜色与文字组合（颜色 + 图标 + 文字），严格满足无障碍对比度要求（≥ 4.5:1）。内部保留 A~E 审计层，页面不展示内部编号。红色仅用于人身安全、紧急逃生与防火风险提示。
     </p>
 
-    <div style="overflow-x: auto; margin-bottom: 14px;">
-      <table style="width: 100%; border-collapse: collapse; font-size: 0.85rem; text-align: left;">
+    <div style="overflow-x: auto;">
+      <table style="width: 100%; border-collapse: collapse; font-size: 0.86rem; text-align: left; background: #ffffff; border: 1px solid #cbd5e1;">
         <thead>
-          <tr style="background: #f1f5f9; color: #0f172a;">
-            <th style="padding: 8px 10px; border: 1px solid #cbd5e1; width: 14%;">级别 / 标识</th>
-            <th style="padding: 8px 10px; border: 1px solid #cbd5e1; width: 22%;">来源类型与定义</th>
-            <th style="padding: 8px 10px; border: 1px solid #cbd5e1; width: 32%;">能用来做什么 (Allowed Uses)</th>
-            <th style="padding: 8px 10px; border: 1px solid #cbd5e1; width: 32%;">不能用来做什么 (Prohibited Uses)</th>
+          <tr style="background: #0f172a; color: #ffffff;">
+            <th style="padding: 10px 12px; border: 1px solid #334155; width: 140px;">可信度等级</th>
+            <th style="padding: 10px 12px; border: 1px solid #334155; width: 180px;">定义与数据基础</th>
+            <th style="padding: 10px 12px; border: 1px solid #334155;">工程师怎么用</th>
+            <th style="padding: 10px 12px; border: 1px solid #334155;">不能怎么用</th>
+            <th style="padding: 10px 12px; border: 1px solid #334155; width: 180px;">典型示例</th>
           </tr>
         </thead>
         <tbody>
           <tr>
-            <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-weight: 700; color: #15803d;">A 级 · 官方标准</td>
-            <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">国家/行业标准正文（如 DIN 18252, EN 1303, EN 12209）</td>
-            <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">作为五金开模、公差带设定、安规测试及法律合规的唯一基准。</td>
-            <td style="padding: 8px 10px; border: 1px solid #e2e8f0; color: #b91c1c;">不能代表老旧门扇变形下垂或施工不良导致的实际变异。</td>
+            <td style="padding: 10px 12px; border: 1px solid #e2e8f0; font-weight: 700; color: #166534; background: #f0fdf4;">
+              <span style="display: inline-block; width: 10px; height: 10px; border-radius: 50%; background: #16a34a; margin-right: 6px;"></span>🟢 官方资料
+            </td>
+            <td style="padding: 10px 12px; border: 1px solid #e2e8f0;">国家/行业标准正文、一手厂商规格书、官方认证报告</td>
+            <td style="padding: 10px 12px; border: 1px solid #e2e8f0; color: #166534;">可作为设计输入，但仍要核对具体型号与标准版本号。</td>
+            <td style="padding: 10px 12px; border: 1px solid #e2e8f0; color: #dc2626;">不能忽略区域修正案或不同厂家的公差累积。</td>
+            <td style="padding: 10px 12px; border: 1px solid #e2e8f0;">DIN 18252 锁芯截面、EN 1303 扭矩规范</td>
           </tr>
           <tr>
-            <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-weight: 700; color: #0284c7;">B 级 · 厂商规范</td>
-            <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">主流锁厂原厂技术手册、CAD 图纸或产品规格书（如 SimonsVoss, ASSA ABLOY, Tedee）</td>
-            <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">用于匹配特定品牌型号的转接件、尾轴法兰与额定电机扭矩。</td>
-            <td style="padding: 8px 10px; border: 1px solid #e2e8f0; color: #b91c1c;">不能作为其他未经实测同类竞品锁芯的通用开模尺寸。</td>
+            <td style="padding: 10px 12px; border: 1px solid #e2e8f0; font-weight: 700; color: #854d0e; background: #fefce8;">
+              <span style="display: inline-block; width: 10px; height: 10px; border-radius: 50%; background: #ca8a04; margin-right: 6px;"></span>🟡 二手参考
+            </td>
+            <td style="padding: 10px 12px; border: 1px solid #e2e8f0;">第三方技术文章、机构横向评测、行业媒体实测报道</td>
+            <td style="padding: 10px 12px; border: 1px solid #e2e8f0; color: #854d0e;">先交叉验证至少两家独立来源，用于方案预研。</td>
+            <td style="padding: 10px 12px; border: 1px solid #e2e8f0; color: #dc2626;">不能直接作为开模或受力安全边界的唯一依据。</td>
+            <td style="padding: 10px 12px; border: 1px solid #e2e8f0;">Tedee 2022 横评实测扭矩、零售齿轮箱参数</td>
           </tr>
           <tr>
-            <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-weight: 700; color: #ca8a04;">C 级 · 评测与文献</td>
-            <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">公开技术博客、第三方拆解横测、锁匠行业实测报告</td>
-            <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">用于工程方案预研、竞品扭矩与结构横向对比、常见失效模式分析。</td>
-            <td style="padding: 8px 10px; border: 1px solid #e2e8f0; color: #b91c1c;">不能作为精密机械配合依据，不排除厂商宣传口径或测试误差。</td>
+            <td style="padding: 10px 12px; border: 1px solid #e2e8f0; font-weight: 700; color: #1e40af; background: #eff6ff;">
+              <span style="display: inline-block; width: 10px; height: 10px; border-radius: 50%; background: #2563eb; margin-right: 6px;"></span>🔵 工程假设
+            </td>
+            <td style="padding: 10px 12px; border: 1px solid #e2e8f0;">理论物理推导公式、电机传动效率模型、工程经验假设</td>
+            <td style="padding: 10px 12px; border: 1px solid #e2e8f0; color: #1e40af;">只作研发起点，必须在实验台架或现场环境中实测标定。</td>
+            <td style="padding: 10px 12px; border: 1px solid #e2e8f0; color: #dc2626;">不能当作既成事实，严禁直接用于量产固件参数固化。</td>
+            <td style="padding: 10px 12px; border: 1px solid #e2e8f0;">动力总成效率 η=35%、四维状态真值表</td>
           </tr>
           <tr>
-            <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-weight: 700; color: #d97706;">D 级 · 工程假设</td>
-            <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">基于理论力学公式推导、动力学假设（如 1S 供电、η=35%、10 rpm 电流估算）</td>
-            <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">用于指导电机减速比选型、电池放电倍率预算及初步 PCB 走线。</td>
-            <td style="padding: 8px 10px; border: 1px solid #e2e8f0; color: #b91c1c;">严禁代替整机台架低温、跌落及极端卡阻堵转测试。</td>
+            <td style="padding: 10px 12px; border: 1px solid #e2e8f0; font-weight: 700; color: #475569; background: #f8fafc;">
+              <span style="display: inline-block; width: 8px; height: 8px; border: 1.5px dashed #64748b; margin-right: 6px;"></span>⚪ 未获取 (需实测)
+            </td>
+            <td style="padding: 10px 12px; border: 1px solid #e2e8f0;">缺乏公开统一标准，或行业各厂尺寸发散无法查表</td>
+            <td style="padding: 10px 12px; border: 1px solid #e2e8f0; color: #475569;">不得直接使用，必须到现场拿工规量具采样测量。</td>
+            <td style="padding: 10px 12px; border: 1px solid #e2e8f0; color: #dc2626;">绝对严禁凭主观臆想填补数值，不得推测估算。</td>
+            <td style="padding: 10px 12px; border: 1px solid #e2e8f0;">扣盒口袋避空深度、受潮老木门下沉卡阻力矩</td>
           </tr>
-          <tr style="background: #fffbeb;">
-            <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-weight: 700; color: #b45309;">E 级 · 未获取/待核</td>
-            <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">缺乏公开权威文献或存在矛盾的数据（如老旧门卡死扭矩、欧洲门框扣盒深度）</td>
-            <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">仅作为待办事项提示工程师必须在现场使用卡尺或测力计采集数据。</td>
-            <td style="padding: 8px 10px; border: 1px solid #e2e8f0; color: #b91c1c; font-weight: 600;">严禁写入生产规格书，严禁投入开模与量产。</td>
+          <tr style="border-top: 2px solid #ef4444;">
+            <td style="padding: 10px 12px; border: 1px solid #e2e8f0; font-weight: 700; color: #b91c1c; background: #fef2f2;">
+              <span style="display: inline-block; width: 10px; height: 10px; border-radius: 50%; background: #dc2626; margin-right: 6px;"></span>🔴 安全风险 (铁律警示)
+            </td>
+            <td style="padding: 10px 12px; border: 1px solid #e2e8f0;">EN 179 / EN 1125 紧急逃生、EN 1634 防火密封隔离</td>
+            <td style="padding: 10px 12px; border: 1px solid #e2e8f0; color: #b91c1c;">需单独评估，任何后装方案不得妨碍单手推压即刻逃生。</td>
+            <td style="padding: 10px 12px; border: 1px solid #e2e8f0; color: #dc2626;">严禁后装加装电机锁死逃生通道或破坏防火门认证。</td>
+            <td style="padding: 10px 12px; border: 1px solid #e2e8f0;">逃生推杠门、防火防烟入户防火门</td>
           </tr>
         </tbody>
       </table>

@@ -35,7 +35,7 @@ slug: "torque-current-estimate.html"
     <b>Engineering Hypothesis Parameters:</b><br/>
     1. Battery Voltage Baseline: V_bat = 3.7 V (Loaded midpoint plateau for single-cell Li-ion).<br/>
     2. Overall Powertrain Efficiency: &eta;_total = 35% (Product of ~60% motor electromagnetic efficiency and ~55&ndash;60% micro planetary/spur gearbox mechanical efficiency).<br/>
-    3. Confidence Classification: <b>Tier D (Engineering Hypothesis)</b>. Cited from Source Card: <a href="/en/sources/src-current-estimate-formula" style="color: #2563eb; text-decoration: underline;">src-current-estimate-formula</a>.
+    3. Confidence Classification: <b>Engineering Hypothesis</b>. Cited from Source Card: <a href="/en/sources/src-current-estimate-formula" style="color: #2563eb; text-decoration: underline;">src-current-estimate-formula</a>.
   </div>
 </div>
 
@@ -58,35 +58,35 @@ slug: "torque-current-estimate.html"
         <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">10 rpm (~6s/turn)</td>
         <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">1.26 W</td>
         <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-weight: 700; color: #0f172a;">&asymp; 0.97 A</td>
-        <td style="padding: 8px 10px; border: 1px solid #e2e8f0;"><code>fact-current-calc-single-point-basic</code> <b style="color: #d97706;">[Tier D]</b></td>
+        <td style="padding: 8px 10px; border: 1px solid #e2e8f0;"><span style="font-size:0.75rem; color:#64748b; font-weight:600;">工程计算模型</span> <b style="color: #d97706;">[Tier D]</b></td>
       </tr>
       <tr>
         <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-weight: 600;">Standard Euro Enhanced (1.5 N&middot;m)</td>
         <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">10 rpm (~6s/turn)</td>
         <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">1.57 W</td>
         <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-weight: 700; color: #0f172a;">&asymp; 1.21 A</td>
-        <td style="padding: 8px 10px; border: 1px solid #e2e8f0;"><code>fact-current-calc-euro-enhanced</code> <b style="color: #d97706;">[Tier D]</b></td>
+        <td style="padding: 8px 10px; border: 1px solid #e2e8f0;"><span style="font-size:0.75rem; color:#64748b; font-weight:600;">工程计算模型</span> <b style="color: #d97706;">[Tier D]</b></td>
       </tr>
       <tr>
         <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-weight: 600;">High-Torque Anti-Binding (2.0 N&middot;m)</td>
         <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">10 rpm (~6s/turn)</td>
         <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">2.09 W</td>
         <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-weight: 700; color: #0f172a;">&asymp; 1.62 A</td>
-        <td style="padding: 8px 10px; border: 1px solid #e2e8f0;"><code>fact-current-calc-high-torque-resistant</code> <b style="color: #d97706;">[Tier D]</b></td>
+        <td style="padding: 8px 10px; border: 1px solid #e2e8f0;"><span style="font-size:0.75rem; color:#64748b; font-weight:600;">工程计算模型</span> <b style="color: #d97706;">[Tier D]</b></td>
       </tr>
       <tr>
         <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-weight: 600;">High-Speed Unlocking (1.5 N&middot;m)</td>
         <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">20 rpm (~3s/turn)</td>
         <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">3.14 W</td>
         <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-weight: 700; color: #0f172a;">&asymp; 2.43 A</td>
-        <td style="padding: 8px 10px; border: 1px solid #e2e8f0;"><code>fact-current-calc-high-speed-cycle</code> <b style="color: #d97706;">[Tier D]</b></td>
+        <td style="padding: 8px 10px; border: 1px solid #e2e8f0;"><span style="font-size:0.75rem; color:#64748b; font-weight:600;">工程计算模型</span> <b style="color: #d97706;">[Tier D]</b></td>
       </tr>
       <tr>
         <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-weight: 600;">Low-Speed Heavy MPL (3.0 N&middot;m)</td>
         <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">5 rpm (~12s/turn)</td>
         <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">1.57 W</td>
         <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-weight: 700; color: #0f172a;">&asymp; 1.21 A</td>
-        <td style="padding: 8px 10px; border: 1px solid #e2e8f0;"><code>fact-current-calc-low-speed-heavy-mpl</code> <b style="color: #d97706;">[Tier D]</b></td>
+        <td style="padding: 8px 10px; border: 1px solid #e2e8f0;"><span style="font-size:0.75rem; color:#64748b; font-weight:600;">工程计算模型</span> <b style="color: #d97706;">[Tier D]</b></td>
       </tr>
     </tbody>
   </table>

@@ -15,54 +15,71 @@ lang: "en"
   </div>
 
   <!-- Tier Definitions -->
+  <!-- Classification Table (P7 Four-Tier Design) -->
   <section id="tier-definitions" style="margin-bottom: 32px; border-bottom: 1px solid #e2e8f0; padding-bottom: 24px;">
     <h2 style="font-size: 1.1rem; color: #0f172a; border-left: 4px solid #2563eb; padding-left: 10px; margin-bottom: 12px;">
-      1. Confidence Tiers &amp; Engineering Application Boundaries
+      1. Four-Tier Engineering Confidence Framework
     </h2>
-    <p style="font-size: 0.88rem; color: #475569; margin-bottom: 14px;">
-      <b>Conclusion:</b> Tier A specifications are ready for tooling and compliance certification; Tier B fits standard brand accessories; Tiers C and D serve solely for feasibility modeling; Tier E must never be used for manufacturing without physical field measurements.
+    <p style="font-size: 0.88rem; color: #475569; margin-bottom: 16px;">
+      User-facing badges combine color, icon, and text (color + icon + text) with accessible contrast ratios (&ge; 4.5:1). Internal A&ndash;E grades are maintained for auditing and hidden from public views. Red is strictly reserved for human life-safety, fire egress, and structural compliance warnings.
     </p>
 
-    <div style="overflow-x: auto; margin-bottom: 14px;">
-      <table style="width: 100%; border-collapse: collapse; font-size: 0.85rem; text-align: left;">
+    <div style="overflow-x: auto;">
+      <table style="width: 100%; border-collapse: collapse; font-size: 0.86rem; text-align: left; background: #ffffff; border: 1px solid #cbd5e1;">
         <thead>
-          <tr style="background: #f1f5f9; color: #0f172a;">
-            <th style="padding: 8px 10px; border: 1px solid #cbd5e1; width: 14%;">Tier / Badge</th>
-            <th style="padding: 8px 10px; border: 1px solid #cbd5e1; width: 22%;">Source Type &amp; Definition</th>
-            <th style="padding: 8px 10px; border: 1px solid #cbd5e1; width: 32%;">Allowed Engineering Uses</th>
-            <th style="padding: 8px 10px; border: 1px solid #cbd5e1; width: 32%;">Prohibited Uses</th>
+          <tr style="background: #0f172a; color: #ffffff;">
+            <th style="padding: 10px 12px; border: 1px solid #334155; width: 140px;">Confidence Level</th>
+            <th style="padding: 10px 12px; border: 1px solid #334155; width: 180px;">Definition &amp; Foundation</th>
+            <th style="padding: 10px 12px; border: 1px solid #334155;">How Engineers Use It</th>
+            <th style="padding: 10px 12px; border: 1px solid #334155;">How Not to Use It</th>
+            <th style="padding: 10px 12px; border: 1px solid #334155; width: 180px;">Example</th>
           </tr>
         </thead>
         <tbody>
           <tr>
-            <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-weight: 700; color: #15803d;">Tier A · Standards</td>
-            <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">Official regional standards (e.g., DIN 18252, EN 1303, EN 12209)</td>
-            <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">Baseline for hardware tooling, CNC machining tolerance, and safety compliance.</td>
-            <td style="padding: 8px 10px; border: 1px solid #e2e8f0; color: #b91c1c;">Cannot represent field door sagging, thermal warpage, or faulty installations.</td>
+            <td style="padding: 10px 12px; border: 1px solid #e2e8f0; font-weight: 700; color: #166534; background: #f0fdf4;">
+              <span style="display: inline-block; width: 10px; height: 10px; border-radius: 50%; background: #16a34a; margin-right: 6px;"></span>🟢 Official Source
+            </td>
+            <td style="padding: 10px 12px; border: 1px solid #e2e8f0;">Published national/industry standards, OEM specifications, certified laboratory test reports</td>
+            <td style="padding: 10px 12px; border: 1px solid #e2e8f0; color: #166534;">Direct design input; verify part number revisions and regional amendments.</td>
+            <td style="padding: 10px 12px; border: 1px solid #e2e8f0; color: #dc2626;">Do not ignore manufacturer manufacturing tolerances.</td>
+            <td style="padding: 10px 12px; border: 1px solid #e2e8f0;">DIN 18252 cylinder profile, EN 1303 torque limits</td>
           </tr>
           <tr>
-            <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-weight: 700; color: #0284c7;">Tier B · OEM Manuals</td>
-            <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">Official manufacturer engineering datasheets or CAD drawings (e.g., SimonsVoss, Tedee)</td>
-            <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">Direct mating with brand-specific adapters, tailpieces, and rated motor profiles.</td>
-            <td style="padding: 8px 10px; border: 1px solid #e2e8f0; color: #b91c1c;">Cannot be generalized to unverified third-party clones or legacy locksets.</td>
+            <td style="padding: 10px 12px; border: 1px solid #e2e8f0; font-weight: 700; color: #854d0e; background: #fefce8;">
+              <span style="display: inline-block; width: 10px; height: 10px; border-radius: 50%; background: #ca8a04; margin-right: 6px;"></span>🟡 Secondary Ref
+            </td>
+            <td style="padding: 10px 12px; border: 1px solid #e2e8f0;">Third-party teardowns, comparative benchmark tests, industry media measurements</td>
+            <td style="padding: 10px 12px; border: 1px solid #e2e8f0; color: #854d0e;">Cross-validate against at least two independent sources for feasibility studies.</td>
+            <td style="padding: 10px 12px; border: 1px solid #e2e8f0; color: #dc2626;">Do not use as sole justification for production tooling.</td>
+            <td style="padding: 10px 12px; border: 1px solid #e2e8f0;">Tedee 2022 tested torque, retail gearbox parameters</td>
           </tr>
           <tr>
-            <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-weight: 700; color: #ca8a04;">Tier C · Literature &amp; Reviews</td>
-            <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">Published technical teardowns, locksmith reports, third-party evaluations</td>
-            <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">Feasibility research, competitive benchmarking, and common failure mode tracking.</td>
-            <td style="padding: 8px 10px; border: 1px solid #e2e8f0; color: #b91c1c;">Cannot serve as precision fit benchmarks due to potential measurement errors.</td>
+            <td style="padding: 10px 12px; border: 1px solid #e2e8f0; font-weight: 700; color: #1e40af; background: #eff6ff;">
+              <span style="display: inline-block; width: 10px; height: 10px; border-radius: 50%; background: #2563eb; margin-right: 6px;"></span>🔵 Engineering Hypo
+            </td>
+            <td style="padding: 10px 12px; border: 1px solid #e2e8f0;">Theoretical physics models, powertrain efficiency estimates, engineering assumptions</td>
+            <td style="padding: 10px 12px; border: 1px solid #e2e8f0; color: #1e40af;">Serves as starting point; must be experimentally calibrated on physical test benches.</td>
+            <td style="padding: 10px 12px; border: 1px solid #e2e8f0; color: #dc2626;">Do not treat as verified ground truth in mass-production firmware.</td>
+            <td style="padding: 10px 12px; border: 1px solid #e2e8f0;">Powertrain efficiency &eta;=35%, 4D state truth table</td>
           </tr>
           <tr>
-            <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-weight: 700; color: #d97706;">Tier D · Engineering Hypotheses</td>
-            <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">Theoretical calculations (e.g., 1S supply, 35% efficiency, 10 rpm current budgets)</td>
-            <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">Guiding motor gear ratios, battery discharge limits, and preliminary PCB power routing.</td>
-            <td style="padding: 8px 10px; border: 1px solid #e2e8f0; color: #b91c1c;">Cannot substitute for environmental chamber tests, drop tests, or stall limits.</td>
+            <td style="padding: 10px 12px; border: 1px solid #e2e8f0; font-weight: 700; color: #475569; background: #f8fafc;">
+              <span style="display: inline-block; width: 8px; height: 8px; border: 1.5px dashed #64748b; margin-right: 6px;"></span>⚪ Unacquired (Field Check)
+            </td>
+            <td style="padding: 10px 12px; border: 1px solid #e2e8f0;">Lacks unified public standards or field variations prevent cataloging</td>
+            <td style="padding: 10px 12px; border: 1px solid #e2e8f0; color: #475569;">Cannot be assumed; requires physical measurement with precision calipers on-site.</td>
+            <td style="padding: 10px 12px; border: 1px solid #e2e8f0; color: #dc2626;">Never guess or estimate numbers without field measurement.</td>
+            <td style="padding: 10px 12px; border: 1px solid #e2e8f0;">Strike pocket cavity depth, weathered door sagging torque</td>
           </tr>
-          <tr style="background: #fffbeb;">
-            <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-weight: 700; color: #b45309;">Tier E · Unacquired / Pending</td>
-            <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">Missing or conflicting public literature (e.g., aged door jam torque, strike box pocket depth)</td>
-            <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">Acts as an explicit reminder for engineers to collect field samples with calipers.</td>
-            <td style="padding: 8px 10px; border: 1px solid #e2e8f0; color: #b91c1c; font-weight: 600;">Strictly prohibited from production drawings and volume manufacturing.</td>
+          <tr style="border-top: 2px solid #ef4444;">
+            <td style="padding: 10px 12px; border: 1px solid #e2e8f0; font-weight: 700; color: #b91c1c; background: #fef2f2;">
+              <span style="display: inline-block; width: 10px; height: 10px; border-radius: 50%; background: #dc2626; margin-right: 6px;"></span>🔴 Safety Critical
+            </td>
+            <td style="padding: 10px 12px; border: 1px solid #e2e8f0;">EN 179 / EN 1125 panic egress, EN 1634 fire/smoke integrity standards</td>
+            <td style="padding: 10px 12px; border: 1px solid #e2e8f0; color: #b91c1c;">Requires individual audit; retrofit motors must never obstruct instant manual escape.</td>
+            <td style="padding: 10px 12px; border: 1px solid #e2e8f0; color: #dc2626;">Never install non-approved actuators on emergency or fire barrier doors.</td>
+            <td style="padding: 10px 12px; border: 1px solid #e2e8f0;">Panic exit push-bars, certified fire escape doors</td>
           </tr>
         </tbody>
       </table>

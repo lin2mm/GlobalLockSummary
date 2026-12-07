@@ -14,7 +14,7 @@ lang: "en"
 
 <div class="overview-header" style="background: #0f172a; color: #ffffff; padding: 24px; border-radius: 8px; margin-bottom: 24px;">
   <div style="display: inline-block; padding: 3px 8px; background: #1e293b; border: 1px solid #334155; border-radius: 4px; font-size: 0.72rem; font-weight: 700; color: #38bdf8; text-transform: uppercase; margin-bottom: 10px;">
-    Engineering Hypothesis &middot; Confidence D (Engineering Hypothesis)
+    Engineering Hypothesis &middot; Engineering Hypothesis
   </div>
   <h1 style="margin: 0 0 10px; font-size: 1.75rem; font-weight: 800; letter-spacing: -0.02em; color: #ffffff;">Frame Sensing Module Power &amp; Near-Field Wireless Analysis</h1>
   <p style="margin: 0; font-size: 0.94rem; color: #cbd5e1; line-height: 1.5; max-width: 820px;">
@@ -72,21 +72,21 @@ lang: "en"
         <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">Connectionless advertising packets with rolling cryptographic counters</td>
         <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">3&ndash;5 ms burst; negligible transmitter energy per cycle</td>
         <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">No link-layer acknowledgment; single packet loss drops event</td>
-        <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">Confidence D (Engineering Hypothesis)</td>
+        <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">Engineering Hypothesis</td>
       </tr>
       <tr>
         <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-weight: 600;">2. BLE Connection Oriented (L2CAP)</td>
         <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">Long-interval keepalive channel (e.g. 1s) with low-latency slave latency</td>
         <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">Guaranteed link-layer retransmissions; fast event response</td>
         <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">Periodic connection events deplete small coin cells over time</td>
-        <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">Confidence D (Engineering Hypothesis)</td>
+        <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">Engineering Hypothesis</td>
       </tr>
       <tr>
         <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-weight: 600;">3. Thread / CoAP Sleepy End Device</td>
         <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">802.15.4 SED connected directly to home Matter mesh fabric</td>
         <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">Native interoperability across Matter ecosystems</td>
         <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">Large flash/RAM footprint; complex commissioning; higher active current</td>
-        <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">Confidence D (Engineering Hypothesis)</td>
+        <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">Engineering Hypothesis</td>
       </tr>
       <tr>
         <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-weight: 600;">4. Inductive NFC Coupling</td>

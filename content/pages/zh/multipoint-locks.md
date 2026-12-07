@@ -33,7 +33,7 @@ slug: "multipoint-locks.html"
     <b>约束定义：</b>传统后装电机（如 Nuki、Tedee、Danalock）只能旋转锁芯凸轮，绝对无法提供拉动全门多处钩舌/蘑菇头（需 15~30 N·m 巨大力矩）的驱动力。必须由人手将门把手上抬 45° 驱动连杆到位后，电机方可驱动凸轮将传动齿轮箱死锁。
   </div>
   <div style="font-size: 0.80rem; color: #64748b;">
-    <b>可信度与来源：</b>引用来源卡 <a href="/zh/sources/src-en-12209" style="color: #2563eb; text-decoration: underline;">src-en-12209 (EN 12209 机械锁具标准)</a>
+    <b>可信度与来源：</b>引用来源卡 <a href="/zh/sources/src-en-12209" style="color: #2563eb; text-decoration: underline;">EN 12209 机械锁具标准 (需对照正文)</a>
   </div>
 </div>
 
@@ -98,7 +98,7 @@ slug: "multipoint-locks.html"
     <b>现状说明：</b>虽然行业经验表明英国 uPVC/复合门多点锁常见中心距为 92 mm（如 ERA、Yale、Fullex），但市场上亦存在 68 mm、70 mm 及双方轴（Twin Spindle 92/62 mm）变种。本站严守“无实测不宣称”原则，将英国多点锁准确 PZ 分布与公差标记为待现场工规复核。
   </div>
   <div style="font-size: 0.80rem; color: #64748b;">
-    <b>可信度与来源：</b>引用来源卡 <a href="/zh/sources/src-field-measurement" style="color: #2563eb; text-decoration: underline;">src-field-measurement (现场实测待核规范)</a>
+    <b>可信度与来源：</b>引用来源卡 <a href="/zh/sources/src-field-measurement" style="color: #2563eb; text-decoration: underline;">现场实测规范 (待核实测)</a>
   </div>
 </div>
 
