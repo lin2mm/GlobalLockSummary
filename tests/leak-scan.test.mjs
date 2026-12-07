@@ -19,9 +19,9 @@ function getAllHtmlFiles(dir) {
   return files;
 }
 
-test('P15 Self-Check Round 2: Privacy, Leaks, and Unrendered Token Scan across Generated Pages', () => {
+test('Q5 Extended Leak and Self-Check Guard across Generated HTML Pages', () => {
   const htmlFiles = getAllHtmlFiles(SITE);
-  assert.ok(htmlFiles.length >= 300, 'Must have at least 300 generated HTML pages');
+  assert.ok(htmlFiles.length >= 350, 'Must have at least 350 generated HTML pages');
 
   const forbiddenPatterns = [
     { name: 'Raw LaTeX $$', regex: /\$\$/ },
@@ -46,11 +46,18 @@ test('P15 Self-Check Round 2: Privacy, Leaks, and Unrendered Token Scan across G
         violations.push({ file: rel, issue: pat.name });
       }
     }
+
+    // Check SVG bilingual consistency: English pages must not load -zh.svg
+    if (rel.startsWith('/en/')) {
+      if (content.includes('-zh.svg')) {
+        violations.push({ file: rel, issue: 'English page includes -zh.svg' });
+      }
+    }
   }
 
   if (violations.length > 0) {
-    console.error('Leak scan violations found:', violations.slice(0, 10));
+    console.error('Extended leak scan violations found:', violations.slice(0, 10));
   }
   assert.equal(violations.length, 0, `Found ${violations.length} leak scan violations`);
-  console.log(`✓ Scanned ${htmlFiles.length} HTML files: 100% clean of raw LaTeX, unrendered tokens, and leaks!`);
+  console.log(`✓ Scanned ${htmlFiles.length} HTML files: 100% clean of all extended Q5 leak patterns!`);
 });
