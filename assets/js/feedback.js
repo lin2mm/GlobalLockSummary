@@ -39,14 +39,15 @@
     var hpInput = root.querySelector('[data-feedback-hp]');
     var submitBtn = root.querySelector('[data-feedback-submit]');
     var copyBtn = root.querySelector('[data-feedback-copy]');
+    var issue = root.querySelector('[data-feedback-issue]');
     var status = root.querySelector('[data-feedback-status]');
-    var pageTitle = root.getAttribute('data-page-title') || document.title;
-    var pagePath = root.getAttribute('data-page-path') || location.pathname;
+    var pageTitle = root.getAttribute('data-page-title') || (typeof document !== 'undefined' ? document.title : '');
+    var pagePath = root.getAttribute('data-page-path') || (typeof location !== 'undefined' ? location.pathname : '');
     var issuesUrl = root.getAttribute('data-issues-url') || '';
-    var isZh = document.documentElement.lang === 'zh';
+    var isZh = (typeof document !== 'undefined' && document.documentElement && document.documentElement.lang === 'zh');
 
     // Populate category dropdown if present
-    if (select && select.children.length === 0) {
+    if (select && select.children && select.children.length === 0) {
       Object.keys(categories).forEach(function (key) {
         var option = document.createElement('option');
         option.value = key;
@@ -63,6 +64,24 @@
       return { category: category, message: message, contact: contact, hp: hp };
     }
 
+    function update() {
+      var vals = values();
+      if (issue) {
+        issue.href = issueUrl(
+          issuesUrl,
+          pageTitle + ' — ' + (categories[vals.category] || vals.category),
+          pagePath,
+          categories[vals.category] || vals.category,
+          vals.message,
+          vals.contact
+        );
+      }
+    }
+
+    if (select && select.addEventListener) select.addEventListener('change', update);
+    if (textarea && textarea.addEventListener) textarea.addEventListener('input', update);
+    if (contactInput && contactInput.addEventListener) contactInput.addEventListener('input', update);
+
     // In-site direct submission
     if (submitBtn) {
       submitBtn.addEventListener('click', function () {
@@ -73,7 +92,7 @@
             status.className = 'feedback__status feedback__status--err';
             status.style.color = '#dc2626';
           }
-          if (textarea) textarea.focus();
+          if (textarea && textarea.focus) textarea.focus();
           return;
         }
 
@@ -94,8 +113,7 @@
           lang: isZh ? 'zh' : 'en'
         };
 
-        // If turnstile site key configured on window
-        if (window.turnstile && window.turnstileToken) {
+        if (typeof window !== 'undefined' && window.turnstile && window.turnstileToken) {
           payload.turnstileToken = window.turnstileToken;
         }
 
@@ -121,8 +139,8 @@
               status.style.color = '#16a34a';
             }
             if (textarea) textarea.value = '';
+            update();
           } else {
-            // Failed or not stored
             var errCode = data.error || (data.stored === false ? 'not_stored' : ('HTTP_' + result.status));
             if (status) {
               var failMsg = isZh
@@ -166,9 +184,9 @@
             status.style.color = '#16a34a';
           }
         };
-        if (navigator.clipboard && navigator.clipboard.writeText) {
+        if (typeof navigator !== 'undefined' && navigator.clipboard && navigator.clipboard.writeText) {
           navigator.clipboard.writeText(text).then(done);
-        } else {
+        } else if (typeof document !== 'undefined') {
           var input = document.createElement('textarea');
           input.value = text;
           document.body.appendChild(input);
@@ -179,12 +197,16 @@
         }
       });
     }
+
+    update();
   }
 
   if (typeof window !== 'undefined') {
     window.GlobalLockFeedback = { issueUrl: issueUrl, reportText: reportText, init: init };
-    document.addEventListener('DOMContentLoaded', function () {
-      document.querySelectorAll('[data-feedback]').forEach(init);
-    });
+    if (typeof document !== 'undefined') {
+      document.addEventListener('DOMContentLoaded', function () {
+        document.querySelectorAll('[data-feedback]').forEach(init);
+      });
+    }
   }
 }());
