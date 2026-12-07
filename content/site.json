@@ -231,5 +231,7 @@
       "en": "Your input is securely received by the team. You can also copy to clipboard anytime.",
       "zh": "反馈将直达维护工程师工作队列。中国国内工程师亦可一键复制内容，通过微信/工作群直接转发。"
     }
-  }
+  },
+  "feedbackFormUrl": "",
+  "turnstileSiteKey": ""
 }
