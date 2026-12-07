@@ -395,3 +395,21 @@ GlobalLockSummary/
 | **57** | 出海门锁五金与智能化改造中英双语工程词典（Bilingual Engineering Glossary） | 1. **中英双语硬件工程大词典（`glossary.html`）**：建立专为出海锁具 PM、机械结构工程师与海外锁匠编纂的中英术语标准对照库（Mortise Lockset 嵌插锁体、Rim Lock 表面外装锁、Euro Cylinder 欧标锁芯、Thumbturn 室内旋钮、Tailpiece 尾轴、Spindle 方轴、Escutcheon 遮盖板、Strike Plate 扣板）；<br>2. **全流程回归与爬虫全绿**：全站 231 页通过 7 大自动化测试套件与自主爬虫无死角体检（Broken Links: 0, Dead Anchors: 0, Language Leaks: 0, Zero-GitHub: 0）。 | `content/pages/en/glossary.md`, `content/pages/zh/glossary.md`, `docs/01_METHODOLOGY_AND_CONTEXT_MEMORY.md` |
 | **58** | 英文站全站 CJK 中文字符深度清零与自动化防泄漏看门狗（Zero-CJK in English Pages） | 1. **全站英文页面 CJK 彻底清零（Zero-CJK in _site/en）**：针对英文首页卡片「基准: 」、日韩/欧陆锁型详情页「日式超薄锁体间隙」、Schema.org JSON-LD 结构化数据、三级施工工况参数（典型门厚、螺栓方轴、抬把手阻尼、离合锁芯白名单等），实施全量中英字段双语化，彻底阻断中文向英文站渗透；<br>2. **CI 自动化防泄漏测试套件（`tests/no-cjk-in-english.test.mjs`）**：将英文站 CJK 字符泄漏检测纳入 `npm test`（第 8 大测试），每次构建与 CI 自动化扫描 `_site/en` 每一个 HTML 文件的每一行，若发现非豁免中文立刻熔断构建；<br>3. **测试全绿与全自主爬虫**：Broken Links: 0、Dead Anchors: 0、Cross-Language Leaks: 0，8 大自动化测试套件 100% 绿灯。 | `build.mjs`, `package.json`, `tests/no-cjk-in-english.test.mjs`, `content/catalog/gallery.json`, `content/catalog/installation-cases.json`, `docs/01_METHODOLOGY_AND_CONTEXT_MEMORY.md` |
 | **59** | 跨会话/跨模型 Master 索引与 Notion 知识库双向同步协议（Cross-Session Notion Sync） | 1. **Notion 跨会话中央索引双向注册**：在 Notion `AI 会话登记 · Session Registry` 中建立 GlobalLockSummary 专属会话卡片与完整子页面，沉淀项目元数据、资产规模、目录拓扑与跨模型（Claude/ChatGPT/Perplexity/Arena）极速接入 4 步法；<br>2. **仓库本地跨会话总索引（`docs/00_SESSION_AND_WORKSPACE_MASTER_INDEX.md`）**：建立与 Notion 100% 对齐的 Master 索引树，全面记录 8 大板块、74 款锁型、41 篇工况、12 款 BOM、8 大自动化测试套件与自主爬虫规范；<br>3. **测试与爬虫持续全绿**：全站 232 页面拓扑 100% 通过 8 大测试与自主爬虫断言，远端同步维持 Clean。 | `docs/00_SESSION_AND_WORKSPACE_MASTER_INDEX.md`, Notion Page `42c5e938-8685-8114-a49c-f8d51b284005`, `docs/01_METHODOLOGY_AND_CONTEXT_MEMORY.md` |
+
+## Rule 60: 欧洲门锁统计与图片总览工程规约 (European Locks Overview & Metric Integrity)
+- **多层物理架构解构严禁交叉相乘**：必须严格将欧洲锁具解构为「锁芯层 (Cylinder)」、「锁体层 (Mortise Case)」、「扣盒层 (Strike Box)」三层。
+  - 欧标圆柱截面 17×33×10 mm（ABLOY 数据表，经 Seam 转述，67.32% 为 2024 年欧洲圆柱锁细分市场份额，非门数量）；
+  - 英国椭圆 18×32 mm 为 UNION 2×1/2×8 经销商资料半芯示例，总长 40 或 44.5 mm，标“示例，非通用”（约 35% 为 2023 细分市场份额）；
+  - 瑞士圆柱 Ø22 mm 来源 ASSA ABLOY 图纸（具体含义待核）；
+  - 北欧五金截面无权威标准图纸，不画截面示意，仅记录 SimonsVoss 3061（旋钮 Ø30mm，外 41.3mm，内 31.9mm）与 SALTO DLok Scandinavian（60×61mm）；
+  - 缺乏装配台数统计时，一律写“数据不足”，不同机构不同年份细分数字绝对严禁相乘。
+- **免换锁适配优先级 vs 存量台数排名**：二者严格解耦并列展示。优先级评估免换锁加装改造成本（P0-P3/不可装），排名反映建筑存量比例。
+- **自绘示意图严禁自称实测 CAD**：必须明确标注“按文献给出的截面尺寸绘制的示意图”，并为每个截面标注尺寸来源与可信度；无来源的不画并标“待核”。
+- **智能锁整机尺寸与兼容矩阵完全回归文献**：严格依据 Tedee 2022 年对比文章（厂商文章，数据日期 2022-03-17，标“历史厂商资料”）：
+  - 高：Danalock Ø59、Nuki 110、Tedee Ø45、Yale Linus 150 mm；宽 59、60、45、58 mm；深 68、60、55、58 mm；
+  - 扭矩严格表述为：四款都达到 1.2 N·m，Tedee 称可达 1.5 N·m；彻底删除一切无来源派生扭矩与尺寸；
+  - 兼容：欧标四款均可（Nuki / Yale 仅在具备“紧急功能”时可不用转接器）；北欧四款均有产品版本或转接器；瑞士 Nuki 产品版本、Tedee 转接器或替换圆柱；英国椭圆 Nuki 产品版本、Tedee 转接器；美标仅 Danalock 产品版本。
+- **扣盒深度与防火逃生标准界限**：
+  - 美标 ANSI 配套监测扣（SDC MS 系列 1¼~1½ 英寸）仅厂商参考，不适用于欧洲；欧洲扣盒标“未获取，必须现场实测”；互链 C2 倒角规程；
+  - EN 179 对应熟悉用户的紧急出口装置（防惊慌对应 EN 1125，待核分类）；EN 1303 与 DIN 18252 应急离合条款无正文时标“待核”；防火逃生统一提示“必须保留经认证的、可机械开启的逃生通道，改装前须取得门系统方批准”。
+- **全站构建级图片存在性守卫**：在 `build.mjs` 中接入 Image Asset Verification Guard，全站扫描 HTML 内所有本地 `<img src>` 路径，缺图立即阻断构建。

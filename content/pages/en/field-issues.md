@@ -139,6 +139,8 @@ Real-world installation pitfalls and mechanical root-cause gallery.
 
 ---
 
+<div id="strike-chamfer"></div>
+
 ## 🛠 Strike Plate Chamfering Engineering Spec (Eliminating 65% of Motor Stalls)
 
 <div style="margin: 20px 0; background: #ffffff; border: 1.5px solid #0B1D47; border-radius: 8px; overflow: hidden; box-shadow: 0 4px 12px rgba(11,29,71,0.06);">

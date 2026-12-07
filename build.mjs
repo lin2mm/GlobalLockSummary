@@ -1682,6 +1682,9 @@ function build() {
           <h4 style="margin: 0 0 8px; color: #1e40af; font-size: 0.95rem;">🌍 ${isZh ? '德语区 (DE/AT/CH) 与 法语区 (FR/BE) 本地五金专著与母语速查' : 'DACH & French Region Native Hardware Guides'}</h4>
           <p style="margin: 0 0 10px; font-size: 0.85rem; color: #3b82f6;">${isZh ? '欧陆板块深度细分：涵盖德国 Dornmaß/PZ/应急离合 与 法国 Axe/Entraxe/多点联动本地工程字典。' : 'Covers German Dornmaß/PZ/Emergency Clutch & French mortise standards.'}</p>
           <div style="display: flex; gap: 12px; flex-wrap: wrap;">
+            <a class="block-hero__btn" style="font-size: 0.8rem; padding: 6px 14px; background: #0f172a; color: #fff;" href="${isZh ? '/zh/euro-locks-overview.html' : '/en/euro-locks-overview.html'}">
+              📊 ${isZh ? '欧洲锁型统计与图片总览单页 →' : 'European Locks Overview & Matrix →'}
+            </a>
             <a class="block-hero__btn" style="font-size: 0.8rem; padding: 6px 14px; background: #2563eb; color: #fff;" href="${isZh ? '/zh/indigenous-guides.html#de-at-ch' : '/en/indigenous-guides.html#de-at-ch'}">
               🇩🇪 ${isZh ? '直达德语区五金术语与避坑指南 →' : 'German Hardware Guide →'}
             </a>
@@ -1887,6 +1890,13 @@ function build() {
     drillingTemplates,
     bestsellerLocks,
     fieldIssues,
+    pagesIndex: pagesMeta.map(p => ({
+      lang: p.lang,
+      slug: p.slug,
+      path: p.path,
+      canonical: p.canonical,
+      url: `${BASE_URL}/${p.path}`
+    })),
   }, null, 2));
 
   write('data/search-index.json', JSON.stringify(searchIndex));
@@ -1948,6 +1958,31 @@ Sitemap: ${BASE_URL}/sitemap.xml
     }
   }
 
+  // Image Asset Verification Guard: Ensure every referenced local image/svg exists on disk in _site
+  const imgRegex = /<img[^>]+src=["']([^"']+)["']/g;
+  let missingSiteImages = 0;
+  for (const pagePath of pagesWritten) {
+    const fullHtmlPath = join(OUT, pagePath);
+    if (!existsSync(fullHtmlPath) || !pagePath.endsWith('.html')) continue;
+    const htmlContent = readFileSync(fullHtmlPath, 'utf8');
+    let match;
+    while ((match = imgRegex.exec(htmlContent)) !== null) {
+      const src = match[1];
+      if (/^(https?:|data:|\/\/)/.test(src)) continue;
+      const cleanSrc = src.split('#')[0].split('?')[0];
+      const targetImgPath = cleanSrc.startsWith('/')
+        ? join(OUT, cleanSrc.replace(/^\//, ''))
+        : resolve(dirname(fullHtmlPath), cleanSrc);
+      if (!existsSync(targetImgPath)) {
+        console.error(`[Image Guard Error] Page ${pagePath} references non-existent image: ${src} -> ${targetImgPath}`);
+        missingSiteImages++;
+      }
+    }
+  }
+  if (missingSiteImages > 0) {
+    throw new Error(`[Image Guard] Build aborted: found ${missingSiteImages} broken image references in output!`);
+  }
+
   const ms = Date.now() - started;
   console.log(`built ${pagesWritten.length} pages, ${searchIndex.length} search entries, ${families.length} lock families, ${standardsDoc.standards.length} standards in ${ms}ms -> ${relative(ROOT, OUT)}/`);
 }
@@ -1983,9 +2018,10 @@ function buildLlmsTxt() {
     'identify.html': lang === 'zh' ? '识别向导' : 'Identify',
     'measure.html': lang === 'zh' ? '测量' : 'Measure',
     'photo.html': lang === 'zh' ? '拍照量尺寸' : 'Photo measuring',
+    'euro-locks-overview.html': lang === 'zh' ? '欧洲锁型统计与图片总览' : 'European Locks Overview & Statistics',
   };
-  for (const slug of ['identify.html', 'measure.html', 'photo.html']) {
-    if (existsFor(lang, slug)) L.push(`- [${entryLabels[slug]}](/${urlFor(lang, slug)}): ${lang === 'zh' ? '引导式识别与测量清单' : 'guided identification and the measurement checklist'}`);
+  for (const slug of ['identify.html', 'measure.html', 'photo.html', 'euro-locks-overview.html']) {
+    if (existsFor(lang, slug)) L.push(`- [${entryLabels[slug]}](/${urlFor(lang, slug)}): ${lang === 'zh' ? '欧洲锁型实拍图谱、1:1 剖面图与尺寸兼容矩阵' : 'European lock catalog, proportional schematics and compatibility matrix'}`);
   }
   L.push('');
   L.push(lang === 'zh' ? '## 改造设计' : '## Retrofit design');

@@ -139,6 +139,8 @@ lang: "zh"
 
 ---
 
+<div id="strike-chamfer"></div>
+
 ## 🛠 门框扣板 2mm 倒角工规规程 (Strike Plate Chamfering Engineering Spec)
 
 <div style="margin: 20px 0; background: #ffffff; border: 1.5px solid #0B1D47; border-radius: 8px; overflow: hidden; box-shadow: 0 4px 12px rgba(11,29,71,0.06);">
