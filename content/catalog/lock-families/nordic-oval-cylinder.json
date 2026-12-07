@@ -1,0 +1,141 @@
+{
+  "id": "nordic-oval-cylinder",
+  "status": "needs-review",
+  "regions": [
+    "Sweden",
+    "Norway",
+    "Finland",
+    "Denmark",
+    "Nordic region"
+  ],
+  "title": {
+    "en": "Nordic oval cylinder (Scandinavian profile)",
+    "zh": "北欧椭圆锁芯（斯堪的纳维亚锁族）"
+  },
+  "aliases": {
+    "en": [
+      "Scandinavian oval cylinder",
+      "Nordic profile cylinder",
+      "ASSA Scandinavian oval"
+    ],
+    "zh": [
+      "北欧椭圆锁芯",
+      "斯堪的纳维亚椭圆锁芯",
+      "ASSA 椭圆锁芯"
+    ]
+  },
+  "summary": {
+    "en": "Distinctive Nordic oval cylinder standard predominant in Sweden, Norway, and Finland. Unlike DIN euro-profile cylinders that clamp from the mortise faceplate edge via an M5 screw, Nordic cylinders are secured via dual through-screws directly through the lock case. Cylinder length commonly follows SimonsVoss 3061 (31 mm) and SALTO DLok Scandinavian specs, while cross-sectional outer contour drawings remain unacquired (marked pending).",
+    "zh": "北欧（瑞典、挪威、芬兰等）主流的独立椭圆锁芯体系。不同于欧标 DIN 槽型锁芯通过锁体侧边 M5 螺钉紧固，北欧椭圆锁芯通常采用双贯穿螺钉由门内侧穿过锁体固定。锁芯长度主流工程数据参考 SimonsVoss 3061 (31 mm) 与 SALTO DLok 规范，其精确截面外轮廓工程图纸公开数据未获取（标定待核）。"
+  },
+  "anatomy": {
+    "en": [
+      "Nordic oval profile body mounted into Scandinavian mortise lock cases",
+      "Dual horizontal/vertical through-fixing screws securing cylinder to case body",
+      "Independent internal tailpiece or thumbturn drive mechanism"
+    ],
+    "zh": [
+      "北欧椭圆锁芯主体，嵌入斯堪的纳维亚标准插芯锁体",
+      "双贯穿固定螺栓穿过锁体进行前后夹紧固定",
+      "独立的内侧尾轴或旋钮传动机构"
+    ]
+  },
+  "measurements": [
+    {
+      "key": "cylinderLength",
+      "typical": {
+        "en": "31 mm typical half-length (SimonsVoss 3061 benchmark); modular extensions available",
+        "zh": "31 mm 典型半长（SimonsVoss 3061 基准）；支持模块化加长"
+      },
+      "tolerance": {
+        "en": "±1 mm depending on escutcheon rose depth",
+        "zh": "±1 mm 取决于外装饰圈深度"
+      },
+      "how": {
+        "en": "Measure from the lock case face to the outer edge of the cylinder.",
+        "zh": "量测从锁体受力面到锁芯外边缘的凸出长度。"
+      }
+    },
+    {
+      "key": "doorThickness",
+      "typical": {
+        "en": "40–70 mm timber/composite door leaves",
+        "zh": "40–70 mm 木质或复合门扇"
+      },
+      "tolerance": {
+        "en": "Accommodated by connecting screw lengths",
+        "zh": "通过不同长度的连接螺栓补偿"
+      },
+      "how": {
+        "en": "Measure total door leaf thickness excluding weatherstrips.",
+        "zh": "测量门扇厚度，不计密封胶条。"
+      }
+    },
+    {
+      "key": "spindleSize",
+      "typical": {
+        "en": "8 mm square follower (compatible with standard Nordic levers)",
+        "zh": "8 mm 方孔（兼容北欧标准把手方轴）"
+      },
+      "tolerance": {
+        "en": "Standard 8 mm ±0.1 mm",
+        "zh": "标准 8 mm ±0.1 mm"
+      },
+      "how": {
+        "en": "Caliper measurement across spindle flats.",
+        "zh": "用游标卡尺测量方轴对边尺寸。"
+      }
+    }
+  ],
+  "measureOrder": [
+    "cylinderLength",
+    "doorThickness",
+    "spindleSize"
+  ],
+  "standards": [
+    "en-12209",
+    "en-1303"
+  ],
+  "retrofit": {
+    "architectures": [
+      "motor-on-thumbturn",
+      "integrated-cylinder"
+    ],
+    "notes": {
+      "en": "Requires dedicated Scandinavian oval adapter plate (such as Danalock / Tedee Nordic adapter plates) to interface with the interior tailpiece and through-screws.",
+      "zh": "需要专用的北欧椭圆适配底盘（如 Danalock / Tedee 官方北欧套件），通过专用转接板固定于内侧贯穿螺孔并带动旋钮/尾轴。"
+    }
+  },
+  "faq": {
+    "en": [
+      {
+        "q": "Can a standard DIN euro cylinder fit a Nordic oval mortise?",
+        "a": "No. The cutout profile, screw fixing holes, and cam driving mechanism are completely incompatible without replacing the entire mortise lockset."
+      },
+      {
+        "q": "What smart locks support Nordic oval cylinders?",
+        "a": "Danalock V3 Scandi version, Tedee with Scandi modular cylinder/adapter, and Nimly/Yale Doorman standalone smart lock assemblies."
+      }
+    ],
+    "zh": [
+      {
+        "q": "标准欧标 DIN 槽型锁芯能直接装入北欧门锁吗？",
+        "a": "不能。锁孔开孔形状、固定螺孔位置和锁芯传动齿轮完全不兼容，除非连同插芯锁体整体更换。"
+      },
+      {
+        "q": "哪些智能锁原生支持北欧椭圆锁芯？",
+        "a": "Danalock V3 斯堪的纳维亚专用版、Tedee 配套北欧适配转接板/定制锁芯，以及 Nimly、Yale Doorman 等北欧本地整锁换装方案。"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "SimonsVoss Digital Cylinder 3061 – Scandinavian Oval Data Sheet",
+      "url": "https://www.simons-voss.com/en/products/digital-cylinders/digital-cylinder-scandinavian-oval.html"
+    },
+    {
+      "title": "SALTO Electronic Cylinder – Scandinavian Profile Technical Specification",
+      "url": "https://saltosystems.com/en/products/salto-electronic-cylinder/"
+    }
+  ]
+}

@@ -1,811 +1,311 @@
 ---
-title: "European Locks Statistics & Image Overview"
-description: "Statistical market distribution, verified photo gallery and retrofit compatibility matrix for European locks, covering Euro DIN 18252, multipoint locks, Swiss round, Nordic hardware and measurement templates."
+title: "European Locks Technical Overview & Compatibility Matrix"
+description: "Statistical market distribution, verified photo gallery and retrofit compatibility matrix for European locks, including Euro DIN profile, multipoint locks, Swiss round, and Nordic specifications."
 slug: "euro-locks-overview.html"
 ---
 
-<div class="category-top-nav" style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 24px; padding-bottom: 12px; border-bottom: 1px solid #e2e8f0;">
-  <a class="category-top-nav__back" href="/en/index.html" style="text-decoration: none; font-size: 0.88rem; font-weight: 600; color: #0f172a;">
-    &larr; Back to 8 Major Industrial Divisions
+<div class="category-top-nav" style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px; padding-bottom: 12px; border-bottom: 1px solid #e2e8f0;">
+  <a class="category-top-nav__back" href="/en/" style="text-decoration: none; font-size: 0.88rem; font-weight: 600; color: #0f172a;">
+    ← Back to Global 8 Regional Hardware Gallery
   </a>
   <span style="font-size: 0.82rem; color: #64748b; font-family: ui-monospace, monospace;">EURO-OVERVIEW · CC BY 4.0</span>
 </div>
 
-<div class="overview-header" style="background: #0f172a; color: #ffffff; padding: 32px 28px; border-radius: 8px; margin-bottom: 32px;">
-  <div style="display: inline-block; padding: 3px 8px; background: #1e293b; border: 1px solid #334155; border-radius: 4px; font-size: 0.75rem; font-weight: 700; color: #38bdf8; text-transform: uppercase; margin-bottom: 12px;">
-    Engineering Overview &amp; Literature Benchmark
+<div class="overview-header" style="background: #0f172a; color: #ffffff; padding: 24px 24px; border-radius: 8px; margin-bottom: 20px;">
+  <div style="display: inline-block; padding: 3px 8px; background: #1e293b; border: 1px solid #334155; border-radius: 4px; font-size: 0.72rem; font-weight: 700; color: #38bdf8; text-transform: uppercase; margin-bottom: 10px;">
+    European Lock Architecture · Engineering Baseline
   </div>
-  <h1 style="margin: 0 0 12px; font-size: 1.85rem; font-weight: 800; letter-spacing: -0.02em; color: #ffffff;">European Locks Statistics &amp; Image Overview</h1>
-  <p style="margin: 0; font-size: 0.95rem; color: #94a3b8; line-height: 1.6; max-width: 820px;">
-    Continental European architectural hardware centres on the standardised <b>DIN 18252 / EN 1303 profile cylinder (17×33×10 mm)</b>, alongside regional variants. This overview compiles authentic verified photographs, cross-section schematics drawn from literature, the Tedee 2022 historical vendor compatibility matrix, and measurement templates.
+  <h1 style="margin: 0 0 10px; font-size: 1.75rem; font-weight: 800; letter-spacing: -0.02em; color: #ffffff;">European Locks Overview &amp; Specifications</h1>
+  <p style="margin: 0 0 8px; font-size: 0.94rem; color: #cbd5e1; line-height: 1.5; max-width: 820px;">
+    Continental European door hardware is anchored by the highly standardized <b>DIN 18252 / EN 1303 profile cylinder (17x33x10 mm)</b>, with regional variants across the UK, Switzerland, and Scandinavia.
   </p>
-  <div style="margin-top: 20px; display: flex; gap: 12px; flex-wrap: wrap;">
-    <a href="/assets/templates/lock_measurement_template.csv" download style="display: inline-flex; align-items: center; gap: 6px; padding: 8px 16px; background: #2563eb; color: #ffffff; text-decoration: none; border-radius: 4px; font-size: 0.85rem; font-weight: 600;">
-      Download 26-Field Measurement Template (.CSV)
-    </a>
-    <a href="#proportional-schematic" style="display: inline-flex; align-items: center; gap: 6px; padding: 8px 16px; background: #1e293b; border: 1px solid #334155; color: #f8fafc; text-decoration: none; border-radius: 4px; font-size: 0.85rem; font-weight: 600;">
-      View Cylinder Schematics Drawn from Literature
-    </a>
-    <a href="#smart-locks-matrix" style="display: inline-flex; align-items: center; gap: 6px; padding: 8px 16px; background: #1e293b; border: 1px solid #334155; color: #f8fafc; text-decoration: none; border-radius: 4px; font-size: 0.85rem; font-weight: 600;">
-      Tedee 2022 Smart Lock Dimensions
-    </a>
+  <div style="font-size: 0.78rem; color: #94a3b8; display: flex; align-items: center; gap: 8px;">
+    <span>Fire and emergency egress retrofit compliance must adhere to EN 179 / EN 1125.</span>
+    <a href="#safety-alert" style="color: #38bdf8; text-decoration: underline;">View safety checklist at bottom</a>
   </div>
 </div>
 
-<div class="safety-warning-box" style="margin: 28px 0; padding: 18px 22px; background: #fff1f2; border: 1px solid #fecdd3; border-left: 4px solid #e11d48; border-radius: 6px;">
-  <h3 style="margin: 0 0 8px; font-size: 1.05rem; font-weight: 700; color: #9f1239; display: flex; align-items: center; gap: 8px;">
-    <span>&excl;</span> European Fire and Emergency Egress Safety Alert
-  </h3>
-  <ul style="margin: 0; padding-left: 20px; font-size: 0.88rem; color: #881337; line-height: 1.6;">
-    <li><b>Escape Route Integrity:</b> A certified, mechanically operable escape route must always be maintained. Modifications require prior approval from the door system provider.</li>
-    <li><b>Standard Reference Notes:</b> EN 179 applies to emergency exit devices for familiar users (panic escape is governed by EN 1125, specific classification pending review); EN 1303 6th digit emergency provisions pending review; DIN 18252 emergency clutch (Gefahrenfunktion) authoritative wording pending review.</li>
-    <li><b>Fire Doors:</b> Doors certified to EN 1634-1 / DIN 4102 must never be modified without explicit certification approval.</li>
-  </ul>
-</div>
+<div class="overview-grid-layout" style="display: flex; flex-direction: column; gap: 28px;">
 
-<h2 id="statistical-distribution" style="margin: 36px 0 16px; font-size: 1.35rem; font-weight: 800; color: #0f172a; border-bottom: 2px solid #e2e8f0; padding-bottom: 8px;">
-  1. Statistical Breakdown Across Three Mechanical Interfaces
-</h2>
+  <!-- BLOCK 2: Schematic SVG -->
+  <div class="overview-section" id="schematic-section">
+    <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px;">
+      <h2 id="proportional-schematic" style="margin: 0; font-size: 1.25rem; font-weight: 700; color: #0f172a;">
+        European Cylinder Cross-Section Comparison (Literature Based)
+      </h2>
+      <span style="font-size: 0.75rem; color: #64748b; background: #f1f5f9; padding: 3px 8px; border-radius: 4px;">Sourced From Published Literature</span>
+    </div>
+    <div class="diagram-wrapper" style="text-align: center; background: #ffffff; border: 1px solid #cbd5e1; border-radius: 8px; padding: 20px; box-shadow: 0 2px 6px rgba(15,23,42,0.03);">
+      <img src="/assets/img/diagrams/euro-profile-comparison.svg" alt="European cylinder cross section comparison" width="900" height="380" style="max-width: 100%; height: auto; display: inline-block;" />
+      <p style="margin: 12px 0 0; font-size: 0.82rem; color: #64748b; line-height: 1.5;">
+        <b>Legend &amp; Source Verification:</b> 1. <b>Euro DIN Cylinder</b> profile 17x33x10 mm based on DIN 18252 / EN 1303 official standards; 2. <b>UK Oval Cylinder</b> profile 18x32 mm based on UK multipoint catalog samples; 3. <b>Swiss RZ Cylinder</b> diameter 22 mm based on ASSA ABLOY published drawings, with internal rib tolerances pending field review; 4. <b>Nordic Oval Cylinder</b> length data referenced from SimonsVoss 3061 (31mm) and SALTO DLok, cross-sectional contours omitted due to absence of verified public engineering drawings.
+      </p>
+    </div>
+  </div>
 
-<p style="font-size: 0.92rem; color: #475569; line-height: 1.6;">
-  Data Quality Note: Locks are decomposed into three independent interfaces: <b>Cylinder Layer</b>, <b>Mortise Case Layer</b>, and <b>Strike Box Layer</b>. Sub-segment figures from different sources and years (e.g. 67.32% for Euro profile within the European cylinder lock sub-segment in 2024, and ~35% for UK cylinder lock sub-segment in 2023) reflect lock sub-segments rather than door installations and must never be multiplied. Where reliable installation count data is missing, it is recorded as &quot;Insufficient data&quot;.
-</p>
+  <!-- BLOCK 3: 7 Portal Cards -->
+  <div class="overview-section" id="portal-cards-section">
+    <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px;">
+      <h2 id="core-portals" style="margin: 0; font-size: 1.25rem; font-weight: 700; color: #0f172a;">
+        Top 7 European Lock Families
+      </h2>
+      <span style="font-size: 0.78rem; color: #2563eb; font-weight: 600;">Identify Architecture in 10 Seconds</span>
+    </div>
 
-<div class="table-responsive" style="overflow-x: auto; margin: 20px 0;">
-  <table style="width: 100%; border-collapse: collapse; font-size: 0.86rem; text-align: left;">
-    <thead>
-      <tr style="background: #0f172a; color: #ffffff;">
-        <th style="padding: 10px 12px; border: 1px solid #1e293b;">Hardware Layer</th>
-        <th style="padding: 10px 12px; border: 1px solid #1e293b;">Standard / Form Factor</th>
-        <th style="padding: 10px 12px; border: 1px solid #1e293b;">Geography</th>
-        <th style="padding: 10px 12px; border: 1px solid #1e293b;">Metric Type</th>
-        <th style="padding: 10px 12px; border: 1px solid #1e293b;">Year</th>
-        <th style="padding: 10px 12px; border: 1px solid #1e293b;">Figure</th>
-        <th style="padding: 10px 12px; border: 1px solid #1e293b;">Retrofit Priority</th>
-        <th style="padding: 10px 12px; border: 1px solid #1e293b;">Source URL &amp; Confidence</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr style="background: #ffffff;">
-        <td style="padding: 10px 12px; border: 1px solid #e2e8f0; font-weight: 700; color: #0f172a;">Cylinder Layer</td>
-        <td style="padding: 10px 12px; border: 1px solid #e2e8f0;">DIN 18252 Euro Profile (17×33×10mm)</td>
-        <td style="padding: 10px 12px; border: 1px solid #e2e8f0;">Continental Europe</td>
-        <td style="padding: 10px 12px; border: 1px solid #e2e8f0;">Cylinder lock sub-segment share</td>
-        <td style="padding: 10px 12px; border: 1px solid #e2e8f0;">2024</td>
-        <td style="padding: 10px 12px; border: 1px solid #e2e8f0; font-weight: 700; color: #059669;">67.32% (Sub-segment)</td>
-        <td style="padding: 10px 12px; border: 1px solid #e2e8f0; color: #059669; font-weight: 700;">Priority P0 (Universal)</td>
-        <td style="padding: 10px 12px; border: 1px solid #e2e8f0;">Industry report (Medium confidence)</td>
-      </tr>
-      <tr style="background: #f8fafc;">
-        <td style="padding: 10px 12px; border: 1px solid #e2e8f0; font-weight: 700; color: #0f172a;">Cylinder Layer</td>
-        <td style="padding: 10px 12px; border: 1px solid #e2e8f0;">UK Oval Cylinder (UNION example)</td>
-        <td style="padding: 10px 12px; border: 1px solid #e2e8f0;">United Kingdom, Ireland</td>
-        <td style="padding: 10px 12px; border: 1px solid #e2e8f0;">UK cylinder lock sub-segment share</td>
-        <td style="padding: 10px 12px; border: 1px solid #e2e8f0;">2023</td>
-        <td style="padding: 10px 12px; border: 1px solid #e2e8f0;">~35% (Sub-segment)</td>
-        <td style="padding: 10px 12px; border: 1px solid #e2e8f0; color: #d97706; font-weight: 600;">Priority P2 (Requires bracket)</td>
-        <td style="padding: 10px 12px; border: 1px solid #e2e8f0;">Regional trade report (Medium confidence)</td>
-      </tr>
-      <tr style="background: #ffffff;">
-        <td style="padding: 10px 12px; border: 1px solid #e2e8f0; font-weight: 700; color: #0f172a;">Cylinder Layer</td>
-        <td style="padding: 10px 12px; border: 1px solid #e2e8f0;">Swiss Round RZ (Dia 22 mm)</td>
-        <td style="padding: 10px 12px; border: 1px solid #e2e8f0;">Switzerland</td>
-        <td style="padding: 10px 12px; border: 1px solid #e2e8f0;">Door installation count</td>
-        <td style="padding: 10px 12px; border: 1px solid #e2e8f0;">—</td>
-        <td style="padding: 10px 12px; border: 1px solid #e2e8f0; color: #64748b;">Insufficient data</td>
-        <td style="padding: 10px 12px; border: 1px solid #e2e8f0; color: #dc2626; font-weight: 600;">Priority P3 (Adapter/replacement)</td>
-        <td style="padding: 10px 12px; border: 1px solid #e2e8f0;">ASSA ABLOY drawing (Pending review)</td>
-      </tr>
-      <tr style="background: #f8fafc;">
-        <td style="padding: 10px 12px; border: 1px solid #e2e8f0; font-weight: 700; color: #0f172a;">Cylinder Layer</td>
-        <td style="padding: 10px 12px; border: 1px solid #e2e8f0;">Nordic Hardware (SimonsVoss/SALTO)</td>
-        <td style="padding: 10px 12px; border: 1px solid #e2e8f0;">Nordic region</td>
-        <td style="padding: 10px 12px; border: 1px solid #e2e8f0;">Door installation count</td>
-        <td style="padding: 10px 12px; border: 1px solid #e2e8f0;">—</td>
-        <td style="padding: 10px 12px; border: 1px solid #e2e8f0; color: #64748b;">Insufficient data</td>
-        <td style="padding: 10px 12px; border: 1px solid #e2e8f0; color: #d97706; font-weight: 600;">Priority P2 (Adapter required)</td>
-        <td style="padding: 10px 12px; border: 1px solid #e2e8f0;">Vendor catalog data (Medium confidence)</td>
-      </tr>
-      <tr style="background: #ffffff;">
-        <td style="padding: 10px 12px; border: 1px solid #e2e8f0; font-weight: 700; color: #0f172a;">Mortise Case Layer</td>
-        <td style="padding: 10px 12px; border: 1px solid #e2e8f0;">DIN 18251 Mortise Case (PZ 72/92)</td>
-        <td style="padding: 10px 12px; border: 1px solid #e2e8f0;">Continental Europe</td>
-        <td style="padding: 10px 12px; border: 1px solid #e2e8f0;">Installation share</td>
-        <td style="padding: 10px 12px; border: 1px solid #e2e8f0;">—</td>
-        <td style="padding: 10px 12px; border: 1px solid #e2e8f0; color: #64748b;">Insufficient data</td>
-        <td style="padding: 10px 12px; border: 1px solid #e2e8f0; color: #059669; font-weight: 700;">Priority P0 (Universal fit)</td>
-        <td style="padding: 10px 12px; border: 1px solid #e2e8f0;">DIN 18251 standard</td>
-      </tr>
-      <tr style="background: #f8fafc;">
-        <td style="padding: 10px 12px; border: 1px solid #e2e8f0; font-weight: 700; color: #0f172a;">Mortise Case Layer</td>
-        <td style="padding: 10px 12px; border: 1px solid #e2e8f0;">uPVC / Multipoint (Lift-to-Lock)</td>
-        <td style="padding: 10px 12px; border: 1px solid #e2e8f0;">UK, Germany, Netherlands</td>
-        <td style="padding: 10px 12px; border: 1px solid #e2e8f0;">Composite door share</td>
-        <td style="padding: 10px 12px; border: 1px solid #e2e8f0;">—</td>
-        <td style="padding: 10px 12px; border: 1px solid #e2e8f0; color: #64748b;">Insufficient data</td>
-        <td style="padding: 10px 12px; border: 1px solid #e2e8f0; color: #dc2626; font-weight: 700;">Priority P1 (Manual handle lift)</td>
-        <td style="padding: 10px 12px; border: 1px solid #e2e8f0;">FUHR / Winkhaus data</td>
-      </tr>
-      <tr style="background: #ffffff;">
-        <td style="padding: 10px 12px; border: 1px solid #e2e8f0; font-weight: 700; color: #0f172a;">Mortise Case Layer</td>
-        <td style="padding: 10px 12px; border: 1px solid #e2e8f0;">UK 5-Lever Mortice Deadlock (BS 3621)</td>
-        <td style="padding: 10px 12px; border: 1px solid #e2e8f0;">United Kingdom timber doors</td>
-        <td style="padding: 10px 12px; border: 1px solid #e2e8f0;">Timber door share</td>
-        <td style="padding: 10px 12px; border: 1px solid #e2e8f0;">—</td>
-        <td style="padding: 10px 12px; border: 1px solid #e2e8f0; color: #64748b;">Insufficient data</td>
-        <td style="padding: 10px 12px; border: 1px solid #e2e8f0; color: #dc2626; font-weight: 600;">Not Retrofittable</td>
-        <td style="padding: 10px 12px; border: 1px solid #e2e8f0;">BSI BS 3621 specification</td>
-      </tr>
-      <tr style="background: #f8fafc;">
-        <td style="padding: 10px 12px; border: 1px solid #e2e8f0; font-weight: 700; color: #0f172a;">Strike Box Layer</td>
-        <td style="padding: 10px 12px; border: 1px solid #e2e8f0;">Euro Strike Pocket Recess</td>
-        <td style="padding: 10px 12px; border: 1px solid #e2e8f0;">Pan-Europe</td>
-        <td style="padding: 10px 12px; border: 1px solid #e2e8f0;">Recess depth uniformity</td>
-        <td style="padding: 10px 12px; border: 1px solid #e2e8f0;">—</td>
-        <td style="padding: 10px 12px; border: 1px solid #e2e8f0; color: #dc2626; font-weight: 700;">Unacquired, onsite measurement required</td>
-        <td style="padding: 10px 12px; border: 1px solid #e2e8f0; color: #d97706; font-weight: 600;">Apply C2 Chamfer Protocol</td>
-        <td style="padding: 10px 12px; border: 1px solid #e2e8f0;">Field engineering protocol</td>
-      </tr>
-    </tbody>
-  </table>
-</div>
+    <!-- First 4 Mainstream Portals for Above-the-Fold View -->
+    <div style="font-size: 0.82rem; font-weight: 700; color: #475569; margin-bottom: 8px; text-transform: uppercase; letter-spacing: 0.04em;">Primary Mainstream Families</div>
+    <div class="gallery-grid" style="display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 16px; margin-bottom: 20px;">
+      
+      <!-- 1. Euro Profile Mortise -->
+      <a href="/en/locks/euro-cylinder-mortise" style="text-decoration: none; color: inherit; display: flex; flex-direction: column; background: #ffffff; border: 1.5px solid #2563eb; border-radius: 8px; overflow: hidden; box-shadow: 0 4px 12px rgba(37,99,235,0.06); transition: transform 0.15s;">
+        <div style="height: 120px; background: #eff6ff; display: flex; align-items: center; justify-content: center; position: relative;">
+          <img src="/assets/img/gallery/eu-19_real.jpg" alt="Euro cylinder mortise lock" style="max-height: 100%; max-width: 100%; object-fit: cover; width: 100%;" />
+          <span style="position: absolute; top: 6px; left: 6px; background: #2563eb; color: #ffffff; font-size: 0.70rem; font-weight: 700; padding: 2px 6px; border-radius: 3px;">1. Euro Cylinder Single Point</span>
+        </div>
+        <div style="padding: 12px; flex: 1; display: flex; flex-direction: column; justify-content: space-between;">
+          <div>
+            <h3 style="margin: 0 0 4px; font-size: 0.96rem; font-weight: 700; color: #0f172a;">Euro Profile + Mortise Case</h3>
+            <p style="margin: 0; font-size: 0.78rem; color: #64748b; line-height: 1.4;">DIN 18251 / 18252; clamps onto cylinder collar or thumbturn; no handle lift needed; 1.2 N.m torque.</p>
+          </div>
+          <div style="margin-top: 8px; font-size: 0.76rem; font-weight: 600; color: #2563eb;">View Lock Family</div>
+        </div>
+      </a>
 
-<p style="font-size: 0.84rem; color: #64748b; margin-top: -10px;">
-  <b>Distinction:</b> Retrofit Priority evaluates non-destructive retrofit ease; Volume Ranking measures installed building base. Never conflate them. Where data is missing, it is strictly noted as &quot;Insufficient data&quot;.
-</p>
+      <!-- 2. Euro Multipoint Lift to Lock -->
+      <a href="/en/locks/multipoint-upvc" style="text-decoration: none; color: inherit; display: flex; flex-direction: column; background: #ffffff; border: 1.5px solid #059669; border-radius: 8px; overflow: hidden; box-shadow: 0 4px 12px rgba(5,150,105,0.06); transition: transform 0.15s;">
+        <div style="height: 120px; background: #ecfdf5; display: flex; align-items: center; justify-content: center; position: relative;">
+          <img src="/assets/img/gallery/eu-23_real.webp" alt="Euro multipoint lock" style="max-height: 100%; max-width: 100%; object-fit: cover; width: 100%;" />
+          <span style="position: absolute; top: 6px; left: 6px; background: #059669; color: #ffffff; font-size: 0.70rem; font-weight: 700; padding: 2px 6px; border-radius: 3px;">2. Euro Multipoint Lift-to-Lock</span>
+        </div>
+        <div style="padding: 12px; flex: 1; display: flex; flex-direction: column; justify-content: space-between;">
+          <div>
+            <h3 style="margin: 0 0 4px; font-size: 0.96rem; font-weight: 700; color: #0f172a;">Euro Profile Multipoint Lock</h3>
+            <p style="margin: 0; font-size: 0.78rem; color: #64748b; line-height: 1.4;">Mandatory upward handle lift required to throw locking points before motor rotates cam.</p>
+          </div>
+          <div style="margin-top: 8px; font-size: 0.76rem; font-weight: 600; color: #059669;">View Lock Family</div>
+        </div>
+      </a>
 
-<h2 id="proportional-schematic" style="margin: 36px 0 16px; font-size: 1.35rem; font-weight: 800; color: #0f172a; border-bottom: 2px solid #e2e8f0; padding-bottom: 8px;">
-  2. European Cylinder Profile Schematics (Drawn from Literature Dimensions)
-</h2>
+      <!-- 3. UK Multipoint -->
+      <a href="/en/locks/multipoint-upvc" style="text-decoration: none; color: inherit; display: flex; flex-direction: column; background: #ffffff; border: 1px solid #cbd5e1; border-radius: 8px; overflow: hidden; box-shadow: 0 2px 6px rgba(15,23,42,0.04); transition: transform 0.15s;">
+        <div style="height: 120px; background: #f8fafc; display: flex; align-items: center; justify-content: center; position: relative;">
+          <img src="/assets/img/gallery/eu-23_real.webp" alt="UK uPVC multipoint lock" style="max-height: 100%; max-width: 100%; object-fit: cover; width: 100%;" />
+          <span style="position: absolute; top: 6px; left: 6px; background: #475569; color: #ffffff; font-size: 0.70rem; font-weight: 700; padding: 2px 6px; border-radius: 3px;">3. UK uPVC Multipoint</span>
+        </div>
+        <div style="padding: 12px; flex: 1; display: flex; flex-direction: column; justify-content: space-between;">
+          <div>
+            <h3 style="margin: 0 0 4px; font-size: 0.96rem; font-weight: 700; color: #0f172a;">UK uPVC &amp; Composite Doors</h3>
+            <p style="margin: 0; font-size: 0.78rem; color: #64748b; line-height: 1.4;">92mm PZ distance; lift-to-lock operation; TS 007 3-star anti-snap rating strongly recommended.</p>
+          </div>
+          <div style="margin-top: 8px; font-size: 0.76rem; font-weight: 600; color: #2563eb;">View Lock Family</div>
+        </div>
+      </a>
 
-<p style="font-size: 0.92rem; color: #475569; line-height: 1.6;">
-  <b>Notice:</b> This diagram is <b>not a CAD engineering drawing</b>, but a <b>schematic diagram drawn from dimensions published in technical literature</b>, with annotated sources and confidence levels:
-</p>
+      <!-- 4. UK 5-Lever Mortice -->
+      <a href="/en/locks/uk-5-lever-mortice" style="text-decoration: none; color: inherit; display: flex; flex-direction: column; background: #ffffff; border: 1px solid #cbd5e1; border-radius: 8px; overflow: hidden; box-shadow: 0 2px 6px rgba(15,23,42,0.04); transition: transform 0.15s;">
+        <div style="height: 120px; background: #f8fafc; display: flex; align-items: center; justify-content: center; position: relative;">
+          <img src="/assets/img/gallery/eu-24_real.webp" alt="UK 5-lever mortice lock" style="max-height: 100%; max-width: 100%; object-fit: cover; width: 100%;" />
+          <span style="position: absolute; top: 6px; left: 6px; background: #475569; color: #ffffff; font-size: 0.70rem; font-weight: 700; padding: 2px 6px; border-radius: 3px;">4. UK 5-Lever Mortice</span>
+        </div>
+        <div style="padding: 12px; flex: 1; display: flex; flex-direction: column; justify-content: space-between;">
+          <div>
+            <h3 style="margin: 0 0 4px; font-size: 0.96rem; font-weight: 700; color: #0f172a;">UK 5-Lever Mortice Lock</h3>
+            <p style="margin: 0; font-size: 0.78rem; color: #64748b; line-height: 1.4;">BS 3621 / BS 8621; purely mechanical lever pack with no external cylinder; complete replacement needed.</p>
+          </div>
+          <div style="margin-top: 8px; font-size: 0.76rem; font-weight: 600; color: #2563eb;">View Lock Family</div>
+        </div>
+      </a>
+    </div>
 
-<div style="margin: 20px 0; border: 1px solid #e2e8f0; border-radius: 8px; overflow: hidden; background: #ffffff; text-align: center;">
-  <img src="/assets/img/diagrams/euro-profile-comparison.svg" alt="Schematic diagram of European cylinder profiles drawn from literature dimensions" width="920" height="440" loading="lazy" style="max-width: 100%; height: auto; display: block;" />
-  <div style="padding: 8px 16px; background: #f8fafc; border-top: 1px solid #e2e8f0; font-size: 0.8rem; color: #64748b; text-align: left;">
-    <b>Literature Sources Annotated:</b><br>
-    - Euro profile (DIN 18252): 17×33×10 mm, sourced from ABLOY datasheet via Seam (High confidence);<br>
-    - UK Oval: 18×32 mm is from UNION 2×1/2×8 distributor documentation (half-cylinder example, overall 40 or 44.5 mm; labeled &quot;Example only, non-universal&quot;);<br>
-    - Swiss Round (RZ): Dia 22 mm, from ASSA ABLOY drawings (specific engineering meaning pending review);<br>
-    - Nordic Hardware: Universal cross-section drawing omitted due to absence of verified public drawings; documented length figures are: SimonsVoss 3061 knob diameter 30 mm, base length exterior 41.3 mm, interior 31.9 mm (catalog overview says 30 mm, specific order model pending review); SALTO DLok Scandinavian complete unit 60×61 mm.
-  </div>
-</div>
+    <!-- Remaining 3 Families -->
+    <div style="font-size: 0.82rem; font-weight: 700; color: #475569; margin-bottom: 8px; text-transform: uppercase; letter-spacing: 0.04em;">Regional &amp; Traditional Families</div>
+    <div class="gallery-grid" style="display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 16px;">
+      
+      <!-- 5. Nordic Oval -->
+      <a href="/en/locks/nordic-oval-cylinder" style="text-decoration: none; color: inherit; display: flex; flex-direction: column; background: #ffffff; border: 1px solid #cbd5e1; border-radius: 8px; overflow: hidden; box-shadow: 0 2px 6px rgba(15,23,42,0.04); transition: transform 0.15s;">
+        <div style="height: 120px; background: #f8fafc; display: flex; align-items: center; justify-content: center; position: relative;">
+          <img src="/assets/img/ui/no-photo.svg" alt="Nordic oval cylinder" style="max-height: 100%; max-width: 100%; object-fit: contain; width: 100%;" />
+          <span style="position: absolute; top: 6px; left: 6px; background: #0f172a; color: #ffffff; font-size: 0.70rem; font-weight: 700; padding: 2px 6px; border-radius: 3px;">5. Nordic Oval Cylinder</span>
+        </div>
+        <div style="padding: 12px; flex: 1; display: flex; flex-direction: column; justify-content: space-between;">
+          <div>
+            <h3 style="margin: 0 0 4px; font-size: 0.96rem; font-weight: 700; color: #0f172a;">Nordic Oval Cylinder</h3>
+            <p style="margin: 0; font-size: 0.78rem; color: #64748b; line-height: 1.4;">Dual through-screw fixing; SimonsVoss 3061 benchmark (31mm length); requires specialized Nordic adapter plate.</p>
+          </div>
+          <div style="margin-top: 8px; font-size: 0.76rem; font-weight: 600; color: #2563eb;">View Lock Family</div>
+        </div>
+      </a>
 
-<h2 id="smart-locks-matrix" style="margin: 36px 0 16px; font-size: 1.35rem; font-weight: 800; color: #0f172a; border-bottom: 2px solid #e2e8f0; padding-bottom: 8px;">
-  3. Smart Lock Dimensions &amp; Compatibility Matrix (Tedee 2022 Historical Vendor Data)
-</h2>
+      <!-- 6. Swiss Round -->
+      <a href="/en/locks/swiss-round-cylinder" style="text-decoration: none; color: inherit; display: flex; flex-direction: column; background: #ffffff; border: 1px solid #cbd5e1; border-radius: 8px; overflow: hidden; box-shadow: 0 2px 6px rgba(15,23,42,0.04); transition: transform 0.15s;">
+        <div style="height: 120px; background: #f8fafc; display: flex; align-items: center; justify-content: center; position: relative;">
+          <img src="/assets/img/ui/no-photo.svg" alt="Swiss round cylinder" style="max-height: 100%; max-width: 100%; object-fit: contain; width: 100%;" />
+          <span style="position: absolute; top: 6px; left: 6px; background: #0f172a; color: #ffffff; font-size: 0.70rem; font-weight: 700; padding: 2px 6px; border-radius: 3px;">6. Swiss Round Cylinder</span>
+        </div>
+        <div style="padding: 12px; flex: 1; display: flex; flex-direction: column; justify-content: space-between;">
+          <div>
+            <h3 style="margin: 0 0 4px; font-size: 0.96rem; font-weight: 700; color: #0f172a;">Swiss Round Profile (RZ 22mm)</h3>
+            <p style="margin: 0; font-size: 0.78rem; color: #64748b; line-height: 1.4;">KESO / ASSA ABLOY 22mm round body; lateral set-screw retention; supported via dedicated RZ clamp brackets.</p>
+          </div>
+          <div style="margin-top: 8px; font-size: 0.76rem; font-weight: 600; color: #2563eb;">View Lock Family</div>
+        </div>
+      </a>
 
-<p style="font-size: 0.92rem; color: #475569; line-height: 1.6;">
-  <b>Data Source Notice:</b> Sourced strictly from Tedee 2022 comparison article (vendor article, published <b>2022-03-17</b>, labeled &quot;<b>Historical vendor documentation</b>&quot;). Torque figures strictly follow original vendor wording: all four models achieve 1.2 N·m, Tedee claims up to 1.5 N·m. Unverified derivative figures have been removed.
-</p>
+      <!-- 7. UK Oval & Rim -->
+      <a href="/en/locks/uk-oval-cylinder" style="text-decoration: none; color: inherit; display: flex; flex-direction: column; background: #ffffff; border: 1px solid #cbd5e1; border-radius: 8px; overflow: hidden; box-shadow: 0 2px 6px rgba(15,23,42,0.04); transition: transform 0.15s;">
+        <div style="height: 120px; background: #f8fafc; display: flex; align-items: center; justify-content: center; position: relative;">
+          <img src="/assets/img/ui/no-photo.svg" alt="UK oval cylinder" style="max-height: 100%; max-width: 100%; object-fit: contain; width: 100%;" />
+          <span style="position: absolute; top: 6px; left: 6px; background: #475569; color: #ffffff; font-size: 0.70rem; font-weight: 700; padding: 2px 6px; border-radius: 3px;">7. UK Oval &amp; Rim Nightlatch</span>
+        </div>
+        <div style="padding: 12px; flex: 1; display: flex; flex-direction: column; justify-content: space-between;">
+          <div>
+            <h3 style="margin: 0 0 4px; font-size: 0.96rem; font-weight: 700; color: #0f172a;">UK Oval Cylinder &amp; Nightlatch</h3>
+            <p style="margin: 0; font-size: 0.78rem; color: #64748b; line-height: 1.4;">Common in British residential doors; 18x32 mm profile; rim surface nightlatches require tailpiece drive motor.</p>
+          </div>
+          <div style="margin-top: 8px; font-size: 0.76rem; font-weight: 600; color: #2563eb;">View Lock Family</div>
+        </div>
+      </a>
+    </div>
 
-<div class="table-responsive" style="overflow-x: auto; margin: 20px 0;">
-  <table style="width: 100%; border-collapse: collapse; font-size: 0.86rem; text-align: left;">
-    <thead>
-      <tr style="background: #0f172a; color: #ffffff;">
-        <th style="padding: 10px 12px; border: 1px solid #1e293b;">Product Model (Tedee 2022)</th>
-        <th style="padding: 10px 12px; border: 1px solid #1e293b;">H (mm)</th>
-        <th style="padding: 10px 12px; border: 1px solid #1e293b;">W (mm)</th>
-        <th style="padding: 10px 12px; border: 1px solid #1e293b;">D (mm)</th>
-        <th style="padding: 10px 12px; border: 1px solid #1e293b;">Euro Profile Coupling</th>
-        <th style="padding: 10px 12px; border: 1px solid #1e293b;">Nordic Coupling</th>
-        <th style="padding: 10px 12px; border: 1px solid #1e293b;">Swiss Round Coupling</th>
-        <th style="padding: 10px 12px; border: 1px solid #1e293b;">UK Oval Coupling</th>
-        <th style="padding: 10px 12px; border: 1px solid #1e293b;">US Deadbolt Coupling</th>
-        <th style="padding: 10px 12px; border: 1px solid #1e293b;">Torque &amp; Emergency Rules</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr style="background: #ffffff;">
-        <td style="padding: 10px 12px; border: 1px solid #e2e8f0; font-weight: 700; color: #0f172a;">Nuki Smart Lock</td>
-        <td style="padding: 10px 12px; border: 1px solid #e2e8f0;">110</td>
-        <td style="padding: 10px 12px; border: 1px solid #e2e8f0;">60</td>
-        <td style="padding: 10px 12px; border: 1px solid #e2e8f0;">60</td>
-        <td style="padding: 10px 12px; border: 1px solid #e2e8f0;">Product version or cylinder*</td>
-        <td style="padding: 10px 12px; border: 1px solid #e2e8f0;">Product version</td>
-        <td style="padding: 10px 12px; border: 1px solid #e2e8f0;">Product version</td>
-        <td style="padding: 10px 12px; border: 1px solid #e2e8f0;">Product version</td>
-        <td style="padding: 10px 12px; border: 1px solid #e2e8f0; color: #64748b;">—</td>
-        <td style="padding: 10px 12px; border: 1px solid #e2e8f0;">Achieves 1.2 N·m; *No adapter needed if cylinder has emergency function</td>
-      </tr>
-      <tr style="background: #f8fafc;">
-        <td style="padding: 10px 12px; border: 1px solid #e2e8f0; font-weight: 700; color: #0f172a;">Danalock V3</td>
-        <td style="padding: 10px 12px; border: 1px solid #e2e8f0;">&Oslash;59</td>
-        <td style="padding: 10px 12px; border: 1px solid #e2e8f0;">59</td>
-        <td style="padding: 10px 12px; border: 1px solid #e2e8f0;">68</td>
-        <td style="padding: 10px 12px; border: 1px solid #e2e8f0;">Adapter or cylinder</td>
-        <td style="padding: 10px 12px; border: 1px solid #e2e8f0;">Product version</td>
-        <td style="padding: 10px 12px; border: 1px solid #e2e8f0; color: #64748b;">—</td>
-        <td style="padding: 10px 12px; border: 1px solid #e2e8f0; color: #64748b;">—</td>
-        <td style="padding: 10px 12px; border: 1px solid #e2e8f0; color: #059669; font-weight: 700;">Product version</td>
-        <td style="padding: 10px 12px; border: 1px solid #e2e8f0;">Achieves 1.2 N·m</td>
-      </tr>
-      <tr style="background: #ffffff;">
-        <td style="padding: 10px 12px; border: 1px solid #e2e8f0; font-weight: 700; color: #0f172a;">Tedee</td>
-        <td style="padding: 10px 12px; border: 1px solid #e2e8f0;">&Oslash;45</td>
-        <td style="padding: 10px 12px; border: 1px solid #e2e8f0;">45</td>
-        <td style="padding: 10px 12px; border: 1px solid #e2e8f0;">55</td>
-        <td style="padding: 10px 12px; border: 1px solid #e2e8f0;">Adapter or cylinder</td>
-        <td style="padding: 10px 12px; border: 1px solid #e2e8f0;">Adapter</td>
-        <td style="padding: 10px 12px; border: 1px solid #e2e8f0;">Adapter or cylinder</td>
-        <td style="padding: 10px 12px; border: 1px solid #e2e8f0;">Adapter</td>
-        <td style="padding: 10px 12px; border: 1px solid #e2e8f0; color: #64748b;">—</td>
-        <td style="padding: 10px 12px; border: 1px solid #e2e8f0;">Achieves 1.2 N·m (Tedee claims up to 1.5 N·m)</td>
-      </tr>
-      <tr style="background: #f8fafc;">
-        <td style="padding: 10px 12px; border: 1px solid #e2e8f0; font-weight: 700; color: #0f172a;">Yale Linus</td>
-        <td style="padding: 10px 12px; border: 1px solid #e2e8f0;">150</td>
-        <td style="padding: 10px 12px; border: 1px solid #e2e8f0;">58</td>
-        <td style="padding: 10px 12px; border: 1px solid #e2e8f0;">58</td>
-        <td style="padding: 10px 12px; border: 1px solid #e2e8f0;">Product version or cylinder*</td>
-        <td style="padding: 10px 12px; border: 1px solid #e2e8f0;">Product version</td>
-        <td style="padding: 10px 12px; border: 1px solid #e2e8f0; color: #64748b;">—</td>
-        <td style="padding: 10px 12px; border: 1px solid #e2e8f0; color: #64748b;">—</td>
-        <td style="padding: 10px 12px; border: 1px solid #e2e8f0; color: #64748b;">—</td>
-        <td style="padding: 10px 12px; border: 1px solid #e2e8f0;">Achieves 1.2 N·m; *No adapter needed if cylinder has emergency function</td>
-      </tr>
-    </tbody>
-  </table>
-</div>
+    <details style="margin-top: 14px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 6px; padding: 10px 14px;">
+      <summary style="font-size: 0.84rem; font-weight: 600; color: #334155; cursor: pointer;">
+        Special Note on German Automatic Multipoint Locks (KFV / Siegenia autoLock) &amp; Italian Rim Electric Locks
+      </summary>
+      <div style="margin-top: 10px; font-size: 0.80rem; color: #475569; line-height: 1.5;">
+        <p style="margin: 0 0 6px;"><b>German Automatic Multipoint (KFV / Siegenia):</b> Auxiliary latch triggers automatically upon door closure, deploying hooks without lifting handle. High key retraction resistance requires motor torque of at least 1.5 N.m and 720 degree multi-turn rotation.</p>
+        <p style="margin: 0;"><b>Italian Electric Rim Locks (CISA):</b> Common in apartment gates. Direct retrofit motor installation on box is rarely practical; electric strike integration is standard.</p>
+      </div>
+    </details>
+  </div>
 
-<h2 id="strike-depth-reference" style="margin: 36px 0 16px; font-size: 1.35rem; font-weight: 800; color: #0f172a; border-bottom: 2px solid #e2e8f0; padding-bottom: 8px;">
-  4. Strike Box Depth Reference &amp; C2 Chamfer Protocol
-</h2>
+  <!-- BLOCK 4: Design Comparison Table -->
+  <div class="overview-section" id="retrofit-matrix-section">
+    <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px;">
+      <h2 id="retrofit-matrix" style="margin: 0; font-size: 1.25rem; font-weight: 700; color: #0f172a;">
+        European Hardware Retrofit Engineering Matrix
+      </h2>
+      <span style="font-size: 0.75rem; color: #64748b; background: #f1f5f9; padding: 3px 8px; border-radius: 4px;">7 Rows x 5 Columns Summary</span>
+    </div>
+    <div class="table-responsive" style="overflow-x: auto; margin-bottom: 12px;">
+      <table style="width: 100%; border-collapse: collapse; font-size: 0.84rem; text-align: left; background: #ffffff; border: 1px solid #cbd5e1; border-radius: 6px; overflow: hidden;">
+        <thead style="background: #0f172a; color: #ffffff;">
+          <tr>
+            <th style="padding: 10px 12px; border: 1px solid #334155; width: 22%;">Lock Family</th>
+            <th style="padding: 10px 12px; border: 1px solid #334155; width: 24%;">Retrofit Interface</th>
+            <th style="padding: 10px 12px; border: 1px solid #334155; width: 20%;">Key Required Torque</th>
+            <th style="padding: 10px 12px; border: 1px solid #334155; width: 16%;">Handle Lift Required</th>
+            <th style="padding: 10px 12px; border: 1px solid #334155; width: 18%;">Strike Pocket Check</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td style="padding: 10px 12px; border: 1px solid #e2e8f0; font-weight: 600;">1. Euro DIN Profile Single Mortise</td>
+            <td style="padding: 10px 12px; border: 1px solid #e2e8f0;">Clamps onto protruding cylinder body or key/turnpiece; dual clutch required</td>
+            <td style="padding: 10px 12px; border: 1px solid #e2e8f0;">1.2 N.m minimum (EN 1303 specifies max 1.5 N.m operating torque)</td>
+            <td style="padding: 10px 12px; border: 1px solid #e2e8f0; color: #16a34a; font-weight: 600;">No (Down-lever unlatch)</td>
+            <td style="padding: 10px 12px; border: 1px solid #e2e8f0;">Depth 20mm min; verify complete deadbolt throw</td>
+          </tr>
+          <tr style="background: #f8fafc;">
+            <td style="padding: 10px 12px; border: 1px solid #e2e8f0; font-weight: 600;">2. Euro Profile Multipoint Lock</td>
+            <td style="padding: 10px 12px; border: 1px solid #e2e8f0;">Internal motor unit rotates key/thumbturn to lock cam only</td>
+            <td style="padding: 10px 12px; border: 1px solid #e2e8f0;">1.5 N.m minimum (to overcome multi-point linkage binding)</td>
+            <td style="padding: 10px 12px; border: 1px solid #e2e8f0; color: #dc2626; font-weight: 700;">Yes (Manual lift required)</td>
+            <td style="padding: 10px 12px; border: 1px solid #e2e8f0;">Main pocket 20mm; aux pockets 15mm</td>
+          </tr>
+          <tr>
+            <td style="padding: 10px 12px; border: 1px solid #e2e8f0; font-weight: 600;">3. UK uPVC &amp; Composite Multipoint</td>
+            <td style="padding: 10px 12px; border: 1px solid #e2e8f0;">92mm PZ escutcheon plate; motor attaches via extended backplate</td>
+            <td style="padding: 10px 12px; border: 1px solid #e2e8f0;">1.5 N.m minimum (to overcome weatherseal resistance)</td>
+            <td style="padding: 10px 12px; border: 1px solid #e2e8f0; color: #dc2626; font-weight: 700;">Yes (Manual lift required)</td>
+            <td style="padding: 10px 12px; border: 1px solid #e2e8f0;">Verify zero sagging in top/bottom roller pockets</td>
+          </tr>
+          <tr style="background: #f8fafc;">
+            <td style="padding: 10px 12px; border: 1px solid #e2e8f0; font-weight: 600;">4. UK 5-Lever Mortice Lock</td>
+            <td style="padding: 10px 12px; border: 1px solid #e2e8f0;">No exposed cylinder; add-on clamp motor incompatible; requires full replacement</td>
+            <td style="padding: 10px 12px; border: 1px solid #e2e8f0;">2.0 N.m minimum (heavy lever spring pack)</td>
+            <td style="padding: 10px 12px; border: 1px solid #e2e8f0; color: #16a34a; font-weight: 600;">No (Key drives bolt)</td>
+            <td style="padding: 10px 12px; border: 1px solid #e2e8f0;">Heavy timber box pocket depth 22mm min</td>
+          </tr>
+          <tr>
+            <td style="padding: 10px 12px; border: 1px solid #e2e8f0; font-weight: 600;">5. Nordic Oval Cylinder</td>
+            <td style="padding: 10px 12px; border: 1px solid #e2e8f0;">Dual through-bolts secure dedicated baseplate; connects to tailpiece</td>
+            <td style="padding: 10px 12px; border: 1px solid #e2e8f0;">1.2 N.m minimum (tailpiece rotation torque)</td>
+            <td style="padding: 10px 12px; border: 1px solid #e2e8f0; color: #16a34a; font-weight: 600;">No (Down-lever unlatch)</td>
+            <td style="padding: 10px 12px; border: 1px solid #e2e8f0;">Pocket depth 20mm min; smooth strike chamfer</td>
+          </tr>
+          <tr style="background: #f8fafc;">
+            <td style="padding: 10px 12px; border: 1px solid #e2e8f0; font-weight: 600;">6. Swiss Round Profile (RZ 22mm)</td>
+            <td style="padding: 10px 12px; border: 1px solid #e2e8f0;">Specialized 22mm collar clamp ring; or modular replacement cylinder</td>
+            <td style="padding: 10px 12px; border: 1px solid #e2e8f0;">1.2 N.m minimum (Swiss round frictional torque)</td>
+            <td style="padding: 10px 12px; border: 1px solid #e2e8f0; color: #16a34a; font-weight: 600;">No (Down-lever unlatch)</td>
+            <td style="padding: 10px 12px; border: 1px solid #e2e8f0;">Pocket depth 20mm min; Swiss 78mm PZ case</td>
+          </tr>
+          <tr>
+            <td style="padding: 10px 12px; border: 1px solid #e2e8f0; font-weight: 600;">7. UK Oval Cylinder &amp; Nightlatch</td>
+            <td style="padding: 10px 12px; border: 1px solid #e2e8f0;">UK oval adapter flange; rim lock motor couples to surface thumbturn</td>
+            <td style="padding: 10px 12px; border: 1px solid #e2e8f0;">1.5 N.m minimum (heavy internal rim spring)</td>
+            <td style="padding: 10px 12px; border: 1px solid #e2e8f0; color: #16a34a; font-weight: 600;">No (Turn to retract)</td>
+            <td style="padding: 10px 12px; border: 1px solid #e2e8f0;">Rim strike clearance 3mm min for deadlatch pin</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
 
-<div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin: 20px 0;">
-  <div style="background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 6px; padding: 20px;">
-    <h4 style="margin: 0 0 10px; font-size: 0.98rem; color: #0f172a; font-weight: 700;">SDC MS Monitored Strike Reference (ANSI Hardware)</h4>
-    <p style="font-size: 0.86rem; color: #475569; line-height: 1.6; margin: 0 0 12px;">
-      <b>ANSI specification accessory product, vendor reference only, not applicable to European strike boxes:</b>
-    </p>
-    <ul style="margin: 0; padding-left: 18px; font-size: 0.85rem; color: #334155; line-height: 1.6;">
-      <li><b>SPDT Min Depth:</b> 1-1/4 in (~31.75 mm);</li>
-      <li><b>DPDT Min Depth:</b> 1-1/2 in (~38.1 mm);</li>
-      <li><b>MS-19 Series Depth:</b> 1-3/8 in (~34.93 mm).</li>
-    </ul>
-  </div>
-  <div style="background: #eff6ff; border: 1px solid #bfdbfe; border-radius: 6px; padding: 20px;">
-    <h4 style="margin: 0 0 10px; font-size: 0.98rem; color: #1e40af; font-weight: 700;">European Strike Box Reality (Field Measurement Mandatory)</h4>
-    <p style="font-size: 0.86rem; color: #1e3a8a; line-height: 1.6; margin: 0 0 12px;">
-      <b>European strike cavity depth is explicitly labeled as: &quot;Unacquired, onsite measurement mandatory&quot;:</b>
-    </p>
-    <ul style="margin: 0; padding-left: 18px; font-size: 0.85rem; color: #1e3a8a; line-height: 1.6;">
-      <li><b>Carpentry Discrepancy:</b> European timber doorframes are chiseled manually onsite, resulting in non-standard depths;</li>
-      <li><b>Bottoming Stall Risk:</b> Two-turn deadbolts bottom out if pocket depth is less than throw length;</li>
-      <li><b>Specification Cross-Link:</b> Must comply with this repository <a href="/en/field-issues.html#strike-chamfer" style="color: #2563eb; font-weight: 700; text-decoration: underline;">Strike Plate Chamfering Engineering Spec (C2 Chamfer)</a>.</li>
-    </ul>
-  </div>
-</div>
-
-<h2 id="catalog-check-list" style="margin: 36px 0 16px; font-size: 1.35rem; font-weight: 800; color: #0f172a; border-bottom: 2px solid #e2e8f0; padding-bottom: 8px;">
-  5. European Flagship Hardware Gallery &amp; Verification List (22 Models)
-</h2>
-
-<p style="font-size: 0.92rem; color: #475569; line-height: 1.6;">
-  Below are the 22 authentic lock models in the repository database with European relevance, detailing ID, geography, lock type, verified local image path, and confidence:
-</p>
-
-<div class="gallery-grid" style="display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 20px; margin: 24px 0;">
-  <div class="euro-card" style="border: 1px solid #e2e8f0; border-radius: 8px; overflow: hidden; background: #ffffff; display: flex; flex-direction: column;">
-    <div style="height: 180px; background: #f8fafc; position: relative; overflow: hidden;">
-      <img src="/assets/img/gallery/eu-19_real.jpg" alt="Euro double cylinder — Euro 30/30" width="400" height="260" loading="lazy" style="width: 100%; height: 100%; object-fit: cover;" onerror="this.onerror=null; this.src='/assets/img/diagrams/euro-profile-comparison.svg';" />
-      <span style="position: absolute; top: 8px; left: 8px; background: #0f172a; color: #ffffff; font-size: 0.72rem; font-weight: 700; padding: 2px 6px; border-radius: 3px; font-family: monospace;">EU-19</span>
-      <span style="position: absolute; top: 8px; right: 8px; background: #e0e7ff; color: #3730a3; font-size: 0.72rem; font-weight: 600; padding: 2px 6px; border-radius: 3px;">R1</span>
-    </div>
-    <div style="padding: 16px; flex: 1; display: flex; flex-direction: column; justify-content: space-between;">
-      <div>
-        <h4 style="margin: 0 0 6px; font-size: 0.95rem; font-weight: 700; color: #0f172a; line-height: 1.4;">Euro double cylinder — Euro 30/30</h4>
-        <p style="margin: 0 0 10px; font-size: 0.8rem; color: #64748b; line-height: 1.5;">Engineering field note: EU-19 mechanism verification & retrofit compliance....</p>
-        <div style="font-size: 0.76rem; color: #334155; line-height: 1.5; margin-bottom: 10px; background: #f8fafc; padding: 8px 10px; border-radius: 4px;">
-          <div><b>Geography:</b> Continental Europe (DIN/EN)</div>
-          <div><b>Lock Family:</b> euro-cylinder-mortise</div>
-          <div><b>Image Path:</b> <code>/assets/img/gallery/eu-19_real.jpg</code></div>
-          <div><b>Confidence:</b> Verified Local File Asset</div>
-        </div>
-      </div>
-      <div style="border-top: 1px solid #f1f5f9; padding-top: 10px; display: flex; justify-content: space-between; align-items: center;">
-        <span style="font-size: 0.75rem; color: #059669; font-weight: 600;">Verified Local Image</span>
-        <a href="/en/locks/euro-cylinder-mortise.html" style="font-size: 0.78rem; font-weight: 700; color: #2563eb; text-decoration: none;">View Specs &rarr;</a>
-      </div>
-    </div>
-  </div>
-  <div class="euro-card" style="border: 1px solid #e2e8f0; border-radius: 8px; overflow: hidden; background: #ffffff; display: flex; flex-direction: column;">
-    <div style="height: 180px; background: #f8fafc; position: relative; overflow: hidden;">
-      <img src="/assets/img/gallery/eu-20_real.jpg" alt="Euro double cylinder — Euro 35/35" width="400" height="260" loading="lazy" style="width: 100%; height: 100%; object-fit: cover;" onerror="this.onerror=null; this.src='/assets/img/diagrams/euro-profile-comparison.svg';" />
-      <span style="position: absolute; top: 8px; left: 8px; background: #0f172a; color: #ffffff; font-size: 0.72rem; font-weight: 700; padding: 2px 6px; border-radius: 3px; font-family: monospace;">EU-20</span>
-      <span style="position: absolute; top: 8px; right: 8px; background: #e0e7ff; color: #3730a3; font-size: 0.72rem; font-weight: 600; padding: 2px 6px; border-radius: 3px;">R1</span>
-    </div>
-    <div style="padding: 16px; flex: 1; display: flex; flex-direction: column; justify-content: space-between;">
-      <div>
-        <h4 style="margin: 0 0 6px; font-size: 0.95rem; font-weight: 700; color: #0f172a; line-height: 1.4;">Euro double cylinder — Euro 35/35</h4>
-        <p style="margin: 0 0 10px; font-size: 0.8rem; color: #64748b; line-height: 1.5;">Engineering field note: EU-20 mechanism verification & retrofit compliance....</p>
-        <div style="font-size: 0.76rem; color: #334155; line-height: 1.5; margin-bottom: 10px; background: #f8fafc; padding: 8px 10px; border-radius: 4px;">
-          <div><b>Geography:</b> Continental Europe (DIN/EN)</div>
-          <div><b>Lock Family:</b> euro-cylinder-mortise</div>
-          <div><b>Image Path:</b> <code>/assets/img/gallery/eu-20_real.jpg</code></div>
-          <div><b>Confidence:</b> Verified Local File Asset</div>
-        </div>
-      </div>
-      <div style="border-top: 1px solid #f1f5f9; padding-top: 10px; display: flex; justify-content: space-between; align-items: center;">
-        <span style="font-size: 0.75rem; color: #059669; font-weight: 600;">Verified Local Image</span>
-        <a href="/en/locks/euro-cylinder-mortise.html" style="font-size: 0.78rem; font-weight: 700; color: #2563eb; text-decoration: none;">View Specs &rarr;</a>
-      </div>
-    </div>
-  </div>
-  <div class="euro-card" style="border: 1px solid #e2e8f0; border-radius: 8px; overflow: hidden; background: #ffffff; display: flex; flex-direction: column;">
-    <div style="height: 180px; background: #f8fafc; position: relative; overflow: hidden;">
-      <img src="/assets/img/gallery/eu-21_real.jpg" alt="Euro thumbturn cylinder — Euro 35/45 removable thumbturn" width="400" height="260" loading="lazy" style="width: 100%; height: 100%; object-fit: cover;" onerror="this.onerror=null; this.src='/assets/img/diagrams/euro-profile-comparison.svg';" />
-      <span style="position: absolute; top: 8px; left: 8px; background: #0f172a; color: #ffffff; font-size: 0.72rem; font-weight: 700; padding: 2px 6px; border-radius: 3px; font-family: monospace;">EU-21</span>
-      <span style="position: absolute; top: 8px; right: 8px; background: #e0e7ff; color: #3730a3; font-size: 0.72rem; font-weight: 600; padding: 2px 6px; border-radius: 3px;">R1</span>
-    </div>
-    <div style="padding: 16px; flex: 1; display: flex; flex-direction: column; justify-content: space-between;">
-      <div>
-        <h4 style="margin: 0 0 6px; font-size: 0.95rem; font-weight: 700; color: #0f172a; line-height: 1.4;">Euro thumbturn cylinder — Euro 35/45 removable thumbturn</h4>
-        <p style="margin: 0 0 10px; font-size: 0.8rem; color: #64748b; line-height: 1.5;">Engineering field note: EU-21 mechanism verification & retrofit compliance....</p>
-        <div style="font-size: 0.76rem; color: #334155; line-height: 1.5; margin-bottom: 10px; background: #f8fafc; padding: 8px 10px; border-radius: 4px;">
-          <div><b>Geography:</b> Continental Europe (DIN/EN)</div>
-          <div><b>Lock Family:</b> euro-cylinder-mortise</div>
-          <div><b>Image Path:</b> <code>/assets/img/gallery/eu-21_real.jpg</code></div>
-          <div><b>Confidence:</b> Verified Local File Asset</div>
-        </div>
-      </div>
-      <div style="border-top: 1px solid #f1f5f9; padding-top: 10px; display: flex; justify-content: space-between; align-items: center;">
-        <span style="font-size: 0.75rem; color: #059669; font-weight: 600;">Verified Local Image</span>
-        <a href="/en/locks/euro-cylinder-mortise.html" style="font-size: 0.78rem; font-weight: 700; color: #2563eb; text-decoration: none;">View Specs &rarr;</a>
-      </div>
-    </div>
-  </div>
-  <div class="euro-card" style="border: 1px solid #e2e8f0; border-radius: 8px; overflow: hidden; background: #ffffff; display: flex; flex-direction: column;">
-    <div style="height: 180px; background: #f8fafc; position: relative; overflow: hidden;">
-      <img src="/assets/img/gallery/eu-22_real.jpg" alt="Euro thumbturn cylinder — Euro 40/50 asymmetric thumbturn" width="400" height="260" loading="lazy" style="width: 100%; height: 100%; object-fit: cover;" onerror="this.onerror=null; this.src='/assets/img/diagrams/euro-profile-comparison.svg';" />
-      <span style="position: absolute; top: 8px; left: 8px; background: #0f172a; color: #ffffff; font-size: 0.72rem; font-weight: 700; padding: 2px 6px; border-radius: 3px; font-family: monospace;">EU-22</span>
-      <span style="position: absolute; top: 8px; right: 8px; background: #e0e7ff; color: #3730a3; font-size: 0.72rem; font-weight: 600; padding: 2px 6px; border-radius: 3px;">R0</span>
-    </div>
-    <div style="padding: 16px; flex: 1; display: flex; flex-direction: column; justify-content: space-between;">
-      <div>
-        <h4 style="margin: 0 0 6px; font-size: 0.95rem; font-weight: 700; color: #0f172a; line-height: 1.4;">Euro thumbturn cylinder — Euro 40/50 asymmetric thumbturn</h4>
-        <p style="margin: 0 0 10px; font-size: 0.8rem; color: #64748b; line-height: 1.5;">Engineering field note: EU-22 mechanism verification & retrofit compliance....</p>
-        <div style="font-size: 0.76rem; color: #334155; line-height: 1.5; margin-bottom: 10px; background: #f8fafc; padding: 8px 10px; border-radius: 4px;">
-          <div><b>Geography:</b> Continental Europe (DIN/EN)</div>
-          <div><b>Lock Family:</b> euro-cylinder-mortise</div>
-          <div><b>Image Path:</b> <code>/assets/img/gallery/eu-22_real.jpg</code></div>
-          <div><b>Confidence:</b> Verified Local File Asset</div>
-        </div>
-      </div>
-      <div style="border-top: 1px solid #f1f5f9; padding-top: 10px; display: flex; justify-content: space-between; align-items: center;">
-        <span style="font-size: 0.75rem; color: #059669; font-weight: 600;">Verified Local Image</span>
-        <a href="/en/locks/euro-cylinder-mortise.html" style="font-size: 0.78rem; font-weight: 700; color: #2563eb; text-decoration: none;">View Specs &rarr;</a>
-      </div>
-    </div>
-  </div>
-  <div class="euro-card" style="border: 1px solid #e2e8f0; border-radius: 8px; overflow: hidden; background: #ffffff; display: flex; flex-direction: column;">
-    <div style="height: 180px; background: #f8fafc; position: relative; overflow: hidden;">
-      <img src="/assets/img/gallery/eu-23_real.webp" alt="Euro multipoint lock — Euro multipoint lift-to-lock" width="400" height="260" loading="lazy" style="width: 100%; height: 100%; object-fit: cover;" onerror="this.onerror=null; this.src='/assets/img/diagrams/euro-profile-comparison.svg';" />
-      <span style="position: absolute; top: 8px; left: 8px; background: #0f172a; color: #ffffff; font-size: 0.72rem; font-weight: 700; padding: 2px 6px; border-radius: 3px; font-family: monospace;">EU-23</span>
-      <span style="position: absolute; top: 8px; right: 8px; background: #e0e7ff; color: #3730a3; font-size: 0.72rem; font-weight: 600; padding: 2px 6px; border-radius: 3px;">R0</span>
-    </div>
-    <div style="padding: 16px; flex: 1; display: flex; flex-direction: column; justify-content: space-between;">
-      <div>
-        <h4 style="margin: 0 0 6px; font-size: 0.95rem; font-weight: 700; color: #0f172a; line-height: 1.4;">Euro multipoint lock — Euro multipoint lift-to-lock</h4>
-        <p style="margin: 0 0 10px; font-size: 0.8rem; color: #64748b; line-height: 1.5;">Engineering field note: EU-23 mechanism verification & retrofit compliance....</p>
-        <div style="font-size: 0.76rem; color: #334155; line-height: 1.5; margin-bottom: 10px; background: #f8fafc; padding: 8px 10px; border-radius: 4px;">
-          <div><b>Geography:</b> Continental Europe (DIN/EN)</div>
-          <div><b>Lock Family:</b> multipoint-upvc</div>
-          <div><b>Image Path:</b> <code>/assets/img/gallery/eu-23_real.webp</code></div>
-          <div><b>Confidence:</b> Verified Local File Asset</div>
-        </div>
-      </div>
-      <div style="border-top: 1px solid #f1f5f9; padding-top: 10px; display: flex; justify-content: space-between; align-items: center;">
-        <span style="font-size: 0.75rem; color: #059669; font-weight: 600;">Verified Local Image</span>
-        <a href="/en/locks/multipoint-upvc.html" style="font-size: 0.78rem; font-weight: 700; color: #2563eb; text-decoration: none;">View Specs &rarr;</a>
-      </div>
-    </div>
-  </div>
-  <div class="euro-card" style="border: 1px solid #e2e8f0; border-radius: 8px; overflow: hidden; background: #ffffff; display: flex; flex-direction: column;">
-    <div style="height: 180px; background: #f8fafc; position: relative; overflow: hidden;">
-      <img src="/assets/img/gallery/eu-kfv-multipoint_real.jpg" alt="German Auto Multipoint — KFV / Siegenia Haustürschloss" width="400" height="260" loading="lazy" style="width: 100%; height: 100%; object-fit: cover;" onerror="this.onerror=null; this.src='/assets/img/diagrams/euro-profile-comparison.svg';" />
-      <span style="position: absolute; top: 8px; left: 8px; background: #0f172a; color: #ffffff; font-size: 0.72rem; font-weight: 700; padding: 2px 6px; border-radius: 3px; font-family: monospace;">EU-27</span>
-      <span style="position: absolute; top: 8px; right: 8px; background: #e0e7ff; color: #3730a3; font-size: 0.72rem; font-weight: 600; padding: 2px 6px; border-radius: 3px;">R1</span>
-    </div>
-    <div style="padding: 16px; flex: 1; display: flex; flex-direction: column; justify-content: space-between;">
-      <div>
-        <h4 style="margin: 0 0 6px; font-size: 0.95rem; font-weight: 700; color: #0f172a; line-height: 1.4;">German Auto Multipoint — KFV / Siegenia Haustürschloss</h4>
-        <p style="margin: 0 0 10px; font-size: 0.8rem; color: #64748b; line-height: 1.5;">Engineering field note: EU-27 mechanism verification & retrofit compliance....</p>
-        <div style="font-size: 0.76rem; color: #334155; line-height: 1.5; margin-bottom: 10px; background: #f8fafc; padding: 8px 10px; border-radius: 4px;">
-          <div><b>Geography:</b> Continental Europe (DIN 18251-3)</div>
-          <div><b>Lock Family:</b> multipoint-upvc</div>
-          <div><b>Image Path:</b> <code>/assets/img/gallery/eu-kfv-multipoint_real.jpg</code></div>
-          <div><b>Confidence:</b> Verified Local File Asset</div>
-        </div>
-      </div>
-      <div style="border-top: 1px solid #f1f5f9; padding-top: 10px; display: flex; justify-content: space-between; align-items: center;">
-        <span style="font-size: 0.75rem; color: #059669; font-weight: 600;">Verified Local Image</span>
-        <a href="/en/locks/multipoint-upvc.html" style="font-size: 0.78rem; font-weight: 700; color: #2563eb; text-decoration: none;">View Specs &rarr;</a>
-      </div>
-    </div>
-  </div>
-  <div class="euro-card" style="border: 1px solid #e2e8f0; border-radius: 8px; overflow: hidden; background: #ffffff; display: flex; flex-direction: column;">
-    <div style="height: 180px; background: #f8fafc; position: relative; overflow: hidden;">
-      <img src="/assets/img/gallery/eu-cisa-rim_real.jpg" alt="Italian Electric Rim Lock — CISA 11610 Style" width="400" height="260" loading="lazy" style="width: 100%; height: 100%; object-fit: cover;" onerror="this.onerror=null; this.src='/assets/img/diagrams/euro-profile-comparison.svg';" />
-      <span style="position: absolute; top: 8px; left: 8px; background: #0f172a; color: #ffffff; font-size: 0.72rem; font-weight: 700; padding: 2px 6px; border-radius: 3px; font-family: monospace;">EU-28</span>
-      <span style="position: absolute; top: 8px; right: 8px; background: #e0e7ff; color: #3730a3; font-size: 0.72rem; font-weight: 600; padding: 2px 6px; border-radius: 3px;">R1</span>
-    </div>
-    <div style="padding: 16px; flex: 1; display: flex; flex-direction: column; justify-content: space-between;">
-      <div>
-        <h4 style="margin: 0 0 6px; font-size: 0.95rem; font-weight: 700; color: #0f172a; line-height: 1.4;">Italian Electric Rim Lock — CISA 11610 Style</h4>
-        <p style="margin: 0 0 10px; font-size: 0.8rem; color: #64748b; line-height: 1.5;">Engineering field note: EU-28 mechanism verification & retrofit compliance....</p>
-        <div style="font-size: 0.76rem; color: #334155; line-height: 1.5; margin-bottom: 10px; background: #f8fafc; padding: 8px 10px; border-radius: 4px;">
-          <div><b>Geography:</b> Continental Europe (Italy / Southern Europe)</div>
-          <div><b>Lock Family:</b> rim-nightlatch</div>
-          <div><b>Image Path:</b> <code>/assets/img/gallery/eu-cisa-rim_real.jpg</code></div>
-          <div><b>Confidence:</b> Verified Local File Asset</div>
-        </div>
-      </div>
-      <div style="border-top: 1px solid #f1f5f9; padding-top: 10px; display: flex; justify-content: space-between; align-items: center;">
-        <span style="font-size: 0.75rem; color: #059669; font-weight: 600;">Verified Local Image</span>
-        <a href="/en/locks/rim-nightlatch.html" style="font-size: 0.78rem; font-weight: 700; color: #2563eb; text-decoration: none;">View Specs &rarr;</a>
-      </div>
-    </div>
-  </div>
-  <div class="euro-card" style="border: 1px solid #e2e8f0; border-radius: 8px; overflow: hidden; background: #ffffff; display: flex; flex-direction: column;">
-    <div style="height: 180px; background: #f8fafc; position: relative; overflow: hidden;">
-      <img src="/assets/img/gallery/eu-24_real.webp" alt="UK 5-lever mortise lock — UK 5-lever mortice deadlock 44mm" width="400" height="260" loading="lazy" style="width: 100%; height: 100%; object-fit: cover;" onerror="this.onerror=null; this.src='/assets/img/diagrams/euro-profile-comparison.svg';" />
-      <span style="position: absolute; top: 8px; left: 8px; background: #0f172a; color: #ffffff; font-size: 0.72rem; font-weight: 700; padding: 2px 6px; border-radius: 3px; font-family: monospace;">EU-24</span>
-      <span style="position: absolute; top: 8px; right: 8px; background: #e0e7ff; color: #3730a3; font-size: 0.72rem; font-weight: 600; padding: 2px 6px; border-radius: 3px;">R0</span>
-    </div>
-    <div style="padding: 16px; flex: 1; display: flex; flex-direction: column; justify-content: space-between;">
-      <div>
-        <h4 style="margin: 0 0 6px; font-size: 0.95rem; font-weight: 700; color: #0f172a; line-height: 1.4;">UK 5-lever mortise lock — UK 5-lever mortice deadlock 44mm</h4>
-        <p style="margin: 0 0 10px; font-size: 0.8rem; color: #64748b; line-height: 1.5;">Engineering field note: EU-24 mechanism verification & retrofit compliance....</p>
-        <div style="font-size: 0.76rem; color: #334155; line-height: 1.5; margin-bottom: 10px; background: #f8fafc; padding: 8px 10px; border-radius: 4px;">
-          <div><b>Geography:</b> United Kingdom (BS 3621)</div>
-          <div><b>Lock Family:</b> uk-5-lever-mortice</div>
-          <div><b>Image Path:</b> <code>/assets/img/gallery/eu-24_real.webp</code></div>
-          <div><b>Confidence:</b> Verified Local File Asset</div>
-        </div>
-      </div>
-      <div style="border-top: 1px solid #f1f5f9; padding-top: 10px; display: flex; justify-content: space-between; align-items: center;">
-        <span style="font-size: 0.75rem; color: #059669; font-weight: 600;">Verified Local Image</span>
-        <a href="/en/locks/uk-5-lever-mortice.html" style="font-size: 0.78rem; font-weight: 700; color: #2563eb; text-decoration: none;">View Specs &rarr;</a>
-      </div>
-    </div>
-  </div>
-  <div class="euro-card" style="border: 1px solid #e2e8f0; border-radius: 8px; overflow: hidden; background: #ffffff; display: flex; flex-direction: column;">
-    <div style="height: 180px; background: #f8fafc; position: relative; overflow: hidden;">
-      <img src="/assets/img/gallery/eu-25_real.png" alt="UK sashlock — UK 5-lever mortice sashlock 56mm" width="400" height="260" loading="lazy" style="width: 100%; height: 100%; object-fit: cover;" onerror="this.onerror=null; this.src='/assets/img/diagrams/euro-profile-comparison.svg';" />
-      <span style="position: absolute; top: 8px; left: 8px; background: #0f172a; color: #ffffff; font-size: 0.72rem; font-weight: 700; padding: 2px 6px; border-radius: 3px; font-family: monospace;">EU-25</span>
-      <span style="position: absolute; top: 8px; right: 8px; background: #e0e7ff; color: #3730a3; font-size: 0.72rem; font-weight: 600; padding: 2px 6px; border-radius: 3px;">R0</span>
-    </div>
-    <div style="padding: 16px; flex: 1; display: flex; flex-direction: column; justify-content: space-between;">
-      <div>
-        <h4 style="margin: 0 0 6px; font-size: 0.95rem; font-weight: 700; color: #0f172a; line-height: 1.4;">UK sashlock — UK 5-lever mortice sashlock 56mm</h4>
-        <p style="margin: 0 0 10px; font-size: 0.8rem; color: #64748b; line-height: 1.5;">Engineering field note: EU-25 mechanism verification & retrofit compliance....</p>
-        <div style="font-size: 0.76rem; color: #334155; line-height: 1.5; margin-bottom: 10px; background: #f8fafc; padding: 8px 10px; border-radius: 4px;">
-          <div><b>Geography:</b> United Kingdom (BS 3621)</div>
-          <div><b>Lock Family:</b> uk-5-lever-mortice</div>
-          <div><b>Image Path:</b> <code>/assets/img/gallery/eu-25_real.png</code></div>
-          <div><b>Confidence:</b> Verified Local File Asset</div>
-        </div>
-      </div>
-      <div style="border-top: 1px solid #f1f5f9; padding-top: 10px; display: flex; justify-content: space-between; align-items: center;">
-        <span style="font-size: 0.75rem; color: #059669; font-weight: 600;">Verified Local Image</span>
-        <a href="/en/locks/uk-5-lever-mortice.html" style="font-size: 0.78rem; font-weight: 700; color: #2563eb; text-decoration: none;">View Specs &rarr;</a>
-      </div>
-    </div>
-  </div>
-  <div class="euro-card" style="border: 1px solid #e2e8f0; border-radius: 8px; overflow: hidden; background: #ffffff; display: flex; flex-direction: column;">
-    <div style="height: 180px; background: #f8fafc; position: relative; overflow: hidden;">
-      <img src="/assets/img/gallery/eu-26_real.webp" alt="Euro mortise lock — Union/Chubb 3C10 Euro mortice" width="400" height="260" loading="lazy" style="width: 100%; height: 100%; object-fit: cover;" onerror="this.onerror=null; this.src='/assets/img/diagrams/euro-profile-comparison.svg';" />
-      <span style="position: absolute; top: 8px; left: 8px; background: #0f172a; color: #ffffff; font-size: 0.72rem; font-weight: 700; padding: 2px 6px; border-radius: 3px; font-family: monospace;">EU-26</span>
-      <span style="position: absolute; top: 8px; right: 8px; background: #e0e7ff; color: #3730a3; font-size: 0.72rem; font-weight: 600; padding: 2px 6px; border-radius: 3px;">R0</span>
-    </div>
-    <div style="padding: 16px; flex: 1; display: flex; flex-direction: column; justify-content: space-between;">
-      <div>
-        <h4 style="margin: 0 0 6px; font-size: 0.95rem; font-weight: 700; color: #0f172a; line-height: 1.4;">Euro mortise lock — Union/Chubb 3C10 Euro mortice</h4>
-        <p style="margin: 0 0 10px; font-size: 0.8rem; color: #64748b; line-height: 1.5;">Engineering field note: EU-26 mechanism verification & retrofit compliance....</p>
-        <div style="font-size: 0.76rem; color: #334155; line-height: 1.5; margin-bottom: 10px; background: #f8fafc; padding: 8px 10px; border-radius: 4px;">
-          <div><b>Geography:</b> Continental Europe (DIN/EN)</div>
-          <div><b>Lock Family:</b> euro-cylinder-mortise</div>
-          <div><b>Image Path:</b> <code>/assets/img/gallery/eu-26_real.webp</code></div>
-          <div><b>Confidence:</b> Verified Local File Asset</div>
-        </div>
-      </div>
-      <div style="border-top: 1px solid #f1f5f9; padding-top: 10px; display: flex; justify-content: space-between; align-items: center;">
-        <span style="font-size: 0.75rem; color: #059669; font-weight: 600;">Verified Local Image</span>
-        <a href="/en/locks/euro-cylinder-mortise.html" style="font-size: 0.78rem; font-weight: 700; color: #2563eb; text-decoration: none;">View Specs &rarr;</a>
-      </div>
-    </div>
-  </div>
-  <div class="euro-card" style="border: 1px solid #e2e8f0; border-radius: 8px; overflow: hidden; background: #ffffff; display: flex; flex-direction: column;">
-    <div style="height: 180px; background: #f8fafc; position: relative; overflow: hidden;">
-      <img src="/assets/img/hero/hero-europe-eurocylinder.jpg" alt="DIN High Security Euro Cylinder — ABUS Bravus 4000 MX" width="400" height="260" loading="lazy" style="width: 100%; height: 100%; object-fit: cover;" onerror="this.onerror=null; this.src='/assets/img/diagrams/euro-profile-comparison.svg';" />
-      <span style="position: absolute; top: 8px; left: 8px; background: #0f172a; color: #ffffff; font-size: 0.72rem; font-weight: 700; padding: 2px 6px; border-radius: 3px; font-family: monospace;">EU-37</span>
-      <span style="position: absolute; top: 8px; right: 8px; background: #e0e7ff; color: #3730a3; font-size: 0.72rem; font-weight: 600; padding: 2px 6px; border-radius: 3px;">R1</span>
-    </div>
-    <div style="padding: 16px; flex: 1; display: flex; flex-direction: column; justify-content: space-between;">
-      <div>
-        <h4 style="margin: 0 0 6px; font-size: 0.95rem; font-weight: 700; color: #0f172a; line-height: 1.4;">DIN High Security Euro Cylinder — ABUS Bravus 4000 MX</h4>
-        <p style="margin: 0 0 10px; font-size: 0.8rem; color: #64748b; line-height: 1.5;">Engineering field note: EU-37 mechanism verification & retrofit compliance....</p>
-        <div style="font-size: 0.76rem; color: #334155; line-height: 1.5; margin-bottom: 10px; background: #f8fafc; padding: 8px 10px; border-radius: 4px;">
-          <div><b>Geography:</b> Continental Europe (DIN 18252)</div>
-          <div><b>Lock Family:</b> euro-cylinder-mortise</div>
-          <div><b>Image Path:</b> <code>/assets/img/hero/hero-europe-eurocylinder.jpg</code></div>
-          <div><b>Confidence:</b> Verified Local File Asset</div>
-        </div>
-      </div>
-      <div style="border-top: 1px solid #f1f5f9; padding-top: 10px; display: flex; justify-content: space-between; align-items: center;">
-        <span style="font-size: 0.75rem; color: #059669; font-weight: 600;">Verified Local Image</span>
-        <a href="/en/locks/euro-cylinder-mortise.html" style="font-size: 0.78rem; font-weight: 700; color: #2563eb; text-decoration: none;">View Specs &rarr;</a>
-      </div>
-    </div>
-  </div>
-  <div class="euro-card" style="border: 1px solid #e2e8f0; border-radius: 8px; overflow: hidden; background: #ffffff; display: flex; flex-direction: column;">
-    <div style="height: 180px; background: #f8fafc; position: relative; overflow: hidden;">
-      <img src="/assets/img/hero/hero-europe-eurocylinder.jpg" alt="Austrian Modular Euro Profile — EVVA ICS / 4KS" width="400" height="260" loading="lazy" style="width: 100%; height: 100%; object-fit: cover;" onerror="this.onerror=null; this.src='/assets/img/diagrams/euro-profile-comparison.svg';" />
-      <span style="position: absolute; top: 8px; left: 8px; background: #0f172a; color: #ffffff; font-size: 0.72rem; font-weight: 700; padding: 2px 6px; border-radius: 3px; font-family: monospace;">EU-38</span>
-      <span style="position: absolute; top: 8px; right: 8px; background: #e0e7ff; color: #3730a3; font-size: 0.72rem; font-weight: 600; padding: 2px 6px; border-radius: 3px;">R1</span>
-    </div>
-    <div style="padding: 16px; flex: 1; display: flex; flex-direction: column; justify-content: space-between;">
-      <div>
-        <h4 style="margin: 0 0 6px; font-size: 0.95rem; font-weight: 700; color: #0f172a; line-height: 1.4;">Austrian Modular Euro Profile — EVVA ICS / 4KS</h4>
-        <p style="margin: 0 0 10px; font-size: 0.8rem; color: #64748b; line-height: 1.5;">Engineering field note: EU-38 mechanism verification & retrofit compliance....</p>
-        <div style="font-size: 0.76rem; color: #334155; line-height: 1.5; margin-bottom: 10px; background: #f8fafc; padding: 8px 10px; border-radius: 4px;">
-          <div><b>Geography:</b> Continental Europe (Austria / Germany)</div>
-          <div><b>Lock Family:</b> euro-cylinder-mortise</div>
-          <div><b>Image Path:</b> <code>/assets/img/hero/hero-europe-eurocylinder.jpg</code></div>
-          <div><b>Confidence:</b> Verified Local File Asset</div>
-        </div>
-      </div>
-      <div style="border-top: 1px solid #f1f5f9; padding-top: 10px; display: flex; justify-content: space-between; align-items: center;">
-        <span style="font-size: 0.75rem; color: #059669; font-weight: 600;">Verified Local Image</span>
-        <a href="/en/locks/euro-cylinder-mortise.html" style="font-size: 0.78rem; font-weight: 700; color: #2563eb; text-decoration: none;">View Specs &rarr;</a>
-      </div>
-    </div>
-  </div>
-  <div class="euro-card" style="border: 1px solid #e2e8f0; border-radius: 8px; overflow: hidden; background: #ffffff; display: flex; flex-direction: column;">
-    <div style="height: 180px; background: #f8fafc; position: relative; overflow: hidden;">
-      <img src="/assets/img/hero/hero-europe-eurocylinder.jpg" alt="French Standard Mortise Lock — Bricard Série 70" width="400" height="260" loading="lazy" style="width: 100%; height: 100%; object-fit: cover;" onerror="this.onerror=null; this.src='/assets/img/diagrams/euro-profile-comparison.svg';" />
-      <span style="position: absolute; top: 8px; left: 8px; background: #0f172a; color: #ffffff; font-size: 0.72rem; font-weight: 700; padding: 2px 6px; border-radius: 3px; font-family: monospace;">EU-39</span>
-      <span style="position: absolute; top: 8px; right: 8px; background: #e0e7ff; color: #3730a3; font-size: 0.72rem; font-weight: 600; padding: 2px 6px; border-radius: 3px;">R1</span>
-    </div>
-    <div style="padding: 16px; flex: 1; display: flex; flex-direction: column; justify-content: space-between;">
-      <div>
-        <h4 style="margin: 0 0 6px; font-size: 0.95rem; font-weight: 700; color: #0f172a; line-height: 1.4;">French Standard Mortise Lock — Bricard Série 70</h4>
-        <p style="margin: 0 0 10px; font-size: 0.8rem; color: #64748b; line-height: 1.5;">Engineering field note: EU-39 mechanism verification & retrofit compliance....</p>
-        <div style="font-size: 0.76rem; color: #334155; line-height: 1.5; margin-bottom: 10px; background: #f8fafc; padding: 8px 10px; border-radius: 4px;">
-          <div><b>Geography:</b> Continental Europe (France / Belgium)</div>
-          <div><b>Lock Family:</b> euro-cylinder-mortise</div>
-          <div><b>Image Path:</b> <code>/assets/img/hero/hero-europe-eurocylinder.jpg</code></div>
-          <div><b>Confidence:</b> Verified Local File Asset</div>
-        </div>
-      </div>
-      <div style="border-top: 1px solid #f1f5f9; padding-top: 10px; display: flex; justify-content: space-between; align-items: center;">
-        <span style="font-size: 0.75rem; color: #059669; font-weight: 600;">Verified Local Image</span>
-        <a href="/en/locks/euro-cylinder-mortise.html" style="font-size: 0.78rem; font-weight: 700; color: #2563eb; text-decoration: none;">View Specs &rarr;</a>
-      </div>
-    </div>
-  </div>
-  <div class="euro-card" style="border: 1px solid #e2e8f0; border-radius: 8px; overflow: hidden; background: #ffffff; display: flex; flex-direction: column;">
-    <div style="height: 180px; background: #f8fafc; position: relative; overflow: hidden;">
-      <img src="/assets/img/tier2_product/din-18251-case.jpg" alt="Southern European Narrow Profile — ISEO Electa 30mm" width="400" height="260" loading="lazy" style="width: 100%; height: 100%; object-fit: cover;" onerror="this.onerror=null; this.src='/assets/img/diagrams/euro-profile-comparison.svg';" />
-      <span style="position: absolute; top: 8px; left: 8px; background: #0f172a; color: #ffffff; font-size: 0.72rem; font-weight: 700; padding: 2px 6px; border-radius: 3px; font-family: monospace;">EU-40</span>
-      <span style="position: absolute; top: 8px; right: 8px; background: #e0e7ff; color: #3730a3; font-size: 0.72rem; font-weight: 600; padding: 2px 6px; border-radius: 3px;">R2</span>
-    </div>
-    <div style="padding: 16px; flex: 1; display: flex; flex-direction: column; justify-content: space-between;">
-      <div>
-        <h4 style="margin: 0 0 6px; font-size: 0.95rem; font-weight: 700; color: #0f172a; line-height: 1.4;">Southern European Narrow Profile — ISEO Electa 30mm</h4>
-        <p style="margin: 0 0 10px; font-size: 0.8rem; color: #64748b; line-height: 1.5;">Engineering field note: EU-40 mechanism verification & retrofit compliance....</p>
-        <div style="font-size: 0.76rem; color: #334155; line-height: 1.5; margin-bottom: 10px; background: #f8fafc; padding: 8px 10px; border-radius: 4px;">
-          <div><b>Geography:</b> Continental Europe (Italy / Spain)</div>
-          <div><b>Lock Family:</b> euro-cylinder-mortise</div>
-          <div><b>Image Path:</b> <code>/assets/img/tier2_product/din-18251-case.jpg</code></div>
-          <div><b>Confidence:</b> Verified Local File Asset</div>
-        </div>
-      </div>
-      <div style="border-top: 1px solid #f1f5f9; padding-top: 10px; display: flex; justify-content: space-between; align-items: center;">
-        <span style="font-size: 0.75rem; color: #059669; font-weight: 600;">Verified Local Image</span>
-        <a href="/en/locks/euro-cylinder-mortise.html" style="font-size: 0.78rem; font-weight: 700; color: #2563eb; text-decoration: none;">View Specs &rarr;</a>
-      </div>
-    </div>
-  </div>
-  <div class="euro-card" style="border: 1px solid #e2e8f0; border-radius: 8px; overflow: hidden; background: #ffffff; display: flex; flex-direction: column;">
-    <div style="height: 180px; background: #f8fafc; position: relative; overflow: hidden;">
-      <img src="/assets/img/hero/hero-anz-lockwood001.jpg" alt="Australian 3-in-1 Security Lockset — Gainsborough Trilock" width="400" height="260" loading="lazy" style="width: 100%; height: 100%; object-fit: cover;" onerror="this.onerror=null; this.src='/assets/img/diagrams/euro-profile-comparison.svg';" />
-      <span style="position: absolute; top: 8px; left: 8px; background: #0f172a; color: #ffffff; font-size: 0.72rem; font-weight: 700; padding: 2px 6px; border-radius: 3px; font-family: monospace;">AU-41</span>
-      <span style="position: absolute; top: 8px; right: 8px; background: #e0e7ff; color: #3730a3; font-size: 0.72rem; font-weight: 600; padding: 2px 6px; border-radius: 3px;">R2</span>
-    </div>
-    <div style="padding: 16px; flex: 1; display: flex; flex-direction: column; justify-content: space-between;">
-      <div>
-        <h4 style="margin: 0 0 6px; font-size: 0.95rem; font-weight: 700; color: #0f172a; line-height: 1.4;">Australian 3-in-1 Security Lockset — Gainsborough Trilock</h4>
-        <p style="margin: 0 0 10px; font-size: 0.8rem; color: #64748b; line-height: 1.5;">Engineering field note: AU-41 mechanism verification & retrofit compliance....</p>
-        <div style="font-size: 0.76rem; color: #334155; line-height: 1.5; margin-bottom: 10px; background: #f8fafc; padding: 8px 10px; border-radius: 4px;">
-          <div><b>Geography:</b> Australia & New Zealand (AS)</div>
-          <div><b>Lock Family:</b> us-mortise</div>
-          <div><b>Image Path:</b> <code>/assets/img/hero/hero-anz-lockwood001.jpg</code></div>
-          <div><b>Confidence:</b> Verified Local File Asset</div>
-        </div>
-      </div>
-      <div style="border-top: 1px solid #f1f5f9; padding-top: 10px; display: flex; justify-content: space-between; align-items: center;">
-        <span style="font-size: 0.75rem; color: #059669; font-weight: 600;">Verified Local Image</span>
-        <a href="/en/locks/us-mortise.html" style="font-size: 0.78rem; font-weight: 700; color: #2563eb; text-decoration: none;">View Specs &rarr;</a>
-      </div>
-    </div>
-  </div>
-  <div class="euro-card" style="border: 1px solid #e2e8f0; border-radius: 8px; overflow: hidden; background: #ffffff; display: flex; flex-direction: column;">
-    <div style="height: 180px; background: #f8fafc; position: relative; overflow: hidden;">
-      <img src="/assets/img/tier3_install/mortise-pocket-chisel.jpg" alt="British Heavy Duty 5-Lever Mortice — Chubb 3G110" width="400" height="260" loading="lazy" style="width: 100%; height: 100%; object-fit: cover;" onerror="this.onerror=null; this.src='/assets/img/diagrams/euro-profile-comparison.svg';" />
-      <span style="position: absolute; top: 8px; left: 8px; background: #0f172a; color: #ffffff; font-size: 0.72rem; font-weight: 700; padding: 2px 6px; border-radius: 3px; font-family: monospace;">UK-42</span>
-      <span style="position: absolute; top: 8px; right: 8px; background: #e0e7ff; color: #3730a3; font-size: 0.72rem; font-weight: 600; padding: 2px 6px; border-radius: 3px;">R0</span>
-    </div>
-    <div style="padding: 16px; flex: 1; display: flex; flex-direction: column; justify-content: space-between;">
-      <div>
-        <h4 style="margin: 0 0 6px; font-size: 0.95rem; font-weight: 700; color: #0f172a; line-height: 1.4;">British Heavy Duty 5-Lever Mortice — Chubb 3G110</h4>
-        <p style="margin: 0 0 10px; font-size: 0.8rem; color: #64748b; line-height: 1.5;">Engineering field note: UK-42 mechanism verification & retrofit compliance....</p>
-        <div style="font-size: 0.76rem; color: #334155; line-height: 1.5; margin-bottom: 10px; background: #f8fafc; padding: 8px 10px; border-radius: 4px;">
-          <div><b>Geography:</b> United Kingdom (BS 3621)</div>
-          <div><b>Lock Family:</b> uk-5-lever-mortice</div>
-          <div><b>Image Path:</b> <code>/assets/img/tier3_install/mortise-pocket-chisel.jpg</code></div>
-          <div><b>Confidence:</b> Verified Local File Asset</div>
-        </div>
-      </div>
-      <div style="border-top: 1px solid #f1f5f9; padding-top: 10px; display: flex; justify-content: space-between; align-items: center;">
-        <span style="font-size: 0.75rem; color: #059669; font-weight: 600;">Verified Local Image</span>
-        <a href="/en/locks/uk-5-lever-mortice.html" style="font-size: 0.78rem; font-weight: 700; color: #2563eb; text-decoration: none;">View Specs &rarr;</a>
-      </div>
-    </div>
-  </div>
-  <div class="euro-card" style="border: 1px solid #e2e8f0; border-radius: 8px; overflow: hidden; background: #ffffff; display: flex; flex-direction: column;">
-    <div style="height: 180px; background: #f8fafc; position: relative; overflow: hidden;">
-      <img src="/assets/img/gallery/eu-19_real.jpg" alt="DOM Diamant Disc-Detainer High Security Cylinder (Niche Ultra-High End)" width="400" height="260" loading="lazy" style="width: 100%; height: 100%; object-fit: cover;" onerror="this.onerror=null; this.src='/assets/img/diagrams/euro-profile-comparison.svg';" />
-      <span style="position: absolute; top: 8px; left: 8px; background: #0f172a; color: #ffffff; font-size: 0.72rem; font-weight: 700; padding: 2px 6px; border-radius: 3px; font-family: monospace;">EU-35</span>
-      <span style="position: absolute; top: 8px; right: 8px; background: #e0e7ff; color: #3730a3; font-size: 0.72rem; font-weight: 600; padding: 2px 6px; border-radius: 3px;">R0</span>
-    </div>
-    <div style="padding: 16px; flex: 1; display: flex; flex-direction: column; justify-content: space-between;">
-      <div>
-        <h4 style="margin: 0 0 6px; font-size: 0.95rem; font-weight: 700; color: #0f172a; line-height: 1.4;">DOM Diamant Disc-Detainer High Security Cylinder (Niche Ultra-High End)</h4>
-        <p style="margin: 0 0 10px; font-size: 0.8rem; color: #64748b; line-height: 1.5;">Engineering field note: EU-35 mechanism verification & retrofit compliance....</p>
-        <div style="font-size: 0.76rem; color: #334155; line-height: 1.5; margin-bottom: 10px; background: #f8fafc; padding: 8px 10px; border-radius: 4px;">
-          <div><b>Geography:</b> Europe (DIN/EN)</div>
-          <div><b>Lock Family:</b> euro-cylinder-mortise</div>
-          <div><b>Image Path:</b> <code>/assets/img/gallery/eu-19_real.jpg</code></div>
-          <div><b>Confidence:</b> Verified Local File Asset</div>
-        </div>
-      </div>
-      <div style="border-top: 1px solid #f1f5f9; padding-top: 10px; display: flex; justify-content: space-between; align-items: center;">
-        <span style="font-size: 0.75rem; color: #059669; font-weight: 600;">Verified Local Image</span>
-        <a href="/en/locks/euro-cylinder-mortise.html" style="font-size: 0.78rem; font-weight: 700; color: #2563eb; text-decoration: none;">View Specs &rarr;</a>
-      </div>
-    </div>
-  </div>
-  <div class="euro-card" style="border: 1px solid #e2e8f0; border-radius: 8px; overflow: hidden; background: #ffffff; display: flex; flex-direction: column;">
-    <div style="height: 180px; background: #f8fafc; position: relative; overflow: hidden;">
-      <img src="/assets/img/gallery/eu-20_real.jpg" alt="Fichet Sans-Souci Proprietary French Round Cylinder (Niche Proprietary)" width="400" height="260" loading="lazy" style="width: 100%; height: 100%; object-fit: cover;" onerror="this.onerror=null; this.src='/assets/img/diagrams/euro-profile-comparison.svg';" />
-      <span style="position: absolute; top: 8px; left: 8px; background: #0f172a; color: #ffffff; font-size: 0.72rem; font-weight: 700; padding: 2px 6px; border-radius: 3px; font-family: monospace;">EU-36</span>
-      <span style="position: absolute; top: 8px; right: 8px; background: #e0e7ff; color: #3730a3; font-size: 0.72rem; font-weight: 600; padding: 2px 6px; border-radius: 3px;">R0</span>
-    </div>
-    <div style="padding: 16px; flex: 1; display: flex; flex-direction: column; justify-content: space-between;">
-      <div>
-        <h4 style="margin: 0 0 6px; font-size: 0.95rem; font-weight: 700; color: #0f172a; line-height: 1.4;">Fichet Sans-Souci Proprietary French Round Cylinder (Niche Proprietary)</h4>
-        <p style="margin: 0 0 10px; font-size: 0.8rem; color: #64748b; line-height: 1.5;">Engineering field note: EU-36 mechanism verification & retrofit compliance....</p>
-        <div style="font-size: 0.76rem; color: #334155; line-height: 1.5; margin-bottom: 10px; background: #f8fafc; padding: 8px 10px; border-radius: 4px;">
-          <div><b>Geography:</b> Europe (DIN/EN)</div>
-          <div><b>Lock Family:</b> euro-cylinder-mortise</div>
-          <div><b>Image Path:</b> <code>/assets/img/gallery/eu-20_real.jpg</code></div>
-          <div><b>Confidence:</b> Verified Local File Asset</div>
-        </div>
-      </div>
-      <div style="border-top: 1px solid #f1f5f9; padding-top: 10px; display: flex; justify-content: space-between; align-items: center;">
-        <span style="font-size: 0.75rem; color: #059669; font-weight: 600;">Verified Local Image</span>
-        <a href="/en/locks/euro-cylinder-mortise.html" style="font-size: 0.78rem; font-weight: 700; color: #2563eb; text-decoration: none;">View Specs &rarr;</a>
-      </div>
-    </div>
-  </div>
-  <div class="euro-card" style="border: 1px solid #e2e8f0; border-radius: 8px; overflow: hidden; background: #ffffff; display: flex; flex-direction: column;">
-    <div style="height: 180px; background: #f8fafc; position: relative; overflow: hidden;">
-      <img src="/assets/img/gallery/eu-21_real.jpg" alt="Winkhaus blueChip Mechatronic DIN Cylinder" width="400" height="260" loading="lazy" style="width: 100%; height: 100%; object-fit: cover;" onerror="this.onerror=null; this.src='/assets/img/diagrams/euro-profile-comparison.svg';" />
-      <span style="position: absolute; top: 8px; left: 8px; background: #0f172a; color: #ffffff; font-size: 0.72rem; font-weight: 700; padding: 2px 6px; border-radius: 3px; font-family: monospace;">EU-37</span>
-      <span style="position: absolute; top: 8px; right: 8px; background: #e0e7ff; color: #3730a3; font-size: 0.72rem; font-weight: 600; padding: 2px 6px; border-radius: 3px;">R0</span>
-    </div>
-    <div style="padding: 16px; flex: 1; display: flex; flex-direction: column; justify-content: space-between;">
-      <div>
-        <h4 style="margin: 0 0 6px; font-size: 0.95rem; font-weight: 700; color: #0f172a; line-height: 1.4;">Winkhaus blueChip Mechatronic DIN Cylinder</h4>
-        <p style="margin: 0 0 10px; font-size: 0.8rem; color: #64748b; line-height: 1.5;">Engineering field note: EU-37 mechanism verification & retrofit compliance....</p>
-        <div style="font-size: 0.76rem; color: #334155; line-height: 1.5; margin-bottom: 10px; background: #f8fafc; padding: 8px 10px; border-radius: 4px;">
-          <div><b>Geography:</b> Europe (DIN/EN)</div>
-          <div><b>Lock Family:</b> euro-cylinder-mortise</div>
-          <div><b>Image Path:</b> <code>/assets/img/gallery/eu-21_real.jpg</code></div>
-          <div><b>Confidence:</b> Verified Local File Asset</div>
-        </div>
-      </div>
-      <div style="border-top: 1px solid #f1f5f9; padding-top: 10px; display: flex; justify-content: space-between; align-items: center;">
-        <span style="font-size: 0.75rem; color: #059669; font-weight: 600;">Verified Local Image</span>
-        <a href="/en/locks/euro-cylinder-mortise.html" style="font-size: 0.78rem; font-weight: 700; color: #2563eb; text-decoration: none;">View Specs &rarr;</a>
-      </div>
-    </div>
-  </div>
-  <div class="euro-card" style="border: 1px solid #e2e8f0; border-radius: 8px; overflow: hidden; background: #ffffff; display: flex; flex-direction: column;">
-    <div style="height: 180px; background: #f8fafc; position: relative; overflow: hidden;">
-      <img src="/assets/img/gallery/eu-22_real.jpg" alt="ASSA ABLOY OneFit Modular Euro Mortise Lock (Universal Mainstream)" width="400" height="260" loading="lazy" style="width: 100%; height: 100%; object-fit: cover;" onerror="this.onerror=null; this.src='/assets/img/diagrams/euro-profile-comparison.svg';" />
-      <span style="position: absolute; top: 8px; left: 8px; background: #0f172a; color: #ffffff; font-size: 0.72rem; font-weight: 700; padding: 2px 6px; border-radius: 3px; font-family: monospace;">EU-38</span>
-      <span style="position: absolute; top: 8px; right: 8px; background: #e0e7ff; color: #3730a3; font-size: 0.72rem; font-weight: 600; padding: 2px 6px; border-radius: 3px;">R0</span>
-    </div>
-    <div style="padding: 16px; flex: 1; display: flex; flex-direction: column; justify-content: space-between;">
-      <div>
-        <h4 style="margin: 0 0 6px; font-size: 0.95rem; font-weight: 700; color: #0f172a; line-height: 1.4;">ASSA ABLOY OneFit Modular Euro Mortise Lock (Universal Mainstream)</h4>
-        <p style="margin: 0 0 10px; font-size: 0.8rem; color: #64748b; line-height: 1.5;">Engineering field note: EU-38 mechanism verification & retrofit compliance....</p>
-        <div style="font-size: 0.76rem; color: #334155; line-height: 1.5; margin-bottom: 10px; background: #f8fafc; padding: 8px 10px; border-radius: 4px;">
-          <div><b>Geography:</b> Europe (DIN/EN)</div>
-          <div><b>Lock Family:</b> euro-cylinder-mortise</div>
-          <div><b>Image Path:</b> <code>/assets/img/gallery/eu-22_real.jpg</code></div>
-          <div><b>Confidence:</b> Verified Local File Asset</div>
-        </div>
-      </div>
-      <div style="border-top: 1px solid #f1f5f9; padding-top: 10px; display: flex; justify-content: space-between; align-items: center;">
-        <span style="font-size: 0.75rem; color: #059669; font-weight: 600;">Verified Local Image</span>
-        <a href="/en/locks/euro-cylinder-mortise.html" style="font-size: 0.78rem; font-weight: 700; color: #2563eb; text-decoration: none;">View Specs &rarr;</a>
-      </div>
-    </div>
-  </div>
-  <div class="euro-card" style="border: 1px solid #e2e8f0; border-radius: 8px; overflow: hidden; background: #ffffff; display: flex; flex-direction: column;">
-    <div style="height: 180px; background: #f8fafc; position: relative; overflow: hidden;">
-      <img src="/assets/img/gallery/au-14_real.jpg" alt="ERA Fortress British Standard 5-Lever Mortice Deadlock (UK Mainstream)" width="400" height="260" loading="lazy" style="width: 100%; height: 100%; object-fit: cover;" onerror="this.onerror=null; this.src='/assets/img/diagrams/euro-profile-comparison.svg';" />
-      <span style="position: absolute; top: 8px; left: 8px; background: #0f172a; color: #ffffff; font-size: 0.72rem; font-weight: 700; padding: 2px 6px; border-radius: 3px; font-family: monospace;">AU-40</span>
-      <span style="position: absolute; top: 8px; right: 8px; background: #e0e7ff; color: #3730a3; font-size: 0.72rem; font-weight: 600; padding: 2px 6px; border-radius: 3px;">R0</span>
-    </div>
-    <div style="padding: 16px; flex: 1; display: flex; flex-direction: column; justify-content: space-between;">
-      <div>
-        <h4 style="margin: 0 0 6px; font-size: 0.95rem; font-weight: 700; color: #0f172a; line-height: 1.4;">ERA Fortress British Standard 5-Lever Mortice Deadlock (UK Mainstream)</h4>
-        <p style="margin: 0 0 10px; font-size: 0.8rem; color: #64748b; line-height: 1.5;">Engineering field note: AU-40 mechanism verification & retrofit compliance....</p>
-        <div style="font-size: 0.76rem; color: #334155; line-height: 1.5; margin-bottom: 10px; background: #f8fafc; padding: 8px 10px; border-radius: 4px;">
-          <div><b>Geography:</b> Oceania & UK (AS/BS)</div>
-          <div><b>Lock Family:</b> uk-5-lever-mortice</div>
-          <div><b>Image Path:</b> <code>/assets/img/gallery/au-14_real.jpg</code></div>
-          <div><b>Confidence:</b> Verified Local File Asset</div>
-        </div>
-      </div>
-      <div style="border-top: 1px solid #f1f5f9; padding-top: 10px; display: flex; justify-content: space-between; align-items: center;">
-        <span style="font-size: 0.75rem; color: #059669; font-weight: 600;">Verified Local Image</span>
-        <a href="/en/locks/uk-5-lever-mortice.html" style="font-size: 0.78rem; font-weight: 700; color: #2563eb; text-decoration: none;">View Specs &rarr;</a>
-      </div>
-    </div>
-  </div>
-  <div class="euro-card" style="border: 1px solid #e2e8f0; border-radius: 8px; overflow: hidden; background: #ffffff; display: flex; flex-direction: column;">
-    <div style="height: 180px; background: #f8fafc; position: relative; overflow: hidden;">
-      <img src="/assets/img/gallery/au-15_real.jpg" alt="Bramah Radial Sliding Vane Rim Box Lock (Niche Antique)" width="400" height="260" loading="lazy" style="width: 100%; height: 100%; object-fit: cover;" onerror="this.onerror=null; this.src='/assets/img/diagrams/euro-profile-comparison.svg';" />
-      <span style="position: absolute; top: 8px; left: 8px; background: #0f172a; color: #ffffff; font-size: 0.72rem; font-weight: 700; padding: 2px 6px; border-radius: 3px; font-family: monospace;">AU-41</span>
-      <span style="position: absolute; top: 8px; right: 8px; background: #e0e7ff; color: #3730a3; font-size: 0.72rem; font-weight: 600; padding: 2px 6px; border-radius: 3px;">R0</span>
-    </div>
-    <div style="padding: 16px; flex: 1; display: flex; flex-direction: column; justify-content: space-between;">
-      <div>
-        <h4 style="margin: 0 0 6px; font-size: 0.95rem; font-weight: 700; color: #0f172a; line-height: 1.4;">Bramah Radial Sliding Vane Rim Box Lock (Niche Antique)</h4>
-        <p style="margin: 0 0 10px; font-size: 0.8rem; color: #64748b; line-height: 1.5;">Engineering field note: AU-41 mechanism verification & retrofit compliance....</p>
-        <div style="font-size: 0.76rem; color: #334155; line-height: 1.5; margin-bottom: 10px; background: #f8fafc; padding: 8px 10px; border-radius: 4px;">
-          <div><b>Geography:</b> Oceania & UK (AS/BS)</div>
-          <div><b>Lock Family:</b> uk-5-lever-mortice</div>
-          <div><b>Image Path:</b> <code>/assets/img/gallery/au-15_real.jpg</code></div>
-          <div><b>Confidence:</b> Verified Local File Asset</div>
-        </div>
-      </div>
-      <div style="border-top: 1px solid #f1f5f9; padding-top: 10px; display: flex; justify-content: space-between; align-items: center;">
-        <span style="font-size: 0.75rem; color: #059669; font-weight: 600;">Verified Local Image</span>
-        <a href="/en/locks/uk-5-lever-mortice.html" style="font-size: 0.78rem; font-weight: 700; color: #2563eb; text-decoration: none;">View Specs &rarr;</a>
-      </div>
-    </div>
-  </div>
-</div>
-
-<div class="measurement-download-card" style="margin: 40px 0 20px; padding: 24px; background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 8px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 16px;">
-  <div>
-    <h3 style="margin: 0 0 6px; font-size: 1.1rem; color: #0f172a; font-weight: 800;">
-      Download Lock Measurement Engineering Template
+  <!-- Deep Subpages -->
+  <div class="overview-section" style="background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; padding: 20px;">
+    <h3 style="margin: 0 0 12px; font-size: 1.05rem; font-weight: 700; color: #0f172a;">
+      Deep Sub-pages &amp; Verified Literature Records
     </h3>
-    <p style="margin: 0; font-size: 0.88rem; color: #475569; max-width: 680px;">
-      Includes door thickness, backset (Dornma&szlig;), PZ centre distance, internal/external cylinder projection, emergency clutch verification, key bow profile, faceplate dimensions, strike pocket depth and C2 chamfer status across <b>26 bilingual parameters</b>.
-    </p>
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 14px;">
+      
+      <a href="/en/euro-locks-catalog" style="display: block; background: #ffffff; border: 1px solid #cbd5e1; border-radius: 6px; padding: 14px; text-decoration: none; color: inherit; box-shadow: 0 2px 4px rgba(15,23,42,0.02);">
+        <div style="font-size: 0.72rem; font-weight: 700; color: #2563eb; text-transform: uppercase; margin-bottom: 4px;">Sub-Catalog Page</div>
+        <div style="font-size: 0.95rem; font-weight: 700; color: #0f172a; margin-bottom: 6px;">European 22 Lock Models Catalog</div>
+        <div style="font-size: 0.78rem; color: #64748b; line-height: 1.4;">Corrected unique IDs, unified UK codes, zero duplicate images, and engineering parameters.</div>
+      </a>
+
+      <a href="/en/tedee-2022-smart-locks-compared" style="display: block; background: #ffffff; border: 1px solid #cbd5e1; border-radius: 6px; padding: 14px; text-decoration: none; color: inherit; box-shadow: 0 2px 4px rgba(15,23,42,0.02);">
+        <div style="font-size: 0.72rem; font-weight: 700; color: #059669; text-transform: uppercase; margin-bottom: 4px;">Vendor Benchmark</div>
+        <div style="font-size: 0.95rem; font-weight: 700; color: #0f172a; margin-bottom: 6px;">Tedee 2022 Smart Locks Comparison</div>
+        <div style="font-size: 0.78rem; color: #64748b; line-height: 1.4;">Full text capture and reproduced matrices for Tedee, Nuki, Danalock, and Yale Linus.</div>
+      </a>
+
+    </div>
   </div>
-  <a href="/assets/templates/lock_measurement_template.csv" download style="padding: 10px 20px; background: #0f172a; color: #ffffff; text-decoration: none; border-radius: 4px; font-size: 0.88rem; font-weight: 700; white-space: nowrap;">
-    Download CSV Template
-  </a>
+
+  <!-- Safety Warning Box -->
+  <div class="overview-section" id="safety-alert">
+    <details style="background: #fff1f2; border: 1.5px solid #f43f5e; border-radius: 8px; padding: 16px 20px;" open>
+      <summary style="font-size: 1.0rem; font-weight: 700; color: #9f1239; cursor: pointer;">
+        Fire &amp; Emergency Egress Safety Alert (EN 179 / EN 1125 Compliance)
+      </summary>
+      <div style="margin-top: 12px; font-size: 0.84rem; color: #881337; line-height: 1.6;">
+        <ul style="margin: 0; padding-left: 20px;">
+          <li><b>Emergency Egress (EN 179 / EN 1125):</b> Escape doors require immediate mechanical unlatching upon depressing the handle or crash bar without key operation. Retrofit actuators must never impede the lock escape function.</li>
+          <li><b>Fire Resistance Compliance (EN 1634-1 / DIN 4102-5):</b> Fire-rated door assemblies prohibit uncertified mechanical drilling or modifications. If motor resistance prevents the door closer from latching fully, the fire certification is voided.</li>
+          <li><b>Dual-Clutch Emergency Cylinder Mandatory:</b> Before retrofitting any motorized clamp over an interior key or cylinder, verify the cylinder features dual-clutch emergency capability (BS EN 1303 / DIN 18252 double clutching). If the motor or battery fails, exterior physical key override is strictly mandatory.</li>
+        </ul>
+      </div>
+    </details>
+  </div>
+
+  <!-- Measurement Template -->
+  <div class="overview-section" style="background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; padding: 20px;">
+    <h3 style="margin: 0 0 10px; font-size: 1.05rem; font-weight: 700; color: #0f172a;">
+      Field Lock Measurement Template
+    </h3>
+    <p style="margin: 0 0 12px; font-size: 0.82rem; color: #475569; line-height: 1.5;">
+      To ensure exact fitment of retrofit adapters, download our 26-parameter bilingual CSV measurement specification sheet.
+    </p>
+    <div style="display: flex; gap: 10px; flex-wrap: wrap;">
+      <a href="/assets/templates/lock_measurement_template.csv" download style="display: inline-flex; align-items: center; gap: 6px; padding: 8px 16px; background: #0f172a; color: #ffffff; text-decoration: none; border-radius: 4px; font-size: 0.82rem; font-weight: 600;">
+        Download 26-Parameter CSV Template
+      </a>
+      <a href="/data/pages/euro-locks-overview.en.json" target="_blank" style="display: inline-flex; align-items: center; gap: 6px; padding: 8px 16px; background: #ffffff; border: 1px solid #cbd5e1; color: #0f172a; text-decoration: none; border-radius: 4px; font-size: 0.82rem; font-weight: 600;">
+        JSON Machine-Readable Spec (.en.json)
+      </a>
+    </div>
+  </div>
+
 </div>

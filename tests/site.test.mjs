@@ -113,7 +113,8 @@ for (const file of defaultFiles) {
     const url = m[1];
     if (/^(https?:|mailto:|data:|javascript:)/.test(url)) continue;
     const target = normalize(join(dirname(file), url));
-    if (!existsSync(target)) broken.push(`${rel} -> ${url}`);
+    const exists = existsSync(target) || existsSync(target + '.html') || existsSync(join(target, 'index.html'));
+    if (!exists) broken.push(`${rel} -> ${url}`);
   }
   const ids = new Set([...html.matchAll(/\sid="([^"]+)"/g)].map((m) => m[1]));
   for (const m of html.matchAll(/href="#([^"]+)"/g)) {

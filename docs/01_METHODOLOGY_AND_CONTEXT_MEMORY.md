@@ -413,3 +413,15 @@ GlobalLockSummary/
   - 美标 ANSI 配套监测扣（SDC MS 系列 1¼~1½ 英寸）仅厂商参考，不适用于欧洲；欧洲扣盒标“未获取，必须现场实测”；互链 C2 倒角规程；
   - EN 179 对应熟悉用户的紧急出口装置（防惊慌对应 EN 1125，待核分类）；EN 1303 与 DIN 18252 应急离合条款无正文时标“待核”；防火逃生统一提示“必须保留经认证的、可机械开启的逃生通道，改装前须取得门系统方批准”。
 - **全站构建级图片存在性守卫**：在 `build.mjs` 中接入 Image Asset Verification Guard，全站扫描 HTML 内所有本地 `<img src>` 路径，缺图立即阻断构建。
+
+### Rule 61: European Hardware Architecture Standard, Subpage Decomposition & URL Pretty Canonicalization
+
+1. **European Hardware Architecture 7-Core Portal Framework**:
+   - The European hardware overview (`/zh/euro-locks-overview`, `/en/euro-locks-overview`) strictly enforces an ultra-streamlined layout: (1) concise header, (2) 1:1 proportional cross-section schematic SVG, (3) 7 core lock portals (Euro Mortise, Euro Lift-to-lock, UK uPVC, UK 5-lever, Nordic Oval, Swiss Round Ø22mm, UK Oval/Rim), and (4) 7x5 design retrofit matrix.
+   - Heavy physical catalogs (22 items) are decoupled to `/zh/euro-locks-catalog` (`/en/euro-locks-catalog`); historical vendor comparisons are decoupled to `/zh/tedee-2022-smart-locks-compared` (`/en/tedee-2022-smart-locks-compared`).
+2. **Lock Families Expansion & Distinctions (17 Families vs 74 Gallery Items)**:
+   - Lock family categories expanded from 15 to 17 by officially integrating `nordic-oval-cylinder` and `swiss-round-cylinder`.
+   - Global catalog gallery items strictly maintain 74 entries (different statistical scope: 17 standardized lock families vs 74 discrete real-world hardware models).
+3. **Clean Pretty URL Standard Across Static Output**:
+   - All internal navigation anchors, sitemap.xml `<loc>`, canonical links, hreflang alternates, and llms.txt references strictly omit `.html` extension (aligning with Cloudflare Pages 308 redirect normalization rules).
+   - Machine-readable JSON mirrors are backed up at `/data/pages/euro-locks-overview.zh.json` and `.en.json`.

@@ -21,7 +21,9 @@
           },
           "add": {
             "euro-cylinder-mortise": 4,
-            "multipoint-upvc": 1
+            "multipoint-upvc": 1,
+            "nordic-oval-cylinder": 2,
+            "swiss-round-cylinder": 2
           }
         },
         {
@@ -209,7 +211,8 @@
           },
           "add": {
             "euro-cylinder-mortise": 6,
-            "multipoint-upvc": 1
+            "multipoint-upvc": 1,
+            "swiss-round-cylinder": 4
           }
         },
         {
@@ -220,7 +223,8 @@
           },
           "add": {
             "uk-oval-cylinder": 6,
-            "multipoint-upvc": 2
+            "multipoint-upvc": 2,
+            "nordic-oval-cylinder": 5
           }
         },
         {
@@ -331,7 +335,8 @@
           "add": {
             "us-bored-lever": 3,
             "rim-nightlatch": 2,
-            "au-deadlatch": 2
+            "au-deadlatch": 2,
+            "swiss-round-cylinder": 6
           }
         },
         {
@@ -419,7 +424,9 @@
             "euro-cylinder-mortise": 4,
             "sg-hdb-mortise": 2,
             "au-deadlatch": 2,
-            "rim-nightlatch": 1
+            "rim-nightlatch": 1,
+            "swiss-round-cylinder": 4,
+            "nordic-oval-cylinder": 4
           }
         },
         {

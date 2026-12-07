@@ -1,3 +1,7 @@
+function toPrettyUrl(str) {
+  if (!str) return str;
+  return str.replace(/(\/|^)index\.html$/, '$1').replace(/\.html$/, '');
+}
 /**
  * GlobalLockSummary build.
  *
@@ -120,13 +124,13 @@ function emitPage({ lang, slug, title, description, bodyHtml, breadcrumbs = [], 
   for (const diskPath of diskPaths) {
     const alternates = LANGS
       .filter((l) => existsFor(l, slug))
-      .map((l) => ({ lang: l, href: `/${dirUrl(l, slug)}`, path: dirUrl(l, slug) }));
+      .map((l) => ({ lang: l, href: toPrettyUrl(`/${dirUrl(l, slug)}`), path: dirUrl(l, slug) }));
 
     const html = layout({
       title: title.includes(site.name) ? title : `${title} · ${site.name}`,
       description,
       lang,
-      path: canonicalPath,
+      path: toPrettyUrl(canonicalPath),
       baseUrl: BASE_URL,
       site: { ...site, navigation: { [lang]: rewriteNav(site.navigation[lang], lang) } },
       body: bodyHtml,
@@ -1894,8 +1898,8 @@ function build() {
       lang: p.lang,
       slug: p.slug,
       path: p.path,
-      canonical: p.canonical,
-      url: `${BASE_URL}/${p.path}`
+      canonical: toPrettyUrl(p.canonical),
+      url: toPrettyUrl(`${BASE_URL}/${p.path}`)
     })),
   }, null, 2));
 
@@ -1905,10 +1909,11 @@ function build() {
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
 ${pagesMeta.map(({ lang, slug, path }) => {
     const otherLang = lang === 'en' ? 'zh' : 'en';
+    const cleanLoc = toPrettyUrl(`${BASE_URL}/${path}`);
     const alt = existsFor(otherLang, slug)
-      ? `\n    <xhtml:link rel="alternate" hreflang="${otherLang}" href="${BASE_URL}/${urlFor(otherLang, slug)}"/>`
+      ? `\n    <xhtml:link rel="alternate" hreflang="${otherLang}" href="${toPrettyUrl(`${BASE_URL}/${urlFor(otherLang, slug)}`)}"/>`
       : '';
-    return `  <url>\n    <loc>${BASE_URL}/${path}</loc>${alt}\n    <lastmod>${BUILD_DATE}</lastmod>\n  </url>`;
+    return `  <url>\n    <loc>${cleanLoc}</loc>${alt}\n    <lastmod>${BUILD_DATE}</lastmod>\n  </url>`;
   }).join('\n')}
 </urlset>
 `);
@@ -1946,6 +1951,16 @@ Sitemap: ${BASE_URL}/sitemap.xml
     cpSync(join(ROOT, 'docs'), join(OUT, 'docs'), { recursive: true });
   }
   if (existsSync(join(ROOT, 'public'))) cpSync(join(ROOT, 'public'), OUT, { recursive: true });
+
+  // Copy content/data/pages to _site/data/pages for machine-readable JSON mirrors
+  const pagesDataSrc = join(CONTENT, 'data', 'pages');
+  const pagesDataDst = join(OUT, 'data', 'pages');
+  if (existsSync(pagesDataSrc)) {
+    mkdirSync(pagesDataDst, { recursive: true });
+    for (const f of readdirSync(pagesDataSrc)) {
+      writeFileSync(join(pagesDataDst, f), readFileSync(join(pagesDataSrc, f)));
+    }
+  }
 
   // Privacy guard: Ensure internal docs and downloadable raw specifications are never published
   for (const relPath of PRIVATE_PUBLISH_PATHS) {
@@ -2019,30 +2034,40 @@ function buildLlmsTxt() {
     'measure.html': lang === 'zh' ? '测量' : 'Measure',
     'photo.html': lang === 'zh' ? '拍照量尺寸' : 'Photo measuring',
     'euro-locks-overview.html': lang === 'zh' ? '欧洲锁型统计与图片总览' : 'European Locks Overview & Statistics',
+    'euro-locks-catalog.html': lang === 'zh' ? '欧洲 22 款实物锁型实拍图谱' : 'European 22 Physical Lock Models Catalog',
+    'tedee-2022-smart-locks-compared.html': lang === 'zh' ? 'Tedee 2022 智能锁对比整理' : 'Tedee 2022 Smart Locks Comparison Matrix',
   };
-  for (const slug of ['identify.html', 'measure.html', 'photo.html', 'euro-locks-overview.html']) {
-    if (existsFor(lang, slug)) L.push(`- [${entryLabels[slug]}](/${urlFor(lang, slug)}): ${lang === 'zh' ? '欧洲锁型实拍图谱、1:1 剖面图与尺寸兼容矩阵' : 'European lock catalog, proportional schematics and compatibility matrix'}`);
+  for (const slug of ['identify.html', 'measure.html', 'photo.html', 'euro-locks-overview.html', 'euro-locks-catalog.html', 'tedee-2022-smart-locks-compared.html']) {
+    if (existsFor(lang, slug)) {
+      const prettyPath = toPrettyUrl(`/${urlFor(lang, slug)}`);
+      L.push(`- [${entryLabels[slug]}](${prettyPath}): ${lang === 'zh' ? '欧洲锁型实拍图谱、1:1 剖面图与尺寸兼容矩阵' : 'European lock catalog, proportional schematics and compatibility matrix'}`);
+    }
+  }
+  if (lang === 'zh') {
+    L.push('- [欧洲锁型总览 JSON 数据镜像](/data/pages/euro-locks-overview.zh.json): 标题大纲、核心入口、设计矩阵、图片清单与来源规范');
+  } else {
+    L.push('- [European Locks Overview JSON Mirror](/data/pages/euro-locks-overview.en.json): Machine-readable outline, design matrix, images, and literature citations');
   }
   L.push('');
   L.push(lang === 'zh' ? '## 改造设计' : '## Retrofit design');
-  if (existsFor(lang, 'retrofit.html')) L.push(`- [改造架构对照](/${urlFor(lang, 'retrofit.html')}): 七种架构、适配件与设计目标值`);
+  if (existsFor(lang, 'retrofit.html')) L.push(`- [改造架构对照](${toPrettyUrl(`/${urlFor(lang, 'retrofit.html')}`)}): 七种架构、适配件与设计目标值`);
   for (const a of architecturesDoc.architectures) {
     const name = t(terms.architecture, a.id, lang);
     const desc = (a.principle[lang] || a.principle.en).slice(0, 120);
-    L.push(`- [${name}](/${urlFor(lang, `retrofit/${a.id}.html`)}): ${desc}`);
+    L.push(`- [${name}](${toPrettyUrl(`/${urlFor(lang, `retrofit/${a.id}.html`)}`)}): ${desc}`);
   }
   L.push('');
   L.push(lang === 'zh' ? '## 锁型库' : '## Lock families');
   for (const f of families) {
     const name = f.title[lang] || f.title.en;
     const desc = (f.summary[lang] || f.summary.en).slice(0, 140);
-    L.push(`- [${name}](/${urlFor(lang, `locks/${f.id}.html`)}): ${desc}`);
+    L.push(`- [${name}](${toPrettyUrl(`/${urlFor(lang, `locks/${f.id}.html`)}`)}): ${desc}`);
   }
   L.push('');
   L.push(lang === 'zh' ? '## 标准' : '## Standards');
   for (const s of standardsDoc.standards) {
     const title = s.title[lang] || s.title.en;
-    L.push(`- [${s.code}](/${urlFor(lang, `standards/${s.id}.html`)}): ${title}${s.status === 'needs-review' ? (lang === 'zh' ? '（待核对）' : ' (needs review)') : ''}`);
+    L.push(`- [${s.code}](${toPrettyUrl(`/${urlFor(lang, `standards/${s.id}.html`)}`)}): ${title}${s.status === 'needs-review' ? (lang === 'zh' ? '（待核对）' : ' (needs review)') : ''}`);
   }
   L.push('');
   L.push(lang === 'zh' ? '## 机器可读' : '## Machine-readable');
@@ -2054,7 +2079,7 @@ function buildLlmsTxt() {
   L.push(`- [锁型数据索引](/data/catalog.json): 数据文件每个锁族一个 JSON`);
   L.push('');
   L.push(lang === 'zh'
-    ? `其他语言: [English](/en/index.html) — the same content, in English.`
+    ? `其他语言: [English](/en/) — the same content, in English.`
     : `Other languages: [中文](/${other === 'zh' ? 'zh/index.html' : 'index.html'}) — 同一站点的中文版本。`);
   L.push('');
   return L.join('\n');

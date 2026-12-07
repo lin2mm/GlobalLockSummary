@@ -526,3 +526,12 @@ ca78f30 style(gallery): display Chinese title on row 1 with prominent typography
   - 写入 `sitemap.xml`、`llms.txt` 与 `data/catalog.json#pagesIndex`；
 - **编制复核清单**：
   - 新增 `docs/11_UNVERIFIED_ITEMS_AND_FIELD_PENDING_LIST.md` 供人工持续跟进复核。
+
+### Milestone 2026-12-07: European Overview Streamlining, Subpages Decoupling & Lock Families Expansion (17 Families)
+- **Status**: Completed & Verified
+- **Scope**:
+  1. Streamlined `/zh/euro-locks-overview` and `/en/euro-locks-overview`: First screen shows 1-sentence intro, literature-based 1:1 cross-section schematic SVG, and 4 primary core portals; safety warnings moved to bottom collapsible details.
+  2. Subpage Decoupling: Created `/zh/euro-locks-catalog` (and `/en/`) with 22 normalized physical models (eliminated duplicate IDs EU-37/EU-38, removed AU-39, unified UK codes, zero duplicate images, placeholder fallback); created `/zh/tedee-2022-smart-locks-compared` (and `/en/`) with Tedee 2022 captured text and reproduced plain-text matrices.
+  3. Integrated 2 New Lock Families: `nordic-oval-cylinder` and `swiss-round-cylinder` (total lock families expanded to 17; gallery items maintained at 74).
+  4. URL Pretty Canonicalization: Clean URLs without `.html` in sitemap.xml, canonical, hreflang, and llms.txt.
+  5. JSON Mirrors: Emitted `/data/pages/euro-locks-overview.zh.json` and `.en.json`.

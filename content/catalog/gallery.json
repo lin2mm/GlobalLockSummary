@@ -9628,7 +9628,7 @@
     "gtmNotesEn": "Standard residential installation base; prioritize non-destructive retrofit adapters."
   },
   {
-    "id": "EU-37",
+    "id": "EU-29",
     "candidateId": "abus_bravus_high_security_euro_cylinder",
     "familyId": "euro-cylinder-mortise",
     "title": {
@@ -9637,9 +9637,9 @@
     },
     "region": "Continental Europe (DIN 18252)",
     "regionCode": "europe5",
-    "image": "/assets/img/hero/hero-europe-eurocylinder.jpg",
-    "sceneImage": "/assets/img/hero/hero-europe-eurocylinder.jpg",
-    "productImage": "/assets/img/hero/hero-europe-eurocylinder.jpg",
+    "image": "/assets/img/ui/no-photo.svg",
+    "sceneImage": "/assets/img/ui/no-photo.svg",
+    "productImage": "/assets/img/ui/no-photo.svg",
     "features": "带专利波浪槽与双向应急离合认证；外突长度标准 3-5mm，Nuki/Linus 夹紧底座直接匹配。",
     "photoType": "High Security Euro Cylinder",
     "sourceUrl": "https://www.abus.com",
@@ -9860,7 +9860,7 @@
     "gtmNotesEn": "Standard residential installation base; prioritize non-destructive retrofit adapters."
   },
   {
-    "id": "EU-38",
+    "id": "EU-30",
     "candidateId": "evva_ics_modular_cylinder",
     "familyId": "euro-cylinder-mortise",
     "title": {
@@ -9869,9 +9869,9 @@
     },
     "region": "Continental Europe (Austria / Germany)",
     "regionCode": "europe5",
-    "image": "/assets/img/hero/hero-europe-eurocylinder.jpg",
-    "sceneImage": "/assets/img/hero/hero-europe-eurocylinder.jpg",
-    "productImage": "/assets/img/hero/hero-europe-eurocylinder.jpg",
+    "image": "/assets/img/ui/no-photo.svg",
+    "sceneImage": "/assets/img/ui/no-photo.svg",
+    "productImage": "/assets/img/ui/no-photo.svg",
     "features": "无弹簧无卡阻滑动曲线槽结构；旋转顺滑度极高（阻力 ≤0.2 N·m），极利于电池寿命优化。",
     "photoType": "Slider Curve Cylinder",
     "sourceUrl": "https://www.evva.com",
@@ -10092,7 +10092,7 @@
     "gtmNotesEn": "Standard residential installation base; prioritize non-destructive retrofit adapters."
   },
   {
-    "id": "EU-39",
+    "id": "EU-31",
     "candidateId": "bricard_chifral_french_euro_mortise",
     "familyId": "euro-cylinder-mortise",
     "title": {
@@ -10101,9 +10101,9 @@
     },
     "region": "Continental Europe (France / Belgium)",
     "regionCode": "europe5",
-    "image": "/assets/img/hero/hero-europe-eurocylinder.jpg",
-    "sceneImage": "/assets/img/hero/hero-europe-eurocylinder.jpg",
-    "productImage": "/assets/img/hero/hero-europe-eurocylinder.jpg",
+    "image": "/assets/img/ui/no-photo.svg",
+    "sceneImage": "/assets/img/ui/no-photo.svg",
+    "productImage": "/assets/img/ui/no-photo.svg",
     "features": "法国标准背距 Axe 50mm，中心距 Entraxe 70mm；面板为法标圆角 20x240mm。",
     "photoType": "French Standard Mortise",
     "sourceUrl": "https://www.bricard.com",
@@ -10324,7 +10324,7 @@
     "gtmNotesEn": "Standard residential installation base; prioritize non-destructive retrofit adapters."
   },
   {
-    "id": "EU-40",
+    "id": "EU-32",
     "candidateId": "iseo_electa_narrow_stile_mortise",
     "familyId": "euro-cylinder-mortise",
     "title": {
@@ -10556,7 +10556,7 @@
     "gtmNotesEn": "Standard residential installation base; prioritize non-destructive retrofit adapters."
   },
   {
-    "id": "AU-41",
+    "id": "AU-19",
     "candidateId": "gainsborough_trilock_contemporary",
     "familyId": "us-mortise",
     "title": {
@@ -10777,7 +10777,7 @@
     "gtmNotesEn": "Standard residential installation base; prioritize non-destructive retrofit adapters."
   },
   {
-    "id": "UK-42",
+    "id": "UK-01",
     "candidateId": "chubb_3g110_deadlock_bs3621",
     "familyId": "uk-5-lever-mortice",
     "title": {
@@ -12314,7 +12314,7 @@
     "gtmNotesEn": "Standard residential installation base; prioritize non-destructive retrofit adapters."
   },
   {
-    "id": "US-31",
+    "id": "US-37",
     "candidateId": "us_arrow_deadbolt_d_series",
     "familyId": "us-deadbolt",
     "title": {
@@ -12517,7 +12517,7 @@
     "featuresEn": "Engineering field note: US-31 mechanism verification & retrofit compliance."
   },
   {
-    "id": "US-32",
+    "id": "US-38",
     "candidateId": "us_corbin_russwin_mortise_ml2000",
     "familyId": "us-mortise",
     "title": {
@@ -12527,7 +12527,7 @@
     "region": "North America (ANSI/BHMA)",
     "regionCode": "na",
     "block": "na",
-    "image": "/assets/img/gallery/us-schlage-l9000_real.jpg",
+    "image": "/assets/img/ui/no-photo.svg",
     "features": "主要观察：美标 ANSI A156.13 1级高安防重型插芯/高强度弹簧；主要风险：下压阻力大；最低验证：5次复验。",
     "tierClass": "Mainstream",
     "tierBadge": {
@@ -12542,8 +12542,8 @@
       "visualClarity": "4K/HD Real Photo",
       "estimatedCtrWeight": "0.86"
     },
-    "sceneImage": "/assets/img/gallery/us-schlage-l9000_real.jpg",
-    "productImage": "/assets/img/gallery/us-schlage-l9000_real.jpg",
+    "sceneImage": "/assets/img/ui/no-photo.svg",
+    "productImage": "/assets/img/ui/no-photo.svg",
     "installationGuide": {
       "schematic": "/assets/img/gallery/us-schlage-l9000_real.jpg",
       "hasSchematic": false,
@@ -12720,7 +12720,7 @@
     "featuresEn": "Engineering field note: US-32 mechanism verification & retrofit compliance."
   },
   {
-    "id": "US-33",
+    "id": "US-39",
     "candidateId": "us_sargent_8200_mortise",
     "familyId": "us-mortise",
     "title": {
@@ -12730,7 +12730,7 @@
     "region": "North America (ANSI/BHMA)",
     "regionCode": "na",
     "block": "na",
-    "image": "/assets/img/gallery/us-schlage-l9000_real.jpg",
+    "image": "/assets/img/ui/no-photo.svg",
     "features": "主要观察：锻造黄铜面板/双向执手回弹；主要风险：锁芯螺纹间隙；最低验证：3次开合测试。",
     "tierClass": "Mainstream",
     "tierBadge": {
@@ -12745,8 +12745,8 @@
       "visualClarity": "4K/HD Real Photo",
       "estimatedCtrWeight": "0.86"
     },
-    "sceneImage": "/assets/img/gallery/us-schlage-l9000_real.jpg",
-    "productImage": "/assets/img/gallery/us-schlage-l9000_real.jpg",
+    "sceneImage": "/assets/img/ui/no-photo.svg",
+    "productImage": "/assets/img/ui/no-photo.svg",
     "installationGuide": {
       "schematic": "/assets/img/gallery/us-schlage-l9000_real.jpg",
       "hasSchematic": false,
@@ -12923,7 +12923,7 @@
     "featuresEn": "Engineering field note: US-33 mechanism verification & retrofit compliance."
   },
   {
-    "id": "US-34",
+    "id": "US-40",
     "candidateId": "us_jimmy_proof_deadlock_segal",
     "familyId": "us-deadbolt",
     "title": {
@@ -13136,7 +13136,7 @@
     "region": "Europe (DIN/EN)",
     "regionCode": "eu",
     "block": "europe5",
-    "image": "/assets/img/gallery/eu-19_real.jpg",
+    "image": "/assets/img/ui/no-photo.svg",
     "features": "主要观察：无弹珠旋转盘式结构/钥匙头部极其粗厚；主要风险：改装马达夹持抓手无法塞入；最低验证：夹爪同心度测试。",
     "tierClass": "Niche",
     "tierBadge": {
@@ -13151,8 +13151,8 @@
       "visualClarity": "4K/HD Real Photo",
       "estimatedCtrWeight": "0.86"
     },
-    "sceneImage": "/assets/img/gallery/eu-19_real.jpg",
-    "productImage": "/assets/img/gallery/eu-19_real.jpg",
+    "sceneImage": "/assets/img/ui/no-photo.svg",
+    "productImage": "/assets/img/ui/no-photo.svg",
     "installationGuide": {
       "schematic": "/assets/img/gallery/eu-19_real.jpg",
       "hasSchematic": false,
@@ -13350,7 +13350,7 @@
     "region": "Europe (DIN/EN)",
     "regionCode": "eu",
     "block": "europe5",
-    "image": "/assets/img/gallery/eu-20_real.jpg",
+    "image": "/assets/img/ui/no-photo.svg",
     "features": "主要观察：非标准圆柱形截面 (Non-DIN Round Body)；主要风险：欧标水滴底板完全不兼容；最低验证：专用转接法兰适配。",
     "tierClass": "Niche",
     "tierBadge": {
@@ -13365,8 +13365,8 @@
       "visualClarity": "4K/HD Real Photo",
       "estimatedCtrWeight": "0.86"
     },
-    "sceneImage": "/assets/img/gallery/eu-20_real.jpg",
-    "productImage": "/assets/img/gallery/eu-20_real.jpg",
+    "sceneImage": "/assets/img/ui/no-photo.svg",
+    "productImage": "/assets/img/ui/no-photo.svg",
     "installationGuide": {
       "schematic": "/assets/img/gallery/eu-20_real.jpg",
       "hasSchematic": false,
@@ -13564,7 +13564,7 @@
     "region": "Europe (DIN/EN)",
     "regionCode": "eu",
     "block": "europe5",
-    "image": "/assets/img/gallery/eu-21_real.jpg",
+    "image": "/assets/img/ui/no-photo.svg",
     "features": "主要观察：标准 DIN 18252 葫芦形/内置感应芯片；主要风险：钥匙柄厚度干涉；最低验证：3次插拔感应测试。",
     "tierClass": "Mainstream",
     "tierBadge": {
@@ -13579,8 +13579,8 @@
       "visualClarity": "4K/HD Real Photo",
       "estimatedCtrWeight": "0.86"
     },
-    "sceneImage": "/assets/img/gallery/eu-21_real.jpg",
-    "productImage": "/assets/img/gallery/eu-21_real.jpg",
+    "sceneImage": "/assets/img/ui/no-photo.svg",
+    "productImage": "/assets/img/ui/no-photo.svg",
     "installationGuide": {
       "schematic": "/assets/img/gallery/eu-21_real.jpg",
       "hasSchematic": false,
@@ -13778,7 +13778,7 @@
     "region": "Europe (DIN/EN)",
     "regionCode": "eu",
     "block": "europe5",
-    "image": "/assets/img/gallery/eu-22_real.jpg",
+    "image": "/assets/img/ui/no-photo.svg",
     "features": "主要观察：DIN 18251 规格/可换面板与可调左右开向；主要风险：锁体沉深 85mm；最低验证：5次手柄回弹测试。",
     "tierClass": "Mainstream",
     "tierBadge": {
@@ -13793,8 +13793,8 @@
       "visualClarity": "4K/HD Real Photo",
       "estimatedCtrWeight": "0.86"
     },
-    "sceneImage": "/assets/img/gallery/eu-22_real.jpg",
-    "productImage": "/assets/img/gallery/eu-22_real.jpg",
+    "sceneImage": "/assets/img/ui/no-photo.svg",
+    "productImage": "/assets/img/ui/no-photo.svg",
     "installationGuide": {
       "schematic": "/assets/img/gallery/eu-22_real.jpg",
       "hasSchematic": false,
@@ -13982,17 +13982,17 @@
     "featuresEn": "Engineering field note: EU-38 mechanism verification & retrofit compliance."
   },
   {
-    "id": "AU-39",
+    "id": "UK-02",
     "candidateId": "au_lane_security_deadbolt",
-    "familyId": "au-deadlatch",
+    "familyId": "uk-5-lever-mortice",
     "title": {
-      "zh": "Lane Security 澳式圆盘死锁 (零售主流)",
-      "en": "Lane Security Round Rose Deadbolt (Australian Mainstream)"
+      "zh": "Yale 经典英标 5 拨杆插芯防盗锁 (BS 3621 认证)",
+      "en": "Yale Classic British Standard 5-Lever Mortice Deadlock (BS 3621)"
     },
-    "region": "Oceania & UK (AS/BS)",
+    "region": "United Kingdom (BS 3621)",
     "regionCode": "oc",
     "block": "uk-anz",
-    "image": "/assets/img/gallery/au-11_real.jpg",
+    "image": "/assets/img/ui/no-photo.svg",
     "features": "主要观察：Bunnings 澳洲最普及零售死锁/60mm背距；主要风险：扁平尾轴打滑；最低验证：开合各3次。",
     "tierClass": "Mainstream",
     "tierBadge": {
@@ -14007,8 +14007,8 @@
       "visualClarity": "4K/HD Real Photo",
       "estimatedCtrWeight": "0.86"
     },
-    "sceneImage": "/assets/img/gallery/au-11_real.jpg",
-    "productImage": "/assets/img/gallery/au-11_real.jpg",
+    "sceneImage": "/assets/img/ui/no-photo.svg",
+    "productImage": "/assets/img/ui/no-photo.svg",
     "installationGuide": {
       "schematic": "/assets/img/gallery/au-11_real.jpg",
       "hasSchematic": false,
@@ -14185,17 +14185,17 @@
     "featuresEn": "Engineering field note: AU-39 mechanism verification & retrofit compliance."
   },
   {
-    "id": "AU-40",
+    "id": "UK-03",
     "candidateId": "uk_era_fortress_5_lever_deadlock",
     "familyId": "uk-5-lever-mortice",
     "title": {
       "zh": "ERA Fortress 经典五杠重型防盗插芯锁 (英式主流标杆)",
       "en": "ERA Fortress British Standard 5-Lever Mortice Deadlock (UK Mainstream)"
     },
-    "region": "Oceania & UK (AS/BS)",
+    "region": "United Kingdom (BS 3621)",
     "regionCode": "uk",
     "block": "uk-anz",
-    "image": "/assets/img/gallery/au-14_real.jpg",
+    "image": "/assets/img/ui/no-photo.svg",
     "features": "主要观察：BS 3621:2017 认证/纯机械杠杆片机构；主要风险：无旋钮直接驱动，需原厂替换；最低验证：机械钥匙双向转动测试。",
     "tierClass": "Mainstream",
     "tierBadge": {
@@ -14210,8 +14210,8 @@
       "visualClarity": "4K/HD Real Photo",
       "estimatedCtrWeight": "0.86"
     },
-    "sceneImage": "/assets/img/gallery/au-14_real.jpg",
-    "productImage": "/assets/img/gallery/au-14_real.jpg",
+    "sceneImage": "/assets/img/ui/no-photo.svg",
+    "productImage": "/assets/img/ui/no-photo.svg",
     "installationGuide": {
       "schematic": "/assets/img/gallery/au-14_real.jpg",
       "hasSchematic": false,
@@ -14388,17 +14388,17 @@
     "featuresEn": "Engineering field note: AU-40 mechanism verification & retrofit compliance."
   },
   {
-    "id": "AU-41",
+    "id": "UK-04",
     "candidateId": "uk_bramah_round_key_box_lock",
     "familyId": "uk-5-lever-mortice",
     "title": {
       "zh": "Bramah 英国百年小众管状叶片箱体锁 (英伦古董小众)",
       "en": "Bramah Radial Sliding Vane Rim Box Lock (Niche Antique)"
     },
-    "region": "Oceania & UK (AS/BS)",
+    "region": "United Kingdom (BS 3621)",
     "regionCode": "uk",
     "block": "uk-anz",
-    "image": "/assets/img/gallery/au-15_real.jpg",
+    "image": "/assets/img/ui/no-photo.svg",
     "features": "主要观察：辐射滑动叶片/极罕见管状钥匙孔；主要风险：现代加装锁完全无法识别；最低验证：手工定制传动头。",
     "tierClass": "Niche",
     "tierBadge": {
@@ -14413,8 +14413,8 @@
       "visualClarity": "4K/HD Real Photo",
       "estimatedCtrWeight": "0.86"
     },
-    "sceneImage": "/assets/img/gallery/au-15_real.jpg",
-    "productImage": "/assets/img/gallery/au-15_real.jpg",
+    "sceneImage": "/assets/img/ui/no-photo.svg",
+    "productImage": "/assets/img/ui/no-photo.svg",
     "installationGuide": {
       "schematic": "/assets/img/gallery/au-15_real.jpg",
       "hasSchematic": false,
@@ -14993,7 +14993,7 @@
     "featuresEn": "Engineering field note: SG-43 mechanism verification & retrofit compliance."
   },
   {
-    "id": "SG-44",
+    "id": "SG-45",
     "candidateId": "kr_milre_rim_sub_lock",
     "familyId": "jp-miwa-case",
     "title": {
@@ -15194,7 +15194,7 @@
     "featuresEn": "Engineering field note: SG-44 mechanism verification & retrofit compliance."
   },
   {
-    "id": "LA-45",
+    "id": "LA-49",
     "candidateId": "la_stam_fechadura_externa_55",
     "familyId": "in-mortise-rim",
     "title": {
@@ -15395,7 +15395,7 @@
     "featuresEn": "Engineering field note: LA-45 mechanism verification & retrofit compliance."
   },
   {
-    "id": "LA-46",
+    "id": "LA-50",
     "candidateId": "la_papaiz_antique_warded_lock",
     "familyId": "in-mortise-rim",
     "title": {

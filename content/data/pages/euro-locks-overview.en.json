@@ -1,0 +1,171 @@
+{
+  "title": "European Locks Technical Overview & Compatibility Matrix",
+  "description": "Statistical market distribution, verified photo gallery and retrofit compatibility matrix for European locks, including Euro DIN profile, multipoint locks, Swiss round, and Nordic specifications.",
+  "outline": [
+    {
+      "level": "h1",
+      "title": "European Locks Overview & Specifications"
+    },
+    {
+      "level": "h2",
+      "title": "European Cylinder Cross-Section Comparison (Literature Based)"
+    },
+    {
+      "level": "h2",
+      "title": "Top 7 European Lock Families"
+    },
+    {
+      "level": "h2",
+      "title": "European Hardware Retrofit Engineering Matrix"
+    },
+    {
+      "level": "h3",
+      "title": "Deep Sub-pages & Verified Literature Records"
+    },
+    {
+      "level": "details",
+      "title": "Fire & Emergency Egress Safety Alert (EN 179 / EN 1125 Compliance)"
+    },
+    {
+      "level": "h3",
+      "title": "Field Lock Measurement Template"
+    }
+  ],
+  "corePortals": [
+    {
+      "id": "euro-cylinder-mortise",
+      "name": "Euro Profile Single Mortise",
+      "url": "/en/locks/euro-cylinder-mortise"
+    },
+    {
+      "id": "multipoint-upvc",
+      "name": "Euro Profile Multipoint Lock",
+      "url": "/en/locks/multipoint-upvc"
+    },
+    {
+      "id": "uk-multipoint",
+      "name": "UK uPVC & Composite Multipoint",
+      "url": "/en/locks/multipoint-upvc"
+    },
+    {
+      "id": "uk-5-lever-mortice",
+      "name": "UK 5-Lever Mortice Lock",
+      "url": "/en/locks/uk-5-lever-mortice"
+    },
+    {
+      "id": "nordic-oval-cylinder",
+      "name": "Nordic Oval Cylinder",
+      "url": "/en/locks/nordic-oval-cylinder"
+    },
+    {
+      "id": "swiss-round-cylinder",
+      "name": "Swiss Round Profile (RZ 22mm)",
+      "url": "/en/locks/swiss-round-cylinder"
+    },
+    {
+      "id": "uk-oval-cylinder",
+      "name": "UK Oval Cylinder & Nightlatch",
+      "url": "/en/locks/uk-oval-cylinder"
+    }
+  ],
+  "designMatrix": [
+    {
+      "family": "1. Euro DIN Profile Single Mortise",
+      "retrofitInterface": "Clamps onto protruding cylinder body or key/turnpiece; dual clutch required",
+      "requiredTorque": "1.2 N.m minimum (EN 1303 specifies max 1.5 N.m operating torque)",
+      "handleLiftRequired": false,
+      "strikePocketCheck": "Depth 20mm min; verify complete deadbolt throw"
+    },
+    {
+      "family": "2. Euro Profile Multipoint Lock",
+      "retrofitInterface": "Internal motor unit rotates key/thumbturn to lock cam only",
+      "requiredTorque": "1.5 N.m minimum (to overcome multi-point linkage binding)",
+      "handleLiftRequired": true,
+      "strikePocketCheck": "Main pocket 20mm; aux pockets 15mm"
+    },
+    {
+      "family": "3. UK uPVC & Composite Multipoint",
+      "retrofitInterface": "92mm PZ escutcheon plate; motor attaches via extended backplate",
+      "requiredTorque": "1.5 N.m minimum (to overcome weatherseal resistance)",
+      "handleLiftRequired": true,
+      "strikePocketCheck": "Verify zero sagging in top/bottom roller pockets"
+    },
+    {
+      "family": "4. UK 5-Lever Mortice Lock",
+      "retrofitInterface": "No exposed cylinder; add-on clamp motor incompatible; requires full replacement",
+      "requiredTorque": "2.0 N.m minimum (heavy lever spring pack)",
+      "handleLiftRequired": false,
+      "strikePocketCheck": "Heavy timber box pocket depth 22mm min"
+    },
+    {
+      "family": "5. Nordic Oval Cylinder",
+      "retrofitInterface": "Dual through-bolts secure dedicated baseplate; connects to tailpiece",
+      "requiredTorque": "1.2 N.m minimum (tailpiece rotation torque)",
+      "handleLiftRequired": false,
+      "strikePocketCheck": "Pocket depth 20mm min; smooth strike chamfer"
+    },
+    {
+      "family": "6. Swiss Round Profile (RZ 22mm)",
+      "retrofitInterface": "Specialized 22mm collar clamp ring; or modular replacement cylinder",
+      "requiredTorque": "1.2 N.m minimum (Swiss round frictional torque)",
+      "handleLiftRequired": false,
+      "strikePocketCheck": "Pocket depth 20mm min; Swiss 78mm PZ case"
+    },
+    {
+      "family": "7. UK Oval Cylinder & Nightlatch",
+      "retrofitInterface": "UK oval adapter flange; rim lock motor couples to surface thumbturn",
+      "requiredTorque": "1.5 N.m minimum (heavy internal rim spring)",
+      "handleLiftRequired": false,
+      "strikePocketCheck": "Rim strike clearance 3mm min for deadlatch pin"
+    }
+  ],
+  "images": [
+    {
+      "src": "/assets/img/diagrams/euro-profile-comparison.svg",
+      "alt": "European cylinder cross section comparison",
+      "type": "schematic_svg"
+    },
+    {
+      "src": "/assets/img/gallery/eu-19_real.jpg",
+      "alt": "Euro cylinder mortise lock",
+      "type": "real_photo"
+    },
+    {
+      "src": "/assets/img/gallery/eu-23_real.webp",
+      "alt": "Euro multipoint lock",
+      "type": "real_photo"
+    },
+    {
+      "src": "/assets/img/gallery/eu-24_real.webp",
+      "alt": "UK 5-lever mortice lock",
+      "type": "real_photo"
+    },
+    {
+      "src": "/assets/img/ui/no-photo.svg",
+      "alt": "No photo available placeholder",
+      "type": "ui_placeholder"
+    }
+  ],
+  "sources": [
+    {
+      "name": "DIN 18252:2018-05",
+      "desc": "Profilzylinder für Türschlösser (Euro-profile cylinders for locks)"
+    },
+    {
+      "name": "EN 1303:2015",
+      "desc": "Building hardware - Cylinders for locks - Requirements and test methods"
+    },
+    {
+      "name": "EN 179 / EN 1125",
+      "desc": "Emergency exit devices & Panic exit devices operated by a horizontal bar"
+    },
+    {
+      "name": "SimonsVoss 3061 Data Sheet",
+      "desc": "Digital Cylinder Scandinavian Oval specification"
+    },
+    {
+      "name": "ASSA ABLOY / KESO 8000 Omega2",
+      "desc": "Swiss round 22mm cylinder dimensions"
+    }
+  ]
+}
