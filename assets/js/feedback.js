@@ -19,6 +19,11 @@
       if (callback) callback(runtimeConfig);
       return;
     }
+    if (typeof fetch === 'undefined') {
+      runtimeConfig.loaded = true;
+      if (callback) callback(runtimeConfig);
+      return;
+    }
     fetch('/api/feedback-config')
       .then(function (res) { return res.ok ? res.json() : {}; })
       .then(function (data) {
@@ -31,6 +36,17 @@
         runtimeConfig.loaded = true;
         if (callback) callback(runtimeConfig);
       });
+  }
+
+  function issueUrl(issuesUrl, title, pagePath, category, message, contact) {
+    var body = [
+      'Page: ' + pagePath,
+      'Category: ' + category,
+      contact ? ('Contact: ' + contact) : '',
+      '',
+      message,
+    ].filter(Boolean).join('\n');
+    return issuesUrl.replace(/\/$/, '') + '/new?title=' + encodeURIComponent(title) + '&body=' + encodeURIComponent(body);
   }
 
   function reportText(title, pagePath, category, message, contact) {
@@ -55,9 +71,11 @@
     var submitBtn = root.querySelector('[data-feedback-submit]');
     var copyBtn = root.querySelector('[data-feedback-copy]');
     var formBtn = root.querySelector('[data-feedback-form-link]');
+    var issue = root.querySelector('[data-feedback-issue]');
     var status = root.querySelector('[data-feedback-status]');
     var pageTitle = root.getAttribute('data-page-title') || (typeof document !== 'undefined' ? document.title : '');
     var pagePath = root.getAttribute('data-page-path') || (typeof location !== 'undefined' ? location.pathname : '');
+    var issuesUrl = root.getAttribute('data-issues-url') || '';
     var isZh = (typeof document !== 'undefined' && document.documentElement && document.documentElement.lang === 'zh');
 
     // Populate category dropdown if present
@@ -85,6 +103,24 @@
       var hp = (hpInput && hpInput.value ? hpInput.value.trim() : '');
       return { category: category, message: message, contact: contact, hp: hp };
     }
+
+    function update() {
+      var vals = values();
+      if (issue) {
+        issue.href = issueUrl(
+          issuesUrl,
+          pageTitle + ' — ' + (categories[vals.category] || vals.category),
+          pagePath,
+          categories[vals.category] || vals.category,
+          vals.message,
+          vals.contact
+        );
+      }
+    }
+
+    if (select && select.addEventListener) select.addEventListener('change', update);
+    if (textarea && textarea.addEventListener) textarea.addEventListener('input', update);
+    if (contactInput && contactInput.addEventListener) contactInput.addEventListener('input', update);
 
     // In-site direct submission
     if (submitBtn) {
@@ -121,6 +157,14 @@
           payload.turnstileToken = window.turnstileToken;
         }
 
+        if (typeof fetch === 'undefined') {
+          submitBtn.disabled = false;
+          if (status) {
+            status.textContent = 'API unavailable';
+          }
+          return;
+        }
+
         fetch('/api/feedback', {
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },
@@ -143,6 +187,7 @@
               status.style.color = '#16a34a';
             }
             if (textarea) textarea.value = '';
+            update();
           } else {
             var errCode = data.error || (data.stored === false ? 'storage_failed' : ('HTTP_' + result.status));
             if (status) {
@@ -200,10 +245,12 @@
         }
       });
     }
+
+    update();
   }
 
   if (typeof window !== 'undefined') {
-    window.GlobalLockFeedback = { reportText: reportText, init: init };
+    window.GlobalLockFeedback = { issueUrl: issueUrl, reportText: reportText, init: init };
     if (typeof document !== 'undefined') {
       document.addEventListener('DOMContentLoaded', function () {
         document.querySelectorAll('[data-feedback]').forEach(init);

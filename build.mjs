@@ -1866,7 +1866,7 @@ function build() {
 
 <div class="overview-header" style="background: #0f172a; color: #ffffff; padding: 24px; border-radius: 8px; margin-bottom: 24px;">
   <div style="display: inline-block; padding: 3px 8px; background: #1e293b; border: 1px solid #334155; border-radius: 4px; font-size: 0.72rem; font-weight: 700; color: #38bdf8; text-transform: uppercase; margin-bottom: 10px;">
-    Authoritative Literature Source &middot; 来源卡
+    ${lang === 'zh' ? 'Authoritative Literature Source &middot; 来源卡' : 'Authoritative Literature Source &middot; Source Card'}
   </div>
   <h1 style="margin: 0 0 10px; font-size: 1.65rem; font-weight: 800; letter-spacing: -0.02em; color: #ffffff;">${escapeHtml(srcTitle)}</h1>
   <div style="display: flex; gap: 12px; align-items: center; margin-top: 10px; font-size: 0.82rem; color: #cbd5e1;">
