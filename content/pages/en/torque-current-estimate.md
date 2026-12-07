@@ -21,21 +21,33 @@ slug: "torque-current-estimate.html"
   </p>
 </div>
 
-<h2 id="derivation-formula">1. Theoretical Model &amp; Baseline Assumptions</h2>
+<h2 id="derivation-formula">1. Powertrain Kinematics &amp; Baseline Assumptions</h2>
 
-<div style="background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; padding: 20px; margin-bottom: 24px;">
-  <h3 style="margin-top: 0; font-size: 1.05rem; color: #0f172a;">Core Derivation Formula</h3>
-  <p style="font-size: 0.88rem; color: #334155; line-height: 1.6;">
-    Angular Velocity: &omega; = (2&pi; &middot; n) / 60 &asymp; 0.10472 &middot; n (rad/s)<br/>
-    Mechanical Output Power: P_mech = T &middot; &omega; = T &middot; (2&pi; &middot; n) / 60 (W)<br/>
-    Electrical Input Power: P_elec = P_mech / &eta;_total (W)<br/>
-    Estimated Battery Current: I_est = P_elec / V_bat = (T &middot; 2&pi; &middot; n) / (60 &middot; &eta;_total &middot; V_bat) (A)
-  </p>
-  <div style="background: #ffffff; border-left: 4px solid #f59e0b; padding: 12px 16px; margin-top: 12px; font-size: 0.82rem; color: #78350f;">
-    <b>Engineering Hypothesis Parameters:</b><br/>
-    1. Battery Voltage Baseline: V_bat = 3.7 V (Loaded midpoint plateau for single-cell Li-ion).<br/>
-    2. Overall Powertrain Efficiency: &eta;_total = 35% (Product of ~60% motor electromagnetic efficiency and ~55&ndash;60% micro planetary/spur gearbox mechanical efficiency).<br/>
-    3. Confidence Classification: <b>Engineering Hypothesis</b>. Cited from Source Card: <a href="/en/sources/src-current-estimate-formula" style="color: #2563eb; text-decoration: underline;">src-current-estimate-formula</a>.
+<div style="background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 8px; padding: 18px 20px; margin-bottom: 24px;">
+  <h3 style="margin-top: 0; font-size: 1.05rem; color: #0f172a;">Analytical Derivation</h3>
+  <div style="font-size: 0.88rem; color: #334155; line-height: 1.8; background: #ffffff; padding: 16px; border-radius: 6px; border: 1px solid #cbd5e1; margin-bottom: 14px;">
+    <p style="margin: 0 0 10px;"><b>1. Angular Velocity:</b><br/>
+      <code style="font-size: 0.95rem; font-weight: 700; color: #0f172a;">&omega; = (2&pi; &times; n) / 60 &asymp; 0.10472 &times; n (rad/s)</code><br/>
+      <span style="font-size: 0.82rem; color: #64748b;">Where n is output shaft rotation speed in rpm. Example: at n = 10 rpm, &omega; = 2 &times; 3.1415926 &times; 10 / 60 &asymp; 1.0472 rad/s.</span>
+    </p>
+    <p style="margin: 0 0 10px;"><b>2. Mechanical Output Power:</b><br/>
+      <code style="font-size: 0.95rem; font-weight: 700; color: #0f172a;">P<sub>mech</sub> = T &times; &omega; = T &times; (2&pi; &times; n / 60) (W)</code><br/>
+      <span style="font-size: 0.82rem; color: #64748b;">Where T is output torque in N&middot;m. Example: at T = 1.2 N&middot;m, n = 10 rpm, P<sub>mech</sub> &asymp; 1.2566 W.</span>
+    </p>
+    <p style="margin: 0 0 10px;"><b>3. Motor Input Electrical Power:</b><br/>
+      <code style="font-size: 0.95rem; font-weight: 700; color: #0f172a;">P<sub>elec</sub> = P<sub>mech</sub> / &eta;<sub>total</sub> (W)</code><br/>
+      <span style="font-size: 0.82rem; color: #64748b;">Where &eta;<sub>total</sub> is combined powertrain efficiency (assumed 35%). P<sub>elec</sub> = 1.2566 / 0.35 &asymp; 3.590 W.</span>
+    </p>
+    <p style="margin: 0;"><b>4. System Operating Current:</b><br/>
+      <code style="font-size: 0.95rem; font-weight: 700; color: #0f172a;">I<sub>est</sub> = P<sub>elec</sub> / V<sub>bat</sub> = (T &times; 2&pi; &times; n) / (60 &times; &eta;<sub>total</sub> &times; V<sub>bat</sub>) (A)</code><br/>
+      <span style="font-size: 0.82rem; color: #64748b;">Where V<sub>bat</sub> is loaded battery voltage (3.7 V baseline). Result: I<sub>est</sub> = 3.590 W / 3.7 V &asymp; 0.970 A (~0.97 A).</span>
+    </p>
+  </div>
+  <div style="background: #ffffff; border-left: 4px solid #f59e0b; padding: 12px 14px; margin-top: 10px; font-size: 0.84rem; color: #475569;">
+    <b>Baseline Engineering Assumptions:</b><br/>
+    1. Battery Voltage Baseline: <code>V<sub>bat</sub> = 3.7 V</code> (nominal Li-ion/18650 loaded plateau).<br/>
+    2. Powertrain Efficiency: <code>&eta;<sub>total</sub> = 35%</code> (motor 60% &times; multi-stage planetary gearbox 58% &asymp; 35%).<br/>
+    3. Confidence Rating: <b>Engineering Hypothesis</b>.
   </div>
 </div>
 
@@ -58,35 +70,35 @@ slug: "torque-current-estimate.html"
         <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">10 rpm (~6s/turn)</td>
         <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">1.26 W</td>
         <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-weight: 700; color: #0f172a;">&asymp; 0.97 A</td>
-        <td style="padding: 8px 10px; border: 1px solid #e2e8f0;"><span style="font-size:0.75rem; color:#64748b; font-weight:600;">工程计算模型</span> <b style="color: #d97706;">[Tier D]</b></td>
+        <td style="padding: 8px 10px; border: 1px solid #e2e8f0;"><span style="font-size:0.75rem; color:#64748b; font-weight:600;">Engineering Model</span> <b style="color: #d97706;">[Tier D]</b></td>
       </tr>
       <tr>
         <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-weight: 600;">Standard Euro Enhanced (1.5 N&middot;m)</td>
         <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">10 rpm (~6s/turn)</td>
         <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">1.57 W</td>
         <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-weight: 700; color: #0f172a;">&asymp; 1.21 A</td>
-        <td style="padding: 8px 10px; border: 1px solid #e2e8f0;"><span style="font-size:0.75rem; color:#64748b; font-weight:600;">工程计算模型</span> <b style="color: #d97706;">[Tier D]</b></td>
+        <td style="padding: 8px 10px; border: 1px solid #e2e8f0;"><span style="font-size:0.75rem; color:#64748b; font-weight:600;">Engineering Model</span> <b style="color: #d97706;">[Tier D]</b></td>
       </tr>
       <tr>
         <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-weight: 600;">High-Torque Anti-Binding (2.0 N&middot;m)</td>
         <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">10 rpm (~6s/turn)</td>
         <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">2.09 W</td>
         <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-weight: 700; color: #0f172a;">&asymp; 1.62 A</td>
-        <td style="padding: 8px 10px; border: 1px solid #e2e8f0;"><span style="font-size:0.75rem; color:#64748b; font-weight:600;">工程计算模型</span> <b style="color: #d97706;">[Tier D]</b></td>
+        <td style="padding: 8px 10px; border: 1px solid #e2e8f0;"><span style="font-size:0.75rem; color:#64748b; font-weight:600;">Engineering Model</span> <b style="color: #d97706;">[Tier D]</b></td>
       </tr>
       <tr>
         <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-weight: 600;">High-Speed Unlocking (1.5 N&middot;m)</td>
         <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">20 rpm (~3s/turn)</td>
         <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">3.14 W</td>
         <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-weight: 700; color: #0f172a;">&asymp; 2.43 A</td>
-        <td style="padding: 8px 10px; border: 1px solid #e2e8f0;"><span style="font-size:0.75rem; color:#64748b; font-weight:600;">工程计算模型</span> <b style="color: #d97706;">[Tier D]</b></td>
+        <td style="padding: 8px 10px; border: 1px solid #e2e8f0;"><span style="font-size:0.75rem; color:#64748b; font-weight:600;">Engineering Model</span> <b style="color: #d97706;">[Tier D]</b></td>
       </tr>
       <tr>
         <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-weight: 600;">Low-Speed Heavy MPL (3.0 N&middot;m)</td>
         <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">5 rpm (~12s/turn)</td>
         <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">1.57 W</td>
         <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-weight: 700; color: #0f172a;">&asymp; 1.21 A</td>
-        <td style="padding: 8px 10px; border: 1px solid #e2e8f0;"><span style="font-size:0.75rem; color:#64748b; font-weight:600;">工程计算模型</span> <b style="color: #d97706;">[Tier D]</b></td>
+        <td style="padding: 8px 10px; border: 1px solid #e2e8f0;"><span style="font-size:0.75rem; color:#64748b; font-weight:600;">Engineering Model</span> <b style="color: #d97706;">[Tier D]</b></td>
       </tr>
     </tbody>
   </table>
