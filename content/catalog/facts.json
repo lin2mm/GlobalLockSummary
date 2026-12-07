@@ -692,5 +692,98 @@
     "page_path_en": "/en/euro-locks-overview",
     "anchor": "safety-alert",
     "image": "/assets/img/gallery/eu-19_real.jpg"
+  },
+  {
+    "fact_id": "fact-sensing-truth-table-4d",
+    "topic": "state_sensing",
+    "name": {
+      "zh": "四维状态真值表与已锁判定逻辑",
+      "en": "4D State Truth Table & Locking Logic"
+    },
+    "value": "必须同时满足输出轴到位、关门、完全入扣且多点锁就绪",
+    "unit": "真值判定准则",
+    "condition": {
+      "zh": "面向后装智能门锁状态感知（工程假设）",
+      "en": "Retrofit smart lock state estimation (engineering hypothesis)"
+    },
+    "tier": "D",
+    "source_id": "src-assa-switch-contacts",
+    "family_ids": [
+      "euro-cylinder-mortise",
+      "multipoint-upvc"
+    ],
+    "page_path": "/zh/state-sensing",
+    "page_path_en": "/en/state-sensing",
+    "anchor": "truth-table",
+    "image": "/assets/img/gallery/eu-19_real.jpg"
+  },
+  {
+    "fact_id": "fact-sensing-resistor-4state",
+    "topic": "state_sensing",
+    "name": {
+      "zh": "扣盒四态电阻编码防破坏监控原则",
+      "en": "4-State Resistor Coding Tamper-Proof Principles"
+    },
+    "value": "通过串并联基准电阻区分闭合、断开、断线与短路",
+    "unit": "设计原则",
+    "condition": {
+      "zh": "门框扣盒线路安全监控（工程假设）",
+      "en": "Strike pocket line supervision (engineering hypothesis)"
+    },
+    "tier": "D",
+    "source_id": "src-assa-switch-contacts",
+    "family_ids": [
+      "euro-cylinder-mortise"
+    ],
+    "page_path": "/zh/state-sensing",
+    "page_path_en": "/en/state-sensing",
+    "anchor": "resistor-coding",
+    "image": "/assets/img/gallery/eu-19_real.jpg"
+  },
+  {
+    "fact_id": "fact-frame-module-power-method",
+    "topic": "frame_module",
+    "name": {
+      "zh": "门框独立传感模块微瓦功耗估算模型",
+      "en": "Frame Sensing Module Microwatt Power Budget Methodology"
+    },
+    "value": "Q_day = I_sleep*24h + N_events*(I_sense*t_sense + I_tx*t_tx)",
+    "unit": "计算模板",
+    "condition": {
+      "zh": "原电池纽扣电池独立供电（工程假设，占位值待台架实测）",
+      "en": "Primary coin cell power (engineering hypothesis, bench data pending)"
+    },
+    "tier": "D",
+    "source_id": "src-current-estimate-formula",
+    "family_ids": [
+      "euro-cylinder-mortise"
+    ],
+    "page_path": "/zh/frame-module",
+    "page_path_en": "/en/frame-module",
+    "anchor": "power-budget",
+    "image": "/assets/img/gallery/eu-19_real.jpg"
+  },
+  {
+    "fact_id": "fact-drive-protection-drv8213-candidate",
+    "topic": "drive_protection",
+    "name": {
+      "zh": "TI DRV8213 电机驱动芯片台架实验候选",
+      "en": "TI DRV8213 Motor Driver Test-Bench Evaluation Candidate"
+    },
+    "value": "1.65V-11V 供电，集成 IPROPI 电流镜像与比较器停机锁存",
+    "unit": "芯片技术参数",
+    "condition": {
+      "zh": "实验室测试台架候选评估（明确声明不构成投板生产批准）",
+      "en": "Laboratory test bench candidate only (strictly not approved for production tape-out)"
+    },
+    "tier": "D",
+    "source_id": "src-ti-drv8213",
+    "family_ids": [
+      "euro-cylinder-mortise"
+    ],
+    "page_path": "/zh/drive-protection",
+    "page_path_en": "/en/drive-protection",
+    "anchor": "bench-candidate",
+    "image": "/assets/img/gallery/eu-19_real.jpg"
   }
 ]
