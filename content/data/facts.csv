@@ -1,0 +1,35 @@
+fact_id,topic,name_zh,name_en,value,unit,tier,source_id,page_path,anchor
+fact-cylinder-euro-profile,cylinder_profile,欧标槽型双锁芯基准截面,Euro Profile Cylinder Baseline Geometry,17 x 33 mm 水滴型截面,mm,A,src-din-18252,/zh/euro-locks-catalog,eu-19
+fact-cylinder-nordic-oval,cylinder_profile,北欧椭圆锁芯截面与双螺栓定位,Nordic Oval Cylinder Profile & Fixing Holes,长轴约 30mm 椭圆形，顶端双螺栓贯穿固定,mm,B,src-ss-312,/zh/locks/nordic-oval-cylinder,measurements
+fact-cylinder-swiss-rz,cylinder_profile,瑞士 RZ 圆柱锁芯外径,Swiss RZ Round Cylinder Outer Diameter,外径 Ø22 mm 圆柱截面,mm,B,src-tedee-2022,/zh/locks/swiss-round-cylinder,measurements
+fact-cylinder-uk-oval,cylinder_profile,英国椭圆锁芯截面与中心距,UK Oval Cylinder Profile & Centre Distance,扁椭圆截面，中心距实测待核,mm,E,src-field-measurement,/zh/locks/uk-oval-cylinder,measurements
+fact-cylinder-exposure-clamp,dimension_measurement,锁芯夹持式安装内侧最小外凸高,Minimum Internal Cylinder Projection for Clamping,≥ 3.0,mm,B,src-nuki-spec,/zh/measure,3-锁芯长度
+fact-cylinder-exposure-tape,dimension_measurement,背胶贴装内侧锁芯外凸允许值,Internal Cylinder Projection for Adhesive Mounting,≤ 1.0,mm,B,src-nuki-spec,/zh/measure,3-锁芯长度
+fact-knob-outer-diameter,dimension_measurement,欧标内旋钮外径典型区间,Typical Euro Thumbturn Outer Diameter,28 ~ 34,mm,B,src-tedee-2022,/zh/measure,5-方轴
+fact-knob-projection-height,dimension_measurement,欧标内旋钮外凸高度典型区间,Typical Euro Thumbturn Projection Height,18 ~ 28,mm,B,src-tedee-2022,/zh/measure,5-方轴
+fact-backset-euro-standard,dimension_measurement,欧标插芯锁常见背距,Standard Euro Mortise Backset Values,35 / 45 / 55 / 65,mm,B,src-din-18251,/zh/measure,1-背距
+fact-pz-multipoint-uk-pending,dimension_measurement,英国多点联动锁 PZ 中心距 (待核实测),UK Multipoint Lock PZ Centre Distance (Pending Field Verification),92 (待现场复核实测),mm,E,src-field-measurement,/zh/multipoint-locks,pz-pending-note
+fact-strike-pocket-depth-pending,dimension_measurement,欧标门框扣盒深度 (待核实测),Euro Strike Box Pocket Depth (Pending Field Verification),未获取 (需实测),mm,E,src-field-measurement,/zh/measure,4-面板
+fact-deadbolt-thickness-euro,dimension_measurement,欧标主锁舌端面厚度,Euro Main Deadbolt Thickness,10 ~ 12,mm,B,src-din-18251,/zh/measure,4-面板
+fact-door-gap-clearance,dimension_measurement,门扇与门框净间隙公差,Clearance Gap Between Door Leaf and Frame,2.5 ~ 4.5,mm,B,src-din-18251,/zh/measure,6-门厚
+fact-torque-en12209-key-max,torque_mechanical,EN 12209 规定钥匙操作最大允许力矩,EN 12209 Maximum Operating Torque with Key,≤ 1.5,N·m,B,src-en-12209,/zh/euro-locks-overview,retrofit-matrix
+fact-torque-nuki-calibrated,torque_mechanical,Nuki Smart Lock 官方额定标定输出扭矩,Nuki Smart Lock Rated Output Torque,2.0,N·m,B,src-nuki-spec,/zh/tedee-2022-smart-locks-compared,tedee-matrix
+fact-torque-tedee-benchmark-tested,torque_mechanical,Tedee 2022 文章评测横测扭矩数据,Tedee 2022 Benchmark Literature Torque Value,≥ 1.2 (声称最高达 1.5),N·m,C,src-tedee-2022,/zh/tedee-2022-smart-locks-compared,tedee-matrix
+fact-torque-tedee-go2-rated,torque_mechanical,Tedee GO2 官方额定工作扭矩,Tedee GO2 Official Rated Operating Torque,1.6,N·m,B,src-tedee-spec,/zh/tedee-2022-smart-locks-compared,tedee-matrix
+fact-torque-motor-blog-estimate,torque_mechanical,电机厂商行业博客锁舌运行力矩估算,Motor Manufacturer Blog Empirical Torque Estimates,闩锁 0.3~0.6；死栓 0.8~1.5,N·m,C,src-motor-blog-ref,/zh/torque-current-estimate,empirical-benchmarks
+fact-torque-weathered-door-pending,torque_mechanical,老旧受潮门扇下沉卡阻实测扭矩 (待核实测),Weathered/Binding Door Real-World Torque (Pending Field Verification),未获取 (需实测),N·m,E,src-field-measurement,/zh/torque-current-estimate,empirical-benchmarks
+fact-mpl-handle-lift-prerequisite,torque_mechanical,多点联动锁必须人工抬把手约束,Multipoint Lock Manual Handle Lift Prerequisite,电机仅驱动凸轮锁止，严禁直接电机驱动多点锁点连杆,状态特征,B,src-en-12209,/zh/multipoint-locks,handle-lift-kinematics
+fact-current-calc-single-point-basic,electrical_current,基础版单点锁估算工作电流 (1.2 N·m / 10 rpm),Basic Single-Point Estimated Operating Current (1.2 N·m / 10 rpm),约 0.97,A,D,src-current-estimate-formula,/zh/torque-current-estimate,model-calculation-table
+fact-current-calc-euro-enhanced,electrical_current,增强版标准欧标估算工作电流 (1.5 N·m / 10 rpm),Enhanced Euro Estimated Operating Current (1.5 N·m / 10 rpm),约 1.21,A,D,src-current-estimate-formula,/zh/torque-current-estimate,model-calculation-table
+fact-current-calc-high-torque-resistant,electrical_current,大扭矩抗阻版估算工作电流 (2.0 N·m / 10 rpm),High-Torque Anti-Binding Estimated Operating Current (2.0 N·m / 10 rpm),约 1.62,A,D,src-current-estimate-formula,/zh/torque-current-estimate,model-calculation-table
+fact-current-calc-high-speed-cycle,electrical_current,高速开锁工况估算峰值电流 (1.5 N·m / 20 rpm),High-Speed Cycle Estimated Peak Current (1.5 N·m / 20 rpm),约 2.43,A,D,src-current-estimate-formula,/zh/torque-current-estimate,model-calculation-table
+fact-current-calc-low-speed-heavy-mpl,electrical_current,低速重载多点版估算电流 (3.0 N·m / 5 rpm),Low-Speed Heavy MPL Estimated Current (3.0 N·m / 5 rpm),约 1.21,A,D,src-current-estimate-formula,/zh/torque-current-estimate,model-calculation-table
+fact-compliance-red-cybersecurity,compliance_cert,RED 指令网络安全强制生效节点,RED Directive Cybersecurity Mandatory Deadline,2025 年 8 月起全面强制执行,强制时间节点,B,src-eu-red-cybersecurity,/zh/retrofit-index,node-7
+fact-compliance-eu-cra-class1,compliance_cert,欧盟 CRA 网络韧性法案重要产品 I 类节点,EU CRA Cyber Resilience Act Important Class I Deadlines,漏洞报告 2026-09-11；全面适用 2027-12-11,强制时间节点,B,src-eu-cra-regulation,/zh/retrofit-index,node-7
+fact-compliance-battery-removability,compliance_cert,欧盟新电池法案便携电池可拆卸与可更换强制节点,EU Battery Regulation Removability and Replaceability Deadline,2027 年 2 月 18 日起强制生效,强制时间节点,B,src-eu-battery-regulation,/zh/retrofit-index,node-7
+fact-compliance-battery-un383-iec,compliance_cert,锂电池海空运与电气安全认证准入,Lithium Battery UN 38.3 & IEC 62133-2 Compliance,UN 38.3 + IEC 62133-2 强制通行,安全规范,B,src-iec-62133-un383,/zh/retrofit-index,node-7
+fact-compliance-panic-egress-en179,compliance_cert,欧洲紧急逃生与防火门防破坏规范,European Panic Exit & Fire Door Safety Requirements,严禁破坏机械瞬时退舌开门与阻碍闭门器完全闭合,强制安全警示,B,src-en-179-1125,/zh/euro-locks-overview,safety-alert
+fact-sensing-truth-table-4d,state_sensing,四维状态真值表与已锁判定逻辑,4D State Truth Table & Locking Logic,必须同时满足输出轴到位、关门、完全入扣且多点锁就绪,真值判定准则,D,src-assa-switch-contacts,/zh/state-sensing,truth-table
+fact-sensing-resistor-4state,state_sensing,扣盒四态电阻编码防破坏监控原则,4-State Resistor Coding Tamper-Proof Principles,通过串并联基准电阻区分闭合、断开、断线与短路,设计原则,D,src-assa-switch-contacts,/zh/state-sensing,resistor-coding
+fact-frame-module-power-method,frame_module,门框独立传感模块微瓦功耗估算模型,Frame Sensing Module Microwatt Power Budget Methodology,Q_day = I_sleep*24h + N_events*(I_sense*t_sense + I_tx*t_tx),计算模板,D,src-current-estimate-formula,/zh/frame-module,power-budget
+fact-drive-protection-drv8213-candidate,drive_protection,TI DRV8213 电机驱动芯片台架实验候选,TI DRV8213 Motor Driver Test-Bench Evaluation Candidate,1.65V-11V 供电，集成 IPROPI 电流镜像与比较器停机锁存,芯片技术参数,D,src-ti-drv8213,/zh/drive-protection,bench-candidate

@@ -2034,6 +2034,11 @@ function build() {
 
   write('data/search-index.json', JSON.stringify(searchIndex));
 
+  // Copy or write data/facts.csv if exists
+  if (existsSync(join(ROOT, 'content/data/facts.csv'))) {
+    write('data/facts.csv', readFileSync(join(ROOT, 'content/data/facts.csv'), 'utf8'));
+  }
+
   // Copy or write data/standards.csv if exists
   if (existsSync(join(ROOT, 'content/data/standards.csv'))) {
     write('data/standards.csv', readFileSync(join(ROOT, 'content/data/standards.csv'), 'utf8'));
