@@ -203,7 +203,7 @@ lang: "en"
         <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-weight: 600;">UK Multipoint PZ Dimension</td>
         <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">92 mm dominant in retail; twin-spindle has 92/62 mm</td>
         <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">No (Retail Common Spec)</td>
-        <td style="padding: 8px 10px; border: 1px solid #e2e8f0; color: #d97706; font-weight: 600;">Tier C, measure on-site</td>
+        <td style="padding: 8px 10px; border: 1px solid #e2e8f0; color: #d97706; font-weight: 600;">Secondary ref, measure on-site</td>
         <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">Confidence C (Market Spec / Field Check)</td>
         <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">UK Retail Multipoint Gearbox Catalogs</td>
       </tr>

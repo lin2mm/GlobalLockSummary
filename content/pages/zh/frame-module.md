@@ -45,7 +45,7 @@ lang: "zh"
     <code>Life_days = C_eff / Q_day</code>
   </p>
   <div style="background: #ffffff; border-left: 4px solid #f59e0b; padding: 10px 14px; font-size: 0.82rem; color: #78350f;">
-    <b>重要工程声明：</b>上述变量数值纯属占位推算示例，电池自放电率、温度跌落和射频重传次数对实际结果影响极大，具体续航时长标记为<b>待台架实测（Tier D）</b>，不承诺确切年限。
+    <b>重要工程声明：</b>上述变量数值纯属占位推算示例，电池自放电率、温度跌落和射频重传次数对实际结果影响极大，具体续航时长标记为<b>待台架实测（工程假设/待实测）</b>，不承诺确切年限。
   </div>
 </div>
 

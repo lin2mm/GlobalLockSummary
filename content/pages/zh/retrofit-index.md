@@ -51,7 +51,7 @@ slug: "retrofit-index.html"
   <summary style="padding: 12px 16px; background: #f8fafc; font-weight: 700; font-size: 1.05rem; color: #0f172a; cursor: pointer; display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #e2e8f0;">
     <span>🌳 0 范围与边界</span>
     <span style="font-size: 0.75rem; font-weight: 600; padding: 2px 8px; border-radius: 4px; background: #0284c715; color: #0284c7; border: 1px solid #0284c740;">
-      已核实 (Tier A)
+      官方资料 (已核实)
     </span>
   </summary>
   <div style="padding: 14px 18px;">
@@ -64,7 +64,7 @@ slug: "retrofit-index.html"
           <span style="font-family: ui-monospace, monospace; font-size: 0.78rem; font-weight: 700; color: #64748b; margin-right: 6px;">node-0-0</span>
           <span style="font-weight: 600; color: #0f172a;">竞品调研与代际取舍 (Nuki/Tedee/Danalock/Yale)</span>
           <span style="display: inline-block; font-size: 0.70rem; font-weight: 600; padding: 1px 6px; border-radius: 3px; background: #f1f5f9; color: #475569; border: 1px solid #cbd5e1; margin-left: 6px;">
-            已核实 (Tier B)
+            官方资料 (厂商公开)
           </span>
            <a href="/zh/competitors" target="_blank" rel="noopener noreferrer" aria-label="竞品调研与代际取舍 (Nuki/Tedee/Danalock/Yale) (在新标签页打开)" style="color: #2563eb; font-weight: 600; text-decoration: underline; margin-left: 8px; font-size: 0.80rem;">详情 ↗</a>
         </li>
@@ -72,7 +72,7 @@ slug: "retrofit-index.html"
           <span style="font-family: ui-monospace, monospace; font-size: 0.78rem; font-weight: 700; color: #64748b; margin-right: 6px;">node-0-1</span>
           <span style="font-weight: 600; color: #0f172a;">支持与不支持范围</span>
           <span style="display: inline-block; font-size: 0.70rem; font-weight: 600; padding: 1px 6px; border-radius: 3px; background: #f1f5f9; color: #475569; border: 1px solid #cbd5e1; margin-left: 6px;">
-            已核实 (Tier A)
+            官方资料 (已核实)
           </span>
            <a href="/zh/design-guide#branch-1" target="_blank" rel="noopener noreferrer" aria-label="支持与不支持范围 (在新标签页打开)" style="color: #2563eb; font-weight: 600; text-decoration: underline; margin-left: 8px; font-size: 0.80rem;">详情 ↗</a>
         </li>
@@ -80,7 +80,7 @@ slug: "retrofit-index.html"
           <span style="font-family: ui-monospace, monospace; font-size: 0.78rem; font-weight: 700; color: #64748b; margin-right: 6px;">node-0-2</span>
           <span style="font-weight: 600; color: #0f172a;">逃生门与防火门 (暂不支持需单独评估)</span>
           <span style="display: inline-block; font-size: 0.70rem; font-weight: 600; padding: 1px 6px; border-radius: 3px; background: #f1f5f9; color: #475569; border: 1px solid #cbd5e1; margin-left: 6px;">
-            已核实 (Tier A)
+            官方资料 (已核实)
           </span>
            <a href="/zh/design-guide#branch-1" target="_blank" rel="noopener noreferrer" aria-label="逃生门与防火门 (暂不支持需单独评估) (在新标签页打开)" style="color: #2563eb; font-weight: 600; text-decoration: underline; margin-left: 8px; font-size: 0.80rem;">详情 ↗</a>
         </li>
@@ -88,7 +88,7 @@ slug: "retrofit-index.html"
           <span style="font-family: ui-monospace, monospace; font-size: 0.78rem; font-weight: 700; color: #64748b; margin-right: 6px;">node-0-3</span>
           <span style="font-weight: 600; color: #0f172a;">全球锁具多样性与无损约束</span>
           <span style="display: inline-block; font-size: 0.70rem; font-weight: 600; padding: 1px 6px; border-radius: 3px; background: #f1f5f9; color: #475569; border: 1px solid #cbd5e1; margin-left: 6px;">
-            已核实 (Tier B)
+            官方资料 (厂商公开)
           </span>
            <a href="/zh/patent-avoidance" target="_blank" rel="noopener noreferrer" aria-label="全球锁具多样性与无损约束 (在新标签页打开)" style="color: #2563eb; font-weight: 600; text-decoration: underline; margin-left: 8px; font-size: 0.80rem;">详情 ↗</a>
         </li>
@@ -100,7 +100,7 @@ slug: "retrofit-index.html"
   <summary style="padding: 12px 16px; background: #f8fafc; font-weight: 700; font-size: 1.05rem; color: #0f172a; cursor: pointer; display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #e2e8f0;">
     <span>🌳 1 认锁 (锁型与机构)</span>
     <span style="font-size: 0.75rem; font-weight: 600; padding: 2px 8px; border-radius: 4px; background: #0284c715; color: #0284c7; border: 1px solid #0284c740;">
-      已核实 (Tier A)
+      官方资料 (已核实)
     </span>
   </summary>
   <div style="padding: 14px 18px;">
@@ -113,7 +113,7 @@ slug: "retrofit-index.html"
           <span style="font-family: ui-monospace, monospace; font-size: 0.78rem; font-weight: 700; color: #64748b; margin-right: 6px;">node-1-1</span>
           <span style="font-weight: 600; color: #0f172a;">锁芯类型 (欧标/北欧/瑞士/英国椭圆)</span>
           <span style="display: inline-block; font-size: 0.70rem; font-weight: 600; padding: 1px 6px; border-radius: 3px; background: #f1f5f9; color: #475569; border: 1px solid #cbd5e1; margin-left: 6px;">
-            已核实 (Tier A)
+            官方资料 (已核实)
           </span>
            <a href="/zh/euro-locks-overview" target="_blank" rel="noopener noreferrer" aria-label="锁芯类型 (欧标/北欧/瑞士/英国椭圆) (在新标签页打开)" style="color: #2563eb; font-weight: 600; text-decoration: underline; margin-left: 8px; font-size: 0.80rem;">详情 ↗</a>
         </li>
@@ -121,7 +121,7 @@ slug: "retrofit-index.html"
           <span style="font-family: ui-monospace, monospace; font-size: 0.78rem; font-weight: 700; color: #64748b; margin-right: 6px;">node-1-2</span>
           <span style="font-weight: 600; color: #0f172a;">锁体类型 (单点/多点/自动多点/夜闩/5拨杆)</span>
           <span style="display: inline-block; font-size: 0.70rem; font-weight: 600; padding: 1px 6px; border-radius: 3px; background: #f1f5f9; color: #475569; border: 1px solid #cbd5e1; margin-left: 6px;">
-            已核实 (Tier B)
+            官方资料 (厂商公开)
           </span>
            <a href="/zh/euro-locks-overview" target="_blank" rel="noopener noreferrer" aria-label="锁体类型 (单点/多点/自动多点/夜闩/5拨杆) (在新标签页打开)" style="color: #2563eb; font-weight: 600; text-decoration: underline; margin-left: 8px; font-size: 0.80rem;">详情 ↗</a>
         </li>
@@ -129,7 +129,7 @@ slug: "retrofit-index.html"
           <span style="font-family: ui-monospace, monospace; font-size: 0.78rem; font-weight: 700; color: #64748b; margin-right: 6px;">node-1-3</span>
           <span style="font-weight: 600; color: #0f172a;">门与场景 (木门/uPVC/铝框/防火门)</span>
           <span style="display: inline-block; font-size: 0.70rem; font-weight: 600; padding: 1px 6px; border-radius: 3px; background: #f1f5f9; color: #475569; border: 1px solid #cbd5e1; margin-left: 6px;">
-            已核实 (Tier B)
+            官方资料 (厂商公开)
           </span>
            <a href="/zh/measure" target="_blank" rel="noopener noreferrer" aria-label="门与场景 (木门/uPVC/铝框/防火门) (在新标签页打开)" style="color: #2563eb; font-weight: 600; text-decoration: underline; margin-left: 8px; font-size: 0.80rem;">详情 ↗</a>
         </li>
@@ -137,7 +137,7 @@ slug: "retrofit-index.html"
           <span style="font-family: ui-monospace, monospace; font-size: 0.78rem; font-weight: 700; color: #64748b; margin-right: 6px;">node-1-4</span>
           <span style="font-weight: 600; color: #0f172a;">双向应急功能与转接件</span>
           <span style="display: inline-block; font-size: 0.70rem; font-weight: 600; padding: 1px 6px; border-radius: 3px; background: #f1f5f9; color: #475569; border: 1px solid #cbd5e1; margin-left: 6px;">
-            已核实 (Tier A)
+            官方资料 (已核实)
           </span>
            <a href="/zh/adapters" target="_blank" rel="noopener noreferrer" aria-label="双向应急功能与转接件 (在新标签页打开)" style="color: #2563eb; font-weight: 600; text-decoration: underline; margin-left: 8px; font-size: 0.80rem;">详情 ↗</a>
         </li>
@@ -149,7 +149,7 @@ slug: "retrofit-index.html"
   <summary style="padding: 12px 16px; background: #f8fafc; font-weight: 700; font-size: 1.05rem; color: #0f172a; cursor: pointer; display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #e2e8f0;">
     <span>🌳 2 量 (尺寸与配合)</span>
     <span style="font-size: 0.75rem; font-weight: 600; padding: 2px 8px; border-radius: 4px; background: #0284c715; color: #0284c7; border: 1px solid #0284c740;">
-      已核实 (Tier B)
+      官方资料 (厂商公开)
     </span>
   </summary>
   <div style="padding: 14px 18px;">
@@ -162,7 +162,7 @@ slug: "retrofit-index.html"
           <span style="font-family: ui-monospace, monospace; font-size: 0.78rem; font-weight: 700; color: #64748b; margin-right: 6px;">node-2-1</span>
           <span style="font-weight: 600; color: #0f172a;">锁芯 A/B 半长</span>
           <span style="display: inline-block; font-size: 0.70rem; font-weight: 600; padding: 1px 6px; border-radius: 3px; background: #f1f5f9; color: #475569; border: 1px solid #cbd5e1; margin-left: 6px;">
-            已核实 (Tier A)
+            官方资料 (已核实)
           </span>
            <a href="/zh/dimension-reference#euro-cylinder" target="_blank" rel="noopener noreferrer" aria-label="锁芯 A/B 半长 (在新标签页打开)" style="color: #2563eb; font-weight: 600; text-decoration: underline; margin-left: 8px; font-size: 0.80rem;">详情 ↗</a>
         </li>
@@ -170,7 +170,7 @@ slug: "retrofit-index.html"
           <span style="font-family: ui-monospace, monospace; font-size: 0.78rem; font-weight: 700; color: #64748b; margin-right: 6px;">node-2-2</span>
           <span style="font-weight: 600; color: #0f172a;">旋钮直径与外凸高度</span>
           <span style="display: inline-block; font-size: 0.70rem; font-weight: 600; padding: 1px 6px; border-radius: 3px; background: #f1f5f9; color: #475569; border: 1px solid #cbd5e1; margin-left: 6px;">
-            已核实 (Tier B)
+            官方资料 (厂商公开)
           </span>
            <a href="/zh/dimension-reference#euro-cylinder" target="_blank" rel="noopener noreferrer" aria-label="旋钮直径与外凸高度 (在新标签页打开)" style="color: #2563eb; font-weight: 600; text-decoration: underline; margin-left: 8px; font-size: 0.80rem;">详情 ↗</a>
         </li>
@@ -178,7 +178,7 @@ slug: "retrofit-index.html"
           <span style="font-family: ui-monospace, monospace; font-size: 0.78rem; font-weight: 700; color: #64748b; margin-right: 6px;">node-2-3</span>
           <span style="font-weight: 600; color: #0f172a;">背距与中心距 (英国多点PZ待核实测)</span>
           <span style="display: inline-block; font-size: 0.70rem; font-weight: 600; padding: 1px 6px; border-radius: 3px; background: #f1f5f9; color: #475569; border: 1px solid #cbd5e1; margin-left: 6px;">
-            待核 (Tier E)
+            待核 (现场需复核)
           </span>
            <a href="/zh/dimension-reference#multipoint" target="_blank" rel="noopener noreferrer" aria-label="背距与中心距 (英国多点PZ待核实测) (在新标签页打开)" style="color: #2563eb; font-weight: 600; text-decoration: underline; margin-left: 8px; font-size: 0.80rem;">详情 ↗</a>
         </li>
@@ -186,7 +186,7 @@ slug: "retrofit-index.html"
           <span style="font-family: ui-monospace, monospace; font-size: 0.78rem; font-weight: 700; color: #64748b; margin-right: 6px;">node-2-4</span>
           <span style="font-weight: 600; color: #0f172a;">扣盒 (口袋深度未获取实测/锁舌宽)</span>
           <span style="display: inline-block; font-size: 0.70rem; font-weight: 600; padding: 1px 6px; border-radius: 3px; background: #f1f5f9; color: #475569; border: 1px solid #cbd5e1; margin-left: 6px;">
-            未获取 (Tier E)
+            未获取 (缺少实测)
           </span>
            <a href="/zh/dimension-reference#strike-box" target="_blank" rel="noopener noreferrer" aria-label="扣盒 (口袋深度未获取实测/锁舌宽) (在新标签页打开)" style="color: #2563eb; font-weight: 600; text-decoration: underline; margin-left: 8px; font-size: 0.80rem;">详情 ↗</a>
         </li>
@@ -194,7 +194,7 @@ slug: "retrofit-index.html"
           <span style="font-family: ui-monospace, monospace; font-size: 0.78rem; font-weight: 700; color: #64748b; margin-right: 6px;">node-2-5</span>
           <span style="font-weight: 600; color: #0f172a;">门缝净间隙</span>
           <span style="display: inline-block; font-size: 0.70rem; font-weight: 600; padding: 1px 6px; border-radius: 3px; background: #f1f5f9; color: #475569; border: 1px solid #cbd5e1; margin-left: 6px;">
-            已核实 (Tier B)
+            官方资料 (厂商公开)
           </span>
            <a href="/zh/dimension-reference#strike-box" target="_blank" rel="noopener noreferrer" aria-label="门缝净间隙 (在新标签页打开)" style="color: #2563eb; font-weight: 600; text-decoration: underline; margin-left: 8px; font-size: 0.80rem;">详情 ↗</a>
         </li>
@@ -202,7 +202,7 @@ slug: "retrofit-index.html"
           <span style="font-family: ui-monospace, monospace; font-size: 0.78rem; font-weight: 700; color: #64748b; margin-right: 6px;">node-2-6</span>
           <span style="font-weight: 600; color: #0f172a;">测量模板与数据提交</span>
           <span style="display: inline-block; font-size: 0.70rem; font-weight: 600; padding: 1px 6px; border-radius: 3px; background: #f1f5f9; color: #475569; border: 1px solid #cbd5e1; margin-left: 6px;">
-            已核实 (Tier B)
+            官方资料 (厂商公开)
           </span>
            <a href="/zh/measure" target="_blank" rel="noopener noreferrer" aria-label="测量模板与数据提交 (在新标签页打开)" style="color: #2563eb; font-weight: 600; text-decoration: underline; margin-left: 8px; font-size: 0.80rem;">详情 ↗</a>
         </li>
@@ -214,7 +214,7 @@ slug: "retrofit-index.html"
   <summary style="padding: 12px 16px; background: #f8fafc; font-weight: 700; font-size: 1.05rem; color: #0f172a; cursor: pointer; display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #e2e8f0;">
     <span>🌳 3 力与机械</span>
     <span style="font-size: 0.75rem; font-weight: 600; padding: 2px 8px; border-radius: 4px; background: #0284c715; color: #0284c7; border: 1px solid #0284c740;">
-      已核实 (Tier B)
+      官方资料 (厂商公开)
     </span>
   </summary>
   <div style="padding: 14px 18px;">
@@ -227,7 +227,7 @@ slug: "retrofit-index.html"
           <span style="font-family: ui-monospace, monospace; font-size: 0.78rem; font-weight: 700; color: #64748b; margin-right: 6px;">node-3-1</span>
           <span style="font-weight: 600; color: #0f172a;">扭矩基准 (EN 12209 摘要 / 厂商标称)</span>
           <span style="display: inline-block; font-size: 0.70rem; font-weight: 600; padding: 1px 6px; border-radius: 3px; background: #f1f5f9; color: #475569; border: 1px solid #cbd5e1; margin-left: 6px;">
-            已核实 (Tier A)
+            官方资料 (已核实)
           </span>
            <a href="/zh/design-guide#branch-3" target="_blank" rel="noopener noreferrer" aria-label="扭矩基准 (EN 12209 摘要 / 厂商标称) (在新标签页打开)" style="color: #2563eb; font-weight: 600; text-decoration: underline; margin-left: 8px; font-size: 0.80rem;">详情 ↗</a>
         </li>
@@ -235,7 +235,7 @@ slug: "retrofit-index.html"
           <span style="font-family: ui-monospace, monospace; font-size: 0.78rem; font-weight: 700; color: #64748b; margin-right: 6px;">node-3-2</span>
           <span style="font-weight: 600; color: #0f172a;">卡阻与错位诊断 (锁匠四步流程)</span>
           <span style="display: inline-block; font-size: 0.70rem; font-weight: 600; padding: 1px 6px; border-radius: 3px; background: #f1f5f9; color: #475569; border: 1px solid #cbd5e1; margin-left: 6px;">
-            已核实 (Tier C)
+            二手参考 (评测拆解)
           </span>
            <a href="/zh/design-guide#branch-3" target="_blank" rel="noopener noreferrer" aria-label="卡阻与错位诊断 (锁匠四步流程) (在新标签页打开)" style="color: #2563eb; font-weight: 600; text-decoration: underline; margin-left: 8px; font-size: 0.80rem;">详情 ↗</a>
         </li>
@@ -243,7 +243,7 @@ slug: "retrofit-index.html"
           <span style="font-family: ui-monospace, monospace; font-size: 0.78rem; font-weight: 700; color: #64748b; margin-right: 6px;">node-3-3</span>
           <span style="font-weight: 600; color: #0f172a;">行程、圈数与动作时间 (360°/720°)</span>
           <span style="display: inline-block; font-size: 0.70rem; font-weight: 600; padding: 1px 6px; border-radius: 3px; background: #f1f5f9; color: #475569; border: 1px solid #cbd5e1; margin-left: 6px;">
-            已核实 (Tier C)
+            二手参考 (评测拆解)
           </span>
            <a href="/zh/tedee-2022-smart-locks-compared" target="_blank" rel="noopener noreferrer" aria-label="行程、圈数与动作时间 (360°/720°) (在新标签页打开)" style="color: #2563eb; font-weight: 600; text-decoration: underline; margin-left: 8px; font-size: 0.80rem;">详情 ↗</a>
         </li>
@@ -251,7 +251,7 @@ slug: "retrofit-index.html"
           <span style="font-family: ui-monospace, monospace; font-size: 0.78rem; font-weight: 700; color: #64748b; margin-right: 6px;">node-3-4</span>
           <span style="font-weight: 600; color: #0f172a;">手动退出与机械应急优先</span>
           <span style="display: inline-block; font-size: 0.70rem; font-weight: 600; padding: 1px 6px; border-radius: 3px; background: #f1f5f9; color: #475569; border: 1px solid #cbd5e1; margin-left: 6px;">
-            已核实 (Tier A)
+            官方资料 (已核实)
           </span>
            <a href="/zh/patent-avoidance#clutch-disconnect" target="_blank" rel="noopener noreferrer" aria-label="手动退出与机械应急优先 (在新标签页打开)" style="color: #2563eb; font-weight: 600; text-decoration: underline; margin-left: 8px; font-size: 0.80rem;">详情 ↗</a>
         </li>
@@ -259,7 +259,7 @@ slug: "retrofit-index.html"
           <span style="font-family: ui-monospace, monospace; font-size: 0.78rem; font-weight: 700; color: #64748b; margin-right: 6px;">node-3-5</span>
           <span style="font-weight: 600; color: #0f172a;">多点锁抬把手前置条件</span>
           <span style="display: inline-block; font-size: 0.70rem; font-weight: 600; padding: 1px 6px; border-radius: 3px; background: #f1f5f9; color: #475569; border: 1px solid #cbd5e1; margin-left: 6px;">
-            已核实 (Tier B)
+            官方资料 (厂商公开)
           </span>
            <a href="/zh/design-guide#branch-1" target="_blank" rel="noopener noreferrer" aria-label="多点锁抬把手前置条件 (在新标签页打开)" style="color: #2563eb; font-weight: 600; text-decoration: underline; margin-left: 8px; font-size: 0.80rem;">详情 ↗</a>
         </li>
@@ -271,7 +271,7 @@ slug: "retrofit-index.html"
   <summary style="padding: 12px 16px; background: #f8fafc; font-weight: 700; font-size: 1.05rem; color: #0f172a; cursor: pointer; display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #e2e8f0;">
     <span>🌳 4 驱动与电气 (工程假设)</span>
     <span style="font-size: 0.75rem; font-weight: 600; padding: 2px 8px; border-radius: 4px; background: #0284c715; color: #0284c7; border: 1px solid #0284c740;">
-      工程假设 (Tier D)
+      工程假设 (模型推导)
     </span>
   </summary>
   <div style="padding: 14px 18px;">
@@ -284,7 +284,7 @@ slug: "retrofit-index.html"
           <span style="font-family: ui-monospace, monospace; font-size: 0.78rem; font-weight: 700; color: #64748b; margin-right: 6px;">node-4-1</span>
           <span style="font-weight: 600; color: #0f172a;">电机与减速比估算逻辑</span>
           <span style="display: inline-block; font-size: 0.70rem; font-weight: 600; padding: 1px 6px; border-radius: 3px; background: #f1f5f9; color: #475569; border: 1px solid #cbd5e1; margin-left: 6px;">
-            工程假设 (Tier D)
+            工程假设 (模型推导)
           </span>
            <a href="/zh/design-guide#branch-4" target="_blank" rel="noopener noreferrer" aria-label="电机与减速比估算逻辑 (在新标签页打开)" style="color: #2563eb; font-weight: 600; text-decoration: underline; margin-left: 8px; font-size: 0.80rem;">详情 ↗</a>
         </li>
@@ -292,7 +292,7 @@ slug: "retrofit-index.html"
           <span style="font-family: ui-monospace, monospace; font-size: 0.78rem; font-weight: 700; color: #64748b; margin-right: 6px;">node-4-2</span>
           <span style="font-weight: 600; color: #0f172a;">单节锂电池/干电池供电工况</span>
           <span style="display: inline-block; font-size: 0.70rem; font-weight: 600; padding: 1px 6px; border-radius: 3px; background: #f1f5f9; color: #475569; border: 1px solid #cbd5e1; margin-left: 6px;">
-            工程假设 (Tier D)
+            工程假设 (模型推导)
           </span>
            <a href="/zh/design-guide#branch-4" target="_blank" rel="noopener noreferrer" aria-label="单节锂电池/干电池供电工况 (在新标签页打开)" style="color: #2563eb; font-weight: 600; text-decoration: underline; margin-left: 8px; font-size: 0.80rem;">详情 ↗</a>
         </li>
@@ -300,7 +300,7 @@ slug: "retrofit-index.html"
           <span style="font-family: ui-monospace, monospace; font-size: 0.78rem; font-weight: 700; color: #64748b; margin-right: 6px;">node-4-3</span>
           <span style="font-weight: 600; color: #0f172a;">驱动与硬件锁存过流保护</span>
           <span style="display: inline-block; font-size: 0.70rem; font-weight: 600; padding: 1px 6px; border-radius: 3px; background: #f1f5f9; color: #475569; border: 1px solid #cbd5e1; margin-left: 6px;">
-            工程假设 (Tier D)
+            工程假设 (模型推导)
           </span>
            <a href="/zh/drive-protection#protection-principles" target="_blank" rel="noopener noreferrer" aria-label="驱动与硬件锁存过流保护 (在新标签页打开)" style="color: #2563eb; font-weight: 600; text-decoration: underline; margin-left: 8px; font-size: 0.80rem;">详情 ↗</a>
         </li>
@@ -308,7 +308,7 @@ slug: "retrofit-index.html"
           <span style="font-family: ui-monospace, monospace; font-size: 0.78rem; font-weight: 700; color: #64748b; margin-right: 6px;">node-4-4</span>
           <span style="font-weight: 600; color: #0f172a;">Kelvin 电流采样与带载电压监测</span>
           <span style="display: inline-block; font-size: 0.70rem; font-weight: 600; padding: 1px 6px; border-radius: 3px; background: #f1f5f9; color: #475569; border: 1px solid #cbd5e1; margin-left: 6px;">
-            工程假设 (Tier D)
+            工程假设 (模型推导)
           </span>
            <a href="/zh/design-guide#branch-4" target="_blank" rel="noopener noreferrer" aria-label="Kelvin 电流采样与带载电压监测 (在新标签页打开)" style="color: #2563eb; font-weight: 600; text-decoration: underline; margin-left: 8px; font-size: 0.80rem;">详情 ↗</a>
         </li>
@@ -316,7 +316,7 @@ slug: "retrofit-index.html"
           <span style="font-family: ui-monospace, monospace; font-size: 0.78rem; font-weight: 700; color: #64748b; margin-right: 6px;">node-4-5</span>
           <span style="font-weight: 600; color: #0f172a;">末级输出轴绝对磁编码器</span>
           <span style="display: inline-block; font-size: 0.70rem; font-weight: 600; padding: 1px 6px; border-radius: 3px; background: #f1f5f9; color: #475569; border: 1px solid #cbd5e1; margin-left: 6px;">
-            已核实 (Tier B)
+            官方资料 (厂商公开)
           </span>
            <a href="/zh/design-guide#branch-4" target="_blank" rel="noopener noreferrer" aria-label="末级输出轴绝对磁编码器 (在新标签页打开)" style="color: #2563eb; font-weight: 600; text-decoration: underline; margin-left: 8px; font-size: 0.80rem;">详情 ↗</a>
         </li>
@@ -324,7 +324,7 @@ slug: "retrofit-index.html"
           <span style="font-family: ui-monospace, monospace; font-size: 0.78rem; font-weight: 700; color: #64748b; margin-right: 6px;">node-4-6</span>
           <span style="font-weight: 600; color: #0f172a;">功耗预算与续航估算</span>
           <span style="display: inline-block; font-size: 0.70rem; font-weight: 600; padding: 1px 6px; border-radius: 3px; background: #f1f5f9; color: #475569; border: 1px solid #cbd5e1; margin-left: 6px;">
-            工程假设 (Tier D)
+            工程假设 (模型推导)
           </span>
            <a href="/zh/frame-module#power-budget" target="_blank" rel="noopener noreferrer" aria-label="功耗预算与续航估算 (在新标签页打开)" style="color: #2563eb; font-weight: 600; text-decoration: underline; margin-left: 8px; font-size: 0.80rem;">详情 ↗</a>
         </li>
@@ -336,7 +336,7 @@ slug: "retrofit-index.html"
   <summary style="padding: 12px 16px; background: #f8fafc; font-weight: 700; font-size: 1.05rem; color: #0f172a; cursor: pointer; display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #e2e8f0;">
     <span>🌳 5 状态感知与门框模块</span>
     <span style="font-size: 0.75rem; font-weight: 600; padding: 2px 8px; border-radius: 4px; background: #0284c715; color: #0284c7; border: 1px solid #0284c740;">
-      工程假设 (Tier D)
+      工程假设 (模型推导)
     </span>
   </summary>
   <div style="padding: 14px 18px;">
@@ -349,7 +349,7 @@ slug: "retrofit-index.html"
           <span style="font-family: ui-monospace, monospace; font-size: 0.78rem; font-weight: 700; color: #64748b; margin-right: 6px;">node-5-1</span>
           <span style="font-weight: 600; color: #0f172a;">四维状态真值表 (轴位/门位/入扣/抬把手)</span>
           <span style="display: inline-block; font-size: 0.70rem; font-weight: 600; padding: 1px 6px; border-radius: 3px; background: #f1f5f9; color: #475569; border: 1px solid #cbd5e1; margin-left: 6px;">
-            工程假设 (Tier D)
+            工程假设 (模型推导)
           </span>
            <a href="/zh/state-sensing#truth-table" target="_blank" rel="noopener noreferrer" aria-label="四维状态真值表 (轴位/门位/入扣/抬把手) (在新标签页打开)" style="color: #2563eb; font-weight: 600; text-decoration: underline; margin-left: 8px; font-size: 0.80rem;">详情 ↗</a>
         </li>
@@ -357,7 +357,7 @@ slug: "retrofit-index.html"
           <span style="font-family: ui-monospace, monospace; font-size: 0.78rem; font-weight: 700; color: #64748b; margin-right: 6px;">node-5-2</span>
           <span style="font-weight: 600; color: #0f172a;">入扣传感方案对比 (微动/探针/压力/电感)</span>
           <span style="display: inline-block; font-size: 0.70rem; font-weight: 600; padding: 1px 6px; border-radius: 3px; background: #f1f5f9; color: #475569; border: 1px solid #cbd5e1; margin-left: 6px;">
-            工程假设 (Tier D)
+            工程假设 (模型推导)
           </span>
            <a href="/zh/state-sensing#sensor-comparison" target="_blank" rel="noopener noreferrer" aria-label="入扣传感方案对比 (微动/探针/压力/电感) (在新标签页打开)" style="color: #2563eb; font-weight: 600; text-decoration: underline; margin-left: 8px; font-size: 0.80rem;">详情 ↗</a>
         </li>
@@ -365,7 +365,7 @@ slug: "retrofit-index.html"
           <span style="font-family: ui-monospace, monospace; font-size: 0.78rem; font-weight: 700; color: #64748b; margin-right: 6px;">node-5-3</span>
           <span style="font-weight: 600; color: #0f172a;">薄膜 FPC 尾巴与门缝应力验证计划</span>
           <span style="display: inline-block; font-size: 0.70rem; font-weight: 600; padding: 1px 6px; border-radius: 3px; background: #f1f5f9; color: #475569; border: 1px solid #cbd5e1; margin-left: 6px;">
-            待核 (Tier D)
+            工程假设 (待台架实测)
           </span>
            <a href="/zh/state-sensing#fpc-validation-plan" target="_blank" rel="noopener noreferrer" aria-label="薄膜 FPC 尾巴与门缝应力验证计划 (在新标签页打开)" style="color: #2563eb; font-weight: 600; text-decoration: underline; margin-left: 8px; font-size: 0.80rem;">详情 ↗</a>
         </li>
@@ -373,7 +373,7 @@ slug: "retrofit-index.html"
           <span style="font-family: ui-monospace, monospace; font-size: 0.78rem; font-weight: 700; color: #64748b; margin-right: 6px;">node-5-4</span>
           <span style="font-weight: 600; color: #0f172a;">门框模块供电与微瓦功耗方法</span>
           <span style="display: inline-block; font-size: 0.70rem; font-weight: 600; padding: 1px 6px; border-radius: 3px; background: #f1f5f9; color: #475569; border: 1px solid #cbd5e1; margin-left: 6px;">
-            工程假设 (Tier D)
+            工程假设 (模型推导)
           </span>
            <a href="/zh/frame-module#power-budget" target="_blank" rel="noopener noreferrer" aria-label="门框模块供电与微瓦功耗方法 (在新标签页打开)" style="color: #2563eb; font-weight: 600; text-decoration: underline; margin-left: 8px; font-size: 0.80rem;">详情 ↗</a>
         </li>
@@ -381,7 +381,7 @@ slug: "retrofit-index.html"
           <span style="font-family: ui-monospace, monospace; font-size: 0.78rem; font-weight: 700; color: #64748b; margin-right: 6px;">node-5-5</span>
           <span style="font-weight: 600; color: #0f172a;">离线时报推断锁定或未验证</span>
           <span style="display: inline-block; font-size: 0.70rem; font-weight: 600; padding: 1px 6px; border-radius: 3px; background: #f1f5f9; color: #475569; border: 1px solid #cbd5e1; margin-left: 6px;">
-            已核实 (Tier B)
+            官方资料 (厂商公开)
           </span>
            <a href="/zh/field-issues#fl-04" target="_blank" rel="noopener noreferrer" aria-label="离线时报推断锁定或未验证 (在新标签页打开)" style="color: #2563eb; font-weight: 600; text-decoration: underline; margin-left: 8px; font-size: 0.80rem;">详情 ↗</a>
         </li>
@@ -393,7 +393,7 @@ slug: "retrofit-index.html"
   <summary style="padding: 12px 16px; background: #f8fafc; font-weight: 700; font-size: 1.05rem; color: #0f172a; cursor: pointer; display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #e2e8f0;">
     <span>🌳 6 无线与软件生态</span>
     <span style="font-size: 0.75rem; font-weight: 600; padding: 2px 8px; border-radius: 4px; background: #0284c715; color: #0284c7; border: 1px solid #0284c740;">
-      已核实 (Tier B)
+      官方资料 (厂商公开)
     </span>
   </summary>
   <div style="padding: 14px 18px;">
@@ -406,7 +406,7 @@ slug: "retrofit-index.html"
           <span style="font-family: ui-monospace, monospace; font-size: 0.78rem; font-weight: 700; color: #64748b; margin-right: 6px;">node-6-1</span>
           <span style="font-weight: 600; color: #0f172a;">门锁与门框模块近场无线握手</span>
           <span style="display: inline-block; font-size: 0.70rem; font-weight: 600; padding: 1px 6px; border-radius: 3px; background: #f1f5f9; color: #475569; border: 1px solid #cbd5e1; margin-left: 6px;">
-            工程假设 (Tier D)
+            工程假设 (模型推导)
           </span>
            <a href="/zh/frame-module#wireless-handshake" target="_blank" rel="noopener noreferrer" aria-label="门锁与门框模块近场无线握手 (在新标签页打开)" style="color: #2563eb; font-weight: 600; text-decoration: underline; margin-left: 8px; font-size: 0.80rem;">详情 ↗</a>
         </li>
@@ -414,7 +414,7 @@ slug: "retrofit-index.html"
           <span style="font-family: ui-monospace, monospace; font-size: 0.78rem; font-weight: 700; color: #64748b; margin-right: 6px;">node-6-2</span>
           <span style="font-weight: 600; color: #0f172a;">BLE, Thread, Matter 准入路径</span>
           <span style="display: inline-block; font-size: 0.70rem; font-weight: 600; padding: 1px 6px; border-radius: 3px; background: #f1f5f9; color: #475569; border: 1px solid #cbd5e1; margin-left: 6px;">
-            已核实 (Tier B)
+            官方资料 (厂商公开)
           </span>
            <a href="/zh/design-guide#branch-5" target="_blank" rel="noopener noreferrer" aria-label="BLE, Thread, Matter 准入路径 (在新标签页打开)" style="color: #2563eb; font-weight: 600; text-decoration: underline; margin-left: 8px; font-size: 0.80rem;">详情 ↗</a>
         </li>
@@ -422,7 +422,7 @@ slug: "retrofit-index.html"
           <span style="font-family: ui-monospace, monospace; font-size: 0.78rem; font-weight: 700; color: #64748b; margin-right: 6px;">node-6-3</span>
           <span style="font-weight: 600; color: #0f172a;">相邻五金领域加装改造跨界调研</span>
           <span style="display: inline-block; font-size: 0.70rem; font-weight: 600; padding: 1px 6px; border-radius: 3px; background: #f1f5f9; color: #475569; border: 1px solid #cbd5e1; margin-left: 6px;">
-            已核实 (Tier B)
+            官方资料 (厂商公开)
           </span>
            <a href="/zh/adjacent-products" target="_blank" rel="noopener noreferrer" aria-label="相邻五金领域加装改造跨界调研 (在新标签页打开)" style="color: #2563eb; font-weight: 600; text-decoration: underline; margin-left: 8px; font-size: 0.80rem;">详情 ↗</a>
         </li>
@@ -430,7 +430,7 @@ slug: "retrofit-index.html"
           <span style="font-family: ui-monospace, monospace; font-size: 0.78rem; font-weight: 700; color: #64748b; margin-right: 6px;">node-6-4</span>
           <span style="font-weight: 600; color: #0f172a;">OTA 固件与有界自学习防堵转</span>
           <span style="display: inline-block; font-size: 0.70rem; font-weight: 600; padding: 1px 6px; border-radius: 3px; background: #f1f5f9; color: #475569; border: 1px solid #cbd5e1; margin-left: 6px;">
-            已核实 (Tier B)
+            官方资料 (厂商公开)
           </span>
            <a href="/zh/design-guide#branch-4" target="_blank" rel="noopener noreferrer" aria-label="OTA 固件与有界自学习防堵转 (在新标签页打开)" style="color: #2563eb; font-weight: 600; text-decoration: underline; margin-left: 8px; font-size: 0.80rem;">详情 ↗</a>
         </li>
@@ -442,7 +442,7 @@ slug: "retrofit-index.html"
   <summary style="padding: 12px 16px; background: #f8fafc; font-weight: 700; font-size: 1.05rem; color: #0f172a; cursor: pointer; display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #e2e8f0;">
     <span>🌳 7 安全与市场合规</span>
     <span style="font-size: 0.75rem; font-weight: 600; padding: 2px 8px; border-radius: 4px; background: #0284c715; color: #0284c7; border: 1px solid #0284c740;">
-      已核实 (Tier A)
+      官方资料 (已核实)
     </span>
   </summary>
   <div style="padding: 14px 18px;">
@@ -455,7 +455,7 @@ slug: "retrofit-index.html"
           <span style="font-family: ui-monospace, monospace; font-size: 0.78rem; font-weight: 700; color: #64748b; margin-right: 6px;">node-7-1</span>
           <span style="font-weight: 600; color: #0f172a;">RED + EN 18031 网络安全强制</span>
           <span style="display: inline-block; font-size: 0.70rem; font-weight: 600; padding: 1px 6px; border-radius: 3px; background: #f1f5f9; color: #475569; border: 1px solid #cbd5e1; margin-left: 6px;">
-            已核实 (Tier A)
+            官方资料 (已核实)
           </span>
            <a href="/zh/design-guide#branch-5" target="_blank" rel="noopener noreferrer" aria-label="RED + EN 18031 网络安全强制 (在新标签页打开)" style="color: #2563eb; font-weight: 600; text-decoration: underline; margin-left: 8px; font-size: 0.80rem;">详情 ↗</a>
         </li>
@@ -463,7 +463,7 @@ slug: "retrofit-index.html"
           <span style="font-family: ui-monospace, monospace; font-size: 0.78rem; font-weight: 700; color: #64748b; margin-right: 6px;">node-7-2</span>
           <span style="font-weight: 600; color: #0f172a;">欧盟 CRA 网络韧性法案 I 类</span>
           <span style="display: inline-block; font-size: 0.70rem; font-weight: 600; padding: 1px 6px; border-radius: 3px; background: #f1f5f9; color: #475569; border: 1px solid #cbd5e1; margin-left: 6px;">
-            已核实 (Tier A)
+            官方资料 (已核实)
           </span>
            <a href="/zh/design-guide#branch-5" target="_blank" rel="noopener noreferrer" aria-label="欧盟 CRA 网络韧性法案 I 类 (在新标签页打开)" style="color: #2563eb; font-weight: 600; text-decoration: underline; margin-left: 8px; font-size: 0.80rem;">详情 ↗</a>
         </li>
@@ -471,7 +471,7 @@ slug: "retrofit-index.html"
           <span style="font-family: ui-monospace, monospace; font-size: 0.78rem; font-weight: 700; color: #64748b; margin-right: 6px;">node-7-3</span>
           <span style="font-weight: 600; color: #0f172a;">电池法规与运输 (UN 38.3 / 可更换)</span>
           <span style="display: inline-block; font-size: 0.70rem; font-weight: 600; padding: 1px 6px; border-radius: 3px; background: #f1f5f9; color: #475569; border: 1px solid #cbd5e1; margin-left: 6px;">
-            已核实 (Tier A)
+            官方资料 (已核实)
           </span>
            <a href="/zh/design-guide#branch-5" target="_blank" rel="noopener noreferrer" aria-label="电池法规与运输 (UN 38.3 / 可更换) (在新标签页打开)" style="color: #2563eb; font-weight: 600; text-decoration: underline; margin-left: 8px; font-size: 0.80rem;">详情 ↗</a>
         </li>
@@ -479,7 +479,7 @@ slug: "retrofit-index.html"
           <span style="font-family: ui-monospace, monospace; font-size: 0.78rem; font-weight: 700; color: #64748b; margin-right: 6px;">node-7-4</span>
           <span style="font-weight: 600; color: #0f172a;">EN 12209 / EN 16867 防火逃生</span>
           <span style="display: inline-block; font-size: 0.70rem; font-weight: 600; padding: 1px 6px; border-radius: 3px; background: #f1f5f9; color: #475569; border: 1px solid #cbd5e1; margin-left: 6px;">
-            已核实 (Tier A)
+            官方资料 (已核实)
           </span>
            <a href="/zh/euro-locks-overview#safety-alert" target="_blank" rel="noopener noreferrer" aria-label="EN 12209 / EN 16867 防火逃生 (在新标签页打开)" style="color: #2563eb; font-weight: 600; text-decoration: underline; margin-left: 8px; font-size: 0.80rem;">详情 ↗</a>
         </li>
@@ -487,7 +487,7 @@ slug: "retrofit-index.html"
           <span style="font-family: ui-monospace, monospace; font-size: 0.78rem; font-weight: 700; color: #64748b; margin-right: 6px;">node-7-5</span>
           <span style="font-weight: 600; color: #0f172a;">隐私保护与无泄密安全准则</span>
           <span style="display: inline-block; font-size: 0.70rem; font-weight: 600; padding: 1px 6px; border-radius: 3px; background: #f1f5f9; color: #475569; border: 1px solid #cbd5e1; margin-left: 6px;">
-            已核实 (Tier A)
+            官方资料 (已核实)
           </span>
            <a href="/zh/sources-confidence" target="_blank" rel="noopener noreferrer" aria-label="隐私保护与无泄密安全准则 (在新标签页打开)" style="color: #2563eb; font-weight: 600; text-decoration: underline; margin-left: 8px; font-size: 0.80rem;">详情 ↗</a>
         </li>
@@ -499,7 +499,7 @@ slug: "retrofit-index.html"
   <summary style="padding: 12px 16px; background: #f8fafc; font-weight: 700; font-size: 1.05rem; color: #0f172a; cursor: pointer; display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #e2e8f0;">
     <span>🌳 8 验证与数据</span>
     <span style="font-size: 0.75rem; font-weight: 600; padding: 2px 8px; border-radius: 4px; background: #0284c715; color: #0284c7; border: 1px solid #0284c740;">
-      已核实 (Tier A)
+      官方资料 (已核实)
     </span>
   </summary>
   <div style="padding: 14px 18px;">
@@ -512,7 +512,7 @@ slug: "retrofit-index.html"
           <span style="font-family: ui-monospace, monospace; font-size: 0.78rem; font-weight: 700; color: #64748b; margin-right: 6px;">node-8-1</span>
           <span style="font-weight: 600; color: #0f172a;">台架保护原则与验证清单 (TI DRV8213)</span>
           <span style="display: inline-block; font-size: 0.70rem; font-weight: 600; padding: 1px 6px; border-radius: 3px; background: #f1f5f9; color: #475569; border: 1px solid #cbd5e1; margin-left: 6px;">
-            工程假设 (Tier D)
+            工程假设 (模型推导)
           </span>
            <a href="/zh/drive-protection#bench-candidate" target="_blank" rel="noopener noreferrer" aria-label="台架保护原则与验证清单 (TI DRV8213) (在新标签页打开)" style="color: #2563eb; font-weight: 600; text-decoration: underline; margin-left: 8px; font-size: 0.80rem;">详情 ↗</a>
         </li>
@@ -520,7 +520,7 @@ slug: "retrofit-index.html"
           <span style="font-family: ui-monospace, monospace; font-size: 0.78rem; font-weight: 700; color: #64748b; margin-right: 6px;">node-8-2</span>
           <span style="font-weight: 600; color: #0f172a;">数据来源与可信度分级体系</span>
           <span style="display: inline-block; font-size: 0.70rem; font-weight: 600; padding: 1px 6px; border-radius: 3px; background: #f1f5f9; color: #475569; border: 1px solid #cbd5e1; margin-left: 6px;">
-            已核实 (Tier A)
+            官方资料 (已核实)
           </span>
            <a href="/zh/sources-confidence" target="_blank" rel="noopener noreferrer" aria-label="数据来源与可信度分级体系 (在新标签页打开)" style="color: #2563eb; font-weight: 600; text-decoration: underline; margin-left: 8px; font-size: 0.80rem;">详情 ↗</a>
         </li>
@@ -528,7 +528,7 @@ slug: "retrofit-index.html"
           <span style="font-family: ui-monospace, monospace; font-size: 0.78rem; font-weight: 700; color: #64748b; margin-right: 6px;">node-8-3</span>
           <span style="font-weight: 600; color: #0f172a;">待核条目清单 (现场需复核)</span>
           <span style="display: inline-block; font-size: 0.70rem; font-weight: 600; padding: 1px 6px; border-radius: 3px; background: #f1f5f9; color: #475569; border: 1px solid #cbd5e1; margin-left: 6px;">
-            已核实 (Tier A)
+            官方资料 (已核实)
           </span>
            <a href="/zh/sources-confidence#pages-status-summary" target="_blank" rel="noopener noreferrer" aria-label="待核条目清单 (现场需复核) (在新标签页打开)" style="color: #2563eb; font-weight: 600; text-decoration: underline; margin-left: 8px; font-size: 0.80rem;">详情 ↗</a>
         </li>
@@ -536,7 +536,7 @@ slug: "retrofit-index.html"
           <span style="font-family: ui-monospace, monospace; font-size: 0.78rem; font-weight: 700; color: #64748b; margin-right: 6px;">node-8-4</span>
           <span style="font-weight: 600; color: #0f172a;">提交需求与纠错数据</span>
           <span style="display: inline-block; font-size: 0.70rem; font-weight: 600; padding: 1px 6px; border-radius: 3px; background: #f1f5f9; color: #475569; border: 1px solid #cbd5e1; margin-left: 6px;">
-            已核实 (Tier A)
+            官方资料 (已核实)
           </span>
            <a href="#feedback" target="_blank" rel="noopener noreferrer" aria-label="提交需求与纠错数据 (在新标签页打开)" style="color: #2563eb; font-weight: 600; text-decoration: underline; margin-left: 8px; font-size: 0.80rem;">详情 ↗</a>
         </li>

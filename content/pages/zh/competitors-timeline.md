@@ -1,4 +1,4 @@
-# 智能锁代际演进与上市时间线 (Competitors Evolution Timeline)
+# 智能锁代际演进与上市时间线
 
 <div class="reliability-banner" style="background: #f8fafc; border: 1.5px solid #cbd5e1; border-radius: 8px; padding: 16px; margin-bottom: 24px;">
   <div style="font-weight: 700; color: #0f172a; margin-bottom: 6px;">📚 数据来源与验证口径说明</div>

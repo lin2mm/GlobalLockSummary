@@ -1,6 +1,6 @@
 ---
 title: "Motor Torque, Speed & Operating Current Estimation Model"
-description: "Engineering analysis of retrofit smart lock motor dynamics: theoretical operating current derivation assuming 3.7V Li-ion and η=35% powertrain efficiency across 5 benchmark scenarios (Tier D engineering hypotheses)."
+description: "Engineering analysis of retrofit smart lock motor dynamics: theoretical operating current derivation assuming 3.7V Li-ion and η=35% powertrain efficiency across 5 benchmark scenarios (Engineering hypotheses)."
 slug: "torque-current-estimate.html"
 ---
 
@@ -18,11 +18,11 @@ slug: "torque-current-estimate.html"
 
 <div class="overview-header" style="background: #0f172a; color: #ffffff; padding: 24px 24px; border-radius: 8px; margin-bottom: 24px;">
   <div style="display: inline-block; padding: 3px 8px; background: #1e293b; border: 1px solid #334155; border-radius: 4px; font-size: 0.72rem; font-weight: 700; color: #38bdf8; text-transform: uppercase; margin-bottom: 10px;">
-    Engineering Hypothesis &middot; Tier D Theoretical Derivation
+    Engineering Hypothesis &middot; Engineering Theoretical Derivation
   </div>
   <h1 style="margin: 0 0 10px; font-size: 1.75rem; font-weight: 800; letter-spacing: -0.02em; color: #ffffff;">Motor Torque, Speed &amp; Operating Current Derivation</h1>
   <p style="margin: 0; font-size: 0.94rem; color: #cbd5e1; line-height: 1.5; max-width: 820px;">
-    This page documents the powertrain calculation methodology for smart lock retrofit actuators. All derived values are <b>explicitly designated as Tier D (Engineering Hypotheses)</b> to provide preliminary order-of-magnitude estimates without false empirical certainty.
+    This page documents the powertrain calculation methodology for smart lock retrofit actuators. All derived values are <b>explicitly designated as Engineering Hypotheses</b> to provide preliminary order-of-magnitude estimates without false empirical certainty.
   </p>
 </div>
 
@@ -79,35 +79,35 @@ slug: "torque-current-estimate.html"
         <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">10 rpm (~6s/turn)</td>
         <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">1.26 W</td>
         <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-weight: 700; color: #0f172a;">&asymp; 0.97 A</td>
-        <td style="padding: 8px 10px; border: 1px solid #e2e8f0;"><span style="font-size:0.75rem; color:#64748b; font-weight:600;">Engineering Model</span> <b style="color: #d97706;">[Tier D]</b></td>
+        <td style="padding: 8px 10px; border: 1px solid #e2e8f0;"><span style="font-size:0.75rem; color:#64748b; font-weight:600;">Engineering Model</span> <b style="color: #d97706;">[Engineering Hypothesis]</b></td>
       </tr>
       <tr>
         <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-weight: 600;">Standard Euro Enhanced (1.5 N&middot;m)</td>
         <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">10 rpm (~6s/turn)</td>
         <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">1.57 W</td>
         <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-weight: 700; color: #0f172a;">&asymp; 1.21 A</td>
-        <td style="padding: 8px 10px; border: 1px solid #e2e8f0;"><span style="font-size:0.75rem; color:#64748b; font-weight:600;">Engineering Model</span> <b style="color: #d97706;">[Tier D]</b></td>
+        <td style="padding: 8px 10px; border: 1px solid #e2e8f0;"><span style="font-size:0.75rem; color:#64748b; font-weight:600;">Engineering Model</span> <b style="color: #d97706;">[Engineering Hypothesis]</b></td>
       </tr>
       <tr>
         <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-weight: 600;">High-Torque Anti-Binding (2.0 N&middot;m)</td>
         <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">10 rpm (~6s/turn)</td>
         <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">2.09 W</td>
         <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-weight: 700; color: #0f172a;">&asymp; 1.62 A</td>
-        <td style="padding: 8px 10px; border: 1px solid #e2e8f0;"><span style="font-size:0.75rem; color:#64748b; font-weight:600;">Engineering Model</span> <b style="color: #d97706;">[Tier D]</b></td>
+        <td style="padding: 8px 10px; border: 1px solid #e2e8f0;"><span style="font-size:0.75rem; color:#64748b; font-weight:600;">Engineering Model</span> <b style="color: #d97706;">[Engineering Hypothesis]</b></td>
       </tr>
       <tr>
         <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-weight: 600;">High-Speed Unlocking (1.5 N&middot;m)</td>
         <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">20 rpm (~3s/turn)</td>
         <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">3.14 W</td>
         <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-weight: 700; color: #0f172a;">&asymp; 2.43 A</td>
-        <td style="padding: 8px 10px; border: 1px solid #e2e8f0;"><span style="font-size:0.75rem; color:#64748b; font-weight:600;">Engineering Model</span> <b style="color: #d97706;">[Tier D]</b></td>
+        <td style="padding: 8px 10px; border: 1px solid #e2e8f0;"><span style="font-size:0.75rem; color:#64748b; font-weight:600;">Engineering Model</span> <b style="color: #d97706;">[Engineering Hypothesis]</b></td>
       </tr>
       <tr>
         <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-weight: 600;">Low-Speed Heavy MPL (3.0 N&middot;m)</td>
         <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">5 rpm (~12s/turn)</td>
         <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">1.57 W</td>
         <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-weight: 700; color: #0f172a;">&asymp; 1.21 A</td>
-        <td style="padding: 8px 10px; border: 1px solid #e2e8f0;"><span style="font-size:0.75rem; color:#64748b; font-weight:600;">Engineering Model</span> <b style="color: #d97706;">[Tier D]</b></td>
+        <td style="padding: 8px 10px; border: 1px solid #e2e8f0;"><span style="font-size:0.75rem; color:#64748b; font-weight:600;">Engineering Model</span> <b style="color: #d97706;">[Engineering Hypothesis]</b></td>
       </tr>
     </tbody>
   </table>
@@ -118,7 +118,7 @@ slug: "torque-current-estimate.html"
 <div class="fact-card" style="background: #f8fafc; border-left: 4px solid #64748b; padding: 16px; border-radius: 4px; margin-bottom: 16px;">
   <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 6px;">
     <span style="font-family: monospace; font-weight: 700; font-size: 0.85rem; color: #475569;">fact-torque-motor-blog-estimate</span>
-    <span style="background: #f1f5f9; color: #475569; font-size: 0.75rem; font-weight: 700; padding: 2px 8px; border-radius: 4px;">Tier C (Vendor Blog / Low Confidence)</span>
+    <span style="background: #f1f5f9; color: #475569; font-size: 0.75rem; font-weight: 700; padding: 2px 8px; border-radius: 4px;">Secondary Reference (Vendor Blog)</span>
   </div>
   <div style="font-size: 0.95rem; font-weight: 700; color: #0f172a; margin-bottom: 4px;">Vendor Blog Rule-of-Thumb References</div>
   <div style="font-size: 0.85rem; color: #334155;">
@@ -129,7 +129,7 @@ slug: "torque-current-estimate.html"
 <div class="fact-card" style="background: #fffbeb; border-left: 4px solid #d97706; padding: 16px; border-radius: 4px; margin-bottom: 24px;">
   <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 6px;">
     <span style="font-family: monospace; font-weight: 700; font-size: 0.85rem; color: #b45309;">fact-torque-weathered-door-pending</span>
-    <span style="background: #fef3c7; color: #b45309; font-size: 0.75rem; font-weight: 700; padding: 2px 8px; border-radius: 4px;">Tier E (Unacquired / Pending Lab Data)</span>
+    <span style="background: #fef3c7; color: #b45309; font-size: 0.75rem; font-weight: 700; padding: 2px 8px; border-radius: 4px;">Unacquired (Pending Lab Data)</span>
   </div>
   <div style="font-size: 0.95rem; font-weight: 700; color: #0f172a; margin-bottom: 4px;">Weathered / Binding Door Real-World Friction Torque</div>
   <div style="font-size: 0.85rem; color: #334155;">

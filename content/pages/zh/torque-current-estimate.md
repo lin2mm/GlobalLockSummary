@@ -81,7 +81,7 @@ slug: "torque-current-estimate.html"
         <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">10 rpm (~6s/圈)</td>
         <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">1.26 W</td>
         <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-weight: 700; color: #0f172a;">约 0.97 A</td>
-        <td style="padding: 8px 10px; border: 1px solid #e2e8f0;"><span style="font-size:0.75rem; color:#64748b; font-weight:600;">工程计算模型</span> <b style="color: #d97706;">[Tier D]</b></td>
+        <td style="padding: 8px 10px; border: 1px solid #e2e8f0;"><span style="font-size:0.75rem; color:#64748b; font-weight:600;">工程计算模型</span> <b style="color: #d97706;">[工程假设]</b></td>
       </tr>
       <tr>
         <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-weight: 600;">标准欧标增强版</td>
@@ -89,7 +89,7 @@ slug: "torque-current-estimate.html"
         <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">10 rpm (~6s/圈)</td>
         <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">1.57 W</td>
         <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-weight: 700; color: #0f172a;">约 1.21 A</td>
-        <td style="padding: 8px 10px; border: 1px solid #e2e8f0;"><span style="font-size:0.75rem; color:#64748b; font-weight:600;">工程计算模型</span> <b style="color: #d97706;">[Tier D]</b></td>
+        <td style="padding: 8px 10px; border: 1px solid #e2e8f0;"><span style="font-size:0.75rem; color:#64748b; font-weight:600;">工程计算模型</span> <b style="color: #d97706;">[工程假设]</b></td>
       </tr>
       <tr>
         <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-weight: 600;">大扭矩抗阻版</td>
@@ -97,7 +97,7 @@ slug: "torque-current-estimate.html"
         <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">10 rpm (~6s/圈)</td>
         <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">2.09 W</td>
         <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-weight: 700; color: #0f172a;">约 1.62 A</td>
-        <td style="padding: 8px 10px; border: 1px solid #e2e8f0;"><span style="font-size:0.75rem; color:#64748b; font-weight:600;">工程计算模型</span> <b style="color: #d97706;">[Tier D]</b></td>
+        <td style="padding: 8px 10px; border: 1px solid #e2e8f0;"><span style="font-size:0.75rem; color:#64748b; font-weight:600;">工程计算模型</span> <b style="color: #d97706;">[工程假设]</b></td>
       </tr>
       <tr>
         <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-weight: 600;">高速开锁工况</td>
@@ -105,7 +105,7 @@ slug: "torque-current-estimate.html"
         <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">20 rpm (~3s/圈)</td>
         <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">3.14 W</td>
         <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-weight: 700; color: #0f172a;">约 2.43 A</td>
-        <td style="padding: 8px 10px; border: 1px solid #e2e8f0;"><span style="font-size:0.75rem; color:#64748b; font-weight:600;">工程计算模型</span> <b style="color: #d97706;">[Tier D]</b></td>
+        <td style="padding: 8px 10px; border: 1px solid #e2e8f0;"><span style="font-size:0.75rem; color:#64748b; font-weight:600;">工程计算模型</span> <b style="color: #d97706;">[工程假设]</b></td>
       </tr>
       <tr>
         <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-weight: 600;">低速重载多点版</td>
@@ -113,7 +113,7 @@ slug: "torque-current-estimate.html"
         <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">5 rpm (~12s/圈)</td>
         <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">1.57 W</td>
         <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-weight: 700; color: #0f172a;">约 1.21 A</td>
-        <td style="padding: 8px 10px; border: 1px solid #e2e8f0;"><span style="font-size:0.75rem; color:#64748b; font-weight:600;">工程计算模型</span> <b style="color: #d97706;">[Tier D]</b></td>
+        <td style="padding: 8px 10px; border: 1px solid #e2e8f0;"><span style="font-size:0.75rem; color:#64748b; font-weight:600;">工程计算模型</span> <b style="color: #d97706;">[工程假设]</b></td>
       </tr>
     </tbody>
   </table>
@@ -124,7 +124,7 @@ slug: "torque-current-estimate.html"
 <div class="fact-card" style="background: #f8fafc; border-left: 4px solid #64748b; padding: 16px; border-radius: 4px; margin-bottom: 16px;">
   <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 6px;">
     <span style="font-family: monospace; font-weight: 700; font-size: 0.85rem; color: #475569;">fact-torque-motor-blog-estimate</span>
-    <span style="background: #f1f5f9; color: #475569; font-size: 0.75rem; font-weight: 700; padding: 2px 8px; border-radius: 4px;">Tier C (厂商博客/低可信)</span>
+    <span style="background: #f1f5f9; color: #475569; font-size: 0.75rem; font-weight: 700; padding: 2px 8px; border-radius: 4px;">二手参考 (厂商博客/低可信)</span>
   </div>
   <div style="font-size: 0.95rem; font-weight: 700; color: #0f172a; margin-bottom: 4px;">微电机厂经验参考力矩</div>
   <div style="font-size: 0.85rem; color: #334155;">
@@ -135,7 +135,7 @@ slug: "torque-current-estimate.html"
 <div class="fact-card" style="background: #fffbeb; border-left: 4px solid #d97706; padding: 16px; border-radius: 4px; margin-bottom: 24px;">
   <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 6px;">
     <span style="font-family: monospace; font-weight: 700; font-size: 0.85rem; color: #b45309;">fact-torque-weathered-door-pending</span>
-    <span style="background: #fef3c7; color: #b45309; font-size: 0.75rem; font-weight: 700; padding: 2px 8px; border-radius: 4px;">Tier E (未获取/需实测)</span>
+    <span style="background: #fef3c7; color: #b45309; font-size: 0.75rem; font-weight: 700; padding: 2px 8px; border-radius: 4px;">未获取 (缺少实测)</span>
   </div>
   <div style="font-size: 0.95rem; font-weight: 700; color: #0f172a; margin-bottom: 4px;">老旧受潮门扇下沉卡阻实测力矩</div>
   <div style="font-size: 0.85rem; color: #334155;">

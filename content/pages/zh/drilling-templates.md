@@ -4,7 +4,7 @@ slug: "drilling-templates.html"
 lang: "zh"
 ---
 
-# 📐 海外主流防盗锁 1:1 官方开孔打样模板 (Drilling Templates)
+# 📐 海外主流防盗锁 1:1 官方开孔打样模板
 
 海外锁匠和智能锁安装工在实地施工时，最为推崇 **1:1 比例的纸质打样贴纸（Drilling Paper Template）**。工程师将其打印并贴在门侧边和门面上，即可用冲子精准对准钻孔中心，避免打偏破坏门板。
 

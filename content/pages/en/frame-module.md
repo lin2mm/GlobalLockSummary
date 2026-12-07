@@ -1,6 +1,6 @@
 ---
 title: "Frame Sensing Module Power & Near-Field Wireless Handshake Analysis"
-description: "Engineering analysis of frame-mounted independent sensing modules for retrofit smart locks: battery power budget methodology templates, BLE vs Thread near-field wireless comparisons, degradation policies, and anti-replay security rules (Tier D engineering hypotheses)."
+description: "Engineering analysis of frame-mounted independent sensing modules for retrofit smart locks: battery power budget methodology templates, BLE vs Thread near-field wireless comparisons, degradation policies, and anti-replay security rules (Engineering hypotheses)."
 slug: "frame-module.html"
 lang: "en"
 ---
@@ -45,7 +45,7 @@ lang: "en"
     <code>Life_days = C_eff / Q_day</code>
   </p>
   <div style="background: #ffffff; border-left: 4px solid #f59e0b; padding: 10px 14px; font-size: 0.82rem; color: #78350f;">
-    <b>Engineering Disclaimer:</b> Numerical variables above represent an illustrative calculation template. Battery self-discharge and RF retries severely affect field results. Concrete battery longevity is designated as <b>pending physical bench verification (Tier D)</b>.
+    <b>Engineering Disclaimer:</b> Numerical variables above represent an illustrative calculation template. Battery self-discharge and RF retries severely affect field results. Concrete battery longevity is designated as <b>pending physical bench verification (Engineering Hypothesis / Bench Pending)</b>.
   </div>
 </div>
 

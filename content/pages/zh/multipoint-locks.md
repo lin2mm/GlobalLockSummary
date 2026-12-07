@@ -26,7 +26,7 @@ slug: "multipoint-locks.html"
 <div class="fact-card" style="background: #f8fafc; border-left: 4px solid #0284c7; padding: 16px; border-radius: 4px; margin-bottom: 20px;">
   <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 6px;">
     <span style="font-family: monospace; font-weight: 700; font-size: 0.85rem; color: #0369a1;">fact-mpl-handle-lift-prerequisite</span>
-    <span style="background: #e0f2fe; color: #0369a1; font-size: 0.75rem; font-weight: 700; padding: 2px 8px; border-radius: 4px;">Tier A (权威标准/物理约束)</span>
+    <span style="background: #e0f2fe; color: #0369a1; font-size: 0.75rem; font-weight: 700; padding: 2px 8px; border-radius: 4px;">官方资料 (权威标准/物理约束)</span>
   </div>
   <div style="font-size: 0.95rem; font-weight: 700; color: #0f172a; margin-bottom: 4px;">多点联动锁必须人工抬把手前置约束</div>
   <div style="font-size: 0.85rem; color: #334155; margin-bottom: 8px;">
@@ -91,7 +91,7 @@ slug: "multipoint-locks.html"
 <div class="fact-card" style="background: #fffbeb; border-left: 4px solid #d97706; padding: 16px; border-radius: 4px; margin-bottom: 20px;">
   <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 6px;">
     <span style="font-family: monospace; font-weight: 700; font-size: 0.85rem; color: #b45309;">fact-pz-multipoint-uk-pending</span>
-    <span style="background: #fef3c7; color: #b45309; font-size: 0.75rem; font-weight: 700; padding: 2px 8px; border-radius: 4px;">Tier E (未获取/需实测)</span>
+    <span style="background: #fef3c7; color: #b45309; font-size: 0.75rem; font-weight: 700; padding: 2px 8px; border-radius: 4px;">未获取 (需现场实测)</span>
   </div>
   <div style="font-size: 0.95rem; font-weight: 700; color: #0f172a; margin-bottom: 4px;">英国多点联动锁 PZ 中心距分布待核实测</div>
   <div style="font-size: 0.85rem; color: #334155; margin-bottom: 8px;">

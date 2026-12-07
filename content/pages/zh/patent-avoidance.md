@@ -42,7 +42,7 @@ lang: "zh"
 
 ---
 
-### 1. 锁芯夹持背板 (Mounting Plate Clamping)
+### 1. 锁芯夹持背板
 <div id="nuki-clamping" class="spec-card">
   <div class="spec-card__header">
     <h3 class="spec-card__title">⌖ 专题 01：欧标锁芯环向平端顶丝夹持机构规避</h3>
@@ -73,7 +73,7 @@ lang: "zh"
 
 ---
 
-### 2. 常插钥匙抓取与槽位浮动 (Key Gripper & Floating Coupler)
+### 2. 常插钥匙抓取与槽位浮动
 <div id="key-coupling" class="spec-card">
   <div class="spec-card__header">
     <h3 class="spec-card__title">⌖ 专题 02：钥匙柄自定心弹性夹紧与浮动机构规避</h3>
@@ -104,7 +104,7 @@ lang: "zh"
 
 ---
 
-### 3. 手动优先与脱开离合器 (Manual Override Clutch)
+### 3. 手动优先与脱开离合器
 <div id="clutch-disconnect" class="spec-card">
   <div class="spec-card__header">
     <h3 class="spec-card__title">⌖ 专题 03：电动齿轮箱轴向推拉离合机构规避</h3>
@@ -131,7 +131,7 @@ lang: "zh"
 
 ---
 
-### 4. 美标死锁尾轴适配器 (ANSI Deadbolt Wing Latches)
+### 4. 美标死锁尾轴适配器
 <div id="august-tailpiece" class="spec-card">
   <div class="spec-card__header">
     <h3 class="spec-card__title">⌖ 专题 04：机身双侧翻折翼形卡扣 (Wing Latches) 规避</h3>

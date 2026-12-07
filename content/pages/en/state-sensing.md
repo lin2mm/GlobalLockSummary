@@ -1,6 +1,6 @@
 ---
 title: "Lock State Sensing & Strike Bolt Detection Engineering Analysis"
-description: "Engineering analysis of smart lock state sensing and strike pocket bolt detection: 4D state truth table, multipoint single-sensor limitations, 4-way sensor comparison, 4-state resistor coding, and FPC tail validation plan (Tier D engineering hypotheses)."
+description: "Engineering analysis of smart lock state sensing and strike pocket bolt detection: 4D state truth table, multipoint single-sensor limitations, 4-way sensor comparison, 4-state resistor coding, and FPC tail validation plan (Engineering hypotheses)."
 slug: "state-sensing.html"
 lang: "en"
 ---
@@ -117,7 +117,7 @@ lang: "en"
 <h2 id="sensor-comparison">2. Strike Pocket Sensing Technologies Comparison</h2>
 
 <p style="font-size: 0.90rem; color: #334155; line-height: 1.6;">
-  Below is an engineering comparison of four candidate sensing modalities inside the strike box. Our current engineering hypothesis leans toward: <b>microswitches or resilient spring probes as primary evidence, with pressure films serving only as auxiliary confirmation</b> (all Tier D engineering hypotheses):
+  Below is an engineering comparison of four candidate sensing modalities inside the strike box. Our current engineering hypothesis leans toward: <b>microswitches or resilient spring probes as primary evidence, with pressure films serving only as auxiliary confirmation</b> (engineering hypotheses):
 </p>
 
 <div style="overflow-x: auto; margin-bottom: 24px;">

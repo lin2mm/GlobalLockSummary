@@ -1,6 +1,6 @@
 ---
 title: "Motor Drive Circuit Protection & Bench Validation Principles"
-description: "Engineering principles for smart lock motor drive circuit protection: TI DRV8213 as an experimental bench evaluation candidate (not tape-out approved), hardware latch-off, undervoltage monitoring, manual egress override, and anti-hammering rules (Tier D engineering hypotheses)."
+description: "Engineering principles for smart lock motor drive circuit protection: TI DRV8213 as an experimental bench evaluation candidate (not tape-out approved), hardware latch-off, undervoltage monitoring, manual egress override, and anti-hammering rules (Engineering hypotheses)."
 slug: "drive-protection.html"
 lang: "en"
 ---
@@ -51,7 +51,7 @@ lang: "en"
     <a href="/en/sources/src-ti-drv8213" style="font-size: 0.80rem; color: #2563eb; text-decoration: underline;">View Source Datasheet &rarr;</a>
   </div>
   <p style="font-size: 0.88rem; color: #334155; line-height: 1.6;">
-    The Texas Instruments DRV8213 is a low-voltage full-bridge motor driver featuring integrated current sense mirroring and adjustable current regulation, making it suitable for laboratory characterization of lock mortise stall torques (Source Card: <code>src-ti-drv8213</code>, Confidence Tier A, TI official datasheet):
+    The Texas Instruments DRV8213 is a low-voltage full-bridge motor driver featuring integrated current sense mirroring and adjustable current regulation, making it suitable for laboratory characterization of lock mortise stall torques (Source Card: <code>src-ti-drv8213</code>, Official TI datasheet):
   </p>
   <ul style="font-size: 0.86rem; color: #334155; line-height: 1.7; margin-bottom: 0;">
     <li><b>Supply Voltage Range:</b> 1.65 V to 11 V (fully covers 1S Li-ion 3.0V&ndash;4.2V operating span).</li>

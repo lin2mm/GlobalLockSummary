@@ -107,31 +107,31 @@ lang: "en"
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-weight: 600;">1. Cylinder Half-Lengths (A / B)</td>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">Measured from M5 center screw: Interior A + Exterior B (e.g., 30/30, 35/45 mm)</td>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">Interior projection must be at least 3mm (clamping) or up to 1mm (adhesive)</td>
-            <td style="padding: 8px 10px; border: 1px solid #e2e8f0; color: #15803d; font-weight: 600;">Tier A (DIN 18252)</td>
+            <td style="padding: 8px 10px; border: 1px solid #e2e8f0; color: #15803d; font-weight: 600;">Official Spec (DIN 18252)</td>
           </tr>
           <tr>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-weight: 600;">2. Thumbturn Diameter &amp; Projection</td>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">Outer diameter 28-34 mm; projection depth typically 18-28 mm</td>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">Adapter collet must clamp outer rim securely without radial slippage</td>
-            <td style="padding: 8px 10px; border: 1px solid #e2e8f0; color: #0284c7; font-weight: 600;">Tier B (OEM Verified)</td>
+            <td style="padding: 8px 10px; border: 1px solid #e2e8f0; color: #0284c7; font-weight: 600;">Official Spec (OEM Verified)</td>
           </tr>
           <tr>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-weight: 600;">3. Backset &amp; Centre Distance (PZ)</td>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">Backset 35/45/55/65 mm; PZ 72/92 mm (UK multipoints unacquired, field measurement required)</td>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">Narrow backsets (&lt;40mm) risk actuator collision against door frame rebates</td>
-            <td style="padding: 8px 10px; border: 1px solid #e2e8f0; color: #d97706; font-weight: 600;">Tier B (DIN) / Tier E Pending</td>
+            <td style="padding: 8px 10px; border: 1px solid #e2e8f0; color: #d97706; font-weight: 600;">Official Spec (DIN) / Field Pending</td>
           </tr>
           <tr>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-weight: 600;">4. Strike Pocket Depth &amp; Bolt Face</td>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">European strike pocket depth <b>unacquired, field measurement required</b>; deadbolt face 10-12 mm</td>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">Insufficient pocket depth causes deadbolt bottoming-out and incomplete throw</td>
-            <td style="padding: 8px 10px; border: 1px solid #e2e8f0; color: #b45309; font-weight: 600;">Tier E (Unacquired / Field Check)</td>
+            <td style="padding: 8px 10px; border: 1px solid #e2e8f0; color: #b45309; font-weight: 600;">Unacquired (Field Check)</td>
           </tr>
           <tr>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-weight: 600;">5. Door-to-Frame Clearance Gap</td>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">Nominal operating gap 2.5-4.5 mm</td>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">Tight gaps or door sag result in severe bolt-strike friction</td>
-            <td style="padding: 8px 10px; border: 1px solid #e2e8f0; color: #15803d; font-weight: 600;">Tier A (Industry Standard)</td>
+            <td style="padding: 8px 10px; border: 1px solid #e2e8f0; color: #15803d; font-weight: 600;">Official Spec (Industry Standard)</td>
           </tr>
         </tbody>
       </table>
@@ -173,37 +173,37 @@ lang: "en"
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-weight: 600;">EN 12209 Max Key Operating Torque</td>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">Up to 1.5 N·m</td>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">Standard upper bound for compliant mortise locks (min key strength 2.5 N·m)</td>
-            <td style="padding: 8px 10px; border: 1px solid #e2e8f0; color: #166534;">Tier A (EN 12209 Summary)</td>
+            <td style="padding: 8px 10px; border: 1px solid #e2e8f0; color: #166534;">Official Spec (EN 12209 Summary)</td>
           </tr>
           <tr>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-weight: 600;">Nuki Official Rated Torque</td>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">2.0 N·m <a href="/en/tedee-2022-smart-locks-compared#tedee-matrix" target="_blank" rel="noopener noreferrer" aria-label="opens in a new tab" style="color: #2563eb; text-decoration: underline; font-weight: 600; font-size: 0.80rem; margin-left: 6px;">↗</a></td>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">European market benchmark; accommodates moderate seal friction and double throws</td>
-            <td style="padding: 8px 10px; border: 1px solid #e2e8f0; color: #166534;">Tier B (Nuki Official Spec)</td>
+            <td style="padding: 8px 10px; border: 1px solid #e2e8f0; color: #166534;">Official Spec (Nuki Official Spec)</td>
           </tr>
           <tr>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-weight: 600;">Tedee 2022 Literature Comparison</td>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">At least 1.2 N·m (Tedee claims up to 1.5 N·m)</td>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">Evaluated Tedee, Nuki, Danalock, and Yale Linus</td>
-            <td style="padding: 8px 10px; border: 1px solid #e2e8f0; color: #166534;">Tier C (Tedee Teardown Article)</td>
+            <td style="padding: 8px 10px; border: 1px solid #e2e8f0; color: #166534;">Secondary Ref (Tedee Teardown Article)</td>
           </tr>
           <tr>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-weight: 600;">Tedee GO2 Official Rating</td>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">1.6 N·m <a href="/en/tedee-2022-smart-locks-compared#tedee-matrix" target="_blank" rel="noopener noreferrer" aria-label="opens in a new tab" style="color: #2563eb; text-decoration: underline; font-weight: 600; font-size: 0.80rem; margin-left: 6px;">↗</a></td>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">Dry-cell powered dedicated euro thumbturn retrofit unit</td>
-            <td style="padding: 8px 10px; border: 1px solid #e2e8f0; color: #166534;">Tier B (Tedee Official Spec)</td>
+            <td style="padding: 8px 10px; border: 1px solid #e2e8f0; color: #166534;">Official Spec (Tedee Official Spec)</td>
           </tr>
           <tr>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-weight: 600;">Motor Supplier Engineering Blog</td>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">Latch 0.3-0.6; Deadbolt 0.8-1.5 N·m</td>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">Higher under misalignment; preliminary sizing estimation only</td>
-            <td style="padding: 8px 10px; border: 1px solid #e2e8f0; color: #ca8a04;">Tier C (Vendor Blog, Low Conf.)</td>
+            <td style="padding: 8px 10px; border: 1px solid #e2e8f0; color: #ca8a04;">Secondary Ref (Vendor Blog)</td>
           </tr>
           <tr style="background: #fffbeb;">
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-weight: 600;">Aged / Warped Door Jamming Torque</td>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0; color: #b45309;">Unacquired (field validation pending)</td>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">Highly variable based on thermal warping and sag; no public scholarly dataset</td>
-            <td style="padding: 8px 10px; border: 1px solid #e2e8f0; color: #b45309; font-weight: 600;">Tier E (Unacquired / Field Check)</td>
+            <td style="padding: 8px 10px; border: 1px solid #e2e8f0; color: #b45309; font-weight: 600;">Unacquired (Field Check)</td>
           </tr>
         </tbody>
       </table>
@@ -248,35 +248,35 @@ lang: "en"
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">10 rpm (~6s/rev)</td>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">1.26 W</td>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-weight: 700; color: #166534;">approx 0.97 A</td>
-            <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">Ratio = Loaded speed / 10 rpm | <b style="color: #d97706;">Tier D (Hypothesis)</b></td>
+            <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">Ratio = Loaded speed / 10 rpm | <b style="color: #d97706;">Engineering Hypothesis</b></td>
           </tr>
           <tr>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-weight: 600;">Standard Euro Enhanced (1.5 N·m)</td>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">10 rpm (~6s/rev)</td>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">1.57 W</td>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-weight: 700; color: #166534;">approx 1.21 A</td>
-            <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">Single / smooth MPL balance | <b style="color: #d97706;">Tier D (Hypothesis)</b></td>
+            <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">Single / smooth MPL balance | <b style="color: #d97706;">Engineering Hypothesis</b></td>
           </tr>
           <tr>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-weight: 600;">High-Torque Resistant (2.0 N·m)</td>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">10 rpm (~6s/rev)</td>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">2.09 W</td>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-weight: 700; color: #854d0e;">approx 1.62 A</td>
-            <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">Cell impedance &lt;120mOmega | <b style="color: #d97706;">Tier D (Hypothesis)</b></td>
+            <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">Cell impedance &lt;120mOmega | <b style="color: #d97706;">Engineering Hypothesis</b></td>
           </tr>
           <tr>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-weight: 600;">High-Speed Operation (1.5 N·m)</td>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">20 rpm (~3s/rev)</td>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">3.14 W</td>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-weight: 700; color: #dc2626;">approx 2.43 A</td>
-            <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">Discharge rate &gt;= 2C | <b style="color: #d97706;">Tier D (Hypothesis)</b></td>
+            <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">Discharge rate &gt;= 2C | <b style="color: #d97706;">Engineering Hypothesis</b></td>
           </tr>
           <tr>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-weight: 600;">Heavy Multipoint Low Speed (3.0 N·m)</td>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">5 rpm (~12s/rev)</td>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">1.57 W</td>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-weight: 700; color: #166534;">approx 1.21 A</td>
-            <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">Reduction ratio (250:1+) | <b style="color: #d97706;">Tier D (Hypothesis)</b></td>
+            <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">Reduction ratio (250:1+) | <b style="color: #d97706;">Engineering Hypothesis</b></td>
           </tr>
         </tbody>
       </table>

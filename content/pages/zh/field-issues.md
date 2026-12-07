@@ -4,7 +4,7 @@ slug: "field-issues.html"
 lang: "zh"
 ---
 
-# 避坑实录与故障工单 (Field Failure Gallery)
+# 现场实录与故障工单
 
 汇总自海外一线安装售后与锁匠实操工单。告别冗长叙事，以高清现场实态大图 + 避坑红线规则直击呈现。
 
@@ -141,7 +141,7 @@ lang: "zh"
 
 <div id="strike-chamfer"></div>
 
-## 🛠 门框扣板 2mm 倒角工规规程 (Strike Plate Chamfering Engineering Spec)
+## 🛠 门框扣板 2mm 倒角工规规程
 
 <div style="margin: 20px 0; background: #ffffff; border: 1.5px solid #0B1D47; border-radius: 8px; overflow: hidden; box-shadow: 0 4px 12px rgba(11,29,71,0.06);">
   <div style="background: #0B1D47; color: #ffffff; padding: 12px 18px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px;">
