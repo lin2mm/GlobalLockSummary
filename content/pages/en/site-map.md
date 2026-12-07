@@ -60,7 +60,7 @@ lang: "en"
     <a href="/en/competitors-yale-linus-l2">Yale Linus L2</a> &middot;
     <a href="/en/competitors-danalock-v3">Danalock V3</a> &middot;
     <a href="/en/competitors-switchbot-lock-pro">SwitchBot Lock Pro</a> &middot;
-    <a href="/en/competitors-loqed-touch">LOQED Touch</a>
+    <a href="/en/competitors-loqed-touch">LOQED Touch</a> &middot; <a href="/en/competitors-august-wifi">August Wi-Fi</a> &middot; <a href="/en/competitors-level-bolt">Level Bolt</a>
   </li>
   <li><b>Lock Catalogs &amp; Identification:</b>
     <a href="/en/euro-locks-catalog">European 22 Physical Locks</a> &middot;

@@ -268,3 +268,14 @@ lang: "zh"
   <span></span>
   <a href="/zh/design-guide" style="padding: 8px 16px; background: #2563eb; color: #ffffff; text-decoration: none; border-radius: 6px; font-weight: 600;">下一步: 1. 认锁体 (3类锁型+排他红线) &rarr;</a>
 </div>
+
+  <a href="/zh/competitors-august-wifi" style="padding: 16px; background: #ffffff; border: 1px solid #cbd5e1; border-radius: 8px; text-decoration: none; color: #0f172a; display: block; box-shadow: 0 1px 3px rgba(0,0,0,0.05);">
+    <div style="font-size: 0.76rem; font-weight: 700; color: #0284c7; text-transform: uppercase; margin-bottom: 4px;">North America Deadbolt</div>
+    <div style="font-weight: 700; font-size: 1.05rem; margin-bottom: 6px;">August Wi-Fi (4th Gen)</div>
+    <div style="font-size: 0.82rem; color: #64748b;">⌀72mm 紧凑圆柱造型，保留外锁芯，内嵌 Wi-Fi 直连射频。</div>
+  </a>
+  <a href="/zh/competitors-level-bolt" style="padding: 16px; background: #ffffff; border: 1px solid #cbd5e1; border-radius: 8px; text-decoration: none; color: #0f172a; display: block; box-shadow: 0 1px 3px rgba(0,0,0,0.05);">
+    <div style="font-size: 0.76rem; font-weight: 700; color: #0284c7; text-transform: uppercase; margin-bottom: 4px;">Invisible In-Bore Architecture</div>
+    <div style="font-weight: 700; font-size: 1.05rem; margin-bottom: 6px;">Level Bolt (隐形锁芯)</div>
+    <div style="font-size: 0.82rem; color: #64748b;">完全隐藏于 ANSI 54mm 门孔内，门内外五金零改装痕迹。</div>
+  </a>

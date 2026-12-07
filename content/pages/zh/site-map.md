@@ -60,7 +60,7 @@ lang: "zh"
     <a href="/zh/competitors-yale-linus-l2">Yale Linus L2</a> ·
     <a href="/zh/competitors-danalock-v3">Danalock V3</a> ·
     <a href="/zh/competitors-switchbot-lock-pro">SwitchBot Lock Pro</a> ·
-    <a href="/zh/competitors-loqed-touch">LOQED Touch</a>
+    <a href="/zh/competitors-loqed-touch">LOQED Touch</a> · <a href="/zh/competitors-august-wifi">August Wi-Fi</a> · <a href="/zh/competitors-level-bolt">Level Bolt</a>
   </li>
   <li><b>锁型实拍图谱与本土指南：</b>
     <a href="/zh/euro-locks-catalog">欧洲 22 款实拍图谱</a> ·
