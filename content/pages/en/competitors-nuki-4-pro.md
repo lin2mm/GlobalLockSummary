@@ -66,3 +66,8 @@ lang: "en"
 <div style="padding: 12px 16px; background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 6px; font-size: 0.84rem; color: #475569;">
   Official Source: <a href="https://nuki.io/en/smart-lock-4-pro/" target="_blank" rel="noopener noreferrer" style="color: #2563eb; text-decoration: underline;">Nuki Smart Lock 4.0 Pro Whitepaper & Official Press Release &nearr;</a>
 </div>
+
+<div style="margin: 24px 0; text-align: center;">
+  <img src="/assets/img/competitors/own/nuki-4-pro-annotated.svg" alt="Nuki Smart Lock 4.0 Pro Bench Hardware Annotated Schematic" style="max-width: 100%; height: auto; border-radius: 8px; border: 1px solid #334155; box-shadow: 0 4px 12px rgba(0,0,0,0.15);" />
+  <div style="font-size: 0.8rem; color: #64748b; margin-top: 8px;">📷 <b>Hardware Bench Annotated Schematic</b>: Nuki Smart Lock 4.0 Pro Bench Hardware Annotated Schematic (Bench Vector Archive &middot; CC BY 4.0)</div>
+</div>

@@ -85,3 +85,8 @@ lang: "zh"
 <div style="padding: 12px 16px; background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 6px; font-size: 0.84rem; color: #475569;">
   官方技术出处： <a href="https://www.yalehome.com/uk/en/products/smart-products/smart-locks/yale-linus-smart-lock-l2" target="_blank" rel="noopener noreferrer" style="color: #2563eb; text-decoration: underline;">Yale Home UK Linus L2 Official Datasheet ↗</a>
 </div>
+
+<div style="margin: 24px 0; text-align: center;">
+  <img src="/assets/img/competitors/own/yale-linus-l2-annotated.svg" alt="Yale Linus L2 实验室结构实测标注图" style="max-width: 100%; height: auto; border-radius: 8px; border: 1px solid #334155; box-shadow: 0 4px 12px rgba(0,0,0,0.15);" />
+  <div style="font-size: 0.8rem; color: #64748b; margin-top: 8px;">📷 <b>实物台架结构标注图</b>：Yale Linus L2 实验室结构实测标注图 (自测自绘矢量归档 &middot; CC BY 4.0)</div>
+</div>
