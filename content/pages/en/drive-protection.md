@@ -30,7 +30,7 @@ lang: "en"
     <li><b>Hardware Watchdog Timeout:</b> An independent analog or digital timer enforces a strict ceiling (e.g. 8.0s) on single motor run cycles to prevent catastrophic thermal runaway if firmware hangs.</li>
     <li><b>VM Undervoltage Brown-Out Guard:</b> High startup inrush from aging lithium cells at freezing temperatures induces severe voltage dips. If supply rail VM sags beneath threshold, the system immediately cuts drive to avoid unhandled MCU brownouts.</li>
     <li><b>Manual Egress Mechanical Override:</b> Powertrains must incorporate an overriding slip clutch or mechanical disengage mechanism. Users trapped inside must always be capable of manually unlocking the door using ordinary human torque, even if the motor driver fails deadlocked.</li>
-    <li><b>Zero Blind Retries on Stall:</b> Encountering bolt resistance must immediately halt drive and raise a mechanical obstruction alert. Firmware is strictly forbidden from hammering against jammed strike plates.</li>
+    <li><b>Zero Blind Retries on Stall:</b> Encountering bolt resistance must immediately halt drive and raise a mechanical obstruction alert. Firmware is strongly discouraged from hammering against jammed strike plates.</li>
   </ol>
 </div>
 

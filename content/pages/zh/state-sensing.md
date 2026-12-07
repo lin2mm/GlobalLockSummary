@@ -25,11 +25,11 @@ lang: "zh"
 <h2 id="truth-table">1. 状态真值表：四维状态与“可否报告已锁”判定</h2>
 
 <p style="font-size: 0.90rem; color: #334155; line-height: 1.6;">
-  仅凭电机旋钮转动到设定角度，绝不能得出“门已锁好”的结论。严谨的状态感知必须融合<b>输出轴绝对位置</b>、<b>门位（开/关）</b>、<b>锁舌是否真正伸入扣盒（入扣）</b>以及<b>多点锁抬把手就绪状态</b>四个维度：
+  仅凭电机旋钮转动到设定角度，工程上不建议得出“门已锁好”的结论。严谨的状态感知必须融合<b>输出轴绝对位置</b>、<b>门位（开/关）</b>、<b>锁舌是否真正伸入扣盒（入扣）</b>以及<b>多点锁抬把手就绪状态</b>四个维度：
 </p>
 
 <div style="overflow-x: auto; margin-bottom: 24px;">
-  <table style="width: 100%; border-collapse: collapse; font-size: 0.84rem; text-align: left; background: #ffffff; border: 1px solid #cbd5e1;">
+  <table style="width: 完全; border-collapse: collapse; font-size: 0.84rem; text-align: left; background: #ffffff; border: 1px solid #cbd5e1;">
     <thead>
       <tr style="background: #f1f5f9; color: #0f172a;">
         <th style="padding: 8px 10px; border: 1px solid #cbd5e1;">组合编号</th>
@@ -58,7 +58,7 @@ lang: "zh"
         <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">未入扣</td>
         <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">—</td>
         <td style="padding: 8px 10px; border: 1px solid #e2e8f0; color: #dc2626; font-weight: 600;">门开着锁舌空打</td>
-        <td style="padding: 8px 10px; border: 1px solid #e2e8f0; color: #dc2626; font-weight: 700;">❌ 严禁报告已锁 (报警)</td>
+        <td style="padding: 8px 10px; border: 1px solid #e2e8f0; color: #dc2626; font-weight: 700;">❌ 应严格避免报告已锁 (报警)</td>
       </tr>
       <tr>
         <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-weight: 600;">S3</td>
@@ -67,7 +67,7 @@ lang: "zh"
         <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">未入扣</td>
         <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">—</td>
         <td style="padding: 8px 10px; border: 1px solid #e2e8f0; color: #dc2626; font-weight: 600;">锁舌顶在门框外（虚锁）</td>
-        <td style="padding: 8px 10px; border: 1px solid #e2e8f0; color: #dc2626; font-weight: 700;">❌ 严禁报告已锁 (极危险)</td>
+        <td style="padding: 8px 10px; border: 1px solid #e2e8f0; color: #dc2626; font-weight: 700;">❌ 应严格避免报告已锁 (极危险)</td>
       </tr>
       <tr>
         <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-weight: 600;">S4</td>
@@ -112,7 +112,7 @@ lang: "zh"
 </p>
 
 <div style="overflow-x: auto; margin-bottom: 24px;">
-  <table style="width: 100%; border-collapse: collapse; font-size: 0.84rem; text-align: left; background: #ffffff; border: 1px solid #cbd5e1;">
+  <table style="width: 完全; border-collapse: collapse; font-size: 0.84rem; text-align: left; background: #ffffff; border: 1px solid #cbd5e1;">
     <thead>
       <tr style="background: #f1f5f9; color: #0f172a;">
         <th style="padding: 8px 10px; border: 1px solid #cbd5e1;">方案名称</th>

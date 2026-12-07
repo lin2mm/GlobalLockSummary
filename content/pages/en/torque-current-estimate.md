@@ -42,7 +42,7 @@ slug: "torque-current-estimate.html"
 <h2 id="model-calculation-table">2. Derived Current Benchmarks (Fact Card Table)</h2>
 
 <div style="overflow-x: auto; margin-bottom: 24px;">
-  <table style="width: 100%; border-collapse: collapse; font-size: 0.84rem; text-align: left; background: #ffffff; border: 1px solid #cbd5e1;">
+  <table style="width: fully; border-collapse: collapse; font-size: 0.84rem; text-align: left; background: #ffffff; border: 1px solid #cbd5e1;">
     <thead>
       <tr style="background: #f1f5f9; color: #0f172a;">
         <th style="padding: 8px 10px; border: 1px solid #cbd5e1;">Scenario / Target Torque</th>

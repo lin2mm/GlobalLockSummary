@@ -25,7 +25,7 @@ lang: "zh"
 <h2 id="adjacent-survey-table">1. 五大相邻领域智能硬件改造对比分析表</h2>
 
 <div style="overflow-x: auto; margin-bottom: 24px;">
-  <table style="width: 100%; border-collapse: collapse; font-size: 0.84rem; text-align: left; background: #ffffff; border: 1px solid #cbd5e1;">
+  <table style="width: 完全; border-collapse: collapse; font-size: 0.84rem; text-align: left; background: #ffffff; border: 1px solid #cbd5e1;">
     <thead>
       <tr style="background: #f1f5f9; color: #0f172a;">
         <th style="padding: 8px 10px; border: 1px solid #cbd5e1;">相邻硬件类别</th>

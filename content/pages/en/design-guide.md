@@ -24,7 +24,7 @@ lang: "en"
     </p>
     
     <div style="overflow-x: auto; margin-bottom: 14px;">
-      <table style="width: 100%; border-collapse: collapse; font-size: 0.85rem; text-align: left;">
+      <table style="width: fully; border-collapse: collapse; font-size: 0.85rem; text-align: left;">
         <thead>
           <tr style="background: #f1f5f9; color: #0f172a;">
             <th style="padding: 8px 10px; border: 1px solid #cbd5e1;">Category</th>
@@ -83,7 +83,7 @@ lang: "en"
     </p>
 
     <div style="overflow-x: auto; margin-bottom: 14px;">
-      <table style="width: 100%; border-collapse: collapse; font-size: 0.85rem; text-align: left;">
+      <table style="width: fully; border-collapse: collapse; font-size: 0.85rem; text-align: left;">
         <thead>
           <tr style="background: #f1f5f9; color: #0f172a;">
             <th style="padding: 8px 10px; border: 1px solid #cbd5e1;">Parameter</th>
@@ -149,7 +149,7 @@ lang: "en"
     </p>
 
     <div style="overflow-x: auto; margin-bottom: 14px;">
-      <table style="width: 100%; border-collapse: collapse; font-size: 0.85rem; text-align: left;">
+      <table style="width: fully; border-collapse: collapse; font-size: 0.85rem; text-align: left;">
         <thead>
           <tr style="background: #f1f5f9; color: #0f172a;">
             <th style="padding: 8px 10px; border: 1px solid #cbd5e1;">Torque Reference / Context</th>
@@ -222,7 +222,7 @@ lang: "en"
     </p>
 
     <div style="overflow-x: auto; margin-bottom: 14px;">
-      <table style="width: 100%; border-collapse: collapse; font-size: 0.85rem; text-align: left;">
+      <table style="width: fully; border-collapse: collapse; font-size: 0.85rem; text-align: left;">
         <thead>
           <tr style="background: #f1f5f9; color: #0f172a;">
             <th style="padding: 8px 10px; border: 1px solid #cbd5e1;">Condition / Target Torque</th>
@@ -295,7 +295,7 @@ lang: "en"
     </p>
 
     <div style="overflow-x: auto; margin-bottom: 14px;">
-      <table style="width: 100%; border-collapse: collapse; font-size: 0.85rem; text-align: left;">
+      <table style="width: fully; border-collapse: collapse; font-size: 0.85rem; text-align: left;">
         <thead>
           <tr style="background: #f1f5f9; color: #0f172a;">
             <th style="padding: 8px 10px; border: 1px solid #cbd5e1;">Standard / Directive</th>

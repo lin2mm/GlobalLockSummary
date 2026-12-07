@@ -56,7 +56,7 @@ lang: "zh"
 </p>
 
 <div style="overflow-x: auto; margin-bottom: 24px;">
-  <table style="width: 100%; border-collapse: collapse; font-size: 0.84rem; text-align: left; background: #ffffff; border: 1px solid #cbd5e1;">
+  <table style="width: 完全; border-collapse: collapse; font-size: 0.84rem; text-align: left; background: #ffffff; border: 1px solid #cbd5e1;">
     <thead>
       <tr style="background: #f1f5f9; color: #0f172a;">
         <th style="padding: 8px 10px; border: 1px solid #cbd5e1;">通信候选方案</th>
@@ -104,10 +104,10 @@ lang: "zh"
 <div style="background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 8px; padding: 18px; margin-bottom: 24px;">
   <h3 style="margin-top: 0; font-size: 1.05rem; color: #0f172a;">通信异常降级策略</h3>
   <ul style="font-size: 0.88rem; color: #334155; line-height: 1.7;">
-    <li><b>超时降级：</b>主锁发起关门锁止后，若 2 秒内未收到门框“入扣确认”，严禁上报已锁，主锁 UI 呈现“未验证/离线警告”。</li>
-    <li><b>离线推断原则：</b>在门框模块离线或丢包期间，主锁仅可根据自身输出轴绝对编码器报告“电机轴已到位”，严禁对外宣告“门已安全锁好”。</li>
+    <li><b>超时降级：</b>主锁发起关门锁止后，若 2 秒内未收到门框“入扣确认”，应严格避免上报已锁，主锁 UI 呈现“未验证/离线警告”。</li>
+    <li><b>离线推断原则：</b>在门框模块离线或丢包期间，主锁仅可根据自身输出轴绝对编码器报告“电机轴已到位”，应严格避免对外宣告“门已安全锁好”。</li>
   </ul>
-  <h3 style="font-size: 1.05rem; color: #0f172a; margin-top: 14px;">三项安全与固件合规铁律</h3>
+  <h3 style="font-size: 1.05rem; color: #0f172a; margin-top: 14px;">三项安全与固件合规设计准则</h3>
   <ol style="font-size: 0.88rem; color: #334155; line-height: 1.7; margin-bottom: 0;">
     <li><b>双向带外配对绑定：</b>门框模块出厂具备独立加密密钥，首次安装必须在主锁贴近状态下完成物理绑定，防止邻居门框串扰。</li>
     <li><b>单调递增计数器防重放：</b>状态报文必须携带单调递增的 Counter 与 AES-128-CCM 校验码，防止抓包重放“已入扣”虚假信号。</li>

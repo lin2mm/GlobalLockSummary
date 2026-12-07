@@ -24,7 +24,7 @@ lang: "zh"
     </p>
     
     <div style="overflow-x: auto; margin-bottom: 14px;">
-      <table style="width: 100%; border-collapse: collapse; font-size: 0.85rem; text-align: left;">
+      <table style="width: 完全; border-collapse: collapse; font-size: 0.85rem; text-align: left;">
         <thead>
           <tr style="background: #f1f5f9; color: #0f172a;">
             <th style="padding: 8px 10px; border: 1px solid #cbd5e1;">类别</th>
@@ -63,11 +63,11 @@ lang: "zh"
     </div>
 
     <details style="background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 6px; padding: 10px 14px; font-size: 0.85rem; color: #475569;">
-      <summary style="font-weight: 600; cursor: pointer; color: #0f172a;">🔍 展开工程细节：多点锁风险与逃生门铁律</summary>
+      <summary style="font-weight: 600; cursor: pointer; color: #0f172a;">🔍 展开工程细节：多点锁风险与逃生门设计准则</summary>
       <div style="margin-top: 8px; line-height: 1.5;">
         <ul>
           <li><b>多点锁假闭锁风险：</b>普通用户若未将门把手上抬到底，多点锁舌（上下钩舌/滚轮）未能完全落入扣盒，此时若电机直接驱动锁芯凸轮，可能因锁体内部联锁机构卡死而发生堵转；或者仅将中央主方舌锁闭而上下锁点悬空，无法抵抗翘撬。</li>
-          <li><b>逃生门与防火门铁律 (EN 179 / EN 1125 / EN 1634-1)：</b>欧标公共通道逃生门要求无钥匙按压把手即刻出逃。后装锁若采用死夹执手导致执手下压阻尼超标，或加装大体积电机妨碍闭门器完全闭合关紧，均属于重大消防违规。</li>
+          <li><b>逃生门与防火门设计准则 (EN 179 / EN 1125 / EN 1634-1)：</b>欧标公共通道逃生门要求无钥匙按压把手即刻出逃。后装锁若采用死夹执手导致执手下压阻尼超标，或加装大体积电机妨碍闭门器完全闭合关紧，均属于重大消防违规。</li>
         </ul>
       </div>
     </details>
@@ -83,7 +83,7 @@ lang: "zh"
     </p>
 
     <div style="overflow-x: auto; margin-bottom: 14px;">
-      <table style="width: 100%; border-collapse: collapse; font-size: 0.85rem; text-align: left;">
+      <table style="width: 完全; border-collapse: collapse; font-size: 0.85rem; text-align: left;">
         <thead>
           <tr style="background: #f1f5f9; color: #0f172a;">
             <th style="padding: 8px 10px; border: 1px solid #cbd5e1;">参数名称</th>
@@ -145,11 +145,11 @@ lang: "zh"
       3. 要多大力：扭矩标准、实测文献与锁匠诊断排查
     </h2>
     <p style="font-size: 0.88rem; color: #475569; margin-bottom: 14px;">
-      <b>核心结论：</b>标准与主流厂商扭矩区间集中在 1.2–2.0 N·m。遇老旧门变形卡死时，其摩擦阻力呈非线性飙升（公开学术实测数据未获取）；绝不能靠电机盲目暴力死拧，必须执行标准锁匠四步排查流程。
+      <b>核心结论：</b>标准与主流厂商扭矩区间集中在 1.2–2.0 N·m。遇老旧门变形卡死时，其摩擦阻力呈非线性飙升（公开学术实测数据未获取）；工程上不建议靠电机盲目暴力死拧，必须执行标准锁匠四步排查流程。
     </p>
 
     <div style="overflow-x: auto; margin-bottom: 14px;">
-      <table style="width: 100%; border-collapse: collapse; font-size: 0.85rem; text-align: left;">
+      <table style="width: 完全; border-collapse: collapse; font-size: 0.85rem; text-align: left;">
         <thead>
           <tr style="background: #f1f5f9; color: #0f172a;">
             <th style="padding: 8px 10px; border: 1px solid #cbd5e1;">扭矩指标 / 场景</th>
@@ -222,7 +222,7 @@ lang: "zh"
     </p>
 
     <div style="overflow-x: auto; margin-bottom: 14px;">
-      <table style="width: 100%; border-collapse: collapse; font-size: 0.85rem; text-align: left;">
+      <table style="width: 完全; border-collapse: collapse; font-size: 0.85rem; text-align: left;">
         <thead>
           <tr style="background: #f1f5f9; color: #0f172a;">
             <th style="padding: 8px 10px; border: 1px solid #cbd5e1;">工况 / 目标扭矩</th>
@@ -279,7 +279,7 @@ lang: "zh"
           <li><b>电机选型与适用电压：</b>避免选用额定 6V/12V 的高内阻工业减速电机套用在 1S 锂电池上，必须选用定制低内阻 1S（工作区间 3.0V–4.2V）无核/空心杯或高品质直流有刷电机。</li>
           <li><b>Kelvin 四线采样与硬件锁存：</b>在 H 桥低边电阻采用 Kelvin 走线消除地平面共模纹波；驱动芯片须具备硬件过流锁存切断（Trip-point <500ms），绝不可只靠 MCU 轮询 ADC，防止软件死机时电机彻底烧毁。</li>
           <li><b>末级磁编码器 (Magnetic Absolute Encoder)：</b>编码磁环必须布置在<b>末级输出轴</b>上，绝不可仅仅依赖电机轴霍尔计数；末级齿轮打齿、紧定螺钉松动或夹爪打滑时，末级编码器能直接反映旋钮真实物理角度。</li>
-          <li><b>“门开顺畅、门关卡阻”逻辑识别：</b>通过陀螺仪/门磁比对开门与关门电流曲线。若检测到开门时轻载顺畅，而门闭合时未达目标角度即触发电流骤升，系统判定为<b>“门锁错位”并立即回退报警</b>，不可盲目加大占空比死拧；绝不能将中途堵转位置自学习为“已锁到位”。</li>
+          <li><b>“门开顺畅、门关卡阻”逻辑识别：</b>通过陀螺仪/门磁比对开门与关门电流曲线。若检测到开门时轻载顺畅，而门闭合时未达目标角度即触发电流骤升，系统判定为<b>“门锁错位”并立即回退报警</b>，不可盲目加大占空比死拧；工程上不建议将中途堵转位置自学习为“已锁到位”。</li>
         </ul>
       </div>
     </details>
@@ -295,7 +295,7 @@ lang: "zh"
     </p>
 
     <div style="overflow-x: auto; margin-bottom: 14px;">
-      <table style="width: 100%; border-collapse: collapse; font-size: 0.85rem; text-align: left;">
+      <table style="width: 完全; border-collapse: collapse; font-size: 0.85rem; text-align: left;">
         <thead>
           <tr style="background: #f1f5f9; color: #0f172a;">
             <th style="padding: 8px 10px; border: 1px solid #cbd5e1;">法规 / 认证项目</th>
