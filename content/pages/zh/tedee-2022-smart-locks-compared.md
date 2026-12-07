@@ -28,7 +28,7 @@ slug: "tedee-2022-smart-locks-compared.html"
   <h2 style="font-size: 1.25rem; font-weight: 700; color: #0f172a; margin-bottom: 12px;">
     📏 1. 四款主流欧洲智能锁机械外形尺寸与标称扭矩对照
   </h2>
-  <div class="table-responsive" style="overflow-x: auto; margin-bottom: 16px;">
+  <div class="table-responsive" id="tedee-matrix" style="overflow-x: auto; margin-bottom: 16px;">
     <table style="width: 100%; border-collapse: collapse; font-size: 0.85rem; text-align: left; background: #ffffff; border: 1px solid #cbd5e1; border-radius: 6px; overflow: hidden;">
       <thead style="background: #0f172a; color: #ffffff;">
         <tr>
@@ -82,7 +82,7 @@ slug: "tedee-2022-smart-locks-compared.html"
   <h2 style="font-size: 1.25rem; font-weight: 700; color: #0f172a; margin-bottom: 12px;">
     🔑 2. 各品牌针对欧洲及全球主要锁芯体系的兼容适配矩阵
   </h2>
-  <div class="table-responsive" style="overflow-x: auto; margin-bottom: 16px;">
+  <div class="table-responsive" id="tedee-matrix" style="overflow-x: auto; margin-bottom: 16px;">
     <table style="width: 100%; border-collapse: collapse; font-size: 0.85rem; text-align: left; background: #ffffff; border: 1px solid #cbd5e1; border-radius: 6px; overflow: hidden;">
       <thead style="background: #0f172a; color: #ffffff;">
         <tr>

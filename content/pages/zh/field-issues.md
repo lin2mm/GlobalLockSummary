@@ -14,7 +14,7 @@ lang: "zh"
       <a href="/zh/locks/us-deadbolt.html" style="display: block; width: 100%; height: 100%; cursor: pointer;" title="北美插销与门框扣板沉孔错位摩擦 (Strike Binding)">
         <img src="/assets/img/pitfalls/strike-plate-offset-binding.jpg" alt="北美插销与门框扣板沉孔错位摩擦 (Strike Binding)" style="width: 100%; height: 100%; object-fit: cover;" loading="lazy" />
       </a>
-      <span style="position: absolute; top: 8px; left: 8px; background: #0f172a; color: #fff; font-size: 0.70rem; font-weight: 700; padding: 2px 6px; border-radius: 3px;">FL-01 · 致命卡阻</span>
+      <span style="position: absolute; top: 8px; left: 8px; background: #0f172a; color: #fff; font-size: 0.70rem; font-weight: 700; padding: 2px 6px; border-radius: 3px;" id="fl-01">FL-01 · 致命卡阻</span>
       <span style="position: absolute; bottom: 8px; right: 8px; background: rgba(15,23,42,0.85); color: #cbd5e1; font-size: 0.68rem; padding: 2px 6px; border-radius: 2px;">北美 (ANSI)</span>
     </div>
     <div style="padding: 12px 14px; flex: 1; display: flex; flex-direction: column;">
@@ -35,7 +35,7 @@ lang: "zh"
       <a href="/zh/locks/euro-cylinder-mortise.html" style="display: block; width: 100%; height: 100%; cursor: pointer;" title="欧标双锁芯无应急离合导致的彻底反锁 (Lockout Risk)">
         <img src="/assets/img/pitfalls/euro-lockout-clutch.jpg" alt="欧标双锁芯无应急离合导致的彻底反锁 (Lockout Risk)" style="width: 100%; height: 100%; object-fit: cover;" loading="lazy" />
       </a>
-      <span style="position: absolute; top: 8px; left: 8px; background: #0f172a; color: #fff; font-size: 0.70rem; font-weight: 700; padding: 2px 6px; border-radius: 3px;">FL-02 · 反锁困人</span>
+      <span style="position: absolute; top: 8px; left: 8px; background: #0f172a; color: #fff; font-size: 0.70rem; font-weight: 700; padding: 2px 6px; border-radius: 3px;" id="fl-02">FL-02 · 反锁困人</span>
       <span style="position: absolute; bottom: 8px; right: 8px; background: rgba(15,23,42,0.85); color: #cbd5e1; font-size: 0.68rem; padding: 2px 6px; border-radius: 2px;">欧洲 (DIN)</span>
     </div>
     <div style="padding: 12px 14px; flex: 1; display: flex; flex-direction: column;">
@@ -56,7 +56,7 @@ lang: "zh"
       <a href="/zh/locks/sg-metal-gate-lock.html" style="display: block; width: 100%; height: 100%; cursor: pointer;" title="新加坡组屋铁闸门与木门把手极端碰撞 (<80mm)">
         <img src="/assets/img/pitfalls/singapore-gate-clash.jpg" alt="新加坡组屋铁闸门与木门把手极端碰撞 (<80mm)" style="width: 100%; height: 100%; object-fit: cover;" loading="lazy" />
       </a>
-      <span style="position: absolute; top: 8px; left: 8px; background: #0f172a; color: #fff; font-size: 0.70rem; font-weight: 700; padding: 2px 6px; border-radius: 3px;">FL-03 · 机械碰撞</span>
+      <span style="position: absolute; top: 8px; left: 8px; background: #0f172a; color: #fff; font-size: 0.70rem; font-weight: 700; padding: 2px 6px; border-radius: 3px;" id="fl-03">FL-03 · 机械碰撞</span>
       <span style="position: absolute; bottom: 8px; right: 8px; background: rgba(15,23,42,0.85); color: #cbd5e1; font-size: 0.68rem; padding: 2px 6px; border-radius: 2px;">新加坡 (HDB)</span>
     </div>
     <div style="padding: 12px 14px; flex: 1; display: flex; flex-direction: column;">
@@ -77,7 +77,7 @@ lang: "zh"
       <a href="/zh/locks/au-deadlatch.html" style="display: block; width: 100%; height: 100%; cursor: pointer;" title="澳式 Lockwood 001 辅助舌悬空导致卡片即开">
         <img src="/assets/img/pitfalls/latch-rub-sagging-gap.jpg" alt="澳式 Lockwood 001 辅助舌悬空导致卡片即开" style="width: 100%; height: 100%; object-fit: cover;" loading="lazy" />
       </a>
-      <span style="position: absolute; top: 8px; left: 8px; background: #0f172a; color: #fff; font-size: 0.70rem; font-weight: 700; padding: 2px 6px; border-radius: 3px;">FL-04 · 假锁死</span>
+      <span style="position: absolute; top: 8px; left: 8px; background: #0f172a; color: #fff; font-size: 0.70rem; font-weight: 700; padding: 2px 6px; border-radius: 3px;" id="fl-04">FL-04 · 假锁死</span>
       <span style="position: absolute; bottom: 8px; right: 8px; background: rgba(15,23,42,0.85); color: #cbd5e1; font-size: 0.68rem; padding: 2px 6px; border-radius: 2px;">澳洲 (Lockwood)</span>
     </div>
     <div style="padding: 12px 14px; flex: 1; display: flex; flex-direction: column;">
@@ -98,7 +98,7 @@ lang: "zh"
       <a href="/zh/categories/latam.html" style="display: block; width: 100%; height: 100%; cursor: pointer;" title="拉美 30mm 中空薄门拧紧螺栓导致门皮塌陷与锁舌卡滞">
         <img src="/assets/img/pitfalls/latam-hollow-door-crush.jpg" alt="拉美 30mm 中空薄门拧紧螺栓导致门皮塌陷与锁舌卡滞" style="width: 100%; height: 100%; object-fit: cover;" loading="lazy" />
       </a>
-      <span style="position: absolute; top: 8px; left: 8px; background: #0f172a; color: #fff; font-size: 0.70rem; font-weight: 700; padding: 2px 6px; border-radius: 3px;">FL-05 · 门皮塌陷</span>
+      <span style="position: absolute; top: 8px; left: 8px; background: #0f172a; color: #fff; font-size: 0.70rem; font-weight: 700; padding: 2px 6px; border-radius: 3px;" id="fl-05">FL-05 · 门皮塌陷</span>
       <span style="position: absolute; bottom: 8px; right: 8px; background: rgba(15,23,42,0.85); color: #cbd5e1; font-size: 0.68rem; padding: 2px 6px; border-radius: 2px;">拉美 (ABNT)</span>
     </div>
     <div style="padding: 12px 14px; flex: 1; display: flex; flex-direction: column;">
@@ -119,7 +119,7 @@ lang: "zh"
       <a href="/zh/categories/gcc.html" style="display: block; width: 100%; height: 100%; cursor: pointer;" title="中东海湾地区极端烈日暴晒导致金属门热胀冷缩卡死">
         <img src="/assets/img/pitfalls/gcc-thermal-expansion-jam.jpg" alt="中东海湾地区极端烈日暴晒导致金属门热胀冷缩卡死" style="width: 100%; height: 100%; object-fit: cover;" loading="lazy" />
       </a>
-      <span style="position: absolute; top: 8px; left: 8px; background: #0f172a; color: #fff; font-size: 0.70rem; font-weight: 700; padding: 2px 6px; border-radius: 3px;">FL-06 · 热胀卡死</span>
+      <span style="position: absolute; top: 8px; left: 8px; background: #0f172a; color: #fff; font-size: 0.70rem; font-weight: 700; padding: 2px 6px; border-radius: 3px;" id="fl-06">FL-06 · 热胀卡死</span>
       <span style="position: absolute; bottom: 8px; right: 8px; background: rgba(15,23,42,0.85); color: #cbd5e1; font-size: 0.68rem; padding: 2px 6px; border-radius: 2px;">中东海湾 (GCC)</span>
     </div>
     <div style="padding: 12px 14px; flex: 1; display: flex; flex-direction: column;">

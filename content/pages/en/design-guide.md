@@ -42,7 +42,7 @@ lang: "en"
           </tr>
           <tr>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-weight: 600;">B. Multipoint Locking (MPL)</td>
-            <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">uPVC / Composite doors (Winkhaus, FUHR)</td>
+            <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">uPVC / Composite doors (Winkhaus, FUHR) <a href="/en/multipoint-locks" style="color: #2563eb; text-decoration: underline; font-weight: 600; font-size: 0.80rem; margin-left: 6px;">Details &rarr;</a></td>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">Manual handle lift mandatory; central deadbolt throw does not mean all hooks engaged</td>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0; color: #854d0e;">Conditional; motor only deadlocks cam after human handle lift</td>
           </tr>
@@ -167,7 +167,7 @@ lang: "en"
           </tr>
           <tr>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-weight: 600;">Nuki Official Rated Torque</td>
-            <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">2.0 N·m</td>
+            <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">2.0 N·m <a href="/en/tedee-2022-smart-locks-compared#tedee-matrix" style="color: #2563eb; text-decoration: underline; font-weight: 600; font-size: 0.80rem; margin-left: 6px;">Details &rarr;</a></td>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">European market benchmark; accommodates moderate seal friction and double throws</td>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0; color: #166534;">Tier B (Nuki Official Spec)</td>
           </tr>
@@ -179,7 +179,7 @@ lang: "en"
           </tr>
           <tr>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-weight: 600;">Tedee GO2 Official Rating</td>
-            <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">1.6 N·m</td>
+            <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">1.6 N·m <a href="/en/tedee-2022-smart-locks-compared#tedee-matrix" style="color: #2563eb; text-decoration: underline; font-weight: 600; font-size: 0.80rem; margin-left: 6px;">Details &rarr;</a></td>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">Dry-cell powered dedicated euro thumbturn retrofit unit</td>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0; color: #166534;">Tier B (Tedee Official Spec)</td>
           </tr>
@@ -337,7 +337,7 @@ lang: "en"
           </tr>
           <tr>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-weight: 600;">EN 16867 Mechatronic Cylinders</td>
-            <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">Voluntary standard</td>
+            <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">Voluntary standard <a href="/en/retrofit-index#node-7" style="color: #2563eb; text-decoration: underline; font-size: 0.80rem; margin-left: 4px;">Index &rarr;</a></td>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">Mechatronic cylinder durability, physical attack resistance, and credential security</td>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0; color: #475569;">Voluntary benchmark</td>
           </tr>

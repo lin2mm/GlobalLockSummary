@@ -14,7 +14,7 @@ Real-world installation pitfalls and mechanical root-cause gallery.
       <a href="/en/locks/us-deadbolt.html" style="display: block; width: 100%; height: 100%; cursor: pointer;" title="ANSI Deadbolt Strike Plate Binding">
         <img src="/assets/img/pitfalls/strike-plate-offset-binding.jpg" alt="ANSI Deadbolt Strike Plate Binding" style="width: 100%; height: 100%; object-fit: cover;" loading="lazy" />
       </a>
-      <span style="position: absolute; top: 8px; left: 8px; background: #0f172a; color: #fff; font-size: 0.70rem; font-weight: 700; padding: 2px 6px; border-radius: 3px;">FL-01 · FATAL BINDING</span>
+      <span style="position: absolute; top: 8px; left: 8px; background: #0f172a; color: #fff; font-size: 0.70rem; font-weight: 700; padding: 2px 6px; border-radius: 3px;" id="fl-01">FL-01 · FATAL BINDING</span>
       <span style="position: absolute; bottom: 8px; right: 8px; background: rgba(15,23,42,0.85); color: #cbd5e1; font-size: 0.68rem; padding: 2px 6px; border-radius: 2px;">NA (ANSI)</span>
     </div>
     <div style="padding: 12px 14px; flex: 1; display: flex; flex-direction: column;">
@@ -35,7 +35,7 @@ Real-world installation pitfalls and mechanical root-cause gallery.
       <a href="/en/locks/euro-cylinder-mortise.html" style="display: block; width: 100%; height: 100%; cursor: pointer;" title="Euro Cylinder Lockout Without Emergency Clutch">
         <img src="/assets/img/pitfalls/euro-lockout-clutch.jpg" alt="Euro Cylinder Lockout Without Emergency Clutch" style="width: 100%; height: 100%; object-fit: cover;" loading="lazy" />
       </a>
-      <span style="position: absolute; top: 8px; left: 8px; background: #0f172a; color: #fff; font-size: 0.70rem; font-weight: 700; padding: 2px 6px; border-radius: 3px;">FL-02 · LOCKOUT RISK</span>
+      <span style="position: absolute; top: 8px; left: 8px; background: #0f172a; color: #fff; font-size: 0.70rem; font-weight: 700; padding: 2px 6px; border-radius: 3px;" id="fl-02">FL-02 · LOCKOUT RISK</span>
       <span style="position: absolute; bottom: 8px; right: 8px; background: rgba(15,23,42,0.85); color: #cbd5e1; font-size: 0.68rem; padding: 2px 6px; border-radius: 2px;">Europe (DIN)</span>
     </div>
     <div style="padding: 12px 14px; flex: 1; display: flex; flex-direction: column;">
@@ -56,7 +56,7 @@ Real-world installation pitfalls and mechanical root-cause gallery.
       <a href="/en/locks/sg-metal-gate-lock.html" style="display: block; width: 100%; height: 100%; cursor: pointer;" title="Singapore HDB Metal Gate Lever Handle Clash">
         <img src="/assets/img/pitfalls/singapore-gate-clash.jpg" alt="Singapore HDB Metal Gate Lever Handle Clash" style="width: 100%; height: 100%; object-fit: cover;" loading="lazy" />
       </a>
-      <span style="position: absolute; top: 8px; left: 8px; background: #0f172a; color: #fff; font-size: 0.70rem; font-weight: 700; padding: 2px 6px; border-radius: 3px;">FL-03 · GATE CLASH</span>
+      <span style="position: absolute; top: 8px; left: 8px; background: #0f172a; color: #fff; font-size: 0.70rem; font-weight: 700; padding: 2px 6px; border-radius: 3px;" id="fl-03">FL-03 · GATE CLASH</span>
       <span style="position: absolute; bottom: 8px; right: 8px; background: rgba(15,23,42,0.85); color: #cbd5e1; font-size: 0.68rem; padding: 2px 6px; border-radius: 2px;">Singapore (HDB)</span>
     </div>
     <div style="padding: 12px 14px; flex: 1; display: flex; flex-direction: column;">
@@ -77,7 +77,7 @@ Real-world installation pitfalls and mechanical root-cause gallery.
       <a href="/en/locks/au-deadlatch.html" style="display: block; width: 100%; height: 100%; cursor: pointer;" title="Lockwood 001 Auxiliary Latch Floating Risk">
         <img src="/assets/img/pitfalls/latch-rub-sagging-gap.jpg" alt="Lockwood 001 Auxiliary Latch Floating Risk" style="width: 100%; height: 100%; object-fit: cover;" loading="lazy" />
       </a>
-      <span style="position: absolute; top: 8px; left: 8px; background: #0f172a; color: #fff; font-size: 0.70rem; font-weight: 700; padding: 2px 6px; border-radius: 3px;">FL-04 · FALSE DEADLOCK</span>
+      <span style="position: absolute; top: 8px; left: 8px; background: #0f172a; color: #fff; font-size: 0.70rem; font-weight: 700; padding: 2px 6px; border-radius: 3px;" id="fl-04">FL-04 · FALSE DEADLOCK</span>
       <span style="position: absolute; bottom: 8px; right: 8px; background: rgba(15,23,42,0.85); color: #cbd5e1; font-size: 0.68rem; padding: 2px 6px; border-radius: 2px;">Australia (Lockwood)</span>
     </div>
     <div style="padding: 12px 14px; flex: 1; display: flex; flex-direction: column;">
@@ -98,7 +98,7 @@ Real-world installation pitfalls and mechanical root-cause gallery.
       <a href="/en/categories/latam.html" style="display: block; width: 100%; height: 100%; cursor: pointer;" title="Hollow Door Metal Skin Collapse & Deadbolt Friction">
         <img src="/assets/img/pitfalls/latam-hollow-door-crush.jpg" alt="Hollow Door Metal Skin Collapse & Deadbolt Friction" style="width: 100%; height: 100%; object-fit: cover;" loading="lazy" />
       </a>
-      <span style="position: absolute; top: 8px; left: 8px; background: #0f172a; color: #fff; font-size: 0.70rem; font-weight: 700; padding: 2px 6px; border-radius: 3px;">FL-05 · SKIN COLLAPSE</span>
+      <span style="position: absolute; top: 8px; left: 8px; background: #0f172a; color: #fff; font-size: 0.70rem; font-weight: 700; padding: 2px 6px; border-radius: 3px;" id="fl-05">FL-05 · SKIN COLLAPSE</span>
       <span style="position: absolute; bottom: 8px; right: 8px; background: rgba(15,23,42,0.85); color: #cbd5e1; font-size: 0.68rem; padding: 2px 6px; border-radius: 2px;">Latin America (ABNT)</span>
     </div>
     <div style="padding: 12px 14px; flex: 1; display: flex; flex-direction: column;">
@@ -119,7 +119,7 @@ Real-world installation pitfalls and mechanical root-cause gallery.
       <a href="/en/categories/gcc.html" style="display: block; width: 100%; height: 100%; cursor: pointer;" title="GCC Extreme Heat Expansion & Strike Latch Binding">
         <img src="/assets/img/pitfalls/gcc-thermal-expansion-jam.jpg" alt="GCC Extreme Heat Expansion & Strike Latch Binding" style="width: 100%; height: 100%; object-fit: cover;" loading="lazy" />
       </a>
-      <span style="position: absolute; top: 8px; left: 8px; background: #0f172a; color: #fff; font-size: 0.70rem; font-weight: 700; padding: 2px 6px; border-radius: 3px;">FL-06 · THERMAL LOCKUP</span>
+      <span style="position: absolute; top: 8px; left: 8px; background: #0f172a; color: #fff; font-size: 0.70rem; font-weight: 700; padding: 2px 6px; border-radius: 3px;" id="fl-06">FL-06 · THERMAL LOCKUP</span>
       <span style="position: absolute; bottom: 8px; right: 8px; background: rgba(15,23,42,0.85); color: #cbd5e1; font-size: 0.68rem; padding: 2px 6px; border-radius: 2px;">Middle East (GCC)</span>
     </div>
     <div style="padding: 12px 14px; flex: 1; display: flex; flex-direction: column;">

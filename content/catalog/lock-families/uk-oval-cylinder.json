@@ -1,14 +1,14 @@
 {
   "id": "uk-oval-cylinder",
-  "status": "verified",
+  "status": "needs-review",
   "regions": [
     "United Kingdom",
     "Ireland",
     "Commonwealth hardware markets"
   ],
   "title": {
-    "en": "UK oval cylinder (uPVC and composite doors)",
-    "zh": "英标椭圆锁芯（uPVC 与复合门）"
+    "en": "UK oval cylinder (uPVC and composite doors) [Pending Field Verification]",
+    "zh": "英标椭圆锁芯（uPVC 与复合门）[待核实测]"
   },
   "aliases": {
     "en": [
@@ -22,8 +22,8 @@
     ]
   },
   "summary": {
-    "en": "The cylinder on most British uPVC and composite doors. It is oval rather than round-profiled, sits in a multipoint gearbox, and is the component that gets snapped by attackers — which is why TS007 star ratings exist.",
-    "zh": "英国 uPVC 与复合门上的锁芯。它是椭圆而非圆形槽型，装在多点联动齿轮箱里，也是攻击者最常折断的部件——TS007 星级评定因此存在。"
+    "en": "The cylinder on legacy British uPVC and composite doors. It is oval rather than round-profiled, sits in a multipoint gearbox, and is the component that gets snapped by attackers — which is why TS007 star ratings exist. [Pending Field Verification for exact PZ dimensions]",
+    "zh": "英国 uPVC 与复合门上的锁芯。它是椭圆而非圆形槽型，装在多点联动齿轮箱里，也是攻击者最常折断的部件——TS007 星级评定因此存在。[关键中心距与公差标注待核实测]"
   },
   "anatomy": {
     "en": [
