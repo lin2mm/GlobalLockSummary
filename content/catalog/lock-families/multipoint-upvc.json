@@ -47,8 +47,8 @@
     {
       "key": "centreDistance",
       "typical": {
-        "en": "Unacquired, field measurement required (German multipoint locks often use 92 mm PZ)",
-        "zh": "未获取，需实测（德系多点锁常见 92 mm PZ）"
+        "en": "Unacquired, field measurement required (German multipoint 92 mm PZ pending verification)",
+        "zh": "未获取，需实测（德系多点锁 92 mm PZ 待核）"
       },
       "tolerance": {
         "en": "None",

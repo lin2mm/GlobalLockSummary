@@ -95,7 +95,7 @@ slug: "euro-locks-overview.html"
         <div style="padding: 12px; flex: 1; display: flex; flex-direction: column; justify-content: space-between;">
           <div>
             <h3 style="margin: 0 0 4px; font-size: 0.96rem; font-weight: 700; color: #0f172a;">UK uPVC &amp; Composite Doors</h3>
-            <p style="margin: 0; font-size: 0.78rem; color: #64748b; line-height: 1.4;">Centre distance unacquired (field measurement required; German multipoint locks often use 92 mm PZ); lift-to-lock operation; TS 007 3-star anti-snap rating strongly recommended.</p>
+            <p style="margin: 0; font-size: 0.78rem; color: #64748b; line-height: 1.4;">Centre distance unacquired (field measurement required; German multipoint 92 mm PZ pending field verification); lift-to-lock operation; TS 007 3-star anti-snap rating strongly recommended.</p>
           </div>
           <div style="margin-top: 8px; font-size: 0.76rem; font-weight: 600; color: #2563eb;">View Lock Family</div>
         </div>

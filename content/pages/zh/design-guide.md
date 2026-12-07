@@ -97,31 +97,31 @@ lang: "zh"
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-weight: 600;">1. 锁芯内外半长 (A / B)</td>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">以 M5 螺钉孔为中心；内侧 A + 外侧 B (如 30/30, 35/45 mm)</td>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">内侧凸出需 ≥3mm（夹持）或 ≤1mm（平贴背胶）</td>
-            <td style="padding: 8px 10px; border: 1px solid #e2e8f0; color: #166534;">DIN 18252 标准</td>
+            <td style="padding: 8px 10px; border: 1px solid #e2e8f0; color: #15803d; font-weight: 600;">A 级 (DIN 18252)</td>
           </tr>
           <tr>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-weight: 600;">2. 旋钮外径与外凸高</td>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">旋钮外径 Ø28–34 mm；外凸高度通常 18–28 mm</td>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">内侧夹爪必须包裹外缘并不发生打滑干涉</td>
-            <td style="padding: 8px 10px; border: 1px solid #e2e8f0; color: #166534;">厂商实测</td>
+            <td style="padding: 8px 10px; border: 1px solid #e2e8f0; color: #0284c7; font-weight: 600;">B 级 (厂商实测)</td>
           </tr>
           <tr>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-weight: 600;">3. 背距与中心距 (Backset & PZ)</td>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">背距 35/45/55/65 mm；中心距 PZ 72/92 mm（英国多点未获取，需实测）</td>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">窄背距 (<40mm) 极易导致电机外壳与门框碰擦</td>
-            <td style="padding: 8px 10px; border: 1px solid #e2e8f0; color: #854d0e;">DIN / 现场实测</td>
+            <td style="padding: 8px 10px; border: 1px solid #e2e8f0; color: #d97706; font-weight: 600;">B 级 (DIN) / E 级待核</td>
           </tr>
           <tr>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-weight: 600;">4. 扣盒深度与锁舌端面宽</td>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">欧洲扣盒深度<b>未获取，需实测</b>；主锁舌宽约 10–12 mm</td>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">扣盒若有木屑或深度不足，主方舌顶底导致无法完全落锁</td>
-            <td style="padding: 8px 10px; border: 1px solid #e2e8f0; color: #dc2626;">未获取 / 需实测</td>
+            <td style="padding: 8px 10px; border: 1px solid #e2e8f0; color: #b45309; font-weight: 600;">E 级 (未获取/需实测)</td>
           </tr>
           <tr>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-weight: 600;">5. 门缝净间隙 (Door Gap)</td>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">门扇与门框间隙通常要求 2.5–4.5 mm</td>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">间隙过小或下沉导致锁舌擦框，转动阻力剧增</td>
-            <td style="padding: 8px 10px; border: 1px solid #e2e8f0; color: #166534;">工程通用规范</td>
+            <td style="padding: 8px 10px; border: 1px solid #e2e8f0; color: #15803d; font-weight: 600;">A 级 (工程标准)</td>
           </tr>
         </tbody>
       </table>
@@ -163,37 +163,37 @@ lang: "zh"
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-weight: 600;">EN 12209 钥匙操作最大扭矩</td>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">≤ 1.5 N·m</td>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">合格插芯锁标准工作力矩上限（最小钥匙强度 2.5 N·m）</td>
-            <td style="padding: 8px 10px; border: 1px solid #e2e8f0; color: #166534;">EN 12209 标准正文摘要 (需对照原文)</td>
+            <td style="padding: 8px 10px; border: 1px solid #e2e8f0; color: #166534;">A 级 (EN 12209 正文摘要)</td>
           </tr>
           <tr>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-weight: 600;">Nuki 官方标定扭矩</td>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">2.0 N·m</td>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">欧标后装锁标杆，兼顾部分胶条挤压与双圈阻力</td>
-            <td style="padding: 8px 10px; border: 1px solid #e2e8f0; color: #166534;">Nuki 官方技术规格</td>
+            <td style="padding: 8px 10px; border: 1px solid #e2e8f0; color: #166534;">B 级 (Nuki 官方规格)</td>
           </tr>
           <tr>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-weight: 600;">Tedee 2022 文章评测横测</td>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">≥ 1.2 N·m (Tedee 称达 1.5 N·m)</td>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">横评涵盖 Tedee, Nuki, Danalock, Yale Linus</td>
-            <td style="padding: 8px 10px; border: 1px solid #e2e8f0; color: #166534;">Tedee 2022 官方评测文章</td>
+            <td style="padding: 8px 10px; border: 1px solid #e2e8f0; color: #166534;">C 级 (Tedee 横评文章)</td>
           </tr>
           <tr>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-weight: 600;">Tedee GO2 官方额定扭矩</td>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">1.6 N·m</td>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">干电池驱动欧标旋钮专用机型</td>
-            <td style="padding: 8px 10px; border: 1px solid #e2e8f0; color: #166534;">Tedee 官方技术规格 (2024)</td>
+            <td style="padding: 8px 10px; border: 1px solid #e2e8f0; color: #166534;">B 级 (Tedee 官方规格)</td>
           </tr>
           <tr>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-weight: 600;">某电机厂博客经验参考</td>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">闩锁 0.3–0.6；死栓 0.8–1.5 N·m</td>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">错位时阻力更高；仅作行业规划量级参考</td>
-            <td style="padding: 8px 10px; border: 1px solid #e2e8f0; color: #ca8a04;">低可信度 (供应商技术博客)</td>
+            <td style="padding: 8px 10px; border: 1px solid #e2e8f0; color: #ca8a04;">C 级 (电机厂博客，低可信)</td>
           </tr>
           <tr style="background: #fffbeb;">
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-weight: 600;">老旧门变形/卡死实测扭矩</td>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0; color: #b45309;">未获取 (实测待核)</td>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">受季节温差与门扇下垂影响极大，目前无权威公开实测值</td>
-            <td style="padding: 8px 10px; border: 1px solid #e2e8f0; color: #b45309; font-weight: 600;">未获取 / 需实测</td>
+            <td style="padding: 8px 10px; border: 1px solid #e2e8f0; color: #b45309; font-weight: 600;">E 级 (未获取/需实测)</td>
           </tr>
         </tbody>
       </table>
@@ -229,7 +229,7 @@ lang: "zh"
             <th style="padding: 8px 10px; border: 1px solid #cbd5e1;">输出转速 (rpm)</th>
             <th style="padding: 8px 10px; border: 1px solid #cbd5e1;">机械输出功率 (W)</th>
             <th style="padding: 8px 10px; border: 1px solid #cbd5e1;">3.7V / η=35% 估算电流</th>
-            <th style="padding: 8px 10px; border: 1px solid #cbd5e1;">工程减速比估算逻辑</th>
+            <th style="padding: 8px 10px; border: 1px solid #cbd5e1;">减速比估算逻辑与可信度</th>
           </tr>
         </thead>
         <tbody>
@@ -238,35 +238,35 @@ lang: "zh"
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">10 rpm (~6秒/圈)</td>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">1.26 W</td>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-weight: 700; color: #166534;">约 0.97 A</td>
-            <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">速比 = 电机带载转速 ÷ 10 rpm (通常 120:1 ~ 180:1)</td>
+            <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">速比 = 电机转速 ÷ 10 rpm | <b style="color: #d97706;">D 级 (工程假设)</b></td>
           </tr>
           <tr>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-weight: 600;">标准欧标增强版 (1.5 N·m)</td>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">10 rpm (~6秒/圈)</td>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">1.57 W</td>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-weight: 700; color: #166534;">约 1.21 A</td>
-            <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">兼顾单点与大部分顺畅多点锁凸轮</td>
+            <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">单点/顺畅多点推荐 | <b style="color: #d97706;">D 级 (工程假设)</b></td>
           </tr>
           <tr>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-weight: 600;">大扭矩抗阻版 (2.0 N·m)</td>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">10 rpm (~6秒/圈)</td>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">2.09 W</td>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-weight: 700; color: #854d0e;">约 1.62 A</td>
-            <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">需确保锂电池内阻 <120mΩ，防止瞬间拉低欠压</td>
+            <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">电池内阻 <120mΩ | <b style="color: #d97706;">D 级 (工程假设)</b></td>
           </tr>
           <tr>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-weight: 600;">高速开锁工况 (1.5 N·m)</td>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">20 rpm (~3秒/圈)</td>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">3.14 W</td>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-weight: 700; color: #dc2626;">约 2.43 A</td>
-            <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">电池放电倍率需 ≥2C，大电容旁路稳压</td>
+            <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">放电倍率 ≥2C | <b style="color: #d97706;">D 级 (工程假设)</b></td>
           </tr>
           <tr>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-weight: 600;">低速重载多点版 (3.0 N·m)</td>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">5 rpm (~12秒/圈)</td>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">1.57 W</td>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-weight: 700; color: #166534;">约 1.21 A</td>
-            <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">大减速比 (250:1+)，牺牲速度换取大扭矩与自锁力</td>
+            <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">大减速比 (250:1+) | <b style="color: #d97706;">D 级 (工程假设)</b></td>
           </tr>
         </tbody>
       </table>

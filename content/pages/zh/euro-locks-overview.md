@@ -95,7 +95,7 @@ slug: "euro-locks-overview.html"
         <div style="padding: 12px; flex: 1; display: flex; flex-direction: column; justify-content: space-between;">
           <div>
             <h3 style="margin: 0 0 4px; font-size: 0.96rem; font-weight: 700; color: #0f172a;">英国 uPVC / 复合门多点锁</h3>
-            <p style="margin: 0; font-size: 0.78rem; color: #64748b; line-height: 1.4;">中心距未获取（需实测，德系多点锁常见 92 mm PZ）；需抬把手；必须选用 TS 007 3 星级防折断锁芯。</p>
+            <p style="margin: 0; font-size: 0.78rem; color: #64748b; line-height: 1.4;">中心距未获取，需实测（德系多点锁 92 mm PZ 待核）；需抬把手；必须选用 TS 007 3 星级防折断锁芯。</p>
           </div>
           <div style="margin-top: 8px; font-size: 0.76rem; font-weight: 600; color: #2563eb;">进入锁族页面 →</div>
         </div>
