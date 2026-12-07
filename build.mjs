@@ -2037,7 +2037,7 @@ function buildLlmsTxt() {
     'euro-locks-catalog.html': lang === 'zh' ? '欧洲 22 款实物锁型实拍图谱' : 'European 22 Physical Lock Models Catalog',
     'tedee-2022-smart-locks-compared.html': lang === 'zh' ? 'Tedee 2022 智能锁对比整理' : 'Tedee 2022 Smart Locks Comparison Matrix',
   };
-  for (const slug of ['identify.html', 'measure.html', 'photo.html', 'euro-locks-overview.html', 'euro-locks-catalog.html', 'tedee-2022-smart-locks-compared.html']) {
+  for (const slug of ['identify.html', 'measure.html', 'photo.html', 'euro-locks-overview.html', 'design-guide.html', 'euro-locks-catalog.html', 'tedee-2022-smart-locks-compared.html']) {
     if (existsFor(lang, slug)) {
       const prettyPath = toPrettyUrl(`/${urlFor(lang, slug)}`);
       L.push(`- [${entryLabels[slug]}](${prettyPath}): ${lang === 'zh' ? '欧洲锁型实拍图谱、1:1 剖面图与尺寸兼容矩阵' : 'European lock catalog, proportional schematics and compatibility matrix'}`);

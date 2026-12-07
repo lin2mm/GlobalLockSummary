@@ -73,22 +73,21 @@ export function layout(opts) {
   const urlFieldName = isZh ? '来源子页面直达链接 (Clickable URL)' : 'source_page_url';
   const titleFieldName = isZh ? '页面标题与层级' : 'page_title_and_path';
 
-  const feedback = `<section class="feedback feedback--ultra-compact" id="feedback">
-    <form class="feedback__one-click-form" action="https://formsubmit.co/438068235@qq.com" method="POST" style="display: flex; gap: 8px; align-items: center; width: 100%; max-width: 960px; margin: 0 auto; flex-wrap: wrap;">
-      <input type="hidden" name="_subject" value="${emailSubject}" />
-      <input type="hidden" name="_captcha" value="false" />
-      <input type="hidden" name="_template" value="table" />
-      <input type="hidden" name="${urlFieldName}" value="https://globallocksummary.pages.dev/${esc(path.replace(/^\//, ''))}" />
-      <input type="hidden" name="${titleFieldName}" value="${esc(title)} [${esc(path)}]" />
+  const feedback = `<section class="feedback feedback--ultra-compact" id="feedback" data-feedback data-page-title="${esc(title)}" data-page-path="${esc(path)}" data-i18n='${feedbackData}'>
+    <div class="feedback__one-click-form" style="display: flex; gap: 8px; align-items: center; width: 100%; max-width: 960px; margin: 0 auto; flex-wrap: wrap;">
       <span style="font-size: 0.82rem; font-weight: 700; color: #0B1D47; white-space: nowrap; display: flex; align-items: center; gap: 4px;">
         💬 ${isZh ? '工程师直通反馈' : 'Feedback'}:
       </span>
-      <input type="text" name="${inputFieldName}" required placeholder="${isZh ? '写下锁型补充、尺寸纠错或建议（回车直达邮箱，自动附带本页直达链接）...' : 'Type note or missing spec (hit Enter to send, page URL auto-attached)...'}" 
+      <input type="text" data-feedback-message placeholder="${isZh ? '写下锁型补充、尺寸纠错或建议（站内提交，自动附带页面链接）...' : 'Type note or missing spec (in-site direct submit, page URL auto-attached)...'}"
         style="flex: 1; min-width: 220px; padding: 7px 12px; border: 1px solid #cbd5e1; border-radius: 4px; font-size: 0.82rem; background: #fff;" />
-      <button type="submit" style="padding: 7px 18px; font-size: 0.82rem; background: #0B1D47; color: #fff; border: 1px solid #0B1D47; border-radius: 4px; cursor: pointer; white-space: nowrap; font-weight: 600;">
+      <button type="button" data-feedback-submit style="padding: 7px 18px; font-size: 0.82rem; background: #0B1D47; color: #fff; border: 1px solid #0B1D47; border-radius: 4px; cursor: pointer; white-space: nowrap; font-weight: 600;">
         ${isZh ? '直接提交' : 'Submit'}
       </button>
-    </form>
+      <button type="button" data-feedback-copy style="padding: 7px 12px; font-size: 0.82rem; background: #fff; color: #475569; border: 1px solid #cbd5e1; border-radius: 4px; cursor: pointer; white-space: nowrap;">
+        ${isZh ? '复制反馈' : 'Copy'}
+      </button>
+      <span data-feedback-status style="font-size: 0.80rem; font-weight: 500;"></span>
+    </div>
   </section>`;
 
   const langLinks = alternates.map((alt) => {

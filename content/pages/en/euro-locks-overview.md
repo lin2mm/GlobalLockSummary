@@ -95,7 +95,7 @@ slug: "euro-locks-overview.html"
         <div style="padding: 12px; flex: 1; display: flex; flex-direction: column; justify-content: space-between;">
           <div>
             <h3 style="margin: 0 0 4px; font-size: 0.96rem; font-weight: 700; color: #0f172a;">UK uPVC &amp; Composite Doors</h3>
-            <p style="margin: 0; font-size: 0.78rem; color: #64748b; line-height: 1.4;">92mm PZ distance; lift-to-lock operation; TS 007 3-star anti-snap rating strongly recommended.</p>
+            <p style="margin: 0; font-size: 0.78rem; color: #64748b; line-height: 1.4;">Centre distance unacquired (field measurement required; German multipoint locks often use 92 mm PZ); lift-to-lock operation; TS 007 3-star anti-snap rating strongly recommended.</p>
           </div>
           <div style="margin-top: 8px; font-size: 0.76rem; font-weight: 600; color: #2563eb;">View Lock Family</div>
         </div>
@@ -130,7 +130,7 @@ slug: "euro-locks-overview.html"
         <div style="padding: 12px; flex: 1; display: flex; flex-direction: column; justify-content: space-between;">
           <div>
             <h3 style="margin: 0 0 4px; font-size: 0.96rem; font-weight: 700; color: #0f172a;">Nordic Oval Cylinder</h3>
-            <p style="margin: 0; font-size: 0.78rem; color: #64748b; line-height: 1.4;">Dual through-screw fixing; SimonsVoss 3061 benchmark (31mm length); requires specialized Nordic adapter plate.</p>
+            <p style="margin: 0; font-size: 0.78rem; color: #64748b; line-height: 1.4;">Dual through-screw fixing; SimonsVoss 3061 base length (outer 41.3mm / inner 31.9mm, overview 30mm, catalog code pending); requires specialized Nordic adapter plate.</p>
           </div>
           <div style="margin-top: 8px; font-size: 0.76rem; font-weight: 600; color: #2563eb;">View Lock Family</div>
         </div>
@@ -214,7 +214,7 @@ slug: "euro-locks-overview.html"
           </tr>
           <tr>
             <td style="padding: 10px 12px; border: 1px solid #e2e8f0; font-weight: 600;">3. UK uPVC &amp; Composite Multipoint</td>
-            <td style="padding: 10px 12px; border: 1px solid #e2e8f0;">92mm PZ escutcheon plate; motor attaches via extended backplate</td>
+            <td style="padding: 10px 12px; border: 1px solid #e2e8f0;">Escutcheon plate (centre distance unacquired, field measurement required); motor attaches via extended backplate</td>
             <td style="padding: 10px 12px; border: 1px solid #e2e8f0;">1.5 N.m minimum (to overcome weatherseal resistance)</td>
             <td style="padding: 10px 12px; border: 1px solid #e2e8f0; color: #dc2626; font-weight: 700;">Yes (Manual lift required)</td>
             <td style="padding: 10px 12px; border: 1px solid #e2e8f0;">Verify zero sagging in top/bottom roller pockets</td>

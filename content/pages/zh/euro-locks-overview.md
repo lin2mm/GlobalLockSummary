@@ -95,7 +95,7 @@ slug: "euro-locks-overview.html"
         <div style="padding: 12px; flex: 1; display: flex; flex-direction: column; justify-content: space-between;">
           <div>
             <h3 style="margin: 0 0 4px; font-size: 0.96rem; font-weight: 700; color: #0f172a;">英国 uPVC / 复合门多点锁</h3>
-            <p style="margin: 0; font-size: 0.78rem; color: #64748b; line-height: 1.4;">中心距 92mm PZ；需抬把手；必须选用 TS 007 3 星级防折断锁芯。</p>
+            <p style="margin: 0; font-size: 0.78rem; color: #64748b; line-height: 1.4;">中心距未获取（需实测，德系多点锁常见 92 mm PZ）；需抬把手；必须选用 TS 007 3 星级防折断锁芯。</p>
           </div>
           <div style="margin-top: 8px; font-size: 0.76rem; font-weight: 600; color: #2563eb;">进入锁族页面 →</div>
         </div>
@@ -130,7 +130,7 @@ slug: "euro-locks-overview.html"
         <div style="padding: 12px; flex: 1; display: flex; flex-direction: column; justify-content: space-between;">
           <div>
             <h3 style="margin: 0 0 4px; font-size: 0.96rem; font-weight: 700; color: #0f172a;">北欧椭圆锁芯 (斯堪的纳维亚)</h3>
-            <p style="margin: 0; font-size: 0.78rem; color: #64748b; line-height: 1.4;">双螺钉贯穿锁体固定；SimonsVoss 3061 长度基准 (31mm)；需北欧专用适配转接板。</p>
+            <p style="margin: 0; font-size: 0.78rem; color: #64748b; line-height: 1.4;">双螺钉贯穿锁体固定；SimonsVoss 3061 基础安装外41.3/内31.9mm（概述写30mm，订货待核）；需北欧专用适配转接板。</p>
           </div>
           <div style="margin-top: 8px; font-size: 0.76rem; font-weight: 600; color: #2563eb;">进入锁族页面 →</div>
         </div>
@@ -215,7 +215,7 @@ slug: "euro-locks-overview.html"
           </tr>
           <tr>
             <td style="padding: 10px 12px; border: 1px solid #e2e8f0; font-weight: 600;">3. 英国 uPVC / 复合门多点锁</td>
-            <td style="padding: 10px 12px; border: 1px solid #e2e8f0;">92mm PZ 长把手面板，电机固定于内侧把手或专用背板</td>
+            <td style="padding: 10px 12px; border: 1px solid #e2e8f0;">长把手面板（中心距未获取，需实测），电机固定于内侧把手或专用背板</td>
             <td style="padding: 10px 12px; border: 1px solid #e2e8f0;">≥ 1.5 N·m (克服密封胶条长期挤压阻力)</td>
             <td style="padding: 10px 12px; border: 1px solid #e2e8f0; color: #dc2626; font-weight: 700;">是 (必须人工抬把手)</td>
             <td style="padding: 10px 12px; border: 1px solid #e2e8f0;">检查顶部与底部钩舌/滚轮扣盒无下沉卡阻</td>

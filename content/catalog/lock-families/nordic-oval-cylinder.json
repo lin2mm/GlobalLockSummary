@@ -25,8 +25,8 @@
     ]
   },
   "summary": {
-    "en": "Distinctive Nordic oval cylinder standard predominant in Sweden, Norway, and Finland. Unlike DIN euro-profile cylinders that clamp from the mortise faceplate edge via an M5 screw, Nordic cylinders are secured via dual through-screws directly through the lock case. Cylinder length commonly follows SimonsVoss 3061 (31 mm) and SALTO DLok Scandinavian specs, while cross-sectional outer contour drawings remain unacquired (marked pending).",
-    "zh": "北欧（瑞典、挪威、芬兰等）主流的独立椭圆锁芯体系。不同于欧标 DIN 槽型锁芯通过锁体侧边 M5 螺钉紧固，北欧椭圆锁芯通常采用双贯穿螺钉由门内侧穿过锁体固定。锁芯长度主流工程数据参考 SimonsVoss 3061 (31 mm) 与 SALTO DLok 规范，其精确截面外轮廓工程图纸公开数据未获取（标定待核）。"
+    "en": "Distinctive Nordic oval cylinder standard predominant in Sweden, Norway, and Finland. Unlike DIN euro-profile cylinders that clamp from the mortise faceplate edge via an M5 screw, Nordic cylinders are secured via dual through-screws directly through the lock case. Lengths retained: SimonsVoss 3061 base installation length outer 41.3 mm, inner 31.9 mm (catalog overview states 30 mm, order model code pending); SALTO DLok Scandinavian overall 60x61 mm; ASSA ABLOY oval standard lengths (extracted, original PDF verification pending); cross-section unacquired.",
+    "zh": "北欧（瑞典、挪威、芬兰等）主流的独立椭圆锁芯体系。不同于欧标 DIN 槽型锁芯通过锁体侧边 M5 螺钉紧固，北欧椭圆锁芯通常采用双贯穿螺钉由门内侧穿过锁体固定。长度只保留：SimonsVoss 3061 基础安装长度外侧 41.3 mm、内侧 31.9 mm（目录概述写 30 mm，订货型号待核）；SALTO DLok Scandinavian 整机 60×61 mm；ASSA ABLOY 椭圆标准长度（摘录，需核对原 PDF）；截面未获取。"
   },
   "anatomy": {
     "en": [
@@ -44,8 +44,8 @@
     {
       "key": "cylinderLength",
       "typical": {
-        "en": "31 mm typical half-length (SimonsVoss 3061 benchmark); modular extensions available",
-        "zh": "31 mm 典型半长（SimonsVoss 3061 基准）；支持模块化加长"
+        "en": "SimonsVoss 3061 base length outer 41.3 mm, inner 31.9 mm (overview states 30 mm, model code pending); SALTO DLok Scandinavian overall 60x61 mm; ASSA ABLOY oval standard lengths (extracted, PDF check pending); cross-section unacquired",
+        "zh": "SimonsVoss 3061 基础安装长度外侧 41.3 mm、内侧 31.9 mm（目录概述写 30 mm，订货型号待核）；SALTO DLok Scandinavian 整机 60×61 mm；ASSA ABLOY 椭圆标准长度（摘录，需核对原 PDF）；截面未获取"
       },
       "tolerance": {
         "en": "±1 mm depending on escutcheon rose depth",

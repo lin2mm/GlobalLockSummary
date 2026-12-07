@@ -13986,8 +13986,8 @@
     "candidateId": "au_lane_security_deadbolt",
     "familyId": "uk-5-lever-mortice",
     "title": {
-      "zh": "Yale 经典英标 5 拨杆插芯防盗锁 (BS 3621 认证)",
-      "en": "Yale Classic British Standard 5-Lever Mortice Deadlock (BS 3621)"
+      "zh": "Yale 经典英标 5 拨杆插芯防盗锁 (BS 3621 待核)",
+      "en": "Yale British Standard 5-Lever Mortice Deadlock (BS 3621, Pending)"
     },
     "region": "United Kingdom (BS 3621)",
     "regionCode": "oc",
@@ -14182,15 +14182,17 @@
       "gearboxSpecEn": "Recommended gear reduction ratio 120:1 to 180:1; planetary metal gearbox"
     },
     "featuresZh": "主要观察：Bunnings 澳洲最普及零售死锁/60mm背距；主要风险：扁平尾轴打滑；最低验证：开合各3次。",
-    "featuresEn": "Engineering field note: AU-39 mechanism verification & retrofit compliance."
+    "featuresEn": "Engineering field note: AU-39 mechanism verification & retrofit compliance.",
+    "sourceUrl": "未获取",
+    "sourceTitle": "待核 (Pending field verification)"
   },
   {
     "id": "UK-03",
     "candidateId": "uk_era_fortress_5_lever_deadlock",
     "familyId": "uk-5-lever-mortice",
     "title": {
-      "zh": "ERA Fortress 经典五杠重型防盗插芯锁 (英式主流标杆)",
-      "en": "ERA Fortress British Standard 5-Lever Mortice Deadlock (UK Mainstream)"
+      "zh": "ERA Fortress 经典五杠重型防盗插芯锁 (英式主流标杆，待核)",
+      "en": "ERA Fortress British Standard 5-Lever Mortice Deadlock (Pending)"
     },
     "region": "United Kingdom (BS 3621)",
     "regionCode": "uk",
@@ -14385,15 +14387,17 @@
       "gearboxSpecEn": "Recommended gear reduction ratio 120:1 to 180:1; planetary metal gearbox"
     },
     "featuresZh": "主要观察：BS 3621:2017 认证/纯机械杠杆片机构；主要风险：无旋钮直接驱动，需原厂替换；最低验证：机械钥匙双向转动测试。",
-    "featuresEn": "Engineering field note: AU-40 mechanism verification & retrofit compliance."
+    "featuresEn": "Engineering field note: AU-40 mechanism verification & retrofit compliance.",
+    "sourceUrl": "未获取",
+    "sourceTitle": "待核 (Pending field verification)"
   },
   {
     "id": "UK-04",
     "candidateId": "uk_bramah_round_key_box_lock",
     "familyId": "uk-5-lever-mortice",
     "title": {
-      "zh": "Bramah 英国百年小众管状叶片箱体锁 (英伦古董小众)",
-      "en": "Bramah Radial Sliding Vane Rim Box Lock (Niche Antique)"
+      "zh": "Bramah 英国百年小众管状叶片箱体锁 (英伦古董小众，待核)",
+      "en": "Bramah Radial Sliding Vane Rim Box Lock (Pending)"
     },
     "region": "United Kingdom (BS 3621)",
     "regionCode": "uk",
@@ -14588,7 +14592,9 @@
       "gearboxSpecEn": "Recommended gear reduction ratio 120:1 to 180:1; planetary metal gearbox"
     },
     "featuresZh": "主要观察：辐射滑动叶片/极罕见管状钥匙孔；主要风险：现代加装锁完全无法识别；最低验证：手工定制传动头。",
-    "featuresEn": "Engineering field note: AU-41 mechanism verification & retrofit compliance."
+    "featuresEn": "Engineering field note: AU-41 mechanism verification & retrofit compliance.",
+    "sourceUrl": "未获取",
+    "sourceTitle": "待核 (Pending field verification)"
   },
   {
     "id": "SG-42",
