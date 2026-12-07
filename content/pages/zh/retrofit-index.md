@@ -485,11 +485,11 @@ slug: "retrofit-index.html"
         </li>
         <li class="tree-node-item" id="node-7-5" style="position: relative; padding: 6px 0 6px 20px; font-size: 0.88rem; color: #334155; line-height: 1.5;">
           <span style="font-family: ui-monospace, monospace; font-size: 0.78rem; font-weight: 700; color: #64748b; margin-right: 6px;">node-7-5</span>
-          <span style="font-weight: 600; color: #0f172a;">隐私保护与无泄密铁律</span>
+          <span style="font-weight: 600; color: #0f172a;">隐私保护与无泄密安全准则</span>
           <span style="display: inline-block; font-size: 0.70rem; font-weight: 600; padding: 1px 6px; border-radius: 3px; background: #f1f5f9; color: #475569; border: 1px solid #cbd5e1; margin-left: 6px;">
             已核实 (Tier A)
           </span>
-           <a href="/zh/sources-confidence" target="_blank" rel="noopener noreferrer" aria-label="隐私保护与无泄密铁律 (在新标签页打开)" style="color: #2563eb; font-weight: 600; text-decoration: underline; margin-left: 8px; font-size: 0.80rem;">详情 ↗</a>
+           <a href="/zh/sources-confidence" target="_blank" rel="noopener noreferrer" aria-label="隐私保护与无泄密安全准则 (在新标签页打开)" style="color: #2563eb; font-weight: 600; text-decoration: underline; margin-left: 8px; font-size: 0.80rem;">详情 ↗</a>
         </li>
       </ul>
     </div>

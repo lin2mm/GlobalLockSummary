@@ -42,7 +42,7 @@ lang: "zh"
     <ul>
       <li><strong>市场占有率</strong>：德国与中欧主流电商防盗锁芯销量之冠。</li>
       <li><strong>锁芯机械架构</strong>：带 <strong>Not- und Gefahrenfunktion（双向应急离合）</strong>的 DIN 18252 标准葫芦锁芯。</li>
-      <li><strong>改装友好度</strong>：<strong style="color: #16a34a;">极高（100% 适配率）</strong>。</li>
+      <li><strong>改装友好度</strong>：<strong style="color: #16a34a;">极高（标称高适配率）</strong>。</li>
       <li><strong>推荐加装智能锁</strong>：Nuki Smart Lock 4.0 Pro、Tedee GO。</li>
       <li><strong>注意事项</strong>：若锁芯向室内凸起小于 3mm，无法使用无损顶丝底座夹紧，必须使用 3M 抗剪耐候双面胶垫。</li>
     </ul>

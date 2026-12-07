@@ -484,7 +484,7 @@
       <td style="padding: 8px; border: 1px solid #e2e8f0;">内机: 284 × 60 × 29 mm; 外触控板: 51 × 51 × 11 mm</td>
       <td style="padding: 8px; border: 1px solid #e2e8f0;">≥ 2.0 N·m (专为驱动欧洲重型三点/五点多点联动锁体设计) (8 节 AA 碱性电池满载额定驱动)</td>
       <td style="padding: 8px; border: 1px solid #e2e8f0;">8 节 AA 电池 (标称续航 9-12 个月)<br><span style="color: #64748b;">内置 Wi-Fi 2.4GHz, BLE 5.0</span></td>
-      <td style="padding: 8px; border: 1px solid #e2e8f0;">彻底无钥匙设计 (100% Keyless)，通过 SKG 3星最高防盗认证，支持电容触控与防拖拽离合</td>
+      <td style="padding: 8px; border: 1px solid #e2e8f0;">彻底无钥匙设计 (Keyless)，通过 SKG 3星最高防盗认证，支持电容触控与防拖拽离合</td>
     </tr>
   </tbody>
 </table>
@@ -499,7 +499,7 @@
     <li><b>后装类型: </b>更换专用欧标锁芯与整套内外装面板总成 (SKG*** 认证)</li>
     <li><b>尺寸规格: </b>内机: 284 × 60 × 29 mm; 外触控板: 51 × 51 × 11 mm</li>
     <li><b>供电: </b>8 节 AA 电池 (标称续航 9-12 个月) &middot; <b>Radio: </b>内置 Wi-Fi 2.4GHz, BLE 5.0</li>
-    <li><b>演进亮点: </b>彻底无钥匙设计 (100% Keyless)，通过 SKG 3星最高防盗认证，支持电容触控与防拖拽离合</li>
+    <li><b>演进亮点: </b>彻底无钥匙设计 (Keyless)，通过 SKG 3星最高防盗认证，支持电容触控与防拖拽离合</li>
   </ul>
 </div>
 

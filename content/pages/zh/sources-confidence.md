@@ -60,7 +60,7 @@ lang: "zh"
             </td>
             <td style="padding: 10px 12px; border: 1px solid #e2e8f0;">理论物理推导公式、电机传动效率模型、工程经验假设</td>
             <td style="padding: 10px 12px; border: 1px solid #e2e8f0; color: #1e40af;">只作研发起点，必须在实验台架或现场环境中实测标定。</td>
-            <td style="padding: 10px 12px; border: 1px solid #e2e8f0; color: #dc2626;">不能当作既成事实，严禁直接用于量产固件参数固化。</td>
+            <td style="padding: 10px 12px; border: 1px solid #e2e8f0; color: #dc2626;">不能当作既成事实，切忌直接用于量产固件参数固化。</td>
             <td style="padding: 10px 12px; border: 1px solid #e2e8f0;">动力总成效率 η=35%、四维状态真值表</td>
           </tr>
           <tr>
@@ -69,7 +69,7 @@ lang: "zh"
             </td>
             <td style="padding: 10px 12px; border: 1px solid #e2e8f0;">缺乏公开统一标准，或行业各厂尺寸发散无法查表</td>
             <td style="padding: 10px 12px; border: 1px solid #e2e8f0; color: #475569;">不得直接使用，必须到现场拿工规量具采样测量。</td>
-            <td style="padding: 10px 12px; border: 1px solid #e2e8f0; color: #dc2626;">绝对严禁凭主观臆想填补数值，不得推测估算。</td>
+            <td style="padding: 10px 12px; border: 1px solid #e2e8f0; color: #dc2626;">不得凭主观臆想填补数值，不得推测估算。</td>
             <td style="padding: 10px 12px; border: 1px solid #e2e8f0;">扣盒口袋避空深度、受潮老木门下沉卡阻力矩</td>
           </tr>
           <tr style="border-top: 2px solid #ef4444;">
@@ -78,7 +78,7 @@ lang: "zh"
             </td>
             <td style="padding: 10px 12px; border: 1px solid #e2e8f0;">EN 179 / EN 1125 紧急逃生、EN 1634 防火密封隔离</td>
             <td style="padding: 10px 12px; border: 1px solid #e2e8f0; color: #b91c1c;">需单独评估，任何后装方案不得妨碍单手推压即刻逃生。</td>
-            <td style="padding: 10px 12px; border: 1px solid #e2e8f0; color: #dc2626;">严禁后装加装电机锁死逃生通道或破坏防火门认证。</td>
+            <td style="padding: 10px 12px; border: 1px solid #e2e8f0; color: #dc2626;">切忌后装加装电机锁死逃生通道或破坏防火门认证。</td>
             <td style="padding: 10px 12px; border: 1px solid #e2e8f0;">逃生推杠门、防火防烟入户防火门</td>
           </tr>
         </tbody>

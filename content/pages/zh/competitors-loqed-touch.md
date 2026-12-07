@@ -49,7 +49,7 @@ lang: "zh"
 
 <div style="background: #ffffff; border: 1px solid #e2e8f0; border-radius: 8px; padding: 18px 20px; margin-bottom: 24px;">
   <ol style="font-size: 0.88rem; color: #334155; line-height: 1.8; margin: 0; padding-left: 20px;">
-    <li><b>2021-02 (LOQED Touch 首发):</b> 荷兰团队发布欧洲首款通过 SKG*** 认证的真正 100% 无物理钥匙智能门锁</li><li><b>2023-05 (固件多点扭矩自适应更新):</b> 动态感知锁体温差热胀冷缩阻力</li>
+    <li><b>2021-02 (LOQED Touch 首发):</b> 荷兰团队发布欧洲首款通过 SKG*** 认证的真正 纯无物理钥匙智能门锁</li><li><b>2023-05 (固件多点扭矩自适应更新):</b> 动态感知锁体温差热胀冷缩阻力</li>
   </ol>
 </div>
 

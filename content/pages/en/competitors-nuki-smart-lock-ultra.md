@@ -32,6 +32,11 @@ lang: "en"
   </a>
 </div>
 
+<div style="background: #ffffff; border: 1px solid #cbd5e1; border-radius: 8px; padding: 14px; margin-bottom: 24px; text-align: center;">
+  <img src="/assets/img/competitors/nuki-ultra-teardown.svg" alt="Nuki Ultra Dimensions and Teardown Schematic" style="max-width: 100%; height: auto;"/>
+  <div style="font-size: 0.8rem; color: #64748b; margin-top: 6px;">Schematic illustration, not for molding &middot; Measurement: Ø58mm net outer diameter, 54mm axial depth (excluding trim ring)</div>
+</div>
+
 <h2 id="key-specs">1. Critical Specifications</h2>
 
 <div style="background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 8px; padding: 18px 20px; margin-bottom: 24px;">
