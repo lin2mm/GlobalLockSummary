@@ -2034,6 +2034,16 @@ function build() {
 
   write('data/search-index.json', JSON.stringify(searchIndex));
 
+  // Copy or write data/standards.csv if exists
+  if (existsSync(join(ROOT, 'content/data/standards.csv'))) {
+    write('data/standards.csv', readFileSync(join(ROOT, 'content/data/standards.csv'), 'utf8'));
+  }
+
+  // Copy or write data/catalog.csv if exists
+  if (existsSync(join(ROOT, 'content/data/catalog.csv'))) {
+    write('data/catalog.csv', readFileSync(join(ROOT, 'content/data/catalog.csv'), 'utf8'));
+  }
+
   // Copy or write data/retrofit-index.txt if exists
   if (existsSync(join(ROOT, 'content/data/retrofit-index.txt'))) {
     write('data/retrofit-index.txt', readFileSync(join(ROOT, 'content/data/retrofit-index.txt'), 'utf8'));
@@ -2228,6 +2238,7 @@ function buildLlmsTxt() {
   L.push('');
   L.push(lang === 'zh' ? '## 机器可读' : '## Machine-readable');
   L.push('- [catalog.json](/data/catalog.json): 全部锁族、标准、架构、设备的一份 JSON 文档');
+  L.push('- [catalog.csv](/data/catalog.csv): 锁族图鉴核心元数据 CSV 导出');
   L.push('- [search-index.json](/data/search-index.json): 所有页面的扁平索引（双语）');
   L.push('- [sitemap.xml](/sitemap.xml): 全部 URL，含 hreflang 互链');
   L.push('');
