@@ -22,6 +22,16 @@ lang: "en"
   </p>
 </div>
 
+<div style="background: #f0fdf4; border: 1.5px solid #22c55e; border-radius: 8px; padding: 14px 18px; margin-bottom: 20px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px;">
+  <div>
+    <span style="font-weight: 700; color: #166534; font-size: 0.92rem;">📚 Explore Curated Global Smart Lock External Reviews & Benchmark Index:</span>
+    <span style="font-size: 0.82rem; color: #475569;">15 verified independent teardowns, lab audits, and vendor technical posts</span>
+  </div>
+  <a href="/en/competitor-reviews" style="padding: 6px 14px; background: #16a34a; color: #ffffff; text-decoration: none; border-radius: 4px; font-size: 0.82rem; font-weight: 700;">
+    View Reviews Index &rarr;
+  </a>
+</div>
+
 <div style="background: #eff6ff; border: 1.5px solid #3b82f6; border-radius: 8px; padding: 14px 18px; margin-bottom: 20px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px;">
   <div>
     <span style="font-weight: 700; color: #1e40af; font-size: 0.92rem;">📅 Explore Product Evolution Timeline & Launch Dates:</span>

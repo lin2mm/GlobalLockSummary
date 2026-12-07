@@ -11,7 +11,7 @@ For international hardware brands, cross-border smart lock manufacturers, and ov
 ---
 
 <div class="reliability-banner" style="background: #f8fafc; border: 1.5px solid #cbd5e1; border-radius: 8px; padding: 14px 18px; margin-bottom: 20px; font-size: 0.86rem; color: #334155;">
-  <b>📊 Data Scope & Sales Disclaimer:</b> Models listed here represent <b>catalog sample entries compiled from e-commerce top-seller charts and customs records</b>, rather than proprietary unit-by-unit sales censuses. Because comprehensive, unbiased cross-industry retail volume data is not publicly published, this site does not assert unverified exact unit sales or rankings, evaluating products strictly on technical retrofit feasibility and observed retail frequency.
+  <b>📊 Data Scope & Sales Disclaimer:</b> Models listed here represent <b>catalog sample entries compiled from e-commerce top-seller charts and customs records</b>, rather than proprietary unit-by-unit sales censuses. Because comprehensive, unbiased cross-industry retail volume data is not publicly published, this site does not assert unverified exact unit sales or rankings, evaluating products strictly on technical retrofit feasibility .
 </div>
 
 ## 1. Top E-Commerce Bestsellers & Retrofit Suitability

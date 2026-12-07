@@ -22,6 +22,16 @@ lang: "zh"
   </p>
 </div>
 
+<div style="background: #f0fdf4; border: 1.5px solid #22c55e; border-radius: 8px; padding: 14px 18px; margin-bottom: 20px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px;">
+  <div>
+    <span style="font-weight: 700; color: #166534; font-size: 0.92rem;">📚 查阅全球后装智能锁外部评测与对比文献索引：</span>
+    <span style="font-size: 0.82rem; color: #475569;">收录 15 篇海内外独立评测、权威机构认证与厂商自述文献</span>
+  </div>
+  <a href="/zh/competitor-reviews" style="padding: 6px 14px; background: #16a34a; color: #ffffff; text-decoration: none; border-radius: 4px; font-size: 0.82rem; font-weight: 700;">
+    查看外部文献索引 →
+  </a>
+</div>
+
 <div style="background: #eff6ff; border: 1.5px solid #3b82f6; border-radius: 8px; padding: 14px 18px; margin-bottom: 20px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px;">
   <div>
     <span style="font-weight: 700; color: #1e40af; font-size: 0.92rem;">📅 查阅产品完整代际演进与上市时间线：</span>
