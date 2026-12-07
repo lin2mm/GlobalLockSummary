@@ -76,7 +76,7 @@ export function layout(opts) {
   const formUrl = site.feedbackFormUrl || '';
   const externalFormBtn = `<a data-feedback-form-link href="${esc(formUrl || '#')}" target="_blank" rel="noopener noreferrer" style="display: ${formUrl ? 'inline-block' : 'none'}; padding: 7px 12px; font-size: 0.82rem; background: #f1f5f9; color: #1e293b; border: 1px solid #cbd5e1; border-radius: 4px; text-decoration: none; white-space: nowrap; font-weight: 500;">${isZh ? '备用需求表单 ↗' : 'Fallback Form ↗'}</a>`;
 
-  const privacyNote = `<div style="width: 100%; font-size: 0.72rem; color: #64748b; margin-top: 4px;">${isZh ? '隐私说明：反馈内容仅用于锁型兼容分析与工程纠错；数据保留期限待定；若使用第三方表单工具则由该工具处理。' : 'Privacy Note: Feedback is used solely for lock compatibility & technical corrections. Retention period pending. Third-party forms are processed by the respective provider.'}</div>`;
+  const privacyNote = `<div style="width: 100%; font-size: 0.72rem; color: #64748b; margin-top: 4px;">${isZh ? '隐私说明：反馈内容仅用于锁型兼容分析与工程纠错；数据在数据库中保留 180 天后自动脱敏轮换；若使用第三方表单工具则由该工具处理。' : 'Privacy Note: Feedback is used solely for lock compatibility & technical corrections. Data is retained for 180 days before automated rotation. Third-party forms are processed by the respective provider.'}</div>`;
 
   const feedback = `<section class="feedback feedback--ultra-compact" id="feedback" data-feedback data-page-title="${esc(title)}" data-page-path="${esc(path)}" data-i18n='${feedbackData}'>
     <div class="feedback__one-click-form" style="display: flex; gap: 8px; align-items: center; width: 100%; max-width: 960px; margin: 0 auto; flex-wrap: wrap;">

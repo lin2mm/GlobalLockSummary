@@ -1,6 +1,6 @@
 {
   "pages_checked": 432,
-  "checks_performed": 10,
+  "checks_performed": 11,
   "p0_failures": 0,
   "p1_failures": 0,
   "p2_warnings": 0,
@@ -34,6 +34,9 @@
       "status": "PASS"
     },
     "layer_3_home_consistency": {
+      "status": "PASS"
+    },
+    "layer_1_token_integrity": {
       "status": "PASS"
     },
     "layer_5_hardware_assets": {

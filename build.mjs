@@ -267,8 +267,9 @@ function rewriteNav(nav, lang = 'en') {
     let label = rawLabel;
     let subItems = null;
 
-    if (item.href.includes('site-map.html') || item.href.includes('site-map')) {
+    if (item.href.includes('design-pipeline') || item.href.includes('site-map')) {
       label = isZh ? `${rawLabel} (${lpCount}步)` : `${rawLabel} (${lpCount} Steps)`;
+      item.href = `/${lang}/#design-pipeline`;
     } else if (item.href.includes('index.html') && !item.href.includes('retrofit-index') && !item.href.includes('indigenous') && !item.href.includes('data-hub')) {
       // 锁型总览 (全动态 74)
       label = `${rawLabel} (${totalLocks})`;
@@ -1539,14 +1540,19 @@ function galleryFragment(lang) {
   const flowBanner = (() => {
     const lp = site.learningPath || [];
     const flowStepsHtml = lp.map(step => {
-      const stepTitle = isZh ? step.titleZh : step.titleEn;
-      const stepTarget = `/${lang}/${step.target}`;
+      // Correct property mapping from content/site.json learningPath:
+      // step.title is { zh: "...", en: "..." }, or step.shortTitle
+      const rawTitle = (typeof step.title === 'object' ? (step.title[lang] || step.title.zh || step.title.en) : step.title) || '';
+      // Strip leading number like "0. " because step.step will be prepended
+      const cleanTitle = rawTitle.replace(/^\d+\.\s*/, '').trim();
+      const slug = step.slug ? step.slug.replace(/\.html$/, '') : 'site-map';
+      const stepTarget = `/${lang}/${slug}.html`;
       return `<a href="${stepTarget}" style="padding: 8px 12px; background: var(--th-bg, #0f172a); color: var(--th-fg, #ffffff); text-decoration: none; border-radius: var(--radius, 6px); font-size: 0.82rem; font-weight: 600; display: inline-flex; align-items: center; gap: 6px;">
-        ${step.step}. ${escapeHtml(stepTitle)} &rarr;
+        ${step.step}. ${escapeHtml(cleanTitle)} &rarr;
       </a>`;
     }).join('\n        ');
 
-    return `<div class="home-engineer-flow" style="background: var(--table-zebra-bg, #f8fafc); border: 1px solid var(--table-border, #cbd5e1); border-radius: var(--radius, 8px); padding: 18px 20px; margin-bottom: 24px;">
+    return `<div id="design-pipeline" class="home-engineer-flow" style="background: var(--table-zebra-bg, #f8fafc); border: 1px solid var(--table-border, #cbd5e1); border-radius: var(--radius, 8px); padding: 18px 20px; margin-bottom: 24px;">
       <div style="font-size: 0.92rem; font-weight: 700; color: var(--th-bg, #0f172a); margin-bottom: 10px; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 10px;">
         <span style="display: flex; align-items: center; gap: 6px;">🚀 <strong>${isZh ? '智能门锁后装研发 7 步标准闭环路径：' : 'Smart Lock Retrofit 7-Step Design Flow:'}</strong></span>
         <a href="/${lang}/site-map.html" style="font-size: 0.82rem; color: #2563eb; font-weight: 600; text-decoration: underline;">${isZh ? '全站地图与索引树 →' : 'Site Map &amp; Index Tree &rarr;'}</a>

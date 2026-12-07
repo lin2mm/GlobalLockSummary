@@ -33,6 +33,7 @@ tests = [
     ("tests/contrast-and-style-eval.test.mjs", "layer_4_static_contrast"),
     ("tests/accessible-name-guard.test.mjs", "layer_4_accessible_name"),
     ("tests/home-consistency.test.mjs", "layer_3_home_consistency"),
+    ("tests/no-undefined-or-objects.test.mjs", "layer_1_token_integrity"),
     ("tests/audit-full-verification.test.mjs", "layer_5_hardware_assets")
 ]
 
