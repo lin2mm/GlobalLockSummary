@@ -104,6 +104,16 @@ export function layout(opts) {
     return `<a class="langswitch__link${isCurrent ? ' is-current' : ''}" href="${esc(alt.href)}" lang="${esc(alt.lang)}" hreflang="${esc(alt.lang)}"${isCurrent ? ' aria-current="true"' : ''}>${esc(label)}</a>`;
   }).join('\n          ');
 
+
+  // N5: Unified Engineering Disclaimer Banner for Key Research Pages
+  const isKeyResearchPage = ['index', 'competitors', 'locks', 'torque'].some(p => (path && path.toLowerCase().includes(p))) || (!path || path === 'zh' || path === 'en' || path === 'zh/' || path === 'en/' || path === '/' || path === '');
+  const unifiedDisclaimer = isKeyResearchPage ? `
+    <div class="wrap" style="margin: 10px auto 16px; padding: 10px 16px; background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #0B1D47; border-radius: 4px; font-size: 0.82rem; color: #334155; line-height: 1.5;">
+      ${lang === 'zh'
+        ? '⚖️ <strong>研发参考声明：</strong>本站为研发参考资料：未标注来源的数值为工程假设或待核，请以官方资料和自测为准；发现问题请使用页面的反馈入口。'
+        : '⚖️ <strong>Engineering Reference Disclaimer:</strong> This portal provides R&D engineering reference data. Values without cited sources represent engineering hypotheses or pending verification; refer to official documentation and bench testing. Report discrepancies via the feedback widget.'}
+    </div>` : '';
+
   const crumbs = breadcrumbs.length
     ? `<nav class="breadcrumbs" aria-label="Breadcrumb"><ol>${breadcrumbs
         .map((c, idx) => (idx === breadcrumbs.length - 1
@@ -170,6 +180,7 @@ ${alternates.map((a) => `  <link rel="alternate" hreflang="${esc(a.lang)}" href=
   </header>
 
   <main id="main" class="wrap page">
+    ${unifiedDisclaimer}
     ${crumbs}
     ${toc ? `<div class="page__grid"><article class="page__body">\n${body}\n</article><aside class="toc" aria-label="On this page"><p class="toc__title">${esc(site.ui.onThisPage[lang] || 'On this page')}</p><nav>${toc}</nav></aside></div>`
          : `<article class="page__body">\n${body}\n</article>`}
