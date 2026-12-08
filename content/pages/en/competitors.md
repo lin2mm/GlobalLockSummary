@@ -283,3 +283,119 @@ lang: "en"
     <div style="font-size: 0.82rem; color: #64748b; margin-bottom: 6px;">Fully concealed inside ANSI 54mm (2-1/8") bore, zero exterior visual alteration.</div>
     <div style="font-size: 0.76rem; color: #2563eb; text-decoration: underline;">Official Spec Source: level.co/level-bolt ↗</div>
   </a>
+
+
+## All Documented Competitors
+
+<div style="overflow-x: auto; margin-bottom: 24px;">
+<table style="width: 100%; border-collapse: collapse; font-size: 0.86rem; text-align: left;">
+  <thead>
+    <tr style="background: #0f172a; color: #ffffff;">
+      <th style="padding: 10px; border: 1px solid #cbd5e1;">Brand</th>
+      <th style="padding: 10px; border: 1px solid #cbd5e1;">Model & Generation</th>
+      <th style="padding: 10px; border: 1px solid #cbd5e1;">Engineering Detail</th>
+      <th style="padding: 10px; border: 1px solid #cbd5e1;">Rated Working Torque</th>
+      <th style="padding: 10px; border: 1px solid #cbd5e1;">Source Tier</th>
+      <th style="padding: 10px; border: 1px solid #cbd5e1;">Photo Status</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-weight: 700;">Nuki</td>
+      <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">Smart Lock 3.0 / 3.0 Pro (Gen 3)</td>
+      <td style="padding: 8px 10px; border: 1px solid #e2e8f0;"><a href="/en/competitors-nuki-3" style="color: #2563eb; font-weight: 600;">View Details →</a></td>
+      <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-family: ui-monospace, monospace;">≥ 1.2 N·m</td>
+      <td style="padding: 8px 10px; border: 1px solid #e2e8f0;"><span style="padding: 2px 6px; background: #f0fdf4; color: #166534; border-radius: 4px; font-weight: 600; font-size: 0.78rem;">Official Material</span></td>
+      <td style="padding: 8px 10px; border: 1px solid #e2e8f0;"><span style="font-size: 0.8rem; color: #64748b;">Schematic Diagram</span></td>
+    </tr>
+    <tr>
+      <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-weight: 700;">Nuki</td>
+      <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">Smart Lock 4.0 Pro (Gen 4)</td>
+      <td style="padding: 8px 10px; border: 1px solid #e2e8f0;"><a href="/en/competitors-nuki-4-pro" style="color: #2563eb; font-weight: 600;">View Details →</a></td>
+      <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-family: ui-monospace, monospace;">≥ 1.2 N·m (Stall 1.5)</td>
+      <td style="padding: 8px 10px; border: 1px solid #e2e8f0;"><span style="padding: 2px 6px; background: #f0fdf4; color: #166534; border-radius: 4px; font-weight: 600; font-size: 0.78rem;">Official Material</span></td>
+      <td style="padding: 8px 10px; border: 1px solid #e2e8f0;"><span style="font-size: 0.8rem; color: #64748b;">Schematic Diagram</span></td>
+    </tr>
+    <tr>
+      <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-weight: 700;">Nuki</td>
+      <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">Smart Lock Ultra (Gen 5)</td>
+      <td style="padding: 8px 10px; border: 1px solid #e2e8f0;"><a href="/en/competitors-nuki-smart-lock-ultra" style="color: #2563eb; font-weight: 600;">View Details →</a></td>
+      <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-family: ui-monospace, monospace;">≥ 1.8 N·m</td>
+      <td style="padding: 8px 10px; border: 1px solid #e2e8f0;"><span style="padding: 2px 6px; background: #fefce8; color: #854d0e; border-radius: 4px; font-weight: 600; font-size: 0.78rem;">Secondary Reference</span></td>
+      <td style="padding: 8px 10px; border: 1px solid #e2e8f0;"><span style="font-size: 0.8rem; color: #64748b;">Schematic Diagram</span></td>
+    </tr>
+    <tr>
+      <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-weight: 700;">Tedee</td>
+      <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">Tedee PRO (Gen 2)</td>
+      <td style="padding: 8px 10px; border: 1px solid #e2e8f0;"><a href="/en/competitors-tedee-pro" style="color: #2563eb; font-weight: 600;">View Details →</a></td>
+      <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-family: ui-monospace, monospace;">2.0 N·m (Spec) / 1.2-1.5 N·m (Blog)</td>
+      <td style="padding: 8px 10px; border: 1px solid #e2e8f0;"><span style="padding: 2px 6px; background: #f0fdf4; color: #166534; border-radius: 4px; font-weight: 600; font-size: 0.78rem;">Official / Secondary</span></td>
+      <td style="padding: 8px 10px; border: 1px solid #e2e8f0;"><span style="font-size: 0.8rem; color: #64748b;">Schematic Diagram</span></td>
+    </tr>
+    <tr>
+      <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-weight: 700;">Tedee</td>
+      <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">Tedee GO (Gen 3)</td>
+      <td style="padding: 8px 10px; border: 1px solid #e2e8f0;"><a href="/en/competitors-tedee-go" style="color: #2563eb; font-weight: 600;">View Details →</a></td>
+      <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-family: ui-monospace, monospace;">≥ 1.6 N·m</td>
+      <td style="padding: 8px 10px; border: 1px solid #e2e8f0;"><span style="padding: 2px 6px; background: #f0fdf4; color: #166534; border-radius: 4px; font-weight: 600; font-size: 0.78rem;">Official Material</span></td>
+      <td style="padding: 8px 10px; border: 1px solid #e2e8f0;"><span style="font-size: 0.8rem; color: #64748b;">Schematic Diagram</span></td>
+    </tr>
+    <tr>
+      <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-weight: 700;">Tedee</td>
+      <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">Tedee GO2 (Gen 4)</td>
+      <td style="padding: 8px 10px; border: 1px solid #e2e8f0;"><a href="/en/competitors-tedee-go2" style="color: #2563eb; font-weight: 600;">View Details →</a></td>
+      <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-family: ui-monospace, monospace;">≥ 1.6 N·m</td>
+      <td style="padding: 8px 10px; border: 1px solid #e2e8f0;"><span style="padding: 2px 6px; background: #f0fdf4; color: #166534; border-radius: 4px; font-weight: 600; font-size: 0.78rem;">Official Material</span></td>
+      <td style="padding: 8px 10px; border: 1px solid #e2e8f0;"><span style="font-size: 0.8rem; color: #64748b;">Schematic Diagram</span></td>
+    </tr>
+    <tr>
+      <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-weight: 700;">LOQED</td>
+      <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">Touch Smart Lock (Gen 1)</td>
+      <td style="padding: 8px 10px; border: 1px solid #e2e8f0;"><a href="/en/competitors-loqed-touch" style="color: #2563eb; font-weight: 600;">View Details →</a></td>
+      <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-family: ui-monospace, monospace;">≥ 2.0 N·m</td>
+      <td style="padding: 8px 10px; border: 1px solid #e2e8f0;"><span style="padding: 2px 6px; background: #f0fdf4; color: #166534; border-radius: 4px; font-weight: 600; font-size: 0.78rem;">Official Material</span></td>
+      <td style="padding: 8px 10px; border: 1px solid #e2e8f0;"><span style="font-size: 0.8rem; color: #64748b;">Schematic Diagram</span></td>
+    </tr>
+    <tr>
+      <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-weight: 700;">SwitchBot</td>
+      <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">Lock Pro (Gen 2)</td>
+      <td style="padding: 8px 10px; border: 1px solid #e2e8f0;"><a href="/en/competitors-switchbot-lock-pro" style="color: #2563eb; font-weight: 600;">View Details →</a></td>
+      <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-family: ui-monospace, monospace;">≥ 1.6 N·m</td>
+      <td style="padding: 8px 10px; border: 1px solid #e2e8f0;"><span style="padding: 2px 6px; background: #f0fdf4; color: #166534; border-radius: 4px; font-weight: 600; font-size: 0.78rem;">Official Material</span></td>
+      <td style="padding: 8px 10px; border: 1px solid #e2e8f0;"><span style="font-size: 0.8rem; color: #64748b;">Schematic Diagram</span></td>
+    </tr>
+    <tr>
+      <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-weight: 700;">Danalock</td>
+      <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">Danalock V3 (Gen 3)</td>
+      <td style="padding: 8px 10px; border: 1px solid #e2e8f0;"><a href="/en/competitors-danalock-v3" style="color: #2563eb; font-weight: 600;">View Details →</a></td>
+      <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-family: ui-monospace, monospace;">≥ 1.5 N·m</td>
+      <td style="padding: 8px 10px; border: 1px solid #e2e8f0;"><span style="padding: 2px 6px; background: #fefce8; color: #854d0e; border-radius: 4px; font-weight: 600; font-size: 0.78rem;">Secondary Reference</span></td>
+      <td style="padding: 8px 10px; border: 1px solid #e2e8f0;"><span style="font-size: 0.8rem; color: #64748b;">Schematic Diagram</span></td>
+    </tr>
+    <tr>
+      <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-weight: 700;">Yale</td>
+      <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">Linus L2 (Gen 2)</td>
+      <td style="padding: 8px 10px; border: 1px solid #e2e8f0;"><a href="/en/competitors-yale-linus-l2" style="color: #2563eb; font-weight: 600;">View Details →</a></td>
+      <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-family: ui-monospace, monospace;">≥ 1.6 N·m</td>
+      <td style="padding: 8px 10px; border: 1px solid #e2e8f0;"><span style="padding: 2px 6px; background: #f0fdf4; color: #166534; border-radius: 4px; font-weight: 600; font-size: 0.78rem;">Official Material</span></td>
+      <td style="padding: 8px 10px; border: 1px solid #e2e8f0;"><span style="font-size: 0.8rem; color: #64748b;">Schematic Diagram</span></td>
+    </tr>
+    <tr>
+      <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-weight: 700;">August</td>
+      <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">Wi-Fi Smart Lock (Gen 4)</td>
+      <td style="padding: 8px 10px; border: 1px solid #e2e8f0;"><a href="/en/competitors-august-wifi" style="color: #2563eb; font-weight: 600;">View Details →</a></td>
+      <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-family: ui-monospace, monospace;">Unacquired</td>
+      <td style="padding: 8px 10px; border: 1px solid #e2e8f0;"><span style="padding: 2px 6px; background: #f1f5f9; color: #475569; border-radius: 4px; font-weight: 600; font-size: 0.78rem;">Unacquired</span></td>
+      <td style="padding: 8px 10px; border: 1px solid #e2e8f0;"><span style="font-size: 0.8rem; color: #64748b;">Schematic Diagram</span></td>
+    </tr>
+    <tr>
+      <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-weight: 700;">Level</td>
+      <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">Level Bolt (Gen 1)</td>
+      <td style="padding: 8px 10px; border: 1px solid #e2e8f0;"><a href="/en/competitors-level-bolt" style="color: #2563eb; font-weight: 600;">View Details →</a></td>
+      <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-family: ui-monospace, monospace;">Unacquired</td>
+      <td style="padding: 8px 10px; border: 1px solid #e2e8f0;"><span style="padding: 2px 6px; background: #f1f5f9; color: #475569; border-radius: 4px; font-weight: 600; font-size: 0.78rem;">Unacquired</span></td>
+      <td style="padding: 8px 10px; border: 1px solid #e2e8f0;"><span style="font-size: 0.8rem; color: #64748b;">Schematic Diagram</span></td>
+    </tr>
+  </tbody>
+</table>
+</div>
