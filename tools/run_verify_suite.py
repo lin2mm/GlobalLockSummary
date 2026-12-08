@@ -42,7 +42,9 @@ tests = [
     ("tests/home-consistency.test.mjs", "layer_3_home_consistency"),
     ("tests/no-undefined-or-objects.test.mjs", "layer_1_token_integrity"),
     ("tests/audit-full-verification.test.mjs", "layer_5_hardware_assets"),
-    ("tests/p0-locks-view.test.mjs", "layer_7_locks_gallery_view")
+    ("tests/p0-locks-view.test.mjs", "layer_7_locks_gallery_view"),
+    ("tools/check_images.mjs", "layer_8_image_integrity_and_alt"),
+    ("tests/p0-image-fixture-fail.test.mjs", "layer_8_image_fixture_guard")
 ]
 
 for script, layer in tests:
