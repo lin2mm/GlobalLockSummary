@@ -2436,3 +2436,545 @@ h3 .bilingual-title__en {
   text-decoration: underline;
   font-weight: 600;
 }
+
+/* ==========================================================================
+   S9b-1 Homepage IA & Style Enhancements
+   ========================================================================== */
+
+/* Hero Layers */
+.home-hero-layers {
+  margin: 1rem 0;
+  padding: 1rem 1.25rem;
+  background: var(--bg-subtle, #f8fafc);
+  border: 1px solid var(--border-default, #cbd5e1);
+  border-radius: var(--radius-card, 8px);
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.home-hero-layers p {
+  margin: 0;
+  font-size: 0.92rem;
+  line-height: 1.5;
+  color: var(--color-text, #0f172a);
+}
+
+.home-hero-layers strong {
+  color: var(--color-brand-navy, #0B1D47);
+}
+
+.hero-anchor-cta {
+  margin: 1rem 0 1.5rem;
+}
+
+.hero-anchor-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.625rem 1.25rem;
+  background: var(--color-primary-dark, #0B1D47);
+  color: #ffffff !important;
+  text-decoration: none;
+  font-size: 0.88rem;
+  font-weight: 700;
+  border-radius: var(--radius-btn, 6px);
+  min-height: 44px;
+  transition: all 0.2s ease;
+}
+
+.hero-anchor-link:hover {
+  background: var(--color-primary, #1D4ED8);
+  transform: translateY(-1px);
+}
+
+/* Search Bar Disclaimer */
+.search-bar-disclaimer {
+  font-size: 0.78rem;
+  color: var(--color-text-muted, #475569);
+  margin-top: 0.5rem;
+  line-height: 1.4;
+}
+
+/* 3 Journeys Super Block */
+.journey-super-block {
+  margin: 2.5rem 0;
+}
+
+.journey-sub-title {
+  margin: 0 0 0.4rem;
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--color-brand-navy, #0B1D47);
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.journey-sub-desc {
+  margin: 0 0 1rem;
+  font-size: 0.85rem;
+  color: var(--color-text-muted, #475569);
+}
+
+/* 1. Field Journey Grid */
+.journey-field-wrap {
+  margin-bottom: 2rem;
+}
+
+.journey-field-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 0.75rem;
+}
+
+.journey-step-card {
+  background: #ffffff;
+  border: 1px solid var(--border-default, #cbd5e1);
+  border-radius: 6px;
+  padding: 0.85rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 150px;
+  box-shadow: 0 1px 3px rgba(15, 23, 42, 0.03);
+}
+
+.journey-step-num {
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: var(--color-primary, #1D4ED8);
+  margin-bottom: 0.25rem;
+}
+
+.journey-step-title {
+  font-size: 0.88rem;
+  font-weight: 700;
+  color: var(--color-brand-navy, #0B1D47);
+  margin-bottom: 0.35rem;
+  line-height: 1.35;
+}
+
+.journey-step-desc {
+  font-size: 0.76rem;
+  color: var(--color-text-muted, #475569);
+  line-height: 1.4;
+  margin-bottom: 0.5rem;
+}
+
+.journey-step-link {
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--color-primary, #1D4ED8);
+  text-decoration: underline;
+  margin-top: auto;
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+}
+
+.badge-planned {
+  font-size: 0.65rem;
+  background: #fef9c3;
+  color: #854d0e;
+  padding: 1px 5px;
+  border-radius: 3px;
+  margin-left: 4px;
+  font-weight: 600;
+  display: inline-block;
+  white-space: nowrap;
+}
+
+/* 2. Product Journey Card */
+.journey-product-card {
+  background: var(--bg-subtle, #f8fafc);
+  border: 1px solid var(--border-default, #cbd5e1);
+  border-left: 4px solid var(--color-brand-navy, #0B1D47);
+  border-radius: 0 var(--radius-card, 8px) var(--radius-card, 8px) 0;
+  padding: 1.25rem 1.5rem;
+  margin-bottom: 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.journey-product-text {
+  flex: 1;
+  min-width: 280px;
+}
+
+.journey-product-text p {
+  font-size: 0.88rem;
+  color: var(--color-text-muted, #475569);
+  line-height: 1.5;
+}
+
+.btn-goto-pipeline {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 0.5rem 1.25rem;
+  background: #ffffff;
+  border: 1.5px solid var(--color-brand-navy, #0B1D47);
+  color: var(--color-brand-navy, #0B1D47) !important;
+  font-size: 0.88rem;
+  font-weight: 700;
+  border-radius: 6px;
+  text-decoration: none;
+  transition: all 0.15s ease;
+  white-space: nowrap;
+}
+
+.btn-goto-pipeline:hover {
+  background: var(--color-brand-navy, #0B1D47);
+  color: #ffffff !important;
+}
+
+/* 3. Industry Journey Taxonomy Navigation */
+.journey-industry-wrap {
+  background: #ffffff;
+  border: 1px solid var(--border-default, #cbd5e1);
+  border-radius: var(--radius-card, 8px);
+  padding: 1.25rem 1.5rem;
+}
+
+.taxonomy-nav-row {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+  margin-top: 0.75rem;
+}
+
+.taxonomy-item {
+  display: inline-flex;
+  flex-direction: column;
+  padding: 0.6rem 0.85rem;
+  background: var(--bg-subtle, #f8fafc);
+  border: 1px solid var(--border-default, #cbd5e1);
+  border-radius: 6px;
+  text-decoration: none;
+  min-height: 44px;
+  justify-content: center;
+  transition: all 0.15s ease;
+}
+
+.taxonomy-item:hover {
+  background: var(--color-brand-navy, #0B1D47);
+  border-color: var(--color-brand-navy, #0B1D47);
+}
+
+.taxonomy-item:hover .taxonomy-step-tag,
+.taxonomy-item:hover .taxonomy-title {
+  color: #ffffff;
+}
+
+.taxonomy-step-tag {
+  font-size: 0.68rem;
+  font-weight: 700;
+  color: var(--color-primary, #1D4ED8);
+  margin-bottom: 2px;
+}
+
+.taxonomy-title {
+  font-size: 0.84rem;
+  font-weight: 700;
+  color: var(--color-brand-navy, #0B1D47);
+}
+
+.taxonomy-arrow {
+  color: var(--color-text-muted, #475569);
+  font-weight: bold;
+  user-select: none;
+}
+
+/* Pipeline Section (Unique 7-Step Grid) */
+.pipeline-section {
+  background: var(--bg-subtle, #f8fafc);
+  border: 1px solid var(--border-default, #cbd5e1);
+  border-radius: var(--radius-card, 8px);
+  padding: 1.5rem;
+}
+
+.pipeline-header {
+  margin-bottom: 1.25rem;
+}
+
+.pipeline-notice {
+  font-size: 0.82rem;
+  color: var(--color-text-muted, #475569);
+  margin-bottom: 0.35rem;
+}
+
+.pipeline-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 0.75rem;
+}
+
+.step-card {
+  background: #ffffff;
+  border: 1px solid var(--border-default, #cbd5e1);
+  border-radius: 6px;
+  padding: 0.85rem;
+  display: flex;
+  flex-direction: column;
+  text-decoration: none;
+  color: var(--color-text, #0f172a);
+  min-height: 44px;
+  transition: all 0.15s ease;
+}
+
+.step-card:hover {
+  border-color: var(--color-primary, #1D4ED8);
+  transform: translateY(-1px);
+  box-shadow: 0 2px 6px rgba(15, 23, 42, 0.06);
+}
+
+.step-num {
+  font-size: 0.7rem;
+  font-weight: 700;
+  color: var(--color-primary, #1D4ED8);
+  margin-bottom: 0.2rem;
+}
+
+.step-name {
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--color-brand-navy, #0B1D47);
+  margin-bottom: 0.3rem;
+}
+
+.step-desc {
+  font-size: 0.76rem;
+  color: var(--color-text-muted, #475569);
+  line-height: 1.35;
+}
+
+/* Archive Overview Banner (3 Top Metrics) */
+.archive-overview-banner {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.archive-metric-card {
+  background: var(--bg-subtle, #f8fafc);
+  border: 1px solid var(--border-default, #cbd5e1);
+  border-radius: var(--radius-card, 8px);
+  padding: 1.25rem;
+  text-align: center;
+}
+
+.archive-metric-num {
+  font-size: 2rem;
+  font-weight: 800;
+  color: var(--color-brand-navy, #0B1D47);
+  line-height: 1.1;
+  margin-bottom: 0.35rem;
+}
+
+.archive-metric-label {
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: var(--color-text, #0f172a);
+  margin-bottom: 0.25rem;
+}
+
+.archive-metric-scope {
+  font-size: 0.78rem;
+  color: var(--color-text-muted, #475569);
+  line-height: 1.4;
+}
+
+/* Regional Details Accordion */
+.region-accordion-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+
+.region-detail-item {
+  background: #ffffff;
+  border: 1px solid var(--border-default, #cbd5e1);
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.region-summary-row {
+  padding: 0.75rem 1rem;
+  background: var(--bg-subtle, #f8fafc);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--color-brand-navy, #0B1D47);
+  min-height: 44px;
+  user-select: none;
+}
+
+.region-summary-row:hover {
+  background: #f1f5f9;
+}
+
+.region-name-tag {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.region-count-badge {
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--color-text-muted, #475569);
+  background: #ffffff;
+  border: 1px solid var(--border-light, #e2e8f0);
+  padding: 2px 8px;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+
+.badge-low-coverage {
+  font-size: 0.7rem;
+  font-weight: 700;
+  color: #9a3412;
+  background: #ffedd5;
+  border: 1px solid #fed7aa;
+  padding: 1px 6px;
+  border-radius: 4px;
+}
+
+.region-expand-body {
+  padding: 1rem 1.25rem;
+  border-top: 1px solid var(--border-light, #e2e8f0);
+  font-size: 0.85rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+
+.region-baseline-info {
+  color: var(--color-text, #0f172a);
+  line-height: 1.5;
+}
+
+.region-expand-body a {
+  color: var(--color-primary, #1D4ED8);
+  font-weight: 600;
+  text-decoration: underline;
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+}
+
+/* Home Tools Grid */
+.home-tools-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+  margin-top: 1.25rem;
+}
+
+.home-tool-card {
+  padding: 1rem;
+}
+
+.home-tool-title {
+  margin: 0 0 0.4rem;
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: var(--color-brand-navy, #0B1D47);
+}
+
+.home-tool-title a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.home-tool-title a:hover {
+  color: var(--color-primary, #1D4ED8);
+  text-decoration: underline;
+}
+
+.home-tool-desc {
+  margin: 0;
+  font-size: 0.82rem;
+  color: var(--color-text-muted, #475569);
+  line-height: 1.45;
+}
+
+.disclaimer-chip {
+  font-size: 0.68rem;
+  background: #f1f5f9;
+  color: #475569;
+  padding: 1px 5px;
+  border-radius: 3px;
+  font-weight: normal;
+  border: 1px solid #cbd5e1;
+  vertical-align: middle;
+}
+
+/* Mobile 360px & Tablet Responsive */
+@media (max-width: 900px) {
+  .journey-field-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  
+  .home-tools-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  
+  .archive-overview-banner {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .journey-field-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .home-tools-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .search-form {
+    flex-direction: column;
+  }
+  
+  .search-btn {
+    width: 100%;
+    min-height: 44px;
+  }
+  
+  .search-input {
+    min-height: 44px;
+  }
+  
+  .taxonomy-nav-row {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  
+  .taxonomy-arrow {
+    text-align: center;
+    transform: rotate(90deg);
+  }
+  
+  .journey-product-card {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  
+  .btn-goto-pipeline {
+    width: 100%;
+    text-align: center;
+  }
+}
