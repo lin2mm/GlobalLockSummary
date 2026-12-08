@@ -452,11 +452,11 @@ function lockIndexBody(lang) {
     <div class="locks-filter-bar" style="background: #f1f5f9; padding: 12px 16px; border-radius: 8px; border: 1px solid #e2e8f0; display: flex; flex-wrap: wrap; gap: 10px; align-items: center;">
       <span style="font-size: 0.82rem; font-weight: 700; color: #0f172a;">${isZh ? '快捷筛选:' : 'Filter:'}</span>
       <button class="filter-pill" data-filter="all" style="padding: 4px 10px; border-radius: 999px; border: 1px solid #cbd5e1; background: #0f172a; color: #fff; font-size: 0.78rem; font-weight: 600; cursor: pointer;">${isZh ? '全部 (75)' : 'All (75)'}</button>
-      <button class="filter-pill" data-filter="na" style="padding: 4px 10px; border-radius: 999px; border: 1px solid #cbd5e1; background: #fff; color: #334155; font-size: 0.78rem; font-weight: 600; cursor: pointer;">🇺🇸 北美 (14)</button>
-      <button class="filter-pill" data-filter="europe5" style="padding: 4px 10px; border-radius: 999px; border: 1px solid #cbd5e1; background: #fff; color: #334155; font-size: 0.78rem; font-weight: 600; cursor: pointer;">🇪🇺 欧陆 (16)</button>
-      <button class="filter-pill" data-filter="uk-anz" style="padding: 4px 10px; border-radius: 999px; border: 1px solid #cbd5e1; background: #fff; color: #334155; font-size: 0.78rem; font-weight: 600; cursor: pointer;">🇦🇺🇬🇧 澳英 (16)</button>
-      <button class="filter-pill" data-filter="sea" style="padding: 4px 10px; border-radius: 999px; border: 1px solid #cbd5e1; background: #fff; color: #334155; font-size: 0.78rem; font-weight: 600; cursor: pointer;">🇸🇬 东南亚 (14)</button>
-      <button class="filter-pill" data-filter="latam" style="padding: 4px 10px; border-radius: 999px; border: 1px solid #cbd5e1; background: #fff; color: #334155; font-size: 0.78rem; font-weight: 600; cursor: pointer;">🌎 拉美 (10)</button>
+      <button class="filter-pill" data-filter="na" style="padding: 4px 10px; border-radius: 999px; border: 1px solid #cbd5e1; background: #fff; color: #334155; font-size: 0.78rem; font-weight: 600; cursor: pointer;">${isZh ? '🇺🇸 北美 (14)' : '🇺🇸 NA (14)'}</button>
+      <button class="filter-pill" data-filter="europe5" style="padding: 4px 10px; border-radius: 999px; border: 1px solid #cbd5e1; background: #fff; color: #334155; font-size: 0.78rem; font-weight: 600; cursor: pointer;">${isZh ? '🇪🇺 欧陆 (16)' : '🇪🇺 Europe (16)'}</button>
+      <button class="filter-pill" data-filter="uk-anz" style="padding: 4px 10px; border-radius: 999px; border: 1px solid #cbd5e1; background: #fff; color: #334155; font-size: 0.78rem; font-weight: 600; cursor: pointer;">${isZh ? '🇦🇺🇬🇧 澳英 (16)' : '🇦🇺🇬🇧 UK/ANZ (16)'}</button>
+      <button class="filter-pill" data-filter="sea" style="padding: 4px 10px; border-radius: 999px; border: 1px solid #cbd5e1; background: #fff; color: #334155; font-size: 0.78rem; font-weight: 600; cursor: pointer;">${isZh ? '🇸🇬 东南亚 (14)' : '🇸🇬 SEA (14)'}</button>
+      <button class="filter-pill" data-filter="latam" style="padding: 4px 10px; border-radius: 999px; border: 1px solid #cbd5e1; background: #fff; color: #334155; font-size: 0.78rem; font-weight: 600; cursor: pointer;">${isZh ? '🌎 拉美 (10)' : '🌎 LatAm (10)'}</button>
     </div>
   </div>`;
 
