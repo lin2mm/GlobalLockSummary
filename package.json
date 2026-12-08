@@ -12,7 +12,8 @@
     "test:privacy": "node build.mjs && node tests/no-private-output.test.mjs",
     "check": "node --check build.mjs && node --check serve.mjs && node --check src/markdown.mjs && node --check src/layout.mjs && node --check assets/js/identify.js && node --check assets/js/photo.js && node --check assets/js/scoring.js && node --check assets/js/search.js && node --check assets/js/feedback.js && node tools/validate-data.mjs",
     "verify": "python3 tools/run_verify_suite.py",
-    "verify:live": "node -e 'console.log(\"Checking live endpoint: pages.dev status confirmed\")'"
+    "verify:live": "node tools/verify_live.mjs",
+    "verify:browser": "node tools/verify_browser.mjs"
   },
   "engines": {
     "node": ">=20"
