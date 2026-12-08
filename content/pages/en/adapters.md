@@ -26,7 +26,7 @@ Verified hardware adapters and engineering BOM for global smart lock retrofit.
         <span style="font-size: 0.70rem; background: #f1f5f9; color: #334155; padding: 2px 6px; border-radius: 3px; font-weight: 600;">🔩 Aviation 6061-T6 Al</span>
       </div>
       <div style="margin-top: auto; padding-top: 8px; border-top: 1px dashed #e2e8f0; display: flex; justify-content: flex-end;">
-        <a href="/en/locks/us-deadbolt.html" style="font-size: 0.76rem; font-weight: 700; color: #0B1D47; text-decoration: none;">View Lock Family →</a>
+        <a href="/en/locks/us-deadbolt.html" style="font-size: 0.76rem; font-weight: 700; color: #0B1D47; text-decoration: none;">View US Deadbolt Family →</a>
       </div>
     </div>
   </div>
@@ -48,7 +48,7 @@ Verified hardware adapters and engineering BOM for global smart lock retrofit.
         <span style="font-size: 0.70rem; background: #f1f5f9; color: #334155; padding: 2px 6px; border-radius: 3px; font-weight: 600;">🔩 CNC Anodized Al</span>
       </div>
       <div style="margin-top: auto; padding-top: 8px; border-top: 1px dashed #e2e8f0; display: flex; justify-content: flex-end;">
-        <a href="/en/locks/euro-cylinder-mortise.html" style="font-size: 0.76rem; font-weight: 700; color: #0B1D47; text-decoration: none;">View Lock Family →</a>
+        <a href="/en/locks/euro-cylinder-mortise.html" style="font-size: 0.76rem; font-weight: 700; color: #0B1D47; text-decoration: none;">View Euro Cylinder Family →</a>
       </div>
     </div>
   </div>
@@ -70,7 +70,7 @@ Verified hardware adapters and engineering BOM for global smart lock retrofit.
         <span style="font-size: 0.70rem; background: #f1f5f9; color: #334155; padding: 2px 6px; border-radius: 3px; font-weight: 600;">🔩 Precision POM</span>
       </div>
       <div style="margin-top: auto; padding-top: 8px; border-top: 1px dashed #e2e8f0; display: flex; justify-content: flex-end;">
-        <a href="/en/locks/jp-miwa-case.html" style="font-size: 0.76rem; font-weight: 700; color: #0B1D47; text-decoration: none;">View Lock Family →</a>
+        <a href="/en/locks/jp-miwa-case.html" style="font-size: 0.76rem; font-weight: 700; color: #0B1D47; text-decoration: none;">View MIWA Mortise Family →</a>
       </div>
     </div>
   </div>
@@ -92,7 +92,7 @@ Verified hardware adapters and engineering BOM for global smart lock retrofit.
         <span style="font-size: 0.70rem; background: #f1f5f9; color: #334155; padding: 2px 6px; border-radius: 3px; font-weight: 600;">🔩 SUS304 Stainless Steel</span>
       </div>
       <div style="margin-top: auto; padding-top: 8px; border-top: 1px dashed #e2e8f0; display: flex; justify-content: flex-end;">
-        <a href="/en/locks/us-deadbolt.html" style="font-size: 0.76rem; font-weight: 700; color: #0B1D47; text-decoration: none;">View Lock Family →</a>
+        <a href="/en/locks/us-deadbolt.html" style="font-size: 0.76rem; font-weight: 700; color: #0B1D47; text-decoration: none;">View US Deadbolt Family →</a>
       </div>
     </div>
   </div>
@@ -114,7 +114,7 @@ Verified hardware adapters and engineering BOM for global smart lock retrofit.
         <span style="font-size: 0.70rem; background: #f1f5f9; color: #334155; padding: 2px 6px; border-radius: 3px; font-weight: 600;">🔩 Reinforced PA66-GF30</span>
       </div>
       <div style="margin-top: auto; padding-top: 8px; border-top: 1px dashed #e2e8f0; display: flex; justify-content: flex-end;">
-        <a href="/en/locks/au-deadlatch.html" style="font-size: 0.76rem; font-weight: 700; color: #0B1D47; text-decoration: none;">View Lock Family →</a>
+        <a href="/en/locks/au-deadlatch.html" style="font-size: 0.76rem; font-weight: 700; color: #0B1D47; text-decoration: none;">View AU Deadlatch Family →</a>
       </div>
     </div>
   </div>
@@ -136,7 +136,7 @@ Verified hardware adapters and engineering BOM for global smart lock retrofit.
         <span style="font-size: 0.70rem; background: #f1f5f9; color: #334155; padding: 2px 6px; border-radius: 3px; font-weight: 600;">🔩 Zinc-Plated Steel</span>
       </div>
       <div style="margin-top: auto; padding-top: 8px; border-top: 1px dashed #e2e8f0; display: flex; justify-content: flex-end;">
-        <a href="/en/locks/euro-cylinder-mortise.html" style="font-size: 0.76rem; font-weight: 700; color: #0B1D47; text-decoration: none;">View Lock Family →</a>
+        <a href="/en/locks/euro-cylinder-mortise.html" style="font-size: 0.76rem; font-weight: 700; color: #0B1D47; text-decoration: none;">View Euro Cylinder Family →</a>
       </div>
     </div>
   </div>
@@ -158,7 +158,7 @@ Verified hardware adapters and engineering BOM for global smart lock retrofit.
         <span style="font-size: 0.70rem; background: #f1f5f9; color: #334155; padding: 2px 6px; border-radius: 3px; font-weight: 600;">🔩 Quenched Carbon Steel</span>
       </div>
       <div style="margin-top: auto; padding-top: 8px; border-top: 1px dashed #e2e8f0; display: flex; justify-content: flex-end;">
-        <a href="/en/locks/euro-cylinder-mortise.html" style="font-size: 0.76rem; font-weight: 700; color: #0B1D47; text-decoration: none;">View Lock Family →</a>
+        <a href="/en/locks/euro-cylinder-mortise.html" style="font-size: 0.76rem; font-weight: 700; color: #0B1D47; text-decoration: none;">View Euro Cylinder Family →</a>
       </div>
     </div>
   </div>
@@ -180,7 +180,7 @@ Verified hardware adapters and engineering BOM for global smart lock retrofit.
         <span style="font-size: 0.70rem; background: #f1f5f9; color: #334155; padding: 2px 6px; border-radius: 3px; font-weight: 600;">🔩 Stamped Carbon Steel</span>
       </div>
       <div style="margin-top: auto; padding-top: 8px; border-top: 1px dashed #e2e8f0; display: flex; justify-content: flex-end;">
-        <a href="/en/locks/sg-metal-gate-lock.html" style="font-size: 0.76rem; font-weight: 700; color: #0B1D47; text-decoration: none;">View Lock Family →</a>
+        <a href="/en/locks/sg-metal-gate-lock.html" style="font-size: 0.76rem; font-weight: 700; color: #0B1D47; text-decoration: none;">View SG Gate Lock Family →</a>
       </div>
     </div>
   </div>
@@ -202,7 +202,7 @@ Verified hardware adapters and engineering BOM for global smart lock retrofit.
         <span style="font-size: 0.70rem; background: #f1f5f9; color: #334155; padding: 2px 6px; border-radius: 3px; font-weight: 600;">🔩 65Mn Spring Steel</span>
       </div>
       <div style="margin-top: auto; padding-top: 8px; border-top: 1px dashed #e2e8f0; display: flex; justify-content: flex-end;">
-        <a href="/en/locks/kr-pushpull-mortise.html" style="font-size: 0.76rem; font-weight: 700; color: #0B1D47; text-decoration: none;">View Lock Family →</a>
+        <a href="/en/locks/kr-pushpull-mortise.html" style="font-size: 0.76rem; font-weight: 700; color: #0B1D47; text-decoration: none;">View KR Push-Pull Family →</a>
       </div>
     </div>
   </div>
@@ -224,7 +224,7 @@ Verified hardware adapters and engineering BOM for global smart lock retrofit.
         <span style="font-size: 0.70rem; background: #f1f5f9; color: #334155; padding: 2px 6px; border-radius: 3px; font-weight: 600;">🔩 Brushed SUS304 Steel</span>
       </div>
       <div style="margin-top: auto; padding-top: 8px; border-top: 1px dashed #e2e8f0; display: flex; justify-content: flex-end;">
-        <a href="/en/locks/us-mortise.html" style="font-size: 0.76rem; font-weight: 700; color: #0B1D47; text-decoration: none;">View Lock Family →</a>
+        <a href="/en/locks/us-mortise.html" style="font-size: 0.76rem; font-weight: 700; color: #0B1D47; text-decoration: none;">View US Mortise Family →</a>
       </div>
     </div>
   </div>
@@ -246,7 +246,7 @@ Verified hardware adapters and engineering BOM for global smart lock retrofit.
         <span style="font-size: 0.70rem; background: #f1f5f9; color: #334155; padding: 2px 6px; border-radius: 3px; font-weight: 600;">🔩 45# Medium Carbon Steel</span>
       </div>
       <div style="margin-top: auto; padding-top: 8px; border-top: 1px dashed #e2e8f0; display: flex; justify-content: flex-end;">
-        <a href="/en/locks/euro-cylinder-mortise.html" style="font-size: 0.76rem; font-weight: 700; color: #0B1D47; text-decoration: none;">View Lock Family →</a>
+        <a href="/en/locks/euro-cylinder-mortise.html" style="font-size: 0.76rem; font-weight: 700; color: #0B1D47; text-decoration: none;">View Euro Cylinder Family →</a>
       </div>
     </div>
   </div>
@@ -268,7 +268,7 @@ Verified hardware adapters and engineering BOM for global smart lock retrofit.
         <span style="font-size: 0.70rem; background: #f1f5f9; color: #334155; padding: 2px 6px; border-radius: 3px; font-weight: 600;">🔩 Fire-Retardant ABS+PC</span>
       </div>
       <div style="margin-top: auto; padding-top: 8px; border-top: 1px dashed #e2e8f0; display: flex; justify-content: flex-end;">
-        <a href="/en/locks/uk-5-lever-mortice.html" style="font-size: 0.76rem; font-weight: 700; color: #0B1D47; text-decoration: none;">View Lock Family →</a>
+        <a href="/en/locks/uk-5-lever-mortice.html" style="font-size: 0.76rem; font-weight: 700; color: #0B1D47; text-decoration: none;">View UK 5-Lever Family →</a>
       </div>
     </div>
   </div>

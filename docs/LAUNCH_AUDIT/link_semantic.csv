@@ -3,32 +3,24 @@ link_text,target_url,target_h1,similarity_score
        (在新标签页打开)","/zh/","全球机械门锁开放知识库与实物图谱",0.00
 "设计路径 (7步) (在新标签页打开)","/zh/","全球机械门锁开放知识库与实物图谱",0.00
 "GlobalLockSummary (在新标签页打开)","/zh/","全球机械门锁开放知识库与实物图谱",0.00
-"点击此处立即返回首页 → (在新标签页打开)","/zh/","全球机械门锁开放知识库与实物图谱",0.00
+"返回首页 (在新标签页打开)","/zh/","全球机械门锁开放知识库与实物图谱",0.00
 "8大工业板块图库 (在新标签页打开)","/zh/","全球机械门锁开放知识库与实物图谱",0.00
 "English","/en/adapters","Hardware Adapters &amp; BOM Gallery",0.00
 "中文","/zh/adapters","标准转接工具与五金配件库",0.00
 "(在新标签页打开)","/zh/locks/us-deadbolt","单缸插销锁（ANSI/BHMA A156.36）",0.00
-"查看匹配锁族图谱 → (在新标签页打开)","/zh/locks/us-deadbolt","单缸插销锁（ANSI/BHMA A156.36）",0.00
 "(在新标签页打开)","/zh/locks/euro-cylinder-mortise","欧标槽型锁芯 + 插芯锁体（DIN）",0.00
-"查看匹配锁族图谱 → (在新标签页打开)","/zh/locks/euro-cylinder-mortise","欧标槽型锁芯 + 插芯锁体（DIN）",0.00
 "(在新标签页打开)","/zh/locks/jp-miwa-case","日式插芯锁体与锁芯（MIWA / GOAL 类）",0.00
-"查看匹配锁族图谱 → (在新标签页打开)","/zh/locks/jp-miwa-case","日式插芯锁体与锁芯（MIWA / GOAL 类）",0.00
 "门框扣盒可调不锈钢垫片组 (Strike Plate Shims & Spacers) (在新标签页打开)","/zh/locks/us-deadbolt","单缸插销锁（ANSI/BHMA A156.36）",0.00
 "(在新标签页打开)","/zh/locks/au-deadlatch","澳洲活舌锁与死锁",0.00
 "澳式 Lockwood 001/355 水滴形大旋钮转接夹具 (Teardrop Turn Adapter) (在新标签页打开)","/zh/locks/au-deadlatch","澳洲活舌锁与死锁",0.00
-"查看匹配锁族图谱 → (在新标签页打开)","/zh/locks/au-deadlatch","澳洲活舌锁与死锁",0.00
 "(在新标签页打开)","/zh/locks/sg-metal-gate-lock","新加坡 HDB 金属防盗闸锁",0.00
 "拉美/亚太超薄夹板门贯穿防压溃加强圈 (Door Reinforcement Escutcheon) (在新标签页打开)","/zh/locks/sg-metal-gate-lock","新加坡 HDB 金属防盗闸锁",0.00
-"查看匹配锁族图谱 → (在新标签页打开)","/zh/locks/sg-metal-gate-lock","新加坡 HDB 金属防盗闸锁",0.00
 "(在新标签页打开)","/zh/locks/kr-pushpull-mortise","韩系推拉式数字锁基座（插芯锁体）",0.00
 "欧标多点联动门下沉抬把手助力扭簧机构 (Lift-to-Lock Pre-load Lever) (在新标签页打开)","/zh/locks/kr-pushpull-mortise","韩系推拉式数字锁基座（插芯锁体）",0.00
-"查看匹配锁族图谱 → (在新标签页打开)","/zh/locks/kr-pushpull-mortise","韩系推拉式数字锁基座（插芯锁体）",0.00
 "(在新标签页打开)","/zh/locks/us-mortise","美式插芯锁组（ANSI/BHMA A156.13）",0.00
 "澳洲旧锁改造成品金属遮盖修饰大背板 (Retrofit Escutcheon Cover Plate) (在新标签页打开)","/zh/locks/us-mortise","美式插芯锁组（ANSI/BHMA A156.13）",0.00
-"查看匹配锁族图谱 → (在新标签页打开)","/zh/locks/us-mortise","美式插芯锁组（ANSI/BHMA A156.13）",0.00
 "(在新标签页打开)","/zh/locks/uk-5-lever-mortice","五拨杆插芯锁（BS 3621）",0.00
 "门框高低差可调节 3D 悬臂门磁延伸支架 (Adjustable Door Sensor Extension Bracket) (在新标签页打开)","/zh/locks/uk-5-lever-mortice","五拨杆插芯锁（BS 3621）",0.00
-"查看匹配锁族图谱 → (在新标签页打开)","/zh/locks/uk-5-lever-mortice","五拨杆插芯锁（BS 3621）",0.00
 "中文","/zh/adjacent-products","相邻五金领域加装改造技术调研与借鉴",0.00
 "分支 1: 认锁型与机构分类 (在新标签页打开)","/zh/design-guide","智能锁硬件工程师设计要点与工程假设指南",0.00
 "中文","/zh/bestseller-matrix","📊 海外电商代表性防盗机械锁兼容性条目统计 (本库收录)",0.00
@@ -261,6 +253,7 @@ link_text,target_url,target_h1,similarity_score
 "查看工程拆解与时间线 &rarr; (在新标签页打开)","/zh/competitors-loqed-touch","LOQED Touch Smart Lock",0.03
 "拉美 30mm 中空薄门拧紧螺栓导致门皮塌陷与锁舌卡滞 (在新标签页打开)","/zh/categories/latam","🌎 拉美新兴板块",0.03
 "下一步: 4. 配传感与门框 &rarr; (在新标签页打开)","/zh/state-sensing","门锁状态感知与入扣传感方案工程分析",0.03
+"查看美标插销死锁图谱 → (在新标签页打开)","/zh/locks/us-deadbolt","单缸插销锁（ANSI/BHMA A156.36）",0.03
 "← 返回全球 8 大工业板块主图库
    (在新标签页打开)","/zh/","全球机械门锁开放知识库与实物图谱",0.03
 "美标管式执手锁 (在新标签页打开)","/zh/locks/us-bored-lever","开孔式把手锁 / 球形锁（ANSI/BHMA A156.2）",0.03
@@ -348,6 +341,7 @@ link_text,target_url,target_h1,similarity_score
    (在新标签页打开)","/zh/","全球机械门锁开放知识库与实物图谱",0.08
 "英标5拨杆防盗插芯死锁 (在新标签页打开)","/zh/locks/uk-5-lever-mortice","五拨杆插芯锁（BS 3621）",0.08
 "English","/en/market-signals","Enterprise Scale &amp; Public Market Signals",0.08
+"查看英国五拨杆锁图谱 → (在新标签页打开)","/zh/locks/uk-5-lever-mortice","五拨杆插芯锁（BS 3621）",0.08
 "欧标木门插芯槽开凿 (Mortise Pocket Chiseling) 与锁体面板沉入 (在新标签页打开)","/zh/locks/euro-cylinder-mortise","欧标槽型锁芯 + 插芯锁体（DIN）",0.08
 "查看来源数据手册 → (在新标签页打开)","/zh/sources/src-ti-drv8213","德州仪器 TI DRV8213 低压全桥电机驱动芯片数据手册",0.08
 "← 返回全站地图
@@ -378,6 +372,7 @@ link_text,target_url,target_h1,similarity_score
 "3. 算扭矩与电流 (动力总成模型) →
      (在新标签页打开)","/zh/torque-current-estimate","电机扭矩、转速与工作电流理论推导模型",0.09
 "转接件与工具 (在新标签页打开)","/zh/adapters","标准转接工具与五金配件库",0.10
+"查看澳式活舌死锁图谱 → (在新标签页打开)","/zh/locks/au-deadlatch","澳洲活舌锁与死锁",0.10
 "中东海湾地区极端烈日暴晒导致金属门热胀冷缩卡死 (在新标签页打开)","/zh/categories/gcc","🇦🇪🇸🇦 中东海湾板块",0.10
 "3. 英国 uPVC 多点锁
         
@@ -410,6 +405,7 @@ link_text,target_url,target_h1,similarity_score
 "日本 MIWA 75PM / PMK 外装插芯锁水滴旋钮夹具同心度校验 (在新标签页打开)","/zh/locks/jp-miwa-case","日式插芯锁体与锁芯（MIWA / GOAL 类）",0.11
 "数据与下载 (Data Hub) (在新标签页打开)","/zh/data","开放数据与机器可读文件下载",0.11
 "日本 MIWA 13LA / MA 锁体侧边面板 U 销锁芯固定工程 (在新标签页打开)","/zh/locks/jp-miwa-case","日式插芯锁体与锁芯（MIWA / GOAL 类）",0.11
+"查看新加坡金属闸门锁图谱 → (在新标签页打开)","/zh/locks/sg-metal-gate-lock","新加坡 HDB 金属防盗闸锁",0.12
 "日标插芯锁体 (在新标签页打开)","/zh/locks/jp-miwa-case","日式插芯锁体与锁芯（MIWA / GOAL 类）",0.12
 "← 返回竞品工程横评
    (在新标签页打开)","/zh/competitors","主流后装智能锁竞品工程对比总览",0.12
@@ -457,6 +453,7 @@ link_text,target_url,target_h1,similarity_score
 "多点联动锁专项 (在新标签页打开)","/zh/multipoint-locks","多点联动锁 (MPL) 机械机制与后装条件",0.16
 "DIN 18251 标准插芯锁体总成与把手方轴/锁芯孔位 (在新标签页打开)","/zh/locks/euro-cylinder-mortise","欧标槽型锁芯 + 插芯锁体（DIN）",0.16
 "uPVC 塑钢与断桥铝门多点联动锁 (Multipoint) 抬把手上锁实测 (在新标签页打开)","/zh/locks/multipoint-upvc","多点联动锁（uPVC / 复合门）",0.16
+"查看美式插芯锁组图谱 → (在新标签页打开)","/zh/locks/us-mortise","美式插芯锁组（ANSI/BHMA A156.13）",0.17
 "← 返回竞品对比总览
    (在新标签页打开)","/zh/competitors","主流后装智能锁竞品工程对比总览",0.17
 "← 返回工程师设计要点 (Design Guide)
@@ -465,6 +462,7 @@ link_text,target_url,target_h1,similarity_score
 "📊 Table View (Opens in new tab)","/en/locks/table","Lock Families Table",0.17
 "韩系推拉插芯整锁 (在新标签页打开)","/zh/locks/kr-pushpull-mortise","韩系推拉式数字锁基座（插芯锁体）",0.17
 "现场实录 (41) (在新标签页打开)","/zh/field-issues","现场实录与故障工单",0.18
+"查看日式插芯锁体图谱 → (在新标签页打开)","/zh/locks/jp-miwa-case","日式插芯锁体与锁芯（MIWA / GOAL 类）",0.18
 "Tedee 矩阵 ↗ (在新标签页打开)","/zh/tedee-2022-smart-locks-compared","Tedee 2022 智能锁对比整理与兼容矩阵",0.18
 "🇸🇬 东南亚 (在新标签页打开)","/zh/categories/sea","🇸🇬🇲🇾 东南亚板块",0.18
 "现场实录 (工程实录与避坑汇编) (在新标签页打开)","/zh/field-issues","现场实录与故障工单",0.18
@@ -474,10 +472,12 @@ link_text,target_url,target_h1,similarity_score
     August Wi-Fi (4th Gen)
     ⌀72mm 紧凑圆柱造型，保留外锁芯，内嵌 Wi-Fi 直连射频。
    (在新标签页打开)","/zh/competitors-august-wifi","August Wi-Fi Smart Lock (4th Gen) 竞品工程解析",0.19
+"查看韩系推拉插芯锁图谱 → (在新标签页打开)","/zh/locks/kr-pushpull-mortise","韩系推拉式数字锁基座（插芯锁体）",0.20
 "DIN 18252 来源卡 ↗ (在新标签页打开)","/zh/sources/src-din-18252","DIN 18252: 建筑五金 - 门用槽型锁芯 - 要求与试验方法",0.21
 "新加坡 HDB 铁花防盗铁闸门金属立柱内嵌插芯锁实态 (在新标签页打开)","/zh/locks/sg-metal-gate-lock","新加坡 HDB 金属防盗闸锁",0.21
 "现场实测规范 (待核实测) (在新标签页打开)","/zh/sources/src-field-measurement","现场实测与工规量具采样待核规范",0.21
 "ANSI 单缸插销死锁 (在新标签页打开)","/zh/locks/us-deadbolt","单缸插销锁（ANSI/BHMA A156.36）",0.21
+"查看欧标槽型锁芯图谱 → (在新标签页打开)","/zh/locks/euro-cylinder-mortise","欧标槽型锁芯 + 插芯锁体（DIN）",0.22
 "物理尺寸速查表 (在新标签页打开)","/zh/dimension-reference","后装智能锁关键物理尺寸工程速查表",0.22
 "多点联动锁 (在新标签页打开)","/zh/locks/multipoint-upvc","多点联动锁（uPVC / 复合门）",0.22
 "欧洲门锁总览 (在新标签页打开)","/zh/euro-locks-overview","欧洲门锁统计与图片总览",0.22

@@ -26,7 +26,7 @@ lang: "zh"
         <span style="font-size: 0.70rem; background: #f1f5f9; color: #334155; padding: 2px 6px; border-radius: 3px; font-weight: 600;">🔩 铝合金</span>
       </div>
       <div style="margin-top: auto; padding-top: 8px; border-top: 1px dashed #e2e8f0; display: flex; justify-content: flex-end;">
-        <a href="/zh/locks/us-deadbolt.html" style="font-size: 0.76rem; font-weight: 700; color: #0B1D47; text-decoration: none;">查看匹配锁族图谱 →</a>
+        <a href="/zh/locks/us-deadbolt.html" style="font-size: 0.76rem; font-weight: 700; color: #0B1D47; text-decoration: none;">查看美标插销死锁图谱 →</a>
       </div>
     </div>
   </div>
@@ -48,7 +48,7 @@ lang: "zh"
         <span style="font-size: 0.70rem; background: #f1f5f9; color: #334155; padding: 2px 6px; border-radius: 3px; font-weight: 600;">🔩 航空铝</span>
       </div>
       <div style="margin-top: auto; padding-top: 8px; border-top: 1px dashed #e2e8f0; display: flex; justify-content: flex-end;">
-        <a href="/zh/locks/euro-cylinder-mortise.html" style="font-size: 0.76rem; font-weight: 700; color: #0B1D47; text-decoration: none;">查看匹配锁族图谱 →</a>
+        <a href="/zh/locks/euro-cylinder-mortise.html" style="font-size: 0.76rem; font-weight: 700; color: #0B1D47; text-decoration: none;">查看欧标槽型锁芯图谱 →</a>
       </div>
     </div>
   </div>
@@ -70,7 +70,7 @@ lang: "zh"
         <span style="font-size: 0.70rem; background: #f1f5f9; color: #334155; padding: 2px 6px; border-radius: 3px; font-weight: 600;">🔩 POM</span>
       </div>
       <div style="margin-top: auto; padding-top: 8px; border-top: 1px dashed #e2e8f0; display: flex; justify-content: flex-end;">
-        <a href="/zh/locks/jp-miwa-case.html" style="font-size: 0.76rem; font-weight: 700; color: #0B1D47; text-decoration: none;">查看匹配锁族图谱 →</a>
+        <a href="/zh/locks/jp-miwa-case.html" style="font-size: 0.76rem; font-weight: 700; color: #0B1D47; text-decoration: none;">查看日式插芯锁体图谱 →</a>
       </div>
     </div>
   </div>
@@ -92,7 +92,7 @@ lang: "zh"
         <span style="font-size: 0.70rem; background: #f1f5f9; color: #334155; padding: 2px 6px; border-radius: 3px; font-weight: 600;">🔩 SUS304</span>
       </div>
       <div style="margin-top: auto; padding-top: 8px; border-top: 1px dashed #e2e8f0; display: flex; justify-content: flex-end;">
-        <a href="/zh/locks/us-deadbolt.html" style="font-size: 0.76rem; font-weight: 700; color: #0B1D47; text-decoration: none;">查看匹配锁族图谱 →</a>
+        <a href="/zh/locks/us-deadbolt.html" style="font-size: 0.76rem; font-weight: 700; color: #0B1D47; text-decoration: none;">查看美标插销死锁图谱 →</a>
       </div>
     </div>
   </div>
@@ -114,7 +114,7 @@ lang: "zh"
         <span style="font-size: 0.70rem; background: #f1f5f9; color: #334155; padding: 2px 6px; border-radius: 3px; font-weight: 600;">🔩 高抗冲聚碳酸酯</span>
       </div>
       <div style="margin-top: auto; padding-top: 8px; border-top: 1px dashed #e2e8f0; display: flex; justify-content: flex-end;">
-        <a href="/zh/locks/au-deadlatch.html" style="font-size: 0.76rem; font-weight: 700; color: #0B1D47; text-decoration: none;">查看匹配锁族图谱 →</a>
+        <a href="/zh/locks/au-deadlatch.html" style="font-size: 0.76rem; font-weight: 700; color: #0B1D47; text-decoration: none;">查看澳式活舌死锁图谱 →</a>
       </div>
     </div>
   </div>
@@ -136,7 +136,7 @@ lang: "zh"
         <span style="font-size: 0.70rem; background: #f1f5f9; color: #334155; padding: 2px 6px; border-radius: 3px; font-weight: 600;">🔩 H62</span>
       </div>
       <div style="margin-top: auto; padding-top: 8px; border-top: 1px dashed #e2e8f0; display: flex; justify-content: flex-end;">
-        <a href="/zh/locks/euro-cylinder-mortise.html" style="font-size: 0.76rem; font-weight: 700; color: #0B1D47; text-decoration: none;">查看匹配锁族图谱 →</a>
+        <a href="/zh/locks/euro-cylinder-mortise.html" style="font-size: 0.76rem; font-weight: 700; color: #0B1D47; text-decoration: none;">查看欧标槽型锁芯图谱 →</a>
       </div>
     </div>
   </div>
@@ -158,7 +158,7 @@ lang: "zh"
         <span style="font-size: 0.70rem; background: #f1f5f9; color: #334155; padding: 2px 6px; border-radius: 3px; font-weight: 600;">🔩 优质不锈钢</span>
       </div>
       <div style="margin-top: auto; padding-top: 8px; border-top: 1px dashed #e2e8f0; display: flex; justify-content: flex-end;">
-        <a href="/zh/locks/euro-cylinder-mortise.html" style="font-size: 0.76rem; font-weight: 700; color: #0B1D47; text-decoration: none;">查看匹配锁族图谱 →</a>
+        <a href="/zh/locks/euro-cylinder-mortise.html" style="font-size: 0.76rem; font-weight: 700; color: #0B1D47; text-decoration: none;">查看欧标槽型锁芯图谱 →</a>
       </div>
     </div>
   </div>
@@ -180,7 +180,7 @@ lang: "zh"
         <span style="font-size: 0.70rem; background: #f1f5f9; color: #334155; padding: 2px 6px; border-radius: 3px; font-weight: 600;">🔩 2.0mm</span>
       </div>
       <div style="margin-top: auto; padding-top: 8px; border-top: 1px dashed #e2e8f0; display: flex; justify-content: flex-end;">
-        <a href="/zh/locks/sg-metal-gate-lock.html" style="font-size: 0.76rem; font-weight: 700; color: #0B1D47; text-decoration: none;">查看匹配锁族图谱 →</a>
+        <a href="/zh/locks/sg-metal-gate-lock.html" style="font-size: 0.76rem; font-weight: 700; color: #0B1D47; text-decoration: none;">查看新加坡金属闸门锁图谱 →</a>
       </div>
     </div>
   </div>
@@ -202,7 +202,7 @@ lang: "zh"
         <span style="font-size: 0.70rem; background: #f1f5f9; color: #334155; padding: 2px 6px; border-radius: 3px; font-weight: 600;">🔩 65Mn</span>
       </div>
       <div style="margin-top: auto; padding-top: 8px; border-top: 1px dashed #e2e8f0; display: flex; justify-content: flex-end;">
-        <a href="/zh/locks/kr-pushpull-mortise.html" style="font-size: 0.76rem; font-weight: 700; color: #0B1D47; text-decoration: none;">查看匹配锁族图谱 →</a>
+        <a href="/zh/locks/kr-pushpull-mortise.html" style="font-size: 0.76rem; font-weight: 700; color: #0B1D47; text-decoration: none;">查看韩系推拉插芯锁图谱 →</a>
       </div>
     </div>
   </div>
@@ -224,7 +224,7 @@ lang: "zh"
         <span style="font-size: 0.70rem; background: #f1f5f9; color: #334155; padding: 2px 6px; border-radius: 3px; font-weight: 600;">🔩 SUS304</span>
       </div>
       <div style="margin-top: auto; padding-top: 8px; border-top: 1px dashed #e2e8f0; display: flex; justify-content: flex-end;">
-        <a href="/zh/locks/us-mortise.html" style="font-size: 0.76rem; font-weight: 700; color: #0B1D47; text-decoration: none;">查看匹配锁族图谱 →</a>
+        <a href="/zh/locks/us-mortise.html" style="font-size: 0.76rem; font-weight: 700; color: #0B1D47; text-decoration: none;">查看美式插芯锁组图谱 →</a>
       </div>
     </div>
   </div>
@@ -246,7 +246,7 @@ lang: "zh"
         <span style="font-size: 0.70rem; background: #f1f5f9; color: #334155; padding: 2px 6px; border-radius: 3px; font-weight: 600;">🔩 10.9</span>
       </div>
       <div style="margin-top: auto; padding-top: 8px; border-top: 1px dashed #e2e8f0; display: flex; justify-content: flex-end;">
-        <a href="/zh/locks/euro-cylinder-mortise.html" style="font-size: 0.76rem; font-weight: 700; color: #0B1D47; text-decoration: none;">查看匹配锁族图谱 →</a>
+        <a href="/zh/locks/euro-cylinder-mortise.html" style="font-size: 0.76rem; font-weight: 700; color: #0B1D47; text-decoration: none;">查看欧标槽型锁芯图谱 →</a>
       </div>
     </div>
   </div>
@@ -268,7 +268,7 @@ lang: "zh"
         <span style="font-size: 0.70rem; background: #f1f5f9; color: #334155; padding: 2px 6px; border-radius: 3px; font-weight: 600;">🔩 POM</span>
       </div>
       <div style="margin-top: auto; padding-top: 8px; border-top: 1px dashed #e2e8f0; display: flex; justify-content: flex-end;">
-        <a href="/zh/locks/uk-5-lever-mortice.html" style="font-size: 0.76rem; font-weight: 700; color: #0B1D47; text-decoration: none;">查看匹配锁族图谱 →</a>
+        <a href="/zh/locks/uk-5-lever-mortice.html" style="font-size: 0.76rem; font-weight: 700; color: #0B1D47; text-decoration: none;">查看英国五拨杆锁图谱 →</a>
       </div>
     </div>
   </div>
