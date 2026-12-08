@@ -161,7 +161,7 @@
     "dimensionsMm": {
       "height": 59,
       "width": 59,
-      "depth": 65
+      "depth": 68
     },
     "mountingType": {
       "zh": "通用冲压金属背板紧固至锁芯贯穿螺栓孔",
@@ -226,9 +226,9 @@
     "generation": "2nd Gen (Built-in Wi-Fi)",
     "releaseYear": 2024,
     "dimensionsMm": {
-      "height": 146,
-      "width": 52,
-      "depth": 58
+      "height": 146.2,
+      "width": 51.7,
+      "depth": 45.75
     },
     "mountingType": {
       "zh": "免打孔双翼快拆夹持或双面泡棉贴装底盘",
@@ -282,6 +282,268 @@
         "name": "Yale Home UK Linus L2 Official Datasheet",
         "url": "https://www.yalehome.com/uk/en/products/smart-products/smart-locks/yale-linus-smart-lock-l2",
         "tier": "B"
+      }
+    ],
+    "dimensionsMmNote": "Without thumbturn, per Yale official datasheet"
+  },
+  {
+    "id": "loqed-touch-smart-lock",
+    "brand": "LOQED",
+    "brandIcon": "/assets/img/brands/loqed.svg",
+    "model": "LOQED Touch Smart Lock",
+    "generation": "1st Gen (Keyless SKG***)",
+    "releaseYear": 2021,
+    "dimensionsMm": {
+      "height": "未获取",
+      "width": "未获取",
+      "depth": "未获取"
+    },
+    "mountingType": {
+      "zh": "欧标内侧面板整机替换，保留/更换欧标专用安全锁芯",
+      "en": "Interior full escutcheon replacement with integrated Euro cylinder"
+    },
+    "compatibleLocks": {
+      "zh": "欧标插芯锁与多点联动联动锁 (需符合 SKG 规范)",
+      "en": "Euro profile mortise and multipoint locking systems"
+    },
+    "ratedTorqueNm": {
+      "zh": "未获取",
+      "en": "Unacquired"
+    },
+    "torqueCondition": {
+      "zh": "未获取",
+      "en": "Unacquired"
+    },
+    "confidenceTier": "A",
+    "powerSupply": {
+      "zh": "8 节 AA 碱性电池",
+      "en": "8x AA alkaline batteries"
+    },
+    "connectivity": "BLE, Wi-Fi (via LOQED Bridge)",
+    "securityCertification": {
+      "zh": "SKG*** 荷兰最高三星安全认证",
+      "en": "SKG*** Dutch 3-star certified"
+    },
+    "designTradeoffs": {
+      "zh": "彻底舍弃外部物理机械钥匙孔，依靠外门把手应急接触极柱防断电",
+      "en": "Completely removes exterior mechanical keyway, uses emergency battery contact terminals"
+    },
+    "versionHistory": [
+      {
+        "year": "2021",
+        "model": "LOQED Touch Smart Lock",
+        "change": {
+          "zh": "获得 SKG*** 官方防盗认证并在欧洲量产交付",
+          "en": "Awarded official SKG*** certification and shipped across Europe"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "name": "LOQED Touch Official Product Specifications",
+        "url": "https://nl.loqed.com/products/loqed-touch-smart-lock",
+        "tier": "A"
+      },
+      {
+        "name": "LOQED Touch Smart Lock SKG*** Certification Audit",
+        "url": "https://www.skgikob.nl/certificaten/loqed-touch-smart-lock/",
+        "tier": "A"
+      }
+    ]
+  },
+  {
+    "id": "switchbot-lock-pro",
+    "brand": "SwitchBot",
+    "brandIcon": "/assets/img/brands/switchbot.svg",
+    "model": "SwitchBot Lock Pro",
+    "generation": "Pro Generation (Aluminum / Quick Key)",
+    "releaseYear": 2024,
+    "dimensionsMm": {
+      "height": 120,
+      "width": 59,
+      "depth": 83.9
+    },
+    "weightG": 435,
+    "mountingType": {
+      "zh": "多规格可调爪夹或卡扣式原钥匙/旋钮夹持",
+      "en": "Adjustable multi-profile clamp over existing key or thumbturn"
+    },
+    "compatibleLocks": {
+      "zh": "欧标锁芯、英国椭圆、瑞士圆芯、美标旋钮",
+      "en": "Euro profile, UK oval, Swiss round, US deadbolt thumbturn"
+    },
+    "ratedTorqueNm": {
+      "zh": "未获取",
+      "en": "Unacquired"
+    },
+    "torqueCondition": {
+      "zh": "未获取",
+      "en": "Unacquired"
+    },
+    "confidenceTier": "A",
+    "powerSupply": {
+      "zh": "4 节 AA 干电池或专属双包可充锂电",
+      "en": "4x AA batteries or Dual Power Pack"
+    },
+    "connectivity": "BLE 5.0, Matter over Thread (via Hub 2)",
+    "designTradeoffs": {
+      "zh": "快开一键实体旋钮与广泛兼容适配爪，整机深度 83.9mm 外凸显著",
+      "en": "Quick-key mechanical turn button with wide compatibility, 83.9mm depth protrudes visibly"
+    },
+    "versionHistory": [
+      {
+        "year": "2022",
+        "model": "SwitchBot Lock",
+        "change": {
+          "zh": "基础工程塑料外壳，胶贴式夹钥匙安装",
+          "en": "Basic plastic housing, adhesive mounting over keys"
+        }
+      },
+      {
+        "year": "2024",
+        "model": "SwitchBot Lock Pro",
+        "change": {
+          "zh": "升级镁铝合金机身，新增快开按钮与 8 组可调适配卡套，支持 Matter",
+          "en": "Aluminum alloy chassis, quick-click knob button, 8 adapters, Matter support"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "name": "SwitchBot Lock Pro Official Specifications",
+        "url": "https://uk.switch-bot.com/products/switchbot-lock-pro",
+        "tier": "A"
+      }
+    ]
+  },
+  {
+    "id": "august-wifi-smart-lock",
+    "brand": "August",
+    "brandIcon": "/assets/img/brands/august.svg",
+    "model": "August Wi-Fi Smart Lock (4th Gen)",
+    "generation": "4th Gen (Compact Built-in Wi-Fi)",
+    "releaseYear": 2020,
+    "dimensionsMm": {
+      "height": 72,
+      "width": 72,
+      "depth": 46
+    },
+    "diameterMm": 72,
+    "mountingType": {
+      "zh": "双翼侧翼卡扣紧固于美标单插销死锁内侧安装板",
+      "en": "Dual wing-latches clamping over standard US deadbolt mounting plate"
+    },
+    "compatibleLocks": {
+      "zh": "北美单插销死锁 (Single-Cylinder Deadbolt)",
+      "en": "North American Single-Cylinder Deadbolts"
+    },
+    "ratedTorqueNm": {
+      "zh": "未获取",
+      "en": "Unacquired"
+    },
+    "torqueCondition": {
+      "zh": "未获取",
+      "en": "Unacquired"
+    },
+    "confidenceTier": "A",
+    "powerSupply": {
+      "zh": "2 节 CR123 / CR123A 3V 锂原电池",
+      "en": "2x CR123/CR123A 3V primary lithium batteries"
+    },
+    "connectivity": "Wi-Fi (2.4GHz), BLE",
+    "designTradeoffs": {
+      "zh": "体积较前代缩小 45% 且直连 Wi-Fi，但高射频耗电使 2 节 CR123A 续航仅约 3 个月",
+      "en": "45% volume reduction with native Wi-Fi trades off battery life down to ~3 months"
+    },
+    "versionHistory": [
+      {
+        "year": "2014",
+        "model": "August Smart Lock (1st Gen)",
+        "change": {
+          "zh": "经典大圆盘造型 (直径 82mm)，4 节 AA 电池",
+          "en": "Classic large circular chassis (Dia 82mm), 4x AA batteries"
+        }
+      },
+      {
+        "year": "2020",
+        "model": "August Wi-Fi Smart Lock",
+        "change": {
+          "zh": "直径缩小至 72mm，深度 46mm，集成 Wi-Fi 芯片，改用 CR123A",
+          "en": "Diameter reduced to 72mm, depth 46mm, integrated Wi-Fi, CR123A cells"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "name": "August Wi-Fi Smart Lock Official Specifications & FAQ",
+        "url": "https://support.august.com/august-wi-fi-smart-lock-faq-rk6RzQ5YI",
+        "tier": "A"
+      }
+    ]
+  },
+  {
+    "id": "level-bolt",
+    "brand": "Level",
+    "brandIcon": "/assets/img/brands/level.svg",
+    "model": "Level Bolt",
+    "generation": "Invisible In-Bore Retrofit",
+    "releaseYear": 2020,
+    "dimensionsMm": {
+      "height": 57,
+      "width": 25,
+      "depth": 84
+    },
+    "boreHoleDiameterMm": 54,
+    "weightG": 482,
+    "mountingType": {
+      "zh": "内置嵌入 ANSI 54mm (2-1/8\") 门孔，替换原机械死锁插销芯轴",
+      "en": "Embedded inside ANSI standard 54mm (2-1/8\") bore hole replacing bolt unit"
+    },
+    "compatibleLocks": {
+      "zh": "北美标准单插销死锁 (ANSI Deadbolts, 门厚 1-3/4\", 衬套 2-3/8\" 或 2-3/4\")",
+      "en": "American standard deadbolts (ANSI bore 2-1/8\", thickness 1-3/4\", backset 2-3/8\" or 2-3/4\")"
+    },
+    "ratedTorqueNm": {
+      "zh": "未获取",
+      "en": "Unacquired"
+    },
+    "torqueCondition": {
+      "zh": "未获取",
+      "en": "Unacquired"
+    },
+    "confidenceTier": "A",
+    "powerSupply": {
+      "zh": "1 节 CR2 3V 锂电池 (隐藏于插销锁舌内芯)",
+      "en": "1x CR2 3V lithium battery inside bolt mechanism"
+    },
+    "connectivity": "BLE 4.0/5.0, Matter over Thread",
+    "designTradeoffs": {
+      "zh": "门外门内完全零外观改装痕迹，但要求门孔与门边开孔绝对同心，机械阻尼容限极低",
+      "en": "Completely invisible hardware retrofit, but requires precision door prep with tight binding tolerance"
+    },
+    "versionHistory": [
+      {
+        "year": "2020",
+        "model": "Level Bolt",
+        "change": {
+          "zh": "发布全球首款完全隐藏于门内的智能锁驱动总成",
+          "en": "World first invisible in-door smart deadbolt transmission"
+        }
+      },
+      {
+        "year": "2024",
+        "model": "Level Bolt (Matter)",
+        "change": {
+          "zh": "升级 Matter over Thread 协议栈支持",
+          "en": "Updated firmware and hardware stack for Matter over Thread"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "name": "Level Bolt Official Technical Specifications",
+        "url": "https://level.co/level-bolt/",
+        "tier": "A"
       }
     ]
   }
