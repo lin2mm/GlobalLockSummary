@@ -51,7 +51,8 @@ tests = [
     ("tests/r2_fixture_guard.test.mjs", "layer_12_r2_fixture"),
     ("tests/p1_stage_distribution.test.mjs", "layer_13_stage_distribution"),
     ("tests/p0_accessibility_unreachable.test.mjs", "layer_14_accessibility_reachability"),
-    ("tests/p0_max_depth.test.mjs", "layer_15_max_click_depth")
+    ("tests/p0_max_depth.test.mjs", "layer_15_max_click_depth"),
+    ("tests/p0_image_sources_verify.test.mjs", "layer_16_image_sources_license")
 ]
 
 for script, layer in tests:

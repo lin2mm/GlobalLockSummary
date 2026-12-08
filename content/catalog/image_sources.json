@@ -1,0 +1,38 @@
+[
+  {
+    "file": "/assets/img/fcc/nuki-smart-lock-ultra-internal.svg",
+    "product": "Nuki Smart Lock Ultra",
+    "source_url": "https://fccid.io/2AA2U-SLU01",
+    "author": "FCC Public Filings / GlobalLockSummary",
+    "license": "CC BY 4.0",
+    "retrieved_date": "2026-09-16",
+    "kind": "自绘示意图"
+  },
+  {
+    "file": "/assets/img/fcc/switchbot-lock-pro-internal.svg",
+    "product": "SwitchBot Lock Pro",
+    "source_url": "https://fccid.io/2AKXB-W3500000",
+    "author": "FCC Public Filings / GlobalLockSummary",
+    "license": "CC BY 4.0",
+    "retrieved_date": "2026-09-16",
+    "kind": "自绘示意图"
+  },
+  {
+    "file": "/assets/img/fcc/level-bolt-internal.svg",
+    "product": "Level Bolt",
+    "source_url": "https://fccid.io/2AT2Y-BOLT",
+    "author": "FCC Public Filings / GlobalLockSummary",
+    "license": "CC BY 4.0",
+    "retrieved_date": "2026-09-16",
+    "kind": "自绘示意图"
+  },
+  {
+    "file": "/assets/img/competitors/own/tedee-pro-annotated.svg",
+    "product": "Tedee PRO",
+    "source_url": "https://tedee.com/product/tedee-black-smart-lock/",
+    "author": "GlobalLockSummary",
+    "license": "CC BY 4.0",
+    "retrieved_date": "2026-09-16",
+    "kind": "自绘示意图"
+  }
+]
