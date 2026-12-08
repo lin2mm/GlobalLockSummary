@@ -150,7 +150,7 @@ ${alternates.map((a) => `  <link rel="alternate" hreflang="${esc(a.lang)}" href=
   <meta property="og:url" content="${esc(url)}">
   <meta property="og:site_name" content="${esc(site.name)}">
   <meta name="twitter:card" content="summary">
-  <meta name="robots" content="index,follow,max-image-preview:large">
+  <meta name="robots" content="noindex,nofollow">
   <meta name="generator" content="GlobalLockSummary build">
   <meta name="build" content="${esc(buildMeta || "")}">
   <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
