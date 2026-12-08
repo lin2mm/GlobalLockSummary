@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>GlobalLockSummary S9a 首页信息架构与交互原型</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Top Disclaimer -->
+  <div class="disclaimer-banner">
+    <div class="site-container">
+      ⚖️ <strong>研发参考声明：</strong>本站为研发参考资料；未标注来源的数值为工程假设或待核，请以官方资料和自测为准。
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="site-container header-row">
+      <div class="brand-title">GlobalLockSummary</div>
+      <nav class="header-nav" aria-label="主导航">
+        <a href="#locks">锁型图库</a>
+        <a href="#standards">标准库</a>
+        <a href="#retrofit">改造方案</a>
+        <a href="#competitors">竞品库</a>
+        <a href="#field-issues">现场避坑</a>
+        <a href="#data">数据中心</a>
+        <a href="#lang">English</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="site-container">
+    <!-- Hero Section -->
+    <section class="hero-section">
+      <h1 class="hero-h1">全球机械门锁识别、后装兼容性分析与智能锁工程设计平台</h1>
+      <p class="hero-subtitle">面向智能门锁硬件工程师、产品决策者与专业安装人员的开放工程知识库：收录全球 8 大工业板块真实机械锁具、关键几何包络与公差基准、动力总成力学模型与 7 步后装工程闭环。</p>
+      
+      <!-- 5-Stage Deliverable Chain -->
+      <div class="task-chain" aria-label="核心工程任务链">
+        <span class="task-chain-node">识别门锁</span>
+        <span class="task-chain-sep">→</span>
+        <span class="task-chain-node">获取可靠尺寸与结构数据</span>
+        <span class="task-chain-sep">→</span>
+        <span class="task-chain-node">判断后装可行性</span>
+        <span class="task-chain-sep">→</span>
+        <span class="task-chain-node">选择机械架构与驱动方案</span>
+        <span class="task-chain-sep">→</span>
+        <span class="task-chain-node">验证缺口与待核清单</span>
+      </div>
+    </section>
+
+    <!-- 3 Role Portals -->
+    <section class="section-block" id="portals">
+      <h2 class="section-title">网站能为你做什么？</h2>
+      <p class="section-desc">选择一个目标，直接进入对应工具、数据和工作流程。</p>
+      
+      <div class="persona-grid">
+        <!-- Persona 1: Field -->
+        <div class="persona-card">
+          <span class="persona-tag">现场 · 我家的一把锁</span>
+          <h3 class="persona-title">安装人员 · 租客 · 房主</h3>
+          <ul class="persona-features">
+            <li>缩小门锁分类范围：通过特征判断锁芯与锁体类型</li>
+            <li>关键测量尺寸与公差：中心距、背距、方轴与门厚量测</li>
+            <li>常见卡阻与安装排雷：快速排查倒角、偏心与锁舌阻滞</li>
+            <li>显示可能的后装方向，需进一步测量确认</li>
+          </ul>
+          <div class="persona-action">
+            <a class="btn-primary" href="#">开始识别我的门锁 →</a>
+            <div class="persona-sublinks">
+              辅助入口：<a href="#">测量指南</a> · <a href="#">日本刻印速查</a> · <a href="#">开孔模板</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Persona 2: Product -->
+        <div class="persona-card">
+          <span class="persona-tag">产品 · 研发一款智能锁</span>
+          <h3 class="persona-title">研发 · 机械 · 产品经理</h3>
+          <ul class="persona-features">
+            <li>七步研发路径：覆盖从竞品拆解、结构识别到台架验证的工程分析</li>
+            <li>竞品动力与传动拆解：主流后装电驱结构、离合与减速箱数据</li>
+            <li>锁体几何与公差矩阵：标准锁族图谱与关键公差基准</li>
+            <li>驱动扭矩与电机电流估算：提供传动阻力模型与电机选型依据</li>
+          </ul>
+          <div class="persona-action">
+            <a class="btn-primary" href="#pipeline">进入研发设计路径 →</a>
+            <div class="persona-sublinks">
+              辅助入口：<a href="#">扭矩与电流</a> · <a href="#">专利规避</a> · <a href="#">避坑实录</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Persona 3: Industry -->
+        <div class="persona-card">
+          <span class="persona-tag">行业 · 全球锁具数据库</span>
+          <h3 class="persona-title">技术研究 · 决策采购</h3>
+          <ul class="persona-features">
+            <li>收录 17 大机械门锁与外装锁族图谱</li>
+            <li>8 大工业地理板块资料：主流锁具机械结构与市场分布</li>
+            <li>全球核心锁具品牌规格、型号基准与工程参数</li>
+            <li>EN、ANSI、JIS 权威行业标准条目与原始文献溯源</li>
+          </ul>
+          <div class="persona-action">
+            <a class="btn-primary" href="#catalog">探索全球锁具数据库 →</a>
+            <div class="persona-sublinks">
+              辅助入口：<a href="#">竞品库</a> · <a href="#">标准库</a> · <a href="#">数据下载</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Field & Industry Journeys (Lightweight Tracks) -->
+      <div class="journey-container">
+        <h4 class="journey-title">现场流程：快速识别与无损后装排雷</h4>
+        <div class="journey-track">
+          <span class="journey-node">拍照识别门锁<span class="journey-badge-planned">规划中·未实现</span></span>
+          <span class="task-chain-sep">→</span>
+          <span class="journey-node">进入锁型图库，确认机械结构</span>
+          <span class="task-chain-sep">→</span>
+          <span class="journey-node">测量尺寸与安装空间</span>
+          <span class="task-chain-sep">→</span>
+          <span class="journey-node">检查机械兼容性</span>
+          <span class="task-chain-sep">→</span>
+          <span class="journey-node">判断后装方案与限制</span>
+        </div>
+      </div>
+
+      <div class="journey-container">
+        <h4 class="journey-title">行业流程：全球锁具格局与技术演进研究</h4>
+        <div class="journey-track">
+          <span class="journey-node">全球地区锁型资料</span>
+          <span class="task-chain-sep">→</span>
+          <span class="journey-node">机械锁型与结构分类</span>
+          <span class="task-chain-sep">→</span>
+          <span class="journey-node">全球智能锁竞品数据库</span>
+          <span class="task-chain-sep">→</span>
+          <span class="journey-node">技术演进与产品趋势</span>
+          <span class="task-chain-sep">→</span>
+          <span class="journey-node">地区标准与工程规范</span>
+          <span class="task-chain-sep">→</span>
+          <span class="journey-node">来源、数据与资料中心</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Search Section -->
+    <div class="search-bar-wrap">
+      <form class="search-box" action="#" onsubmit="return false;">
+        <input type="search" class="search-input" placeholder="搜索品牌、锁具型号、关键尺寸或工程问题..." aria-label="搜索" />
+        <button type="button" class="btn-search">搜索</button>
+      </form>
+    </div>
+
+    <!-- 7-Step Engineering Pipeline - UNIQUE PLACE IN HOMEPAGE -->
+    <section class="section-block pipeline-section" id="pipeline">
+      <div class="pipeline-header">
+        <div class="pipeline-notice">任务链是成果总览，七步是工程执行方法。可点击进入对应工程阶段：</div>
+        <h2 class="section-title" style="font-size: 1.25rem;">🚀 智能门锁后装研发 7 步标准工程闭环</h2>
+      </div>
+
+      <div class="pipeline-grid">
+        <a class="step-card" href="#">
+          <span class="step-num">步骤 0</span>
+          <span class="step-name">0. 看竞品</span>
+          <span class="step-desc">8 款主流标杆动力与传动拆解</span>
+        </a>
+        <a class="step-card" href="#">
+          <span class="step-num">步骤 1</span>
+          <span class="step-name">1. 认锁</span>
+          <span class="step-desc">机械分类与排他红线识别</span>
+        </a>
+        <a class="step-card" href="#">
+          <span class="step-num">步骤 2</span>
+          <span class="step-name">2. 查尺寸</span>
+          <span class="step-desc">安装包络与公差基准矩阵</span>
+        </a>
+        <a class="step-card" href="#">
+          <span class="step-num">步骤 3</span>
+          <span class="step-name">3. 算扭矩与电流</span>
+          <span class="step-desc">动力总成力矩与电机估算模型</span>
+        </a>
+        <a class="step-card" href="#">
+          <span class="step-num">步骤 4</span>
+          <span class="step-name">4. 配传感与门框</span>
+          <span class="step-desc">门框状态与传感器拓扑设计</span>
+        </a>
+        <a class="step-card" href="#">
+          <span class="step-num">步骤 5</span>
+          <span class="step-name">5. 保安全与合规</span>
+          <span class="step-desc">驱动电路保护与安全机制</span>
+        </a>
+        <a class="step-card" href="#">
+          <span class="step-num">步骤 6</span>
+          <span class="step-name">6. 做验证与测试</span>
+          <span class="step-desc">台架指标与待核清单闭环</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- Global Lock Catalog (8 Divisions) -->
+    <section class="section-block" id="catalog">
+      <h2 class="section-title">全球锁具图库与工业地理板块</h2>
+      <p class="section-desc">收录全球 8 大工业地理板块真实机械门锁资料（按实际录入数据统计）：</p>
+
+      <div class="catalog-grid">
+        <!-- North America -->
+        <div class="catalog-card">
+          <div class="placeholder-img-box">
+            <span class="placeholder-tag">[IMG-01] 计划来源: 库内已合规实景图</span><br />
+            美标单缸插销死锁 (Schlage B60) 门态图位<br />
+            (宽 360px × 高 230px)
+          </div>
+          <div class="catalog-card-body">
+            <h3 class="catalog-card-title">🇺🇸 北美标准板块</h3>
+            <div class="catalog-card-count">已收录 14 款门锁</div>
+            <div class="catalog-card-baseline">基准: 美标单缸插销死锁 (Schlage B60)</div>
+          </div>
+        </div>
+
+        <!-- Europe -->
+        <div class="catalog-card">
+          <div class="placeholder-img-box">
+            <span class="placeholder-tag">[IMG-02] 计划来源: 库内已合规实景图</span><br />
+            欧标槽型双锁芯 (DIN 18252) 门态图位<br />
+            (宽 360px × 高 230px)
+          </div>
+          <div class="catalog-card-body">
+            <h3 class="catalog-card-title">🇪🇺 欧陆五国板块</h3>
+            <div class="catalog-card-count">已收录 16 款门锁</div>
+            <div class="catalog-card-baseline">基准: 欧标槽型双锁芯 (DIN 18252)</div>
+          </div>
+        </div>
+
+        <!-- ANZ & UK -->
+        <div class="catalog-card">
+          <div class="placeholder-img-box">
+            <span class="placeholder-tag">[IMG-03] 计划来源: 库内已合规实景图</span><br />
+            澳洲 Lockwood 001 表面安装夜闩图位<br />
+            (宽 360px × 高 230px)
+          </div>
+          <div class="catalog-card-body">
+            <h3 class="catalog-card-title">🇦🇺🇬🇧 澳洲与英国板块</h3>
+            <div class="catalog-card-count">已收录 16 款门锁</div>
+            <div class="catalog-card-baseline">基准: 澳式双扣自锁夜闩 (Lockwood 001)</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Extended Non-European Divisions (5 Collapsible) -->
+      <details class="extended-box">
+        <summary class="extended-summary">🌐 更多地区 (5 个非欧板块资料库，共收录 29 款门锁，点击展开)</summary>
+        <div class="extended-grid">
+          <div class="extended-mini-card">
+            <strong>🇯🇵🇰🇷 日韩板块</strong><br />
+            收录: 1 款 (MIWA 13LA)<br />
+            <small style="color: #b45309;">⚠️ 覆盖有限，扩充中</small>
+          </div>
+          <div class="extended-mini-card">
+            <strong>🇸🇬🇲🇾 东南亚板块</strong><br />
+            收录: 14 款 (HDB 铁闸门锁)<br />
+            <small style="color: #166534;">标准插芯与外装锁</small>
+          </div>
+          <div class="extended-mini-card">
+            <strong>🇦🇪🇸🇦 中东海湾板块</strong><br />
+            收录: 2 款 (85mm 重型锁)<br />
+            <small style="color: #b45309;">⚠️ 覆盖有限，扩充中</small>
+          </div>
+          <div class="extended-mini-card">
+            <strong>🌎 拉美新兴板块</strong><br />
+            收录: 10 款 (巴西 ABNT)<br />
+            <small style="color: #166534;">窄背距极窄边插芯</small>
+          </div>
+          <div class="extended-mini-card">
+            <strong>🇿🇦 非洲与南亚板块</strong><br />
+            收录: 2 款 (Godrej 锁)<br />
+            <small style="color: #b45309;">⚠️ 覆盖有限，扩充中</small>
+          </div>
+        </div>
+      </details>
+    </section>
+
+    <!-- Supporting Resources -->
+    <div class="resources-bar">
+      <span class="resources-title">支撑资源：</span>
+      <a href="#">📐 数据与来源规范</a>
+      <a href="#">🛠️ 现场安装避坑实录</a>
+      <a href="#">🔩 机械转接五金件库</a>
+      <a href="#">🌲 全站架构与索引树</a>
+    </div>
+
+    <!-- Competitor Teardown Highlights -->
+    <section class="section-block" id="competitors">
+      <h2 class="section-title">竞品研究精选</h2>
+      <p class="section-desc">已核验实物图鉴的主流后装智能锁动力架构与机械传动基准：</p>
+
+      <div class="competitor-grid">
+        <div class="competitor-card">
+          <div class="placeholder-img-box" style="padding: 1.5rem 0.5rem;">
+            <span class="placeholder-tag">[IMG-09] 计划来源: 官方白底图</span><br />
+            SwitchBot Lock Pro 实物图位
+          </div>
+          <div class="competitor-card-body">
+            <span class="badge-pending">来源待核·许可未核实</span>
+            <h3 class="competitor-title">SwitchBot Lock Pro</h3>
+            <p class="competitor-spec">免换锁芯夹持旋钮 / 铝合金一体机身 / 直流减速电机</p>
+            <a href="#">查看技术拆解 →</a>
+          </div>
+        </div>
+
+        <div class="competitor-card">
+          <div class="placeholder-img-box" style="padding: 1.5rem 0.5rem;">
+            <span class="placeholder-tag">[IMG-10] 计划来源: 官方白底图</span><br />
+            Nuki Smart Lock Ultra 实物图位
+          </div>
+          <div class="competitor-card-body">
+            <span class="badge-pending">来源待核·许可未核实</span>
+            <h3 class="competitor-title">Nuki Smart Lock Ultra</h3>
+            <p class="competitor-spec">半换锁（专用高安全锁芯） / 无刷电机 / 内置锂电</p>
+            <a href="#">查看技术拆解 →</a>
+          </div>
+        </div>
+
+        <div class="competitor-card">
+          <div class="placeholder-img-box" style="padding: 1.5rem 0.5rem;">
+            <span class="placeholder-tag">[IMG-11] 计划来源: 官方白底图</span><br />
+            LOQED Touch Smart Lock 实物图位
+          </div>
+          <div class="competitor-card-body">
+            <span class="badge-pending">来源待核·许可未核实</span>
+            <h3 class="competitor-title">LOQED Touch Smart Lock</h3>
+            <p class="competitor-spec">整锁替换方案 / 欧标重型插芯 / 金属高齿比齿轮箱</p>
+            <a href="#">查看技术拆解 →</a>
+          </div>
+        </div>
+
+        <div class="competitor-card">
+          <div class="placeholder-img-box" style="padding: 1.5rem 0.5rem;">
+            <span class="placeholder-tag">[IMG-12] 计划来源: 官方白底图</span><br />
+            Yale Linus Smart Lock L2 实物图位
+          </div>
+          <div class="competitor-card-body">
+            <span class="badge-pending">来源待核·许可未核实</span>
+            <h3 class="competitor-title">Yale Linus Smart Lock L2</h3>
+            <p class="competitor-spec">欧标内侧旋钮/钥匙夹装 / 双离合锁芯协同 / Matter</p>
+            <a href="#">查看技术拆解 →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Data Confidence Standards -->
+    <section class="section-block">
+      <h2 class="section-title">数据置信度四档规范</h2>
+      <p class="section-desc">全站数据严格执行四档置信度标识与物理隔离红线，未核验参数不进生产标准：</p>
+
+      <div class="confidence-grid">
+        <div class="confidence-item">
+          <span class="confidence-tag" style="color: #166534;">★ 官方资料 (Verified)</span>
+          <p class="confidence-desc">厂商原始手册、官方规格书与实验室检测台架实测</p>
+        </div>
+        <div class="confidence-item">
+          <span class="confidence-tag" style="color: #854d0e;">待核 (Pending)</span>
+          <p class="confidence-desc">一手来源缺失或参数待实机拆解测定，需谨慎参考</p>
+        </div>
+        <div class="confidence-item">
+          <span class="confidence-tag" style="color: #1e3a8a;">工程假设 (Hypothesis)</span>
+          <p class="confidence-desc">基于材料力学与传动学建模推导，非实机标称值</p>
+        </div>
+        <div class="confidence-item">
+          <span class="confidence-tag" style="color: #475569;">未获取 (Unacquired)</span>
+          <p class="confidence-desc">公开渠道无可靠数据披露，严禁虚构占位数值</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="site-container">
+      <div class="footer-row">
+        <div>
+          <strong>GlobalLockSummary</strong><br />
+          全球机械门锁识别、后装兼容性分析与智能锁工程设计平台
+        </div>
+        <div>
+          <strong>开源许可</strong><br />
+          知识共享署名 4.0 国际许可 (CC BY 4.0)
+        </div>
+        <div>
+          <strong>工程反馈</strong><br />
+          <a href="#">站内免翻墙直连反馈入口 →</a>
+        </div>
+      </div>
+      <div style="border-top: 1px solid var(--color-border-subtle); padding-top: 1rem; text-align: center;">
+        © 2026 GlobalLockSummary 维护团队 · 仅供研发参考与工程学习
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
