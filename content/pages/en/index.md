@@ -4,45 +4,52 @@ description: Visual engineering catalog of global mechanical door locks for smar
 ---
 
 
-<div class="task-entry-banner" role="region" aria-label="Core Task Shortcuts" style="margin: 20px 0 28px; display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px;">
-  <a class="task-entry-card" href="/en/identify" style="padding: 16px 20px; border-radius: 8px; border: 1.5px solid #cbd5e1; background: #ffffff; text-decoration: none; display: flex; flex-direction: column; justify-content: space-between;">
-    <div>
-      <div style="font-size: 0.75rem; font-weight: 700; color: #0284c7; text-transform: uppercase; margin-bottom: 4px;">Task A · Identify My Lock</div>
-      <div style="font-size: 1.05rem; font-weight: 800; color: #0b1d47; margin-bottom: 6px;">Identify Mechanical Lock Type →</div>
-      <p style="margin: 0; font-size: 0.85rem; color: #334155; line-height: 1.5;">Classify profile cylinder, mortise case, keyway type and regional lock family in 5 steps.</p>
+<section class="task-portal-section" aria-label="What do you want to accomplish at GlobalLockSummary?" style="margin: 24px 0 32px; padding: 24px; background: #ffffff; border: 1.5px solid var(--color-border, #cbd5e1); border-radius: 12px; box-shadow: 0 4px 12px rgba(11,29,71,0.04);">
+  <h2 style="font-size: 1.45rem; font-weight: 800; color: var(--color-primary-dark, #0B1D47); margin-top: 0; margin-bottom: 0.5rem; letter-spacing: -0.01em;">What do you want to accomplish at GlobalLockSummary?</h2>
+  <p style="font-size: 0.92rem; color: var(--color-text-muted, #475569); margin-bottom: 1.5rem; line-height: 1.5;">Three parallel professional workflows with direct access to hardware data and specs:</p>
+  
+  <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px;">
+    <!-- 01 Installer -->
+    <div style="background: var(--color-bg-subtle, #f8fafc); border: 1px solid var(--color-border-subtle, #e2e8f0); border-radius: 8px; padding: 18px; display: flex; flex-direction: column; justify-content: space-between;">
+      <div>
+        <div style="font-size: 0.75rem; font-weight: 700; color: var(--color-primary, #1d4ed8); text-transform: uppercase; margin-bottom: 6px;">01 · Installer / Locksmith / Field Technician</div>
+        <h3 style="font-size: 1.05rem; color: var(--color-text, #0f172a); margin: 0 0 8px; font-weight: 700; line-height: 1.4;">Identify lock and verify compatibility</h3>
+        <div style="font-size: 0.82rem; color: var(--color-text-muted, #475569); margin-bottom: 14px; line-height: 1.6;">
+          <strong>Path:</strong> <a href="/en/identify" style="color: var(--color-primary, #1d4ed8); text-decoration: underline;">Identify</a> → <a href="/en/locks" style="color: var(--color-primary, #1d4ed8); text-decoration: underline;">Catalog</a> → <a href="/en/measure" style="color: var(--color-primary, #1d4ed8); text-decoration: underline;">Measure</a> → <a href="/en/engineering-matrices" style="color: var(--color-primary, #1d4ed8); text-decoration: underline;">Compatibility</a>
+        </div>
+      </div>
+      <a href="/en/identify" style="display: inline-block; text-align: center; background: var(--color-primary, #1d4ed8); color: #ffffff; padding: 10px 14px; border-radius: 6px; font-weight: 700; text-decoration: none; font-size: 0.88rem;">Identify Lock & Check Compatibility →</a>
     </div>
-  </a>
 
-  <a class="task-entry-card" href="/en/measure" style="padding: 16px 20px; border-radius: 8px; border: 1.5px solid #cbd5e1; background: #ffffff; text-decoration: none; display: flex; flex-direction: column; justify-content: space-between;">
-    <div>
-      <div style="font-size: 0.75rem; font-weight: 700; color: #0284c7; text-transform: uppercase; margin-bottom: 4px;">Task B · Measure My Lock</div>
-      <div style="font-size: 1.05rem; font-weight: 800; color: #0b1d47; margin-bottom: 6px;">Standard Mechanical Dimensions →</div>
-      <p style="margin: 0; font-size: 0.85rem; color: #334155; line-height: 1.5;">Measure Backset, PZ Centre Distance, Cylinder A/B extension, door gap and door thickness.</p>
+    <!-- 02 Mechanical Engineer -->
+    <div style="background: var(--color-bg-subtle, #f8fafc); border: 1px solid var(--color-border-subtle, #e2e8f0); border-radius: 8px; padding: 18px; display: flex; flex-direction: column; justify-content: space-between;">
+      <div>
+        <div style="font-size: 0.75rem; font-weight: 700; color: var(--color-primary, #1d4ed8); text-transform: uppercase; margin-bottom: 6px;">02 · Product Manager / Mechanical Engineer / R&D</div>
+        <h3 style="font-size: 1.05rem; color: var(--color-text, #0f172a); margin: 0 0 8px; font-weight: 700; line-height: 1.4;">Research and design</h3>
+        <div style="font-size: 0.82rem; color: var(--color-text-muted, #475569); margin-bottom: 14px; line-height: 1.6;">
+          <strong>Path:</strong> <a href="/en/competitors" style="color: var(--color-primary, #1d4ed8); text-decoration: underline;">Competitors</a> → <a href="/en/design-guide" style="color: var(--color-primary, #1d4ed8); text-decoration: underline;">Architecture</a> → <a href="/en/torque-current-estimate" style="color: var(--color-primary, #1d4ed8); text-decoration: underline;">Torque & Motor</a> → <a href="/en/adapters" style="color: var(--color-primary, #1d4ed8); text-decoration: underline;">Adapters</a> → <a href="/en/field-issues" style="color: var(--color-primary, #1d4ed8); text-decoration: underline;">Testing</a>
+        </div>
+      </div>
+      <a href="/en/design-guide" style="display: inline-block; text-align: center; background: var(--color-primary-dark, #0B1D47); color: #ffffff; padding: 10px 14px; border-radius: 6px; font-weight: 700; text-decoration: none; font-size: 0.88rem;">Research & Design →</a>
     </div>
-  </a>
 
-  <a class="task-entry-card" href="/en/design-guide" style="padding: 16px 20px; border-radius: 8px; border: 1.5px solid #cbd5e1; background: #ffffff; text-decoration: none; display: flex; flex-direction: column; justify-content: space-between;">
-    <div>
-      <div style="font-size: 0.75rem; font-weight: 700; color: #0284c7; text-transform: uppercase; margin-bottom: 4px;">Task C · Design My Retrofit</div>
-      <div style="font-size: 1.05rem; font-weight: 800; color: #0b1d47; margin-bottom: 6px;">Retrofit Compatibility &amp; Motor →</div>
-      <p style="margin: 0; font-size: 0.85rem; color: #334155; line-height: 1.5;">Verify clamp adapters, required operating torque, battery life, and 7-step engineering flow.</p>
+    <!-- 03 Researcher -->
+    <div style="background: var(--color-bg-subtle, #f8fafc); border: 1px solid var(--color-border-subtle, #e2e8f0); border-radius: 8px; padding: 18px; display: flex; flex-direction: column; justify-content: space-between;">
+      <div>
+        <div style="font-size: 0.75rem; font-weight: 700; color: var(--color-primary, #1d4ed8); text-transform: uppercase; margin-bottom: 6px;">03 · Researcher / Product Strategist / Sourcing</div>
+        <h3 style="font-size: 1.05rem; color: var(--color-text, #0f172a); margin: 0 0 8px; font-weight: 700; line-height: 1.4;">Explore and compare</h3>
+        <div style="font-size: 0.82rem; color: var(--color-text-muted, #475569); margin-bottom: 14px; line-height: 1.6;">
+          <strong>Path:</strong> <a href="/en/locks" style="color: var(--color-primary, #1d4ed8); text-decoration: underline;">Catalog</a> → <a href="/en/competitors" style="color: var(--color-primary, #1d4ed8); text-decoration: underline;">Competitors</a> → <a href="/en/competitors-timeline" style="color: var(--color-primary, #1d4ed8); text-decoration: underline;">Timeline</a> → <a href="/en/standards" style="color: var(--color-primary, #1d4ed8); text-decoration: underline;">Standards</a> → <a href="/en/data" style="color: var(--color-primary, #1d4ed8); text-decoration: underline;">Data Hub</a>
+        </div>
+      </div>
+      <a href="/en/data" style="display: inline-block; text-align: center; background: #334155; color: #ffffff; padding: 10px 14px; border-radius: 6px; font-weight: 700; text-decoration: none; font-size: 0.88rem;">Explore & Compare →</a>
     </div>
-  </a>
-</div>
-
-<div class="stage1-focus-banner" style="background: #f8fafc; border: 1.5px solid #cbd5e1; border-left: 5px solid #0284c7; padding: 18px 20px; border-radius: 8px; margin-bottom: 28px;">
-  <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px;">
-    <span style="font-size: 0.78rem; font-weight: 800; color: #0284c7; text-transform: uppercase; letter-spacing: 0.04em;">Stage 1 · Current Core Focus</span>
-    <span style="font-size: 0.72rem; font-weight: 700; color: #166534; background: #dcfce7; padding: 2px 8px; border-radius: 4px;">100% Implemented</span>
   </div>
-  <div style="font-size: 1.1rem; font-weight: 800; color: #0b1d47; margin-bottom: 8px;">Global Mechanical Lock Open Knowledge Base</div>
-  <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 10px; font-size: 0.84rem; color: #1e293b; font-weight: 600;">
-    <div style="background: #ffffff; padding: 8px 12px; border: 1px solid #cbd5e1; border-radius: 6px;">1. <a href="/en/identify" style="color: #0b1d47; text-decoration: none;">Lock Identification</a></div>
-    <div style="background: #ffffff; padding: 8px 12px; border: 1px solid #cbd5e1; border-radius: 6px;">2. <a href="/en/locks/table" style="color: #0b1d47; text-decoration: none;">Dimension Standardization</a></div>
-    <div style="background: #ffffff; padding: 8px 12px; border: 1px solid #cbd5e1; border-radius: 6px;">3. <a href="/en/design-guide" style="color: #0b1d47; text-decoration: none;">Mechanical Compatibility</a></div>
-    <div style="background: #ffffff; padding: 8px 12px; border: 1px solid #cbd5e1; border-radius: 6px;">4. <a href="/en/competitors" style="color: #0b1d47; text-decoration: none;">Competitor Benchmarks</a></div>
-    <div style="background: #ffffff; padding: 8px 12px; border: 1px solid #cbd5e1; border-radius: 6px;">5. <a href="/en/torque-current-estimate" style="color: #0b1d47; text-decoration: none;">Motor &amp; Powertrain</a></div>
+
+  <div style="margin-top: 18px; padding-top: 14px; border-top: 1px solid var(--color-border-subtle, #e2e8f0); font-size: 0.85rem; color: var(--color-text-muted, #475569); text-align: center;">
+    Unsure where to begin? <a href="/en/search" style="color: var(--color-primary, #1d4ed8); font-weight: 700; text-decoration: underline;">Search brands, lock models, dimensions, or technical queries →</a>
   </div>
+</section>
 </div>
 
 

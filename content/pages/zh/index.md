@@ -4,45 +4,52 @@ description: 面向智能锁研发与改造工程师的全球机械门锁图谱�
 ---
 
 
-<div class="task-entry-banner" role="region" aria-label="核心任务快捷入口" style="margin: 20px 0 28px; display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px;">
-  <a class="task-entry-card" href="/zh/identify" style="padding: 16px 20px; border-radius: 8px; border: 1.5px solid #cbd5e1; background: #ffffff; text-decoration: none; display: flex; flex-direction: column; justify-content: space-between;">
-    <div>
-      <div style="font-size: 0.75rem; font-weight: 700; color: #0284c7; text-transform: uppercase; margin-bottom: 4px;">Task A · 认我的锁 (Identify My Lock)</div>
-      <div style="font-size: 1.05rem; font-weight: 800; color: #0b1d47; margin-bottom: 6px;">快速识别现有机械锁型 →</div>
-      <p style="margin: 0; font-size: 0.85rem; color: #334155; line-height: 1.5;">通过插芯、锁体、锁芯形状与钥匙特征，5步判断所属国家标准与锁族。</p>
+<section class="task-portal-section" aria-label="你来 GlobalLockSummary 想完成什么任务？" style="margin: 24px 0 32px; padding: 24px; background: #ffffff; border: 1.5px solid var(--color-border, #cbd5e1); border-radius: 12px; box-shadow: 0 4px 12px rgba(11,29,71,0.04);">
+  <h2 style="font-size: 1.45rem; font-weight: 800; color: var(--color-primary-dark, #0B1D47); margin-top: 0; margin-bottom: 0.5rem; letter-spacing: -0.01em;">你来 GlobalLockSummary 想完成什么任务？</h2>
+  <p style="font-size: 0.92rem; color: var(--color-text-muted, #475569); margin-bottom: 1.5rem; line-height: 1.5;">三大专业路径并列互通，直达现场工程实态与核心数据：</p>
+  
+  <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px;">
+    <!-- 01 Installer -->
+    <div style="background: var(--color-bg-subtle, #f8fafc); border: 1px solid var(--color-border-subtle, #e2e8f0); border-radius: 8px; padding: 18px; display: flex; flex-direction: column; justify-content: space-between;">
+      <div>
+        <div style="font-size: 0.75rem; font-weight: 700; color: var(--color-primary, #1d4ed8); text-transform: uppercase; margin-bottom: 6px;">01 · 门锁识别与安装人员 (Installer / Locksmith / Field Technician)</div>
+        <h3 style="font-size: 1.05rem; color: var(--color-text, #0f172a); margin: 0 0 8px; font-weight: 700; line-height: 1.4;">识别门锁并检查兼容性</h3>
+        <div style="font-size: 0.82rem; color: var(--color-text-muted, #475569); margin-bottom: 14px; line-height: 1.6;">
+          <strong>执行路径：</strong><a href="/zh/identify" style="color: var(--color-primary, #1d4ed8); text-decoration: underline;">识别</a> → <a href="/zh/locks" style="color: var(--color-primary, #1d4ed8); text-decoration: underline;">锁型库</a> → <a href="/zh/measure" style="color: var(--color-primary, #1d4ed8); text-decoration: underline;">测量</a> → <a href="/zh/engineering-matrices" style="color: var(--color-primary, #1d4ed8); text-decoration: underline;">兼容性判断</a>
+        </div>
+      </div>
+      <a href="/zh/identify" style="display: inline-block; text-align: center; background: var(--color-primary, #1d4ed8); color: #ffffff; padding: 10px 14px; border-radius: 6px; font-weight: 700; text-decoration: none; font-size: 0.88rem;">识别门锁并检查兼容性 →</a>
     </div>
-  </a>
 
-  <a class="task-entry-card" href="/zh/measure" style="padding: 16px 20px; border-radius: 8px; border: 1.5px solid #cbd5e1; background: #ffffff; text-decoration: none; display: flex; flex-direction: column; justify-content: space-between;">
-    <div>
-      <div style="font-size: 0.75rem; font-weight: 700; color: #0284c7; text-transform: uppercase; margin-bottom: 4px;">Task B · 量我的锁 (Measure My Lock)</div>
-      <div style="font-size: 1.05rem; font-weight: 800; color: #0b1d47; margin-bottom: 6px;">标准化机械尺寸测量与公差 →</div>
-      <p style="margin: 0; font-size: 0.85rem; color: #334155; line-height: 1.5;">测算背距 (Backset)、中心距 (PZ)、锁芯外凸 A/B 尺寸与门缝门厚公差对照表。</p>
+    <!-- 02 Mechanical Engineer -->
+    <div style="background: var(--color-bg-subtle, #f8fafc); border: 1px solid var(--color-border-subtle, #e2e8f0); border-radius: 8px; padding: 18px; display: flex; flex-direction: column; justify-content: space-between;">
+      <div>
+        <div style="font-size: 0.75rem; font-weight: 700; color: var(--color-primary, #1d4ed8); text-transform: uppercase; margin-bottom: 6px;">02 · 智能锁产品与机械工程师 (Product Manager / Mechanical Engineer / R&D)</div>
+        <h3 style="font-size: 1.05rem; color: var(--color-text, #0f172a); margin: 0 0 8px; font-weight: 700; line-height: 1.4;">研究与设计</h3>
+        <div style="font-size: 0.82rem; color: var(--color-text-muted, #475569); margin-bottom: 14px; line-height: 1.6;">
+          <strong>执行路径：</strong><a href="/zh/competitors" style="color: var(--color-primary, #1d4ed8); text-decoration: underline;">竞品</a> → <a href="/zh/design-guide" style="color: var(--color-primary, #1d4ed8); text-decoration: underline;">机械架构</a> → <a href="/zh/torque-current-estimate" style="color: var(--color-primary, #1d4ed8); text-decoration: underline;">扭矩与电机</a> → <a href="/zh/adapters" style="color: var(--color-primary, #1d4ed8); text-decoration: underline;">转接</a> → <a href="/zh/field-issues" style="color: var(--color-primary, #1d4ed8); text-decoration: underline;">测试</a>
+        </div>
+      </div>
+      <a href="/zh/design-guide" style="display: inline-block; text-align: center; background: var(--color-primary-dark, #0B1D47); color: #ffffff; padding: 10px 14px; border-radius: 6px; font-weight: 700; text-decoration: none; font-size: 0.88rem;">研究与设计 →</a>
     </div>
-  </a>
 
-  <a class="task-entry-card" href="/zh/design-guide" style="padding: 16px 20px; border-radius: 8px; border: 1.5px solid #cbd5e1; background: #ffffff; text-decoration: none; display: flex; flex-direction: column; justify-content: space-between;">
-    <div>
-      <div style="font-size: 0.75rem; font-weight: 700; color: #0284c7; text-transform: uppercase; margin-bottom: 4px;">Task C · 设计我的改装 (Design My Retrofit)</div>
-      <div style="font-size: 1.05rem; font-weight: 800; color: #0b1d47; margin-bottom: 6px;">评估免打孔改装与动力扭矩 →</div>
-      <p style="margin: 0; font-size: 0.85rem; color: #334155; line-height: 1.5;">核算电机扭矩需求、转接头匹配、租客无损固定结构与 7 步工程全景避坑指南。</p>
+    <!-- 03 Researcher -->
+    <div style="background: var(--color-bg-subtle, #f8fafc); border: 1px solid var(--color-border-subtle, #e2e8f0); border-radius: 8px; padding: 18px; display: flex; flex-direction: column; justify-content: space-between;">
+      <div>
+        <div style="font-size: 0.75rem; font-weight: 700; color: var(--color-primary, #1d4ed8); text-transform: uppercase; margin-bottom: 6px;">03 · 技术研究与产品决策人员 (Researcher / Product Strategist / Sourcing)</div>
+        <h3 style="font-size: 1.05rem; color: var(--color-text, #0f172a); margin: 0 0 8px; font-weight: 700; line-height: 1.4;">探索与对比</h3>
+        <div style="font-size: 0.82rem; color: var(--color-text-muted, #475569); margin-bottom: 14px; line-height: 1.6;">
+          <strong>执行路径：</strong><a href="/zh/locks" style="color: var(--color-primary, #1d4ed8); text-decoration: underline;">锁型库</a> → <a href="/zh/competitors" style="color: var(--color-primary, #1d4ed8); text-decoration: underline;">竞品对比</a> → <a href="/zh/competitors-timeline" style="color: var(--color-primary, #1d4ed8); text-decoration: underline;">技术演进</a> → <a href="/zh/standards" style="color: var(--color-primary, #1d4ed8); text-decoration: underline;">标准</a> → <a href="/zh/data" style="color: var(--color-primary, #1d4ed8); text-decoration: underline;">数据中心</a>
+        </div>
+      </div>
+      <a href="/zh/data" style="display: inline-block; text-align: center; background: #334155; color: #ffffff; padding: 10px 14px; border-radius: 6px; font-weight: 700; text-decoration: none; font-size: 0.88rem;">探索与对比 →</a>
     </div>
-  </a>
-</div>
-
-<div class="stage1-focus-banner" style="background: #f8fafc; border: 1.5px solid #cbd5e1; border-left: 5px solid #0284c7; padding: 18px 20px; border-radius: 8px; margin-bottom: 28px;">
-  <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px;">
-    <span style="font-size: 0.78rem; font-weight: 800; color: #0284c7; text-transform: uppercase; letter-spacing: 0.04em;">Stage 1 · 当前核心聚焦领域</span>
-    <span style="font-size: 0.72rem; font-weight: 700; color: #166534; background: #dcfce7; padding: 2px 8px; border-radius: 4px;">100% 已实现</span>
   </div>
-  <div style="font-size: 1.1rem; font-weight: 800; color: #0b1d47; margin-bottom: 8px;">全球机械门锁开放工程知识库 (Global Lock Knowledge Base)</div>
-  <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 10px; font-size: 0.84rem; color: #1e293b; font-weight: 600;">
-    <div style="background: #ffffff; padding: 8px 12px; border: 1px solid #cbd5e1; border-radius: 6px;">1. <a href="/zh/identify" style="color: #0b1d47; text-decoration: none;">全球锁型识别体系</a></div>
-    <div style="background: #ffffff; padding: 8px 12px; border: 1px solid #cbd5e1; border-radius: 6px;">2. <a href="/zh/locks/table" style="color: #0b1d47; text-decoration: none;">机械尺寸标准化</a></div>
-    <div style="background: #ffffff; padding: 8px 12px; border: 1px solid #cbd5e1; border-radius: 6px;">3. <a href="/zh/design-guide" style="color: #0b1d47; text-decoration: none;">机械加装兼容性</a></div>
-    <div style="background: #ffffff; padding: 8px 12px; border: 1px solid #cbd5e1; border-radius: 6px;">4. <a href="/zh/competitors" style="color: #0b1d47; text-decoration: none;">竞品工程标杆横评</a></div>
-    <div style="background: #ffffff; padding: 8px 12px; border: 1px solid #cbd5e1; border-radius: 6px;">5. <a href="/zh/torque-current-estimate" style="color: #0b1d47; text-decoration: none;">电机动力与扭矩核算</a></div>
+
+  <div style="margin-top: 18px; padding-top: 14px; border-top: 1px solid var(--color-border-subtle, #e2e8f0); font-size: 0.85rem; color: var(--color-text-muted, #475569); text-align: center;">
+    不确定从哪里开始？<a href="/zh/search" style="color: var(--color-primary, #1d4ed8); font-weight: 700; text-decoration: underline;">搜索品牌、锁具型号、尺寸或技术问题 →</a>
   </div>
+</section>
 </div>
 
 
