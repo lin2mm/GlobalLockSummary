@@ -15,14 +15,14 @@ This document provides the canonical architectural mapping of GlobalLockSummary,
 | :--- | :--- | :--- | :---: |
 | **Catalog (Gallery)** | Step 1 · Identify | 75 global lock mechanical cards across 8 regional blocks | **1** |
 | **Wizard** | Step 1 · Identify | Interactive identification decision tree traversing 21,952 paths | **1** |
-| **Adapters (BOM)** | Step 3 · Design Retrofit | 12 adapters for tailpieces/cams, BOM specifications & tolerances | **1** |
+| **Adapters (BOM)** | Step 4 · Fabricate Adapters | 12 adapters for tailpieces/cams, BOM specifications & tolerances | **1** |
 | **Competitors** | Step 0 · Benchmark | 12 mainstream retrofit smart locks, generational evolution & torque | **1** |
 | **Data Hub** | Full Lifecycle Core | Unified matrices M1/M2/M3, facts catalog, data audit & knowledge map | **1** |
-| **Installation Cases** | Step 5/6 · Field Test | 41 authentic installation cases, jobsite chiseling & door sag checks | **1** |
+| **Installation Cases** | Step 5/6 · Field Test | 41 field pitfall records (source pending verification) | **1** |
 
 ---
 
-## 2. The 7-Step Retrofit Engineering Lifecycle
+## 2. The Retrofit Engineering Steps 0–6 Lifecycle
 
 | Stage | Focus Area | Engineering Scope | Key Deliverables |
 | :--- | :--- | :--- | :--- |
