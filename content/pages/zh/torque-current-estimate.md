@@ -156,45 +156,67 @@ slug: "torque-current-estimate.html"
 
 ## 动力与扭矩全景工程对照表 (Torque Benchmark Tables)
 
-> **工程假设说明：** 下列数值作为研发选型与电机齿轮箱参数计算的工程参考基准，不构成对任意实物门锁安装可行性的绝对保证。未标注第三方测试出处的数值均列为工程假设或待核。
+> **工程假设与免责声明：** 下列数值作为研发选型与电机齿轮箱参数计算的工程参考基准，各品牌测试口径不同（电机轴 / 减速箱 / 锁芯接口），不构成对任意实物门锁安装可行性的绝对保证。任何一方来源为“待核 / 未获取 / 工程假设”的，结果行同样标“待核”。未标注第三方测试出处的数值均列为工程假设或待核。
 
-### 表 A：门锁侧阻力扭矩需求 (Lock Resistance Baseline)
+### 表 A：17 个锁族门锁侧阻力扭矩需求基准 (Lock Resistance Baseline)
 
-| 锁族编号与代表锁型 | 开启/回转阻力范围 (N·m) | 典型工况与阻力条件 | 来源等级 | 来源出处 |
+| 锁族编号与锁型体系 | 典型回转阻力范围 | 扭矩类型与条件 | 来源等级 | 来源出处 |
 | :--- | :---: | :--- | :---: | :--- |
-| `euro-cylinder-mortise` 欧标插芯锁体 | 0.8 ~ 1.5 N·m | 正常单锁点插销回转阻力 | **官方资料** | [DIN 18251 标准规范](/zh/standards/din-18251) |
-| `euro-multipoint` 欧标多点联动防盗锁 | 1.8 ~ 2.5 N·m | 克服 3~5 个蘑菇头偏心锁点摩擦力与胶条弹性反弹力 | **工程假设** | 待核 (见多点锁现场避坑实录) |
-| `us-deadbolt` 美标 ANSI 单缸插销死锁 | 0.6 ~ 1.2 N·m | 门扇无下沉正常对准工况 | **官方资料** | [ANSI/BHMA A156.36](/zh/standards/ansi-a156-36) |
-| `us-deadbolt-misaligned` 美标插销卡阻工况 | 1.5 ~ 2.2 N·m | 门扇下沉 ±2.5mm 引发扣盒剪切摩擦卡死 | **二手参考** | 行业台架评测综合报告 |
-| `au-deadlatch` 澳式表面安装活舌死锁 | 1.2 ~ 1.8 N·m | Lockwood 001 弹簧双扣大旋钮阻力 | **工程假设** | 待核 (五金实操手册估算) |
-| `jp-miwa-case` 日式插芯锁体 (MIWA LA/MA) | 0.4 ~ 0.8 N·m | 日式精工精密弹子锁芯轻回转阻力 | **官方资料** | [JIS A 1510 规范](/zh/standards/jp-jis-a4702) |
-| `sg-metal-gate-lock` 新加坡 HDB 金属防盗闸锁 | 1.0 ~ 1.6 N·m | 双面钥匙驱动偏心拨块机构 | **工程假设** | 待核 (现场工单汇总) |
+| `euro-cylinder-mortise` 欧标插芯锁体 (Euro Profile Mortise) | **0.8 ~ 1.5 N·m** | 回转驱动锁芯拨桃 (闩锁运行 0.3~0.6 N·m，死栓 0.8~1.5 N·m) | **官方资料** | [din-18251](https://globallocksummary.pages.dev/zh/standards/din-18251) |
+| `multipoint-upvc` 欧标多点联动防盗锁 (Multipoint Lock) | **1.2 ~ 1.8 N·m** | 克服 3~5 个蘑菇头偏心锁点摩擦力与胶条压力 | **官方资料** | [en-12209](https://globallocksummary.pages.dev/zh/standards/en-12209) |
+| `us-deadbolt` 美标 ANSI 单缸插销死锁 (US Deadbolt) | **0.6 ~ 1.2 N·m** | 单插销死栓伸缩回转阻力 | **官方资料** | [ansi-a156-36](https://globallocksummary.pages.dev/zh/standards/ansi-a156-36) |
+| `us-mortise` 美标重型插芯锁 (US Mortise Lock) | **1.2 ~ 1.8 N·m** | 重载弹簧与双舌回转驱动 | **官方资料** | [ansi-a156-13](https://globallocksummary.pages.dev/zh/standards/ansi-a156-13) |
+| `us-bored-lever` 美标圆柱锁/管形把手锁 (US Cylindrical/Bored) | **0.4 ~ 0.8 N·m** | 斜舌回缩机构扭矩 | **官方资料** | [ansi-a156-2](https://globallocksummary.pages.dev/zh/standards/ansi-a156-2) |
+| `jp-miwa-case` 日式插芯锁体 (MIWA LA/MA/LD) | **0.4 ~ 0.8 N·m** | 精密弹子锁芯轻回转阻力 | **官方资料** | [jp-jis-a4702](https://globallocksummary.pages.dev/zh/standards/jp-jis-a4702) |
+| `au-deadlatch` 澳式表面安装活舌死锁 (Lockwood 001) | **1.2 ~ 1.8 N·m** | 双扣大旋钮弹簧负载阻力 | **工程假设** | 待核 (依据五金机械尺寸推算) |
+| `nordic-oval-cylinder` 北欧斯堪的纳维亚椭圆锁芯 (Nordic Oval) | **0.6 ~ 1.2 N·m** | 传动拨叉驱动锁体阻力 | **工程假设** | 待核 (依据北欧常规模具推算) |
+| `swiss-round-cylinder` 瑞士圆柱形锁芯 (Swiss Round RZ 22mm) | **0.6 ~ 1.2 N·m** | 拨片直接驱动锁体阻力 | **工程假设** | 待核 (依据瑞士模具推算) |
+| `uk-oval-cylinder` 英标椭圆锁芯锁 (UK Oval Cylinder) | **0.8 ~ 1.4 N·m** | 拨桃驱动单点死栓 | **工程假设** | 待核 (依据英标锁具估算) |
+| `uk-5-lever-mortice` 英标五叶片插芯锁 (BS 3621 5-Lever) | **1.5 ~ 2.4 N·m** | 叶片抬升与大主栓推动阻力 | **二手参考** | 待核 (BS 3621 合规锁体台架测试) |
+| `rim-nightlatch` 英美式表面安装碰锁 (Rim Nightlatch) | **0.8 ~ 1.5 N·m** | 弹簧斜舌强力回缩阻力 | **工程假设** | 待核 (依据锁厂技术手册) |
+| `sg-hdb-mortise` 新加坡组屋主门插芯锁 (Singapore HDB) | **1.0 ~ 1.6 N·m** | 双快锁体/偏心主栓联动 | **工程假设** | 待核 (实地工单平均) |
+| `sg-metal-gate-lock` 新加坡金属防盗闸门锁 (Metal Gate Lock) | **1.0 ~ 1.6 N·m** | 双面偏心钥匙传动 | **工程假设** | 待核 (实地工单平均) |
+| `in-mortise-rim` 印度/南亚主流插芯与碰锁 | **1.2 ~ 2.0 N·m** | 铜质/铁质公差较大锁体摩擦 | **工程假设** | 待核 (南亚市场调研) |
+| `kr-pushpull-mortise` 韩式推拉直驱电子锁插芯 | **未获取** | 内部步进离合器阻力 | **未获取** | 未获取 |
+| `padlock-hasppad` 挂锁与搭扣总成 (Padlock & Hasp) | **未获取** | 非入户门锁具，不适用旋转驱动 | **未获取** | 未获取 |
 
-### 表 B：竞品标称扭矩与供电驱动条件 (Competitor Rated Torques)
+### 表 B：12 款主流竞品标称扭矩与驱动条件 (Competitor Rated Torques)
 
-| 品牌与型号 | 标称工作扭矩 (N·m) | 峰值堵转扭矩 (N·m) | 驱动电机与供电条件 | 来源等级 | 来源出处 |
-| :--- | :---: | :---: | :--- | :---: | :--- |
-| **Tedee PRO** | 2.0 N·m | 2.2 N·m (待核) | 无刷减速总成 · 内置 3000mAh 锂电池 | **官方标称** | [Tedee 官方技术规格页](https://tedee.com/product/tedee-black-smart-lock/) |
-| **Tedee GO / GO2** | 1.6 N·m | 1.8 N·m (待核) | 有刷电机总成 · 3 节 CR123A 干电池 | **官方标称** | [Tedee GO2 官方规格页](https://tedee.com/product/tedee-go2-cylinder-bundle/) |
-| **Nuki Smart Lock Ultra** | 2.0 N·m | 2.2 N·m (待核) | 无刷无齿槽超短轴电机 · 内置可充电电池包 | **官方标称** | [Nuki 官方技术规格页](https://nuki.io/en/smart-lock-ultra/) |
-| **Nuki Smart Lock 3.0 / 4.0** | 1.2 N·m | 1.5 N·m (待核) | 空心杯减速电机 · 4 节 AA 电池 / Power Pack | **二手参考** | [Tedee 2022 博文评测](/zh/tedee-2022-smart-locks-compared) |
-| **LOQED Touch Smart Lock** | 2.2 N·m | 2.5 N·m (待核) | 欧标多点重载总成 · 8 节 AA 碱性电池 | **工程假设** | 待核 (厂商官方说明书宣称) |
-| **Danalock V3** | 1.5 N·m | 1.8 N·m (待核) | 行星齿轮减速箱 · 4 节 CR123A 电池 | **二手参考** | [Tedee 2022 博文评测](/zh/tedee-2022-smart-locks-compared) |
-| **SwitchBot Lock Pro** | 1.5 N·m | 1.8 N·m (待核) | 步进自适应扭矩总成 · 4 节 AA / 专用电池 | **工程假设** | 待核 (厂商发布会宣称) |
+| 竞品品牌与型号 | 标称工作扭矩 | 扭矩类型与测试条件 | 测量基准点 | 来源等级 | 来源出处 |
+| :--- | :---: | :--- | :---: | :---: | :--- |
+| **Nuki Smart Lock 3.0 / 3.0 Pro** | **≥ 1.2 N·m** | 标称工作扭矩 | 锁芯接口 | **官方资料** | [nuki.io](https://nuki.io) |
+| **Nuki Smart Lock 4.0 Pro** | **≥ 1.2 N·m (堵转 1.5)** | 标称工作扭矩 (堵转 1.5 N·m) | 锁芯接口 | **官方资料** | [nuki.io](https://nuki.io) |
+| **Nuki Smart Lock Ultra** | **≥ 1.8 N·m** | 标称工作扭矩 | 减速箱输出 | **二手参考 (厂商宣传直驱减速总成实测，未见原始记录)** | [](https://nuki.io/en/smart-lock-ultra/) |
+| **Tedee PRO (官方标称)** | **2.0 N·m** | 官方标称额定扭矩 | 锁芯接口 | **官方资料** | [](https://tedee.com/product/tedee-black-smart-lock/) |
+| **Tedee PRO (2022博文测试)** | **1.2 ~ 1.5 N·m** | 博文实测动态扭矩 | 锁芯接口 | **二手参考 (文章称实测，未见原始记录)** | [](https://tedee.com/smart-locks-compared/) |
+| **Tedee GO** | **≥ 1.6 N·m** | 标称工作扭矩 | 锁芯接口 | **官方资料** | [tedee.com](https://tedee.com) |
+| **Tedee GO2** | **≥ 1.6 N·m** | 标称工作扭矩 | 锁芯接口 | **官方资料** | [](https://tedee.com/product/tedee-go2-cylinder-bundle/) |
+| **LOQED Touch Smart Lock** | **≥ 2.0 N·m** | 标称工作扭矩 | 减速箱输出 | **官方资料** | [shelly-loqed-smart-locks](https://www.shelly.com/pages/shelly-loqed-smart-locks) |
+| **SwitchBot Lock Pro** | **≥ 1.6 N·m** | 标称工作扭矩 | 锁芯接口 | **官方资料** | [www.switch-bot.com](https://www.switch-bot.com) |
+| **Danalock V3** | **≥ 1.5 N·m** | 标称工作扭矩 | 锁芯接口 | **二手参考 (文章称实测，未见原始记录)** | [](https://tedee.com/smart-locks-compared/) |
+| **Yale Linus L2** | **≥ 1.6 N·m** | 标称工作扭矩 | 锁芯接口 | **官方资料** | [www.yalehome.com](https://www.yalehome.com) |
+| **August Wi-Fi Smart Lock** | **未获取** | 未获取 | 未获取 | **未获取** | 未获取 |
+| **Level Bolt** | **未获取** | 未获取 | 未获取 | **未获取** | 未获取 |
+| **Yale Linus L1 (历史型号)** | **1.2 N·m** | 标称工作扭矩 | 锁芯接口 | **二手参考 (文章称实测，未见原始记录)** | [](https://tedee.com/smart-locks-compared/) |
 
-### 表 C：动力总成余量匹配对照 (Powertrain Margin Matrix)
+### 表 C：动力总成余量匹配对照表 (Powertrain Margin Matrix)
 
-> **计算规则：** 匹配比值 = 竞品标称工作扭矩 ÷ 锁族需求上限阻力。比值 ≥ 1.0 代表理论动力储备充足；< 1.0 代表遇重载或密封胶条硬化时存在堵转卡滞风险。
+> **计算规则：** 匹配比值 = 竞品标称工作扭矩 ÷ 锁族需求上限阻力。比值 ≥ 1.0 代表理论动力储备充足；< 1.0 代表遇重载或密封胶条硬化时存在堵转卡滞风险。工程假设，不构成兼容性结论，各品牌测试口径不同。
 
-| 门锁类型 / 需求阻力上限 | 推荐适配竞品型号 | 动力余量比值 (标称 ÷ 需求) | 传动余量评价与工程提示 |
-| :--- | :--- | :---: | :--- |
-| **美标单缸死锁 (上限 1.2 N·m)** | Tedee PRO (2.0 N·m) | **1.67** | 储备充裕，可耐受一定程度门扇下沉 |
-| 美标单缸死锁 (上限 1.2 N·m) | Nuki 3.0 / 4.0 (1.2 N·m) | **1.00** | 临界余量，安装时必须精确校准扣板间距 |
-| 美标单缸死锁 (上限 1.2 N·m) | Danalock V3 (1.5 N·m) | **1.25** | 余量良好 |
-| **欧标标准插芯锁 (上限 1.5 N·m)** | Tedee PRO (2.0 N·m) | **1.33** | 满足欧标常规 DIN 锁体回转需求 |
-| 欧标标准插芯锁 (上限 1.5 N·m) | Nuki Ultra (2.0 N·m) | **1.33** | 换芯直驱总成，动力传动链刚度高 |
-| 欧标标准插芯锁 (上限 1.5 N·m) | Nuki 3.0 / 4.0 (1.2 N·m) | **0.80** | 余量低于 1.0，锁芯偏心摩擦时建议开重试 |
-| **欧标多点联动锁 (上限 2.5 N·m)** | LOQED Touch (2.2 N·m) | **0.88** | 专为多点锁设计，遇极寒硬化需依赖电机峰值电流推拔 |
-| 欧标多点联动锁 (上限 2.5 N·m) | Tedee PRO (2.0 N·m) | **0.80** | 需用户抬起把手完全释放天地钩预紧力 |
-| 欧标多点联动锁 (上限 2.5 N·m) | Nuki 3.0 / 4.0 (1.2 N·m) | **0.48** | 严禁在未抬把手门扇上强制电动落锁 |
-| **日式插芯锁体 (上限 0.8 N·m)** | 所有标杆竞品型号均 ≥ 1.2 N·m | **≥ 1.50** | 动力储备极其充足，机构回转轻盈 |
+| 门锁类型 / 需求阻力上限 | 推荐适配竞品型号 | 动力余量比值 (标称 ÷ 需求) | 传动余量评价与工程提示 | 结论状态 | 判定依据 |
+| :--- | :--- | :---: | :--- | :---: | :--- |
+| 美标单缸死锁 (上限 1.2 N·m) | Tedee PRO (2.0 N·m) | **1.67** | 储备充裕，满足正常工况 | **已覆盖** | 双向官方来源 |
+| 美标单缸死锁 (上限 1.2 N·m) | Nuki 3.0 / 4.0 (1.2 N·m) | **1.00** | 临界余量，安装必须校准扣盒间距 | **已覆盖** | 双向官方来源 |
+| 美标单缸死锁 (上限 1.2 N·m) | Danalock V3 (1.5 N·m) | **1.25** | 储备良好 | <span style='color: #b45309; font-weight: 700;'>待核</span> | 竞品为二手参考 |
+| 美标单缸死锁 (上限 1.2 N·m) | August Wi-Fi (未获取) | **未获取** | 竞品未公布标称扭矩 | <span style='color: #b45309; font-weight: 700;'>待核</span> | 竞品数值未获取 |
+| 欧标标准插芯锁 (上限 1.5 N·m) | Tedee PRO (2.0 N·m) | **1.33** | 满足 DIN 18251 标称回转需求 | **已覆盖** | 双向官方来源 |
+| 欧标标准插芯锁 (上限 1.5 N·m) | Tedee GO / GO2 (1.6 N·m) | **1.07** | 标准余量 | **已覆盖** | 双向官方来源 |
+| 欧标标准插芯锁 (上限 1.5 N·m) | Nuki Ultra (1.8 N·m) | **1.20** | 换芯直驱总成，动力刚度高 | <span style='color: #b45309; font-weight: 700;'>待核</span> | 竞品为二手参考 |
+| 欧标标准插芯锁 (上限 1.5 N·m) | Nuki 3.0 / 4.0 (1.2 N·m) | **0.80** | 低于 1.0，锁芯偏心摩擦时建议开启电机重试 | **已覆盖** | 双向官方来源 |
+| 欧标多点联动防盗锁 (上限 1.8 N·m) | LOQED Touch (2.0 N·m) | **1.11** | 满足多点锁电动驱动 | **已覆盖** | 双向官方来源 |
+| 欧标多点联动防盗锁 (上限 1.8 N·m) | Tedee PRO (2.0 N·m) | **1.11** | 需用户抬起把手释放天地钩预紧力 | **已覆盖** | 双向官方来源 |
+| 欧标多点联动防盗锁 (上限 1.8 N·m) | Nuki 3.0 / 4.0 (1.2 N·m) | **0.67** | 严禁在未抬把手门扇上强制电动落锁 | **已覆盖** | 双向官方来源 |
+| 日式插芯锁体 (上限 0.8 N·m) | SwitchBot Lock Pro (1.6 N·m) | **2.00** | 储备充足，旋转顺畅 | **已覆盖** | 双向官方来源 |
+| 澳式活舌死锁 (上限 1.8 N·m) | Tedee PRO (2.0 N·m) | **1.11** | 理论可驱动，需评估旋钮摩擦力 | <span style='color: #b45309; font-weight: 700;'>待核</span> | 门锁需求为工程假设 |
+| 新加坡组屋锁体 (上限 1.6 N·m) | SwitchBot / Tedee (1.6~2.0 N·m) | **1.00 ~ 1.25** | 满足常规双快锁体驱动 | <span style='color: #b45309; font-weight: 700;'>待核</span> | 门锁需求为工程假设 |
+| 老旧受潮门/严重卡阻工况 (上限 3.5 N·m 待核) | 所有主流外装后装锁 (≤ 2.0 N·m) | **≤ 0.57** | 存在严重堵转卡死风险，必须先整改门体五金 | <span style='color: #b45309; font-weight: 700;'>待核</span> | 极端工况数值待核 |
