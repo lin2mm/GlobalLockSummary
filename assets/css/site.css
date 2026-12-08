@@ -3,6 +3,32 @@
    engineers on a workshop bench and by crawlers parsing the DOM. */
 
 :root {
+
+  /* T3 Unified Design Tokens */
+  --brand-primary: #0B1D47;
+  --text-main: #0f172a;
+  --text-muted: #475569;
+  --bg-main: #ffffff;
+  --bg-subtle: #f8fafc;
+  --border-default: #cbd5e1;
+  --border-light: #e2e8f0;
+  
+  --color-engineering-blue: #1d4ed8;
+  --color-engineering-blue-light: #eff6ff;
+  
+  --status-verified-text: #166534;
+  --status-verified-bg: #dcfce7;
+  --status-pending-text: #854d0e;
+  --status-pending-bg: #fef9c3;
+  --status-risk-text: #991b1b;
+  --status-risk-bg: #fee2e2;
+  --status-unacquired-text: #334155;
+  --status-unacquired-bg: #e2e8f0;
+  
+  --flow-step-deep: #0B1D47;
+  --flow-step-mid: #1e4f9c;
+  --flow-step-light: #475569;
+
   --bg: #ffffff;
   --bg-alt: #f6f7f9;
   --bg-inset: #eef1f5;
@@ -44,6 +70,32 @@
 
 @media (prefers-color-scheme: dark) {
   :root {
+
+  /* T3 Unified Design Tokens */
+  --brand-primary: #0B1D47;
+  --text-main: #0f172a;
+  --text-muted: #475569;
+  --bg-main: #ffffff;
+  --bg-subtle: #f8fafc;
+  --border-default: #cbd5e1;
+  --border-light: #e2e8f0;
+  
+  --color-engineering-blue: #1d4ed8;
+  --color-engineering-blue-light: #eff6ff;
+  
+  --status-verified-text: #166534;
+  --status-verified-bg: #dcfce7;
+  --status-pending-text: #854d0e;
+  --status-pending-bg: #fef9c3;
+  --status-risk-text: #991b1b;
+  --status-risk-bg: #fee2e2;
+  --status-unacquired-text: #334155;
+  --status-unacquired-bg: #e2e8f0;
+  
+  --flow-step-deep: #0B1D47;
+  --flow-step-mid: #1e4f9c;
+  --flow-step-light: #475569;
+
     --bg: #0f1216;
     --bg-alt: #161b21;
     --bg-inset: #1c232b;
@@ -1616,6 +1668,32 @@ h3 .bilingual-title__en {
 
 /* Phase 1: Visual Priority & Color System (WCAG AA Compliant) */
 :root {
+
+  /* T3 Unified Design Tokens */
+  --brand-primary: #0B1D47;
+  --text-main: #0f172a;
+  --text-muted: #475569;
+  --bg-main: #ffffff;
+  --bg-subtle: #f8fafc;
+  --border-default: #cbd5e1;
+  --border-light: #e2e8f0;
+  
+  --color-engineering-blue: #1d4ed8;
+  --color-engineering-blue-light: #eff6ff;
+  
+  --status-verified-text: #166534;
+  --status-verified-bg: #dcfce7;
+  --status-pending-text: #854d0e;
+  --status-pending-bg: #fef9c3;
+  --status-risk-text: #991b1b;
+  --status-risk-bg: #fee2e2;
+  --status-unacquired-text: #334155;
+  --status-unacquired-bg: #e2e8f0;
+  
+  --flow-step-deep: #0B1D47;
+  --flow-step-mid: #1e4f9c;
+  --flow-step-light: #475569;
+
   --stage1-text: #0f172a;
   --stage1-heading: #0b1d47;
   --stage1-bg: #ffffff;
