@@ -962,7 +962,7 @@
       "B_zh": "可配合旋入式圆柱锁芯改造",
       "B_en": "Non-destructive cylinder interface verification"
     },
-    "physicalTest": "带负荷关门扭矩实测 (>= 1.8 N·m)",
+    "physicalTest": "带负荷关门扭矩设计参考 (建议 >= 1.8 N·m 工程假设)",
     "gtmNotes": "北美大型公寓、学校与办公楼主力锁体，属于大扭矩插芯锁代表样本。",
     "gtmMarket": "北美商业与多户住宅市场",
     "block": "na",
@@ -1161,7 +1161,7 @@
     "marketSharePercent": "≥25%",
     "featuresZh": "北美商用与高端公寓标杆；ANSI A156.13 一级认证；70mm (2-3/4\") 背距；锁盒深达 112mm，配备一体式死锁与斜舌联动，阻力大需高扭矩。",
     "featuresEn": "Engineering field note: US-31 mechanism verification & retrofit compliance.",
-    "physicalTestZh": "带负荷关门扭矩实测 (>= 1.8 N·m)",
+    "physicalTestZh": "带负荷关门扭矩设计参考 (建议 >= 1.8 N·m 工程假设)",
     "physicalTestEn": "Open / close mechanical test 3 cycles",
     "gtmMarketZh": "北美商业与多户住宅市场",
     "gtmMarketEn": "High-priority regional target retrofit market",

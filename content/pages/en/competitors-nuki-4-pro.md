@@ -1,6 +1,6 @@
 ---
 title: "Nuki Smart Lock 4.0 Pro Architecture Teardown & Retrofit Analysis"
-description: "In-depth engineering teardown of Nuki Nuki Smart Lock 4.0 Pro, covering physical dimensions, mounting mechanics, torque benchmark conditions, and generational evolution."
+description: "In-depth engineering teardown of Nuki Smart Lock 4.0 Pro, covering physical dimensions, mounting mechanics, torque benchmark conditions, and generational evolution."
 slug: "competitors-nuki-4-pro.html"
 lang: "en"
 ---

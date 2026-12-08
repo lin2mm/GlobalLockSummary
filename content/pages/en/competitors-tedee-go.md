@@ -1,6 +1,6 @@
 ---
 title: "Tedee GO Architecture Teardown & Retrofit Analysis"
-description: "In-depth engineering teardown of Tedee Tedee GO, covering physical dimensions, mounting mechanics, torque benchmark conditions, and generational evolution."
+description: "In-depth engineering teardown of Tedee GO, covering physical dimensions, mounting mechanics, torque benchmark conditions, and generational evolution."
 slug: "competitors-tedee-go.html"
 lang: "en"
 ---

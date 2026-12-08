@@ -1,6 +1,6 @@
 ---
 title: "LOQED Touch Smart Lock 架构拆解与后装工程分析"
-description: "深度拆解 LOQED LOQED Touch Smart Lock 的物理外形尺寸、安装方式透视、动力总成扭矩测试条件与版本迭代历史。"
+description: "深度拆解 LOQED Touch Smart Lock 的物理外形尺寸、安装方式透视、动力总成扭矩测试条件与版本迭代历史。"
 slug: "competitors-loqed-touch.html"
 lang: "zh"
 ---

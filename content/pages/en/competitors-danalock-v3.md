@@ -1,6 +1,6 @@
 ---
 title: "Danalock V3 Teardown & Retrofit Engineering Analysis"
-description: "Engineering teardown of Danalock Danalock V3: physical dimensions, mounting mechanics, powertrain torque conditions, and version iteration log."
+description: "Engineering teardown of Danalock V3: physical dimensions, mounting mechanics, powertrain torque conditions, and version iteration log."
 slug: "competitors-danalock-v3.html"
 lang: "en"
 ---

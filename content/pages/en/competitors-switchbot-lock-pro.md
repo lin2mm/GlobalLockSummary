@@ -1,6 +1,6 @@
 ---
 title: "SwitchBot Lock Pro Architecture Teardown & Retrofit Analysis"
-description: "In-depth engineering teardown of SwitchBot SwitchBot Lock Pro, covering physical dimensions, mounting mechanics, torque benchmark conditions, and generational evolution."
+description: "In-depth engineering teardown of SwitchBot Lock Pro, covering physical dimensions, mounting mechanics, torque benchmark conditions, and generational evolution."
 slug: "competitors-switchbot-lock-pro.html"
 lang: "en"
 ---

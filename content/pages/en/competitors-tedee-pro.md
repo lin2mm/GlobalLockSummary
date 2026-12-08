@@ -1,6 +1,6 @@
 ---
 title: "Tedee PRO Teardown & Retrofit Engineering Analysis"
-description: "Engineering teardown of Tedee Tedee PRO: physical dimensions, mounting mechanics, powertrain torque conditions, and version iteration log."
+description: "Engineering teardown of Tedee PRO: physical dimensions, mounting mechanics, powertrain torque conditions, and version iteration log."
 slug: "competitors-tedee-pro.html"
 lang: "en"
 ---

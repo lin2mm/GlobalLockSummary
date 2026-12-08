@@ -1,6 +1,6 @@
 ---
 title: "LOQED Touch Smart Lock Architecture Teardown & Retrofit Analysis"
-description: "In-depth engineering teardown of LOQED LOQED Touch Smart Lock, covering physical dimensions, mounting mechanics, torque benchmark conditions, and generational evolution."
+description: "In-depth engineering teardown of LOQED Touch Smart Lock, covering physical dimensions, mounting mechanics, torque benchmark conditions, and generational evolution."
 slug: "competitors-loqed-touch.html"
 lang: "en"
 ---

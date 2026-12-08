@@ -106,7 +106,7 @@ lang: "zh"
           <div style="display: flex; align-items: center; gap: 8px;">
             <img src="/assets/img/brands/tedee.svg" alt="Tedee icon" width="28" height="28" style="vertical-align: middle;"/>
             <div>
-              <a href="/zh/competitors-tedee-pro.html" style="color: #2563eb; text-decoration: underline; font-weight: 700;">Tedee Tedee PRO</a>
+              <a href="/zh/competitors-tedee-pro.html" style="color: #2563eb; text-decoration: underline; font-weight: 700;">Tedee PRO</a>
               <div style="font-size: 0.72rem; color: #64748b; font-weight: 500;">Flagship (Metal Planetary)</div>
             </div>
           </div>
@@ -127,7 +127,7 @@ lang: "zh"
           <div style="display: flex; align-items: center; gap: 8px;">
             <img src="/assets/img/brands/danalock.svg" alt="Danalock icon" width="28" height="28" style="vertical-align: middle;"/>
             <div>
-              <a href="/zh/competitors-danalock-v3.html" style="color: #2563eb; text-decoration: underline; font-weight: 700;">Danalock Danalock V3</a>
+              <a href="/zh/competitors-danalock-v3.html" style="color: #2563eb; text-decoration: underline; font-weight: 700;">Danalock V3</a>
               <div style="font-size: 0.72rem; color: #64748b; font-weight: 500;">3rd Gen (Universal Backplate)</div>
             </div>
           </div>

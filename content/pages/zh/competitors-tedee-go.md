@@ -1,6 +1,6 @@
 ---
 title: "Tedee GO 架构拆解与后装工程分析"
-description: "深度拆解 Tedee Tedee GO 的物理外形尺寸、安装方式透视、动力总成扭矩测试条件与版本迭代历史。"
+description: "深度拆解 Tedee GO 的物理外形尺寸、安装方式透视、动力总成扭矩测试条件与版本迭代历史。"
 slug: "competitors-tedee-go.html"
 lang: "zh"
 ---

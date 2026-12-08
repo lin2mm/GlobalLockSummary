@@ -4,7 +4,7 @@
     "title": {
       "zh": "页面未找到 (404)"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -19,7 +19,7 @@
     "title": {
       "zh": "标准转接工具与五金配件库"
     },
-    "stage": 0,
+    "stage": 2,
     "relatedStages": [
       0
     ],
@@ -34,7 +34,7 @@
     "title": {
       "zh": "相邻五金领域加装改造技术调研与借鉴"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -49,7 +49,7 @@
     "title": {
       "zh": "📊 海外电商代表性防盗机械锁兼容性条目统计 (本库收录)"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -64,7 +64,7 @@
     "title": {
       "zh": "🇮🇳🇿🇦 非洲与南亚板块"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -79,7 +79,7 @@
     "title": {
       "zh": "🇪🇺 欧陆五国板块"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -94,7 +94,7 @@
     "title": {
       "zh": "🇦🇪🇸🇦 中东海湾板块"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -109,7 +109,7 @@
     "title": {
       "zh": "🇯🇵🇰🇷 日韩精工板块"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -124,7 +124,7 @@
     "title": {
       "zh": "🌎 拉美新兴板块"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -139,7 +139,7 @@
     "title": {
       "zh": "🇺🇸 北美标准板块"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -154,7 +154,7 @@
     "title": {
       "zh": "🇸🇬🇲🇾 东南亚板块"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -169,7 +169,7 @@
     "title": {
       "zh": "🇦🇺🇬🇧 澳洲与英国板块"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -424,7 +424,7 @@
     "title": {
       "zh": "贡献"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -439,7 +439,7 @@
     "title": {
       "zh": "版权、引用与下架机制说明"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -454,7 +454,7 @@
     "title": {
       "zh": "全球机械门锁工程数据中心与 B2B 资产枢纽"
     },
-    "stage": 0,
+    "stage": 6,
     "relatedStages": [
       0
     ],
@@ -469,7 +469,7 @@
     "title": {
       "zh": "开放数据与机器可读文件下载"
     },
-    "stage": 0,
+    "stage": 6,
     "relatedStages": [
       0
     ],
@@ -499,7 +499,7 @@
     "title": {
       "zh": "1Control DORY"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -514,7 +514,7 @@
     "title": {
       "zh": "Aqara Smart Lock U200"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -529,7 +529,7 @@
     "title": {
       "zh": "Push-pull digital lock sets (Asian market category)"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -544,7 +544,7 @@
     "title": {
       "zh": "August Smart Lock (Pro / Wi-Fi)"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -559,7 +559,7 @@
     "title": {
       "zh": "参考设备"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -574,7 +574,7 @@
     "title": {
       "zh": "Nuki Smart Lock"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -589,7 +589,7 @@
     "title": {
       "zh": "SwitchBot Lock Pro"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -604,7 +604,7 @@
     "title": {
       "zh": "Tedee smart lock"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -619,7 +619,7 @@
     "title": {
       "zh": "Yale Linus L2"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -664,7 +664,7 @@
     "title": {
       "zh": "📐 海外主流防盗锁 1:1 官方开孔打样模板"
     },
-    "stage": 0,
+    "stage": 2,
     "relatedStages": [
       0
     ],
@@ -694,7 +694,7 @@
     "title": {
       "en": "Hardware Adapters &amp; BOM Gallery"
     },
-    "stage": 0,
+    "stage": 2,
     "relatedStages": [
       0
     ],
@@ -709,7 +709,7 @@
     "title": {
       "en": "Adjacent Hardware Retrofit Survey &amp; Engineering Takeaways"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -724,7 +724,7 @@
     "title": {
       "en": "🛒 Global E-Commerce Bestsellers &amp; Smart Retrofit Compatibility Matrix"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -739,7 +739,7 @@
     "title": {
       "en": "🇮🇳🇿🇦 South Asia &amp; Africa"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -754,7 +754,7 @@
     "title": {
       "en": "🇪🇺 Continental Europe"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -769,7 +769,7 @@
     "title": {
       "en": "🇦🇪🇸🇦 Middle East GCC"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -784,7 +784,7 @@
     "title": {
       "en": "🇯🇵🇰🇷 Japan &amp; Korea"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -799,7 +799,7 @@
     "title": {
       "en": "🌎 Latin America"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -814,7 +814,7 @@
     "title": {
       "en": "🇺🇸 North America"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -829,7 +829,7 @@
     "title": {
       "en": "🇸🇬🇲🇾 South East Asia"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -844,7 +844,7 @@
     "title": {
       "en": "🇦🇺🇬🇧 Australia &amp; UK"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -1099,7 +1099,7 @@
     "title": {
       "en": "Contribute"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -1114,7 +1114,7 @@
     "title": {
       "en": "Copyright, Fair Use &amp; Takedown Policy"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -1129,7 +1129,7 @@
     "title": {
       "en": "Global Mechanical Lock Engineering Data &amp; B2B API Hub"
     },
-    "stage": 0,
+    "stage": 6,
     "relatedStages": [
       0
     ],
@@ -1144,7 +1144,7 @@
     "title": {
       "en": "Open Datasets &amp; Machine-Readable Downloads"
     },
-    "stage": 0,
+    "stage": 6,
     "relatedStages": [
       0
     ],
@@ -1174,7 +1174,7 @@
     "title": {
       "en": "1Control DORY"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -1189,7 +1189,7 @@
     "title": {
       "en": "Aqara Smart Lock U200"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -1204,7 +1204,7 @@
     "title": {
       "en": "Push-pull digital lock sets (Asian market category)"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -1219,7 +1219,7 @@
     "title": {
       "en": "August Smart Lock (Pro / Wi-Fi)"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -1234,7 +1234,7 @@
     "title": {
       "en": "Reference devices"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -1249,7 +1249,7 @@
     "title": {
       "en": "Nuki Smart Lock"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -1264,7 +1264,7 @@
     "title": {
       "en": "SwitchBot Lock Pro"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -1279,7 +1279,7 @@
     "title": {
       "en": "Tedee smart lock"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -1294,7 +1294,7 @@
     "title": {
       "en": "Yale Linus L2"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -1339,7 +1339,7 @@
     "title": {
       "en": "📐 Global Official Lock Drilling Templates &amp; Dimensions Guide"
     },
-    "stage": 0,
+    "stage": 2,
     "relatedStages": [
       0
     ],
@@ -1369,7 +1369,7 @@
     "title": {
       "en": "European 22 Physical Lock Models Catalog"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -1384,7 +1384,7 @@
     "title": {
       "en": "European Locks Overview &amp; Specifications"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -1399,7 +1399,7 @@
     "title": {
       "en": "Global Extended Hardware &amp; Regional Archive"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -1414,7 +1414,7 @@
     "title": {
       "en": "Field Failure Gallery &amp; Installation Pitfalls"
     },
-    "stage": 0,
+    "stage": 6,
     "relatedStages": [
       0
     ],
@@ -1444,7 +1444,7 @@
     "title": {
       "en": "📚 Bilingual Mechanical &amp; Smart Retrofit Engineering Glossary"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -1459,7 +1459,7 @@
     "title": {
       "en": "Identify your lock"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -1474,7 +1474,7 @@
     "title": {
       "en": "Open Knowledge Base &amp; Visual Gallery of World Mechanical Door Locks"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -1489,7 +1489,7 @@
     "title": {
       "en": "Global Indigenous Lock Standards &amp; Identification Matrix"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -1504,7 +1504,7 @@
     "title": {
       "en": "🔧 Global Lock Installation Field Cases Gallery"
     },
-    "stage": 0,
+    "stage": 6,
     "relatedStages": [
       0
     ],
@@ -1519,7 +1519,7 @@
     "title": {
       "en": "🇯🇵 Japan Faceplate Engravings Lookup Directory (フロント刻印)"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -1729,7 +1729,7 @@
     "title": {
       "en": "Lock Families Table"
     },
-    "stage": 1,
+    "stage": 2,
     "relatedStages": [
       1
     ],
@@ -1819,7 +1819,7 @@
     "title": {
       "en": "Enterprise Scale &amp; Public Market Signals"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -1834,7 +1834,7 @@
     "title": {
       "en": "Measuring guide"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -1849,7 +1849,7 @@
     "title": {
       "en": "Multipoint Locks (MPL) Kinematics &amp; Retrofit Feasibility"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -1879,7 +1879,7 @@
     "title": {
       "en": "Retrofit Smart Lock Patent Avoidance &amp; FTO Guide"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -1894,7 +1894,7 @@
     "title": {
       "en": "Photo measure"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -1909,7 +1909,7 @@
     "title": {
       "en": "Full lock replacement on the same footprint"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -1924,7 +1924,7 @@
     "title": {
       "en": "Gate actuator (lever, chain or magnetic)"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -1939,7 +1939,7 @@
     "title": {
       "en": "Retrofit architectures"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -1954,7 +1954,7 @@
     "title": {
       "en": "Electronics integrated in the cylinder"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -1969,7 +1969,7 @@
     "title": {
       "en": "Motor replacing the interior handle"
     },
-    "stage": 0,
+    "stage": 3,
     "relatedStages": [
       0
     ],
@@ -1984,7 +1984,7 @@
     "title": {
       "en": "Motor on the thumb-turn"
     },
-    "stage": 0,
+    "stage": 3,
     "relatedStages": [
       0
     ],
@@ -1999,7 +1999,7 @@
     "title": {
       "en": "Motor on a rim (surface-mounted) lock"
     },
-    "stage": 0,
+    "stage": 3,
     "relatedStages": [
       0
     ],
@@ -2014,7 +2014,7 @@
     "title": {
       "en": "Surface motor on a deadbolt turn-piece"
     },
-    "stage": 0,
+    "stage": 3,
     "relatedStages": [
       0
     ],
@@ -2029,7 +2029,7 @@
     "title": {
       "en": "Retrofit Master Index Tree (9 Engineering Branches)"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -2044,7 +2044,7 @@
     "title": {
       "en": "Smart Lock Retrofit Architectures &amp; Engineering Pitfalls"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -2059,7 +2059,7 @@
     "title": {
       "en": "Search"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -2089,7 +2089,7 @@
     "title": {
       "en": "Engineering Site Map &amp; Hierarchical Directory"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -2104,7 +2104,7 @@
     "title": {
       "en": "AS 4145.2-2008: Locksets and hardware for doors and windows - Mechanical locksets"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -2119,7 +2119,7 @@
     "title": {
       "en": "ASSA ABLOY Architectural Lock Monitoring Microswitch &amp; Contact Specifications"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -2134,7 +2134,7 @@
     "title": {
       "en": "August Wi-Fi Smart Lock Technical Specifications &amp; Installation Architecture"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -2149,7 +2149,7 @@
     "title": {
       "en": "BS 3621: Thief Resistant Lock Assemblies - Key Operated Mortice and Rim"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -2164,7 +2164,7 @@
     "title": {
       "en": "Smart Lock Motor Dynamics &amp; Current Engineering Estimation Model"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -2179,7 +2179,7 @@
     "title": {
       "en": "DIN 18251: Mortise Locks for Doors - Dimensions and Engineering Specifications (Parts 1 to 3)"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -2194,7 +2194,7 @@
     "title": {
       "en": "DIN 18252: Building Hardware - Profile Cylinders for Locks - Requirements and Test Methods"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -2209,7 +2209,7 @@
     "title": {
       "en": "EN 12209: Building Hardware - Mechanically Operated Locks and Latches - Requirements and Test Methods"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -2224,7 +2224,7 @@
     "title": {
       "en": "EN 1303: Building Hardware - Cylinders for Locks - Requirements and Test Methods"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -2239,7 +2239,7 @@
     "title": {
       "en": "EN 179 / EN 1125: Emergency Exit Devices and Panic Exit Hardware"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -2254,7 +2254,7 @@
     "title": {
       "en": "ERA Home Security Architectural Hardware Multipoint Technical Catalog"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -2269,7 +2269,7 @@
     "title": {
       "en": "EU Batteries and Waste Batteries Regulation - Regulation (EU) 2023/1542"
     },
-    "stage": 0,
+    "stage": 3,
     "relatedStages": [
       0
     ],
@@ -2284,7 +2284,7 @@
     "title": {
       "en": "EU Cyber Resilience Act (CRA) - Regulation (EU) 2024/2847"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -2299,7 +2299,7 @@
     "title": {
       "en": "EU Radio Equipment Directive (RED) Delegated Regulation &amp; EN 18031 Series"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -2314,7 +2314,7 @@
     "title": {
       "en": "Field Physical Measurement &amp; Engineering Gauge Pending Protocol"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -2329,7 +2329,7 @@
     "title": {
       "en": "UN 38.3 Lithium Battery Transport Safety &amp; IEC 62133-2 Secondary Cells Safety"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -2344,7 +2344,7 @@
     "title": {
       "en": "Interlink Electronics FSR 400 Series Force Sensing Resistor Data Sheet"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -2359,7 +2359,7 @@
     "title": {
       "en": "Micromotor &amp; Gearbox Application Engineering Blog"
     },
-    "stage": 0,
+    "stage": 3,
     "relatedStages": [
       0
     ],
@@ -2374,7 +2374,7 @@
     "title": {
       "en": "Nuki Smart Lock Official Technical Specifications &amp; Installation Gauge"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -2389,7 +2389,7 @@
     "title": {
       "en": "Omron D2HW Sealed Ultra-Subminiature Basic Switch Datasheet"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -2404,7 +2404,7 @@
     "title": {
       "en": "PAS 24: Enhanced Security Performance Requirements for Doorsets and Windows"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -2419,7 +2419,7 @@
     "title": {
       "en": "SS 312 / Sold Secure: Specification for High Security Cylinders"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -2464,7 +2464,7 @@
     "title": {
       "en": "Tedee GO2 Official Technical Specifications &amp; Design Manual"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -2479,7 +2479,7 @@
     "title": {
       "en": "Texas Instruments DRV8213 Low-Voltage H-Bridge Motor Driver Datasheet"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -2494,7 +2494,7 @@
     "title": {
       "en": "Texas Instruments LDC0851 Differential Inductive Switch Datasheet"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -2509,7 +2509,7 @@
     "title": {
       "en": "TTLock Open Platform API &amp; Wireless Protocol Specifications"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -2524,7 +2524,7 @@
     "title": {
       "en": "Data Sources &amp; Confidence Tiering System"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -2539,7 +2539,7 @@
     "title": {
       "en": "ANSI/BHMA A156.13 Mortise locks"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -2554,7 +2554,7 @@
     "title": {
       "en": "ANSI/BHMA A156.2 Bored and preassembled locks and latches"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -2569,7 +2569,7 @@
     "title": {
       "en": "ANSI/BHMA A156.25 Electrified locking devices"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -2584,7 +2584,7 @@
     "title": {
       "en": "ANSI/BHMA A156.36 Auxiliary locks and associated products (deadbolts)"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -2599,7 +2599,7 @@
     "title": {
       "en": "AS 4145.2-2008 Locksets and hardware for doors and windows - Mechanical locksets"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -2614,7 +2614,7 @@
     "title": {
       "en": "BS 10621 Thief resistant locks lockable from outside only"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -2629,7 +2629,7 @@
     "title": {
       "en": "BS 3621 Thief resistant locks operated by key from both sides"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -2644,7 +2644,7 @@
     "title": {
       "en": "BS 8621 Thief resistant locks with keyless egress (thumb-turn or push-pad)"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -2659,7 +2659,7 @@
     "title": {
       "en": "DIN 18251 Mortise locks for doors — case dimensions and requirements"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -2674,7 +2674,7 @@
     "title": {
       "en": "DIN 18252 Profile cylinders for doors"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -2689,7 +2689,7 @@
     "title": {
       "en": "EN 12209 Mechanically operated locks and latching devices"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -2704,7 +2704,7 @@
     "title": {
       "en": "EN 1303 Cylinders for locks"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -2719,7 +2719,7 @@
     "title": {
       "en": "EN 1634-1 Fire resistance and smoke control tests for door and shutter assemblies"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -2734,7 +2734,7 @@
     "title": {
       "en": "Lock standards index"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -2749,7 +2749,7 @@
     "title": {
       "en": "JIS A 4702 (designation to be confirmed) Japanese door and hardware standard"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -2764,7 +2764,7 @@
     "title": {
       "en": "SCDF CoC (Singapore) Certificate of Conformity for fire-rated doorsets"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -2779,7 +2779,7 @@
     "title": {
       "en": "Sold Secure SS312 Sold Secure cylinder scheme (Bronze, Silver, Diamond)"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -2794,7 +2794,7 @@
     "title": {
       "en": "TS 007 Enhanced security cylinder standard (1, 2 or 3 star)"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -2854,7 +2854,7 @@
     "title": {
       "en": "Global Mechanical Locks &amp; Smart Retrofit Buyer Guide"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -2869,7 +2869,7 @@
     "title": {
       "zh": "欧洲 22 款实物锁型图谱全录"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -2884,7 +2884,7 @@
     "title": {
       "zh": "欧洲门锁统计与图片总览"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -2899,7 +2899,7 @@
     "title": {
       "zh": "全球门锁与非欧区域扩展资料库"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -2914,7 +2914,7 @@
     "title": {
       "zh": "现场实录与故障工单"
     },
-    "stage": 0,
+    "stage": 6,
     "relatedStages": [
       0
     ],
@@ -2944,7 +2944,7 @@
     "title": {
       "zh": "📚 出海门锁五金与智能化改造工程词典"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -2959,7 +2959,7 @@
     "title": {
       "zh": "识别我的锁"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -2974,7 +2974,7 @@
     "title": {
       "zh": "全球机械门锁开放知识库与实物图谱"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -2989,7 +2989,7 @@
     "title": {
       "zh": "全球机械门锁工业索引与本土辨锁指南"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -3004,7 +3004,7 @@
     "title": {
       "zh": "🔧 全球各类安装工程实物案例图库"
     },
-    "stage": 0,
+    "stage": 6,
     "relatedStages": [
       0
     ],
@@ -3019,7 +3019,7 @@
     "title": {
       "zh": "🇯🇵 日本主流门锁面板刻印速查字典 (フロント刻印)"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -3229,7 +3229,7 @@
     "title": {
       "zh": "锁型参数速查表"
     },
-    "stage": 1,
+    "stage": 2,
     "relatedStages": [
       1
     ],
@@ -3319,7 +3319,7 @@
     "title": {
       "zh": "企业规模与公开市场信号"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -3334,7 +3334,7 @@
     "title": {
       "zh": "测量指南"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -3349,7 +3349,7 @@
     "title": {
       "zh": "多点联动锁 (MPL) 机械机制与后装条件"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -3379,7 +3379,7 @@
     "title": {
       "zh": "后装智能锁专利壁垒与海外规避设计Patent FTO Guide"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -3394,7 +3394,7 @@
     "title": {
       "zh": "拍照量尺寸"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -3409,7 +3409,7 @@
     "title": {
       "zh": "同孔位整体换锁"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -3424,7 +3424,7 @@
     "title": {
       "zh": "铁闸执行器（拨杆 / 链条 / 磁力）"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -3439,7 +3439,7 @@
     "title": {
       "zh": "改造架构对照"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -3454,7 +3454,7 @@
     "title": {
       "zh": "电子部件集成在锁芯内"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -3469,7 +3469,7 @@
     "title": {
       "zh": "电机取代内侧把手"
     },
-    "stage": 0,
+    "stage": 3,
     "relatedStages": [
       0
     ],
@@ -3484,7 +3484,7 @@
     "title": {
       "zh": "电机驱动内侧旋钮"
     },
-    "stage": 0,
+    "stage": 3,
     "relatedStages": [
       0
     ],
@@ -3499,7 +3499,7 @@
     "title": {
       "zh": "外装锁（贴面锁）电机改造"
     },
-    "stage": 0,
+    "stage": 3,
     "relatedStages": [
       0
     ],
@@ -3514,7 +3514,7 @@
     "title": {
       "zh": "表面安装：驱动插销旋钮"
     },
-    "stage": 0,
+    "stage": 3,
     "relatedStages": [
       0
     ],
@@ -3529,7 +3529,7 @@
     "title": {
       "zh": "后装智能锁改装设计全景索引树Retrofit Master Index"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -3544,7 +3544,7 @@
     "title": {
       "zh": "智能锁改造架构与工程避坑指南"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -3559,7 +3559,7 @@
     "title": {
       "zh": "搜索"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -3589,7 +3589,7 @@
     "title": {
       "zh": "全站工程页面关系地图与分级导览"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -3604,7 +3604,7 @@
     "title": {
       "zh": "AS 4145.2-2008: 门窗用锁具与五金 - 机械锁具"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -3619,7 +3619,7 @@
     "title": {
       "zh": "ASSA ABLOY 门锁监控微动开关与机械触点技术规范"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -3634,7 +3634,7 @@
     "title": {
       "zh": "August Wi-Fi Smart Lock 官方设计说明与技术规格"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -3649,7 +3649,7 @@
     "title": {
       "zh": "英国标准 BS 3621: 防盗插芯锁与夜闩锁五金技术规范"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -3664,7 +3664,7 @@
     "title": {
       "zh": "智能锁电机动力学与电流工程估算模型"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -3679,7 +3679,7 @@
     "title": {
       "zh": "DIN 18251: 门用插芯锁 - 锁体尺寸与工程规范 (第1至3部分)"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -3694,7 +3694,7 @@
     "title": {
       "zh": "DIN 18252: 建筑五金 - 门用槽型锁芯 - 要求与试验方法"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -3709,7 +3709,7 @@
     "title": {
       "zh": "EN 12209: 建筑五金 - 机械操作锁具与锁扣板 - 要求与试验方法"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -3724,7 +3724,7 @@
     "title": {
       "zh": "EN 1303: 建筑五金 - 门锁用锁芯 - 要求与试验方法"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -3739,7 +3739,7 @@
     "title": {
       "zh": "EN 179 / EN 1125: 紧急出口装置与通道推杠逃生门安全标准"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -3754,7 +3754,7 @@
     "title": {
       "zh": "ERA Home Security 英国多点联动锁与锁体官方工程选型手册"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -3769,7 +3769,7 @@
     "title": {
       "zh": "欧盟新电池法规 - Regulation (EU) 2023/1542"
     },
-    "stage": 0,
+    "stage": 3,
     "relatedStages": [
       0
     ],
@@ -3784,7 +3784,7 @@
     "title": {
       "zh": "欧盟网络韧性法案 (CRA) - Regulation (EU) 2024/2847"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -3799,7 +3799,7 @@
     "title": {
       "zh": "欧盟无线电设备指令 (RED) 网络安全授权条例与 EN 18031 标准"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -3814,7 +3814,7 @@
     "title": {
       "zh": "现场实测与工规量具采样待核规范"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -3829,7 +3829,7 @@
     "title": {
       "zh": "UN 38.3 锂电池运输安全试验与 IEC 62133-2 电气安全规范"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -3844,7 +3844,7 @@
     "title": {
       "zh": "Interlink Electronics FSR 400 系列力敏电阻技术手册"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -3859,7 +3859,7 @@
     "title": {
       "zh": "微电机与齿轮箱应用经验参考博客"
     },
-    "stage": 0,
+    "stage": 3,
     "relatedStages": [
       0
     ],
@@ -3874,7 +3874,7 @@
     "title": {
       "zh": "Nuki Smart Lock 官方技术白皮书与安装尺寸量规"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -3889,7 +3889,7 @@
     "title": {
       "zh": "欧姆龙 Omron D2HW 密封型超微型微动开关规格书"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -3904,7 +3904,7 @@
     "title": {
       "zh": "英国标准 PAS 24: 门窗总成增强防盗性能技术规范 (多点锁基准)"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -3919,7 +3919,7 @@
     "title": {
       "zh": "SS 312 / Sold Secure: 斯堪的纳维亚与英国高安全锁芯规范"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -3964,7 +3964,7 @@
     "title": {
       "zh": "Tedee GO2 官方技术规格与设计手册"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -3979,7 +3979,7 @@
     "title": {
       "zh": "德州仪器 TI DRV8213 低压全桥电机驱动芯片数据手册"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -3994,7 +3994,7 @@
     "title": {
       "zh": "德州仪器 TI LDC0851 微功耗差分电感式接近开关数据手册"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -4009,7 +4009,7 @@
     "title": {
       "zh": "TTLock (通通锁) 开放平台开放接口与系统技术白皮书"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -4024,7 +4024,7 @@
     "title": {
       "zh": "数据来源规范与可信度分级体系"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -4039,7 +4039,7 @@
     "title": {
       "zh": "ANSI/BHMA A156.13 美式插芯锁"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -4054,7 +4054,7 @@
     "title": {
       "zh": "ANSI/BHMA A156.2 开孔式与预装锁具及锁扣"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -4069,7 +4069,7 @@
     "title": {
       "zh": "ANSI/BHMA A156.25 电动化锁具装置"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -4084,7 +4084,7 @@
     "title": {
       "zh": "ANSI/BHMA A156.36 辅助锁及相关产品（插销锁）"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -4099,7 +4099,7 @@
     "title": {
       "zh": "AS 4145.2-2008 门窗锁具及五金 - 机械锁具（澳洲标准）"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -4114,7 +4114,7 @@
     "title": {
       "zh": "BS 10621 仅可从外侧上锁的防盗锁"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -4129,7 +4129,7 @@
     "title": {
       "zh": "BS 3621 双面钥匙操作的防盗锁"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -4144,7 +4144,7 @@
     "title": {
       "zh": "BS 8621 带免钥匙逃生的防盗锁（旋钮或按钮）"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -4159,7 +4159,7 @@
     "title": {
       "zh": "DIN 18251 门用插芯锁——锁体尺寸与要求"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -4174,7 +4174,7 @@
     "title": {
       "zh": "DIN 18252 门用槽型锁芯"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -4189,7 +4189,7 @@
     "title": {
       "zh": "EN 12209 机械操作锁具与锁扣装置"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -4204,7 +4204,7 @@
     "title": {
       "zh": "EN 1303 锁用锁芯"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -4219,7 +4219,7 @@
     "title": {
       "zh": "EN 1634-1 门与卷帘门组的耐火与防烟试验"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -4234,7 +4234,7 @@
     "title": {
       "zh": "锁具标准索引"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -4249,7 +4249,7 @@
     "title": {
       "zh": "JIS A 4702 (designation to be confirmed) 日本门与五金标准"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -4264,7 +4264,7 @@
     "title": {
       "zh": "SCDF CoC (Singapore) 耐火门组符合性证书（CoC）"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -4279,7 +4279,7 @@
     "title": {
       "zh": "Sold Secure SS312 Sold Secure 锁芯认证（铜、银、钻石）"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -4294,7 +4294,7 @@
     "title": {
       "zh": "TS 007 增强安全锁芯标准（一星、二星、三星）"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -4354,7 +4354,7 @@
     "title": {
       "zh": "全球机械门锁选型与智能改装指南"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -4369,7 +4369,7 @@
     "title": {
       "zh": "标准转接工具与五金配件库"
     },
-    "stage": 0,
+    "stage": 2,
     "relatedStages": [
       0
     ],
@@ -4384,7 +4384,7 @@
     "title": {
       "zh": "相邻五金领域加装改造技术调研与借鉴"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -4399,7 +4399,7 @@
     "title": {
       "zh": "📊 海外电商代表性防盗机械锁兼容性条目统计 (本库收录)"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -4414,7 +4414,7 @@
     "title": {
       "zh": "🇮🇳🇿🇦 非洲与南亚板块"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -4429,7 +4429,7 @@
     "title": {
       "zh": "🇪🇺 欧陆五国板块"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -4444,7 +4444,7 @@
     "title": {
       "zh": "🇦🇪🇸🇦 中东海湾板块"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -4459,7 +4459,7 @@
     "title": {
       "zh": "🇯🇵🇰🇷 日韩精工板块"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -4474,7 +4474,7 @@
     "title": {
       "zh": "🌎 拉美新兴板块"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -4489,7 +4489,7 @@
     "title": {
       "zh": "🇺🇸 北美标准板块"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -4504,7 +4504,7 @@
     "title": {
       "zh": "🇸🇬🇲🇾 东南亚板块"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -4519,7 +4519,7 @@
     "title": {
       "zh": "🇦🇺🇬🇧 澳洲与英国板块"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -4774,7 +4774,7 @@
     "title": {
       "zh": "贡献"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -4789,7 +4789,7 @@
     "title": {
       "zh": "版权、引用与下架机制说明"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -4804,7 +4804,7 @@
     "title": {
       "zh": "全球机械门锁工程数据中心与 B2B 资产枢纽"
     },
-    "stage": 0,
+    "stage": 6,
     "relatedStages": [
       0
     ],
@@ -4819,7 +4819,7 @@
     "title": {
       "zh": "开放数据与机器可读文件下载"
     },
-    "stage": 0,
+    "stage": 6,
     "relatedStages": [
       0
     ],
@@ -4849,7 +4849,7 @@
     "title": {
       "zh": "1Control DORY"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -4864,7 +4864,7 @@
     "title": {
       "zh": "Aqara Smart Lock U200"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -4879,7 +4879,7 @@
     "title": {
       "zh": "Push-pull digital lock sets (Asian market category)"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -4894,7 +4894,7 @@
     "title": {
       "zh": "August Smart Lock (Pro / Wi-Fi)"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -4909,7 +4909,7 @@
     "title": {
       "zh": "参考设备"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -4924,7 +4924,7 @@
     "title": {
       "zh": "Nuki Smart Lock"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -4939,7 +4939,7 @@
     "title": {
       "zh": "SwitchBot Lock Pro"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -4954,7 +4954,7 @@
     "title": {
       "zh": "Tedee smart lock"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -4969,7 +4969,7 @@
     "title": {
       "zh": "Yale Linus L2"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -5014,7 +5014,7 @@
     "title": {
       "zh": "📐 海外主流防盗锁 1:1 官方开孔打样模板"
     },
-    "stage": 0,
+    "stage": 2,
     "relatedStages": [
       0
     ],
@@ -5044,7 +5044,7 @@
     "title": {
       "zh": "欧洲 22 款实物锁型图谱全录"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -5059,7 +5059,7 @@
     "title": {
       "zh": "欧洲门锁统计与图片总览"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -5074,7 +5074,7 @@
     "title": {
       "zh": "全球门锁与非欧区域扩展资料库"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -5089,7 +5089,7 @@
     "title": {
       "zh": "现场实录与故障工单"
     },
-    "stage": 0,
+    "stage": 6,
     "relatedStages": [
       0
     ],
@@ -5119,7 +5119,7 @@
     "title": {
       "zh": "📚 出海门锁五金与智能化改造工程词典"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -5134,7 +5134,7 @@
     "title": {
       "zh": "识别我的锁"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -5149,7 +5149,7 @@
     "title": {
       "zh": "全球机械门锁开放知识库与实物图谱"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -5164,7 +5164,7 @@
     "title": {
       "zh": "全球机械门锁工业索引与本土辨锁指南"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -5179,7 +5179,7 @@
     "title": {
       "zh": "🔧 全球各类安装工程实物案例图库"
     },
-    "stage": 0,
+    "stage": 6,
     "relatedStages": [
       0
     ],
@@ -5194,7 +5194,7 @@
     "title": {
       "zh": "🇯🇵 日本主流门锁面板刻印速查字典 (フロント刻印)"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -5404,7 +5404,7 @@
     "title": {
       "zh": "锁型参数速查表"
     },
-    "stage": 1,
+    "stage": 2,
     "relatedStages": [
       1
     ],
@@ -5494,7 +5494,7 @@
     "title": {
       "zh": "企业规模与公开市场信号"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -5509,7 +5509,7 @@
     "title": {
       "zh": "测量指南"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -5524,7 +5524,7 @@
     "title": {
       "zh": "多点联动锁 (MPL) 机械机制与后装条件"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -5554,7 +5554,7 @@
     "title": {
       "zh": "后装智能锁专利壁垒与海外规避设计Patent FTO Guide"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -5569,7 +5569,7 @@
     "title": {
       "zh": "拍照量尺寸"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -5584,7 +5584,7 @@
     "title": {
       "zh": "同孔位整体换锁"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -5599,7 +5599,7 @@
     "title": {
       "zh": "铁闸执行器（拨杆 / 链条 / 磁力）"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -5614,7 +5614,7 @@
     "title": {
       "zh": "改造架构对照"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -5629,7 +5629,7 @@
     "title": {
       "zh": "电子部件集成在锁芯内"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -5644,7 +5644,7 @@
     "title": {
       "zh": "电机取代内侧把手"
     },
-    "stage": 0,
+    "stage": 3,
     "relatedStages": [
       0
     ],
@@ -5659,7 +5659,7 @@
     "title": {
       "zh": "电机驱动内侧旋钮"
     },
-    "stage": 0,
+    "stage": 3,
     "relatedStages": [
       0
     ],
@@ -5674,7 +5674,7 @@
     "title": {
       "zh": "外装锁（贴面锁）电机改造"
     },
-    "stage": 0,
+    "stage": 3,
     "relatedStages": [
       0
     ],
@@ -5689,7 +5689,7 @@
     "title": {
       "zh": "表面安装：驱动插销旋钮"
     },
-    "stage": 0,
+    "stage": 3,
     "relatedStages": [
       0
     ],
@@ -5704,7 +5704,7 @@
     "title": {
       "zh": "后装智能锁改装设计全景索引树Retrofit Master Index"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -5719,7 +5719,7 @@
     "title": {
       "zh": "智能锁改造架构与工程避坑指南"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -5734,7 +5734,7 @@
     "title": {
       "zh": "搜索"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -5764,7 +5764,7 @@
     "title": {
       "zh": "全站工程页面关系地图与分级导览"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -5779,7 +5779,7 @@
     "title": {
       "zh": "AS 4145.2-2008: 门窗用锁具与五金 - 机械锁具"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -5794,7 +5794,7 @@
     "title": {
       "zh": "ASSA ABLOY 门锁监控微动开关与机械触点技术规范"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -5809,7 +5809,7 @@
     "title": {
       "zh": "August Wi-Fi Smart Lock 官方设计说明与技术规格"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -5824,7 +5824,7 @@
     "title": {
       "zh": "英国标准 BS 3621: 防盗插芯锁与夜闩锁五金技术规范"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -5839,7 +5839,7 @@
     "title": {
       "zh": "智能锁电机动力学与电流工程估算模型"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -5854,7 +5854,7 @@
     "title": {
       "zh": "DIN 18251: 门用插芯锁 - 锁体尺寸与工程规范 (第1至3部分)"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -5869,7 +5869,7 @@
     "title": {
       "zh": "DIN 18252: 建筑五金 - 门用槽型锁芯 - 要求与试验方法"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -5884,7 +5884,7 @@
     "title": {
       "zh": "EN 12209: 建筑五金 - 机械操作锁具与锁扣板 - 要求与试验方法"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -5899,7 +5899,7 @@
     "title": {
       "zh": "EN 1303: 建筑五金 - 门锁用锁芯 - 要求与试验方法"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -5914,7 +5914,7 @@
     "title": {
       "zh": "EN 179 / EN 1125: 紧急出口装置与通道推杠逃生门安全标准"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -5929,7 +5929,7 @@
     "title": {
       "zh": "ERA Home Security 英国多点联动锁与锁体官方工程选型手册"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -5944,7 +5944,7 @@
     "title": {
       "zh": "欧盟新电池法规 - Regulation (EU) 2023/1542"
     },
-    "stage": 0,
+    "stage": 3,
     "relatedStages": [
       0
     ],
@@ -5959,7 +5959,7 @@
     "title": {
       "zh": "欧盟网络韧性法案 (CRA) - Regulation (EU) 2024/2847"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -5974,7 +5974,7 @@
     "title": {
       "zh": "欧盟无线电设备指令 (RED) 网络安全授权条例与 EN 18031 标准"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -5989,7 +5989,7 @@
     "title": {
       "zh": "现场实测与工规量具采样待核规范"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -6004,7 +6004,7 @@
     "title": {
       "zh": "UN 38.3 锂电池运输安全试验与 IEC 62133-2 电气安全规范"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -6019,7 +6019,7 @@
     "title": {
       "zh": "Interlink Electronics FSR 400 系列力敏电阻技术手册"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -6034,7 +6034,7 @@
     "title": {
       "zh": "微电机与齿轮箱应用经验参考博客"
     },
-    "stage": 0,
+    "stage": 3,
     "relatedStages": [
       0
     ],
@@ -6049,7 +6049,7 @@
     "title": {
       "zh": "Nuki Smart Lock 官方技术白皮书与安装尺寸量规"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -6064,7 +6064,7 @@
     "title": {
       "zh": "欧姆龙 Omron D2HW 密封型超微型微动开关规格书"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -6079,7 +6079,7 @@
     "title": {
       "zh": "英国标准 PAS 24: 门窗总成增强防盗性能技术规范 (多点锁基准)"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -6094,7 +6094,7 @@
     "title": {
       "zh": "SS 312 / Sold Secure: 斯堪的纳维亚与英国高安全锁芯规范"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -6139,7 +6139,7 @@
     "title": {
       "zh": "Tedee GO2 官方技术规格与设计手册"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -6154,7 +6154,7 @@
     "title": {
       "zh": "德州仪器 TI DRV8213 低压全桥电机驱动芯片数据手册"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -6169,7 +6169,7 @@
     "title": {
       "zh": "德州仪器 TI LDC0851 微功耗差分电感式接近开关数据手册"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -6184,7 +6184,7 @@
     "title": {
       "zh": "TTLock (通通锁) 开放平台开放接口与系统技术白皮书"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -6199,7 +6199,7 @@
     "title": {
       "zh": "数据来源规范与可信度分级体系"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -6214,7 +6214,7 @@
     "title": {
       "zh": "ANSI/BHMA A156.13 美式插芯锁"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -6229,7 +6229,7 @@
     "title": {
       "zh": "ANSI/BHMA A156.2 开孔式与预装锁具及锁扣"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -6244,7 +6244,7 @@
     "title": {
       "zh": "ANSI/BHMA A156.25 电动化锁具装置"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -6259,7 +6259,7 @@
     "title": {
       "zh": "ANSI/BHMA A156.36 辅助锁及相关产品（插销锁）"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -6274,7 +6274,7 @@
     "title": {
       "zh": "AS 4145.2-2008 门窗锁具及五金 - 机械锁具（澳洲标准）"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -6289,7 +6289,7 @@
     "title": {
       "zh": "BS 10621 仅可从外侧上锁的防盗锁"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -6304,7 +6304,7 @@
     "title": {
       "zh": "BS 3621 双面钥匙操作的防盗锁"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -6319,7 +6319,7 @@
     "title": {
       "zh": "BS 8621 带免钥匙逃生的防盗锁（旋钮或按钮）"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -6334,7 +6334,7 @@
     "title": {
       "zh": "DIN 18251 门用插芯锁——锁体尺寸与要求"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -6349,7 +6349,7 @@
     "title": {
       "zh": "DIN 18252 门用槽型锁芯"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -6364,7 +6364,7 @@
     "title": {
       "zh": "EN 12209 机械操作锁具与锁扣装置"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -6379,7 +6379,7 @@
     "title": {
       "zh": "EN 1303 锁用锁芯"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -6394,7 +6394,7 @@
     "title": {
       "zh": "EN 1634-1 门与卷帘门组的耐火与防烟试验"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -6409,7 +6409,7 @@
     "title": {
       "zh": "锁具标准索引"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -6424,7 +6424,7 @@
     "title": {
       "zh": "JIS A 4702 (designation to be confirmed) 日本门与五金标准"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -6439,7 +6439,7 @@
     "title": {
       "zh": "SCDF CoC (Singapore) 耐火门组符合性证书（CoC）"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -6454,7 +6454,7 @@
     "title": {
       "zh": "Sold Secure SS312 Sold Secure 锁芯认证（铜、银、钻石）"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -6469,7 +6469,7 @@
     "title": {
       "zh": "TS 007 增强安全锁芯标准（一星、二星、三星）"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
@@ -6529,7 +6529,7 @@
     "title": {
       "zh": "全球机械门锁选型与智能改装指南"
     },
-    "stage": 0,
+    "stage": 1,
     "relatedStages": [
       0
     ],
