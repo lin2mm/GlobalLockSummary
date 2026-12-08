@@ -1,3 +1,16 @@
+
+<section class="tools-quick-access" style="margin: 2.5rem 0; padding: 1.5rem; background: var(--bg-surface-alt, #f8fafc); border: 1px solid var(--border-subtle, #e2e8f0); border-radius: 8px;">
+  <h2 style="font-size: 1.25rem; margin-top: 0; color: #0f172a;">🛠️ Engineering Tools Direct Access</h2>
+  <p style="font-size: 0.9rem; color: #475569; margin-bottom: 1rem;">One-click direct access to data models, knowledge maps, matrices, and audits:</p>
+  <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem;">
+    <a href="/en/knowledge-map" style="display: block; padding: 0.75rem 1rem; background: #ffffff; border: 1px solid #cbd5e1; border-radius: 6px; text-decoration: none; color: #1e3a8a; font-weight: 600;">🗺️ Knowledge Map</a>
+    <a href="/en/engineering-matrices" style="display: block; padding: 0.75rem 1rem; background: #ffffff; border: 1px solid #cbd5e1; border-radius: 6px; text-decoration: none; color: #1e3a8a; font-weight: 600;">📊 Engineering Matrices M1/M2/M3</a>
+    <a href="/en/competitors-timeline" style="display: block; padding: 0.75rem 1rem; background: #ffffff; border: 1px solid #cbd5e1; border-radius: 6px; text-decoration: none; color: #1e3a8a; font-weight: 600;">⏳ Timeline & Benchmarks</a>
+    <a href="/en/data" style="display: block; padding: 0.75rem 1rem; background: #ffffff; border: 1px solid #cbd5e1; border-radius: 6px; text-decoration: none; color: #1e3a8a; font-weight: 600;">🏛️ Data Hub & Audits</a>
+  </div>
+</section>
+
+
 ---
 title: "Open Datasets & Machine-Readable Downloads (Data & Downloads)"
 description: "GlobalLockSummary complete machine-readable lock dataset: download structured JSON, CSV, and plain text files covering global mechanical lock profiles, architectural hardware standards, engineering facts, and retrofit trees."

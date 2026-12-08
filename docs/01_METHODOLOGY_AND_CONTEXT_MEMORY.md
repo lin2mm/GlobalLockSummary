@@ -295,7 +295,7 @@ GlobalLockSummary/
 | **09** | 明确工业索引排序依据，增加显式声明横幅 | 显式增加「出海加装复杂度与工程暗坑深度递减律」深色横幅 | `content/pages/zh/indigenous-guides.md` |
 | **10** | 提炼全站全生命周期方法论，便于后续出海产品站点经验复用 | 沉淀完整出海智能锁 Retrofit 建站与工程实战方法论 | `docs/10_SMART_LOCK_RETROFIT_METHODOLOGY.md` |
 
-| **11** | 一键直接下载工作区沉淀文件 | 部署 `/assets/downloads/` 静态服务并在 Data Hub 提供点击直接下载 | `content/pages/zh/data-hub.md`, `assets/downloads/` |
+| **11** | 【已废止：被第 14 条取代】一键直接下载工作区沉淀文件 | [已废止] 依第 14 条内外绝对物理隔离红线要求，禁止前端挂载内部下载；工作区沉淀仅保留在 Git 仓库内部 | `content/pages/zh/data-hub.md`, `assets/downloads/` |
 | **12** | 增加 Nuki-Like 智能锁专利规避与出海 FTO 设计指南 | 建立专属导航菜单「专利规避 (Patent FTO)」与详尽规避技术路径 | `content/pages/zh/patent-avoidance.html`, `content/site.json` |
 | **13** | 方法论扩充海外合规清单（GDPR / CCPA / SASO / FTO） | 在方法论中增补《第六章：海外多国家合规与数据安全合规清单》 | `docs/10_SMART_LOCK_RETROFIT_METHODOLOGY.md` |
 
@@ -425,3 +425,4 @@ GlobalLockSummary/
 3. **Clean Pretty URL Standard Across Static Output**:
    - All internal navigation anchors, sitemap.xml `<loc>`, canonical links, hreflang alternates, and llms.txt references strictly omit `.html` extension (aligning with Cloudflare Pages 308 redirect normalization rules).
    - Machine-readable JSON mirrors are backed up at `/data/pages/euro-locks-overview.zh.json` and `.en.json`.
+| **62** | 第五轮工程研发与数据真实性严密准则 (K11 Rigor Rules) (K11 Rigor Rules) | 1. **全仓检索铁律**：声明“缺失/没有记录”之前，必须全仓搜索并列出搜过的文件路径与具体命令；<br>2. **统一来源登记准则**：来源登记以全仓综合记录为准（`gallery.json`, `image_sources.json`, `photo_manifest.csv`, `provenance_map.json`），严禁只查阅单一文件；<br>3. **多通道联网判别规范**：不得仅因单个工具（如 curl）失败就轻率断言“不能联网”，必须逐一测试平台代理、连接器、node fetch、curl 与包管理器通道；<br>4. **配色审查与量化计算准则**：修改配色之前必须先执行全站颜色盘点；报告中的一切对比度数值必须由 Python/Node 脚本实际计算并输出终端原文，严禁口算或估计；<br>5. **物理真实性第一**：自绘或示意图必须带有“示意·待核”水印且严禁冒充申报或实物图；无物理实测来源的参数统一标注“工程假设”或“未获取”。 | `docs/01_METHODOLOGY_AND_CONTEXT_MEMORY.md`, `docs/IMAGE_ACQUISITION_METHOD.md`, `docs/COLOR_AUDIT.md` |

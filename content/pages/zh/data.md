@@ -1,3 +1,16 @@
+
+<section class="tools-quick-access" style="margin: 2.5rem 0; padding: 1.5rem; background: var(--bg-surface-alt, #f8fafc); border: 1px solid var(--border-subtle, #e2e8f0); border-radius: 8px;">
+  <h2 style="font-size: 1.25rem; margin-top: 0; color: #0f172a;">🛠️ 全局工程工具直达 (Engineering Tools)</h2>
+  <p style="font-size: 0.9rem; color: #475569; margin-bottom: 1rem;">一键直达核心数据模型、工程图谱、矩阵规范与底层审计台账：</p>
+  <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem;">
+    <a href="/zh/knowledge-map" style="display: block; padding: 0.75rem 1rem; background: #ffffff; border: 1px solid #cbd5e1; border-radius: 6px; text-decoration: none; color: #1e3a8a; font-weight: 600;">🗺️ 工程知识图谱 (Knowledge Map)</a>
+    <a href="/zh/engineering-matrices" style="display: block; padding: 0.75rem 1rem; background: #ffffff; border: 1px solid #cbd5e1; border-radius: 6px; text-decoration: none; color: #1e3a8a; font-weight: 600;">📊 工程矩阵 M1/M2/M3 (Matrices)</a>
+    <a href="/zh/competitors-timeline" style="display: block; padding: 0.75rem 1rem; background: #ffffff; border: 1px solid #cbd5e1; border-radius: 6px; text-decoration: none; color: #1e3a8a; font-weight: 600;">⏳ 竞品总览与时间线 (Timeline)</a>
+    <a href="/zh/data" style="display: block; padding: 0.75rem 1rem; background: #ffffff; border: 1px solid #cbd5e1; border-radius: 6px; text-decoration: none; color: #1e3a8a; font-weight: 600;">🏛️ 数据中心与质量审计 (Data Hub)</a>
+  </div>
+</section>
+
+
 ---
 title: "开放数据与机器可读文件下载 (Data & Downloads)"
 description: "GlobalLockSummary 全球机械门锁开放知识库全量机器可读数据集：提供 JSON、CSV 与纯文本格式文件下载，涵盖锁族几何图鉴、国际门窗五金标准、事实参数卡与后装改装索引树。"

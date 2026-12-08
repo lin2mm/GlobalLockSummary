@@ -399,3 +399,42 @@ lang: "en"
   </tbody>
 </table>
 </div>
+
+## Retrofit Smart Lock Generational Evolution & Architecture (K9)
+
+Building upon the 2022 Tedee benchmark comparison (Tedee PRO / Nuki 3.0 / Danalock V3 / Yale Linus), this repository tracks the mechanical coupling, powertrain reduction, rated torque, and sensor evolution across mainstream retrofit smart locks from 2022 to 2026.
+
+### 1. Brand Generational Evolution & Specifications
+
+| Brand & Model | Generation | Mechanical Coupling | Form Factor | Rated / Peak Torque | Gearbox Powertrain | Noise (1m) | Power Supply | Cylinder Compatibility | Provenance Rating |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **Nuki Smart Lock 3.0** | Gen 3 | Key encapsulation adapter | 110×60×60 mm | ~1.2 N·m | Multi-stage plastic reduction | ~58 dB(A) | 4×AA / Battery Pack | Euro dual-clutch cylinder | Vendor Claim / Reviews |
+| **Nuki Smart Lock 4.0 Pro** | Gen 4 | Key adapter / Matter enabled | 110×60×60 mm | ~1.2 N·m | Acoustic-optimized gearbox | ~54 dB(A) | Integrated rechargeable pack | Euro + Round cylinders | Official Spec / Reviews |
+| **Nuki Smart Lock Ultra** | Gen 5 (Flagship) | **Semi-replacement** (Brushless cylinder) | 30% diameter reduction | High torque rated (Pending) | Brushless planetary gear | < 50 dB(A) | Built-in Li-ion (USB-C) | Dedicated proprietary cylinder | Vendor Announcement (Pending) |
+| **Tedee PRO** | Pro Gen | CNC aluminum compact knob | 45×55 mm dia | 2.0 N·m (Claimed) / 1.2~1.5 (Blog) | All-metal planetary reducer | < 45 dB(A) | Built-in rechargeable Li-ion | Euro dedicated short cylinder | Blog Test / Vendor Claim |
+| **Tedee GO / GO2** | Entry Gen | ABS quick clamp on key | 57×63×67 mm | 1.6 N·m (Claimed) | Hybrid composite gearbox | ~52 dB(A) | 3×CR122 (Replaceable) | Euro dual-clutch key | Official Spec / Pending |
+| **SwitchBot Lock Pro** | Pro Gen | Universal multi-knob clamp | 120×59×84 mm | Unacquired (Retailer 20kgf·cm pending) | Dual-stage high-torque gears | ~50 dB(A) | 4×AA or Dual Pack | Tailpiece, Euro key, Round | Official Spec / Retailer Pending |
+| **Yale Linus Smart Lock L2** | Gen 2 | Auto-clamping key/turn clamp | 282×52×28 mm | High torque rated (Pending) | All-metal 2-stage gearset | < 50 dB(A) | Dedicated rechargeable pack | Euro / Scandinavian profiles | Official Spec / Weight variance |
+| **Level Bolt** | Bolt Gen | **Concealed In-Door** replacement | Fully hidden in bore hole | Unacquired (ANSI Deadbolt) | Micro geared motor | Near-silent | 1×CR2 in bolt core | Standard ANSI bore only | Vendor Spec / Unacquired |
+
+---
+
+### 2. Retrofit Architecture Classification
+
+To prevent comparing apples to oranges, retrofit systems are classified into three distinct physical architectures:
+
+| Architecture | Representative Models | Engineering Characteristics |
+| :--- | :--- | :--- |
+| **Pure Non-Invasive Retrofit** | SwitchBot Lock Pro, Tedee GO, August Wi-Fi, Yale Linus L2 | Preserves existing cylinder intact; mounts over interior key/knob, 100% rental friendly |
+| **Semi-Replacement with Cylinder** | Nuki Smart Lock Ultra, Tedee PRO, Danalock V3 (modular) | Replaces interior cylinder half with proprietary precision shaft; ultra-compact (45mm dia) |
+| **Concealed In-Door Deadbolt** | Level Bolt | Drive train fits entirely inside door borehole; invisible from outside, standard ANSI bore only |
+
+---
+
+### 3. Engineering Takeaways & Physical Limits
+
+| Engineering Domain | Physical Boundary & Trade-offs | Design Recommendations |
+| :--- | :--- | :--- |
+| **Volume vs. Torque** | Key clamp requires rotation clearance (R ≥ 28mm), keeping body diameter > 55mm | Dedicated short cylinders allow reducing radius below 18mm for compact design |
+| **Gear Ratio & Acoustics** | High-speed motors (>6000 RPM) with plastic gears wear and whine (>55 dB) | Precision metal planetary reducers cost 3× more but ensure longevity and quietness |
+| **Door State Sensing** | Single Hall or internal gyros cannot eliminate false lockout anomalies | Rigorous solutions pair an external frame magnet with an internal angle encoder |

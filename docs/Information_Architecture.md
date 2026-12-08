@@ -1,19 +1,22 @@
-# GlobalLockSummary 信息架构与导航映射规范 (Information Architecture)
+# GlobalLockSummary 网站信息架构规范 (Information Architecture)
 
-> **三大核心概念严密隔离原则：**
-> 1. **公开站点地图 (Public Website Sitemap)：** 真实暴露给最终用户与搜索引擎的 URL 集合。
-> 2. **用户任务旅程 (User Journey)：** 引导非专业用户完成从“认锁”到“量测”再到“改装评估”的任务快捷入口。
-> 3. **内部知识索引树 (Internal Knowledge Index)：** 工程底层对结构化机械参数、BOM 与证据链的存储目录结构。
+**版本号：** v2.1-Public  
+**覆盖范围：** 六大顶层导航栏目、七步工程研发闭环、全站数据图谱与底层质量审计台账。
 
 ---
 
-## 1. 六大主导航与七步工程工序精确映射表
+## 1. 顶层导航栏目映射逻辑
 
-| 顶部主导航 (User Entry Point) | 对应工程工序 (Engineering Workflow) | 职责定位与核心承接路径 |
-| :--- | :--- | :--- |
-| **Design Path (设计路径)** | Step 0 ~ Step 6 (研发全闭环) | `/zh/design-guide`<br>指导工程师把握力矩支点、离合保护、租客无损与 7 步闭环路线 |
-| **Competitors (竞品横评)** | Step 0 (竞品标杆研究) | `/zh/competitors`<br>8 品牌 12 款主流智能锁方案参数、扭矩、安装透视对比 |
-| **Lock Catalog (锁型图库)** | Step 1 ~ Step 2 (识别与量测) | `/zh/locks` 及 `/zh/locks/table`<br>75 款门锁实态卡片、17 大锁族尺寸公差、Backset/PZ 快速过滤 |
-| **Field Issues (现场实录)** | Step 1 ~ Step 6 (排查与避坑) | `/zh/field-issues`<br>41 个一线工单实录，门扇下沉、胶条膨胀与偏心卡死防坑排查 |
-| **Sources & Data (数据中心)** | Step 0 ~ Step 6 (证据与底表) | `/zh/data-hub`<br>四级来源可信度体系、全站机器可读 JSON/CSV 数据底表镜像 |
-| **Adapters (转接机构)** | Step 1 ~ Step 6 (物理改装实现) | `/zh/adapters`<br>12 款主流免打孔转接件 BOM、装配公差与候选制造工艺分析 |
+| 导航标签 (Zh / En) | 对应 URL | 核心职能 | 阶段映射 | 最短点击深度 |
+| :--- | :--- | :--- | :--- | :---: |
+| **锁型图鉴 / Locks** | `/zh/catalog` | 75 款门锁卡片展示与多维度筛选 | 阶段 1 · 认我的锁 | **1** |
+| **选型向导 / Wizard** | `/zh/wizard` | 决策树交互识别、21,952 条路径遍历 | 阶段 1 · 认我的锁 | **1** |
+| **后装转接 / Adapters**| `/zh/adapters` | 12 款机械转接套件、BOM 表与配合公差 | 阶段 3 · 转接件设计 | **1** |
+| **竞品研究 / Competitors**| `/zh/competitors` | 12 款主流竞品代际演进与架构分类 | 阶段 0 · 看竞品 | **1** |
+| **数据中心 / Data Hub** | `/zh/data` | 工程矩阵 M1/M2/M3、知识图谱与质量台账 | 全生命周期支撑 | **1** |
+| **安装实录 / Installation**| `/zh/installation-cases` | 41 项实态工单与施工避坑指引 | 阶段 5/6 · 装机测试 | **1** |
+
+---
+
+## 2. 公开页面拓扑与最大点击深度规范
+所有新增工程页面（`/zh/site-architecture`, `/zh/data-quality`, `/zh/engineering-matrices`, `/zh/knowledge-map`）均挂载于首页“工程工具直达”区块及数据中心页，确保全站任何详情页自首页点击深度严密控制在 **≤ 3 次** 以内。
