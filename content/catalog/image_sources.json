@@ -2084,12 +2084,15 @@
     "product": "Nuki 3 Front",
     "file": "assets/competitors/photos/nuki-3-front.jpg",
     "type": "第三方实物图",
-    "source_url": "https://ebay.com/itm/204216221925",
+    "source_url": "https://www.wplusm.de/en/product/nuki-electronic-locking-system-smart-lock-3.0-9405/",
     "source_page": "https://ebay.com/itm/204216221925",
-    "author": "Nuki Home Solutions GmbH / eBay Seller",
-    "license": "未核实",
+    "author": "W+M (Nuki 授权分销商)",
+    "license": "Distributor Product Packshot",
     "retrieved_date": "2026-12-08",
-    "note": "站内技术图解/示意留存登记"
+    "note": "Nuki 授权分销商高清白底产品包装/实物展示图 (800x600)，替换早期 eBay 卖家刊登",
+    "source_name": "W+M (Nuki 欧洲官方授权分销商)",
+    "license_status": "distributor",
+    "confidence": "B"
   },
   {
     "id": "nuki-4-pro-front",
