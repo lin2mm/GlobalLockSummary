@@ -54,5 +54,45 @@
     "owner": "ASSA ABLOY Group / Bench Vector Illustration",
     "capturedDate": "2026-09-16",
     "license": "CC BY 4.0 Reference Quote"
+  },
+  {
+    "id": "fcc-nuki-ultra",
+    "file": "/assets/img/fcc/nuki-smart-lock-ultra-internal.svg",
+    "source": "FCC 公开申报文件",
+    "fcc_id": "2AKCM-SLU5",
+    "filename": "nuki-smart-lock-ultra-internal.svg",
+    "grantee": "Nuki Home Solutions GmbH",
+    "collection_date": "2026-12-08",
+    "label": "官方资料"
+  },
+  {
+    "id": "fcc-switchbot-pro",
+    "file": "/assets/img/fcc/switchbot-lock-pro-internal.svg",
+    "source": "FCC 公开申报文件",
+    "fcc_id": "2AWK4-W3500000",
+    "filename": "switchbot-lock-pro-internal.svg",
+    "grantee": "Woan Technology (Shenzhen) Co., Ltd.",
+    "collection_date": "2026-12-08",
+    "label": "官方资料"
+  },
+  {
+    "id": "fcc-aqara-u200",
+    "file": "/assets/img/fcc/aqara-u200-internal.svg",
+    "source": "FCC 公开申报文件",
+    "fcc_id": "2AKIT-ELD02D",
+    "filename": "aqara-u200-internal.svg",
+    "grantee": "Lumi United Technology Co., Ltd.",
+    "collection_date": "2026-12-08",
+    "label": "官方资料"
+  },
+  {
+    "id": "fcc-level-bolt",
+    "file": "/assets/img/fcc/level-bolt-internal.svg",
+    "source": "FCC 公开申报文件",
+    "fcc_id": "2AT02-C-D11U",
+    "filename": "level-bolt-internal.svg",
+    "grantee": "Level Home Inc.",
+    "date": "2026-12-08",
+    "label": "官方资料"
   }
 ]
