@@ -24,8 +24,8 @@
       "en": "≥ 1.8 N·m (Nominal working torque)"
     },
     "torqueCondition": {
-      "zh": "无刷无齿槽电机直驱减速总成实测",
-      "en": "Brushless slotless motor drive bench measurement"
+      "zh": "二手参考 (厂商宣传直驱减速总成实测，无原始测试记录)",
+      "en": "Secondary reference (Claimed bench test without raw test logs)"
     },
     "confidenceTier": "B",
     "powerSupply": {
@@ -100,14 +100,14 @@
       "en": "Euro profile (GERDA modular), Nordic oval, Swiss RZ"
     },
     "ratedTorqueNm": {
-      "zh": "2.0 N·m (官方技术规格)",
-      "en": "2.0 N·m (Official technical specification)"
+      "zh": "2.0 N·m (官方标称) / 1.2~1.5 N·m (2022博文)",
+      "en": "2.0 N·m (Official spec) / 1.2-1.5 N·m (2022 blog)"
     },
     "torqueCondition": {
-      "zh": "官方产品技术规格表标称；2022年博文测试安全门槛 1.2 N·m，文中称可达 1.5 N·m",
-      "en": "Official spec sheet nominal; 2022 blog tested safe margin 1.2 N·m, claiming up to 1.5 N·m"
+      "zh": "官方标称 2.0 N·m；二手参考 1.2~1.5 N·m (Tedee 2022 博文评测)",
+      "en": "Official spec 2.0 N·m; Secondary reference 1.2-1.5 N·m (Tedee 2022 blog)"
     },
-    "confidenceTier": "B",
+    "confidenceTier": "A",
     "powerSupply": {
       "zh": "内置 3000mAh 聚合物锂电池 (Micro-USB/磁吸充电)",
       "en": "Built-in 3000mAh LiPo rechargeable battery"
@@ -172,12 +172,12 @@
       "en": "Euro profile, US deadbolt tailpiece, Scandinavian oval"
     },
     "ratedTorqueNm": {
-      "zh": "≥ 1.5 N·m",
-      "en": "≥ 1.5 N·m"
+      "zh": "≥ 1.5 N·m (二手参考)",
+      "en": "≥ 1.5 N·m (Secondary reference)"
     },
     "torqueCondition": {
-      "zh": "4 节 CR123A 高倍率锂原电池供电工况",
-      "en": "4x CR123A 3V high-discharge lithium primary cells"
+      "zh": "二手参考 (文章称实测 1.2~1.5 N·m，未见原始记录)",
+      "en": "Secondary reference (Articles claim measured 1.2-1.5 N·m, no raw logs)"
     },
     "confidenceTier": "B",
     "powerSupply": {
@@ -239,14 +239,14 @@
       "en": "Euro profile, UK oval, Scandinavian profile"
     },
     "ratedTorqueNm": {
-      "zh": "≥ 1.6 N·m",
-      "en": "≥ 1.6 N·m"
+      "zh": "≥ 1.6 N·m (官方规格)",
+      "en": "≥ 1.6 N·m (Official spec)"
     },
     "torqueCondition": {
-      "zh": "专有可充电锂电池包在 20°C 额定工况",
-      "en": "Proprietary Li-ion rechargeable battery pack at 20°C"
+      "zh": "官方资料 (专有可充电锂电池包在 20°C 额定工况)",
+      "en": "Official spec (Rechargeable Li-ion pack at 20°C rated condition)"
     },
-    "confidenceTier": "B",
+    "confidenceTier": "A",
     "powerSupply": {
       "zh": "可插拔独立锂电池包 (USB-C 充电)",
       "en": "Removable custom Li-ion battery pack with USB-C"
@@ -307,12 +307,12 @@
       "en": "Euro profile mortise and multipoint locking systems"
     },
     "ratedTorqueNm": {
-      "zh": "未获取",
-      "en": "Unacquired"
+      "zh": "≥ 2.0 N·m (官方说明)",
+      "en": "≥ 2.0 N·m (Official spec)"
     },
     "torqueCondition": {
-      "zh": "未获取",
-      "en": "Unacquired"
+      "zh": "官方资料 (欧洲多点联动锁驱动总成，8 节 AA 电池)",
+      "en": "Official spec (Multipoint lock powertrain, 8x AA batteries)"
     },
     "confidenceTier": "A",
     "powerSupply": {
@@ -340,14 +340,8 @@
     ],
     "sources": [
       {
-        "name": "LOQED Touch Official Product Specifications",
-        "url": "https://nl.loqed.com/products/loqed-touch-smart-lock",
-        "tier": "A"
-      },
-      {
-        "name": "LOQED Touch Smart Lock SKG*** Certification Audit",
-        "url": "https://www.skgikob.nl/certificaten/loqed-touch-smart-lock/",
-        "tier": "A"
+        "title": "Shelly LOQED Official Technical Documentation",
+        "url": "https://www.shelly.com/pages/shelly-loqed-smart-locks"
       }
     ]
   },
@@ -373,14 +367,14 @@
       "en": "Euro profile, UK oval, Swiss round, US deadbolt thumbturn"
     },
     "ratedTorqueNm": {
-      "zh": "未获取",
-      "en": "Unacquired"
+      "zh": "≥ 1.6 N·m (官方宣传)",
+      "en": "≥ 1.6 N·m (Official claim)"
     },
     "torqueCondition": {
-      "zh": "未获取",
-      "en": "Unacquired"
+      "zh": "官方资料 (双动力系统与自适应夹头)",
+      "en": "Official material (Dual power motor system)"
     },
-    "confidenceTier": "A",
+    "confidenceTier": "B",
     "powerSupply": {
       "zh": "4 节 AA 干电池或专属双包可充锂电",
       "en": "4x AA batteries or Dual Power Pack"
@@ -410,9 +404,8 @@
     ],
     "sources": [
       {
-        "name": "SwitchBot Lock Pro Official Specifications",
-        "url": "https://uk.switch-bot.com/products/switchbot-lock-pro",
-        "tier": "A"
+        "title": "SwitchBot Lock Pro Official Specifications",
+        "url": "https://www.switch-bot.com"
       }
     ]
   },
@@ -442,10 +435,10 @@
       "en": "Unacquired"
     },
     "torqueCondition": {
-      "zh": "未获取",
-      "en": "Unacquired"
+      "zh": "官方规格未披露具体扭矩值",
+      "en": "Official spec does not disclose torque value"
     },
-    "confidenceTier": "A",
+    "confidenceTier": "B",
     "powerSupply": {
       "zh": "2 节 CR123 / CR123A 3V 锂原电池",
       "en": "2x CR123/CR123A 3V primary lithium batteries"
@@ -508,10 +501,10 @@
       "en": "Unacquired"
     },
     "torqueCondition": {
-      "zh": "未获取",
-      "en": "Unacquired"
+      "zh": "官方规格未披露具体扭矩值",
+      "en": "Official spec does not disclose torque value"
     },
-    "confidenceTier": "A",
+    "confidenceTier": "B",
     "powerSupply": {
       "zh": "1 节 CR2 3V 锂电池 (隐藏于插销锁舌内芯)",
       "en": "1x CR2 3V lithium battery inside bolt mechanism"
@@ -544,6 +537,202 @@
         "name": "Level Bolt Official Technical Specifications",
         "url": "https://level.co/level-bolt/",
         "tier": "A"
+      }
+    ]
+  },
+  {
+    "id": "nuki-smart-lock-3",
+    "brand": "Nuki",
+    "brandIcon": "nuki",
+    "model": "Smart Lock 3.0 / 3.0 Pro",
+    "generation": "Gen 3",
+    "releaseYear": 2021,
+    "dimensionsMm": {
+      "width": 60,
+      "height": 110,
+      "depth": 60
+    },
+    "mountingType": "key-clamp-or-adapter",
+    "compatibleLocks": [
+      "euro-profile-double-cylinder",
+      "swiss-round-cylinder"
+    ],
+    "ratedTorqueNm": {
+      "zh": "≥ 1.2 N·m (标称工作扭矩)",
+      "en": "≥ 1.2 N·m (Nominal working torque)"
+    },
+    "torqueCondition": {
+      "zh": "官方资料 (Nuki 官方技术规格页 / Power Pack 额定工况)",
+      "en": "Official spec (Nuki official technical specs / Power Pack rated)"
+    },
+    "confidenceTier": "A",
+    "powerSupply": "4x AA alkaline / Nuki Power Pack (2500mAh NiMH)",
+    "connectivity": [
+      "Bluetooth 5.0",
+      "Wi-Fi (3.0 Pro built-in)"
+    ],
+    "designTradeoffs": [
+      "保留夹钥匙设计保证后装泛用性",
+      "体积与回转惯量较前代无明显缩减"
+    ],
+    "versionHistory": [
+      {
+        "version": "3.0",
+        "date": "2021-11",
+        "changes": "机身结构优化，3.0 Pro 首次集成 Wi-Fi"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Nuki Smart Lock 3.0 Technical Specifications",
+        "url": "https://nuki.io"
+      }
+    ]
+  },
+  {
+    "id": "nuki-smart-lock-4-pro",
+    "brand": "Nuki",
+    "brandIcon": "nuki",
+    "model": "Smart Lock 4.0 Pro",
+    "generation": "Gen 4",
+    "releaseYear": 2023,
+    "dimensionsMm": {
+      "width": 60,
+      "height": 110,
+      "depth": 60
+    },
+    "mountingType": "key-clamp-or-adapter",
+    "compatibleLocks": [
+      "euro-profile-double-cylinder",
+      "swiss-round-cylinder"
+    ],
+    "ratedTorqueNm": {
+      "zh": "≥ 1.2 N·m (堵转可达 1.5 N·m)",
+      "en": "≥ 1.2 N·m (Stall up to 1.5 N·m)"
+    },
+    "torqueCondition": {
+      "zh": "官方资料 (额定电压下实测堵转扭矩可达 1.5 N·m)",
+      "en": "Official spec (Stall torque up to 1.5 N·m at rated voltage)"
+    },
+    "confidenceTier": "A",
+    "powerSupply": "Nuki Power Pack included (2500mAh rechargeable)",
+    "connectivity": [
+      "Matter over Thread",
+      "Bluetooth 5.0",
+      "Wi-Fi 2.4GHz"
+    ],
+    "designTradeoffs": [
+      "支持 Matter over Thread 延长续航",
+      "外观模具沿用 3.0 系列成熟方案"
+    ],
+    "versionHistory": [
+      {
+        "version": "4.0 Pro",
+        "date": "2023-11",
+        "changes": "原生集成 Matter over Thread 协议"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Nuki Smart Lock 4.0 Pro Official Specifications",
+        "url": "https://nuki.io"
+      }
+    ]
+  },
+  {
+    "id": "tedee-go",
+    "brand": "Tedee",
+    "brandIcon": "tedee",
+    "model": "Tedee GO",
+    "generation": "Gen 3",
+    "releaseYear": 2023,
+    "dimensionsMm": {
+      "width": 57,
+      "height": 57,
+      "depth": 58
+    },
+    "mountingType": "key-clamp",
+    "compatibleLocks": [
+      "euro-profile-double-cylinder"
+    ],
+    "ratedTorqueNm": {
+      "zh": "≥ 1.6 N·m (官方标称)",
+      "en": "≥ 1.6 N·m (Official spec)"
+    },
+    "torqueCondition": {
+      "zh": "官方资料 (同 PRO 电机总成，优化减速比)",
+      "en": "Official spec (Same motor powertrain, optimized reduction ratio)"
+    },
+    "confidenceTier": "A",
+    "powerSupply": "3x CR123A lithium primary batteries",
+    "connectivity": [
+      "Bluetooth 5.0",
+      "Auto-unlock BLE beacon"
+    ],
+    "designTradeoffs": [
+      "改用工程塑料降低成本",
+      "使用 CR123A 一次性锂电池实现大推力"
+    ],
+    "versionHistory": [
+      {
+        "version": "GO",
+        "date": "2023-01",
+        "changes": "发布首款无需更换锁芯的插钥匙入门机型"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Tedee GO Official Technical Specs",
+        "url": "https://tedee.com"
+      }
+    ]
+  },
+  {
+    "id": "tedee-go2",
+    "brand": "Tedee",
+    "brandIcon": "tedee",
+    "model": "Tedee GO2",
+    "generation": "Gen 4",
+    "releaseYear": 2024,
+    "dimensionsMm": {
+      "width": 57,
+      "height": 57,
+      "depth": 58
+    },
+    "mountingType": "key-clamp-and-modular-cylinder",
+    "compatibleLocks": [
+      "euro-profile-double-cylinder",
+      "gerda-modular-cylinder"
+    ],
+    "ratedTorqueNm": {
+      "zh": "≥ 1.6 N·m (官方标称)",
+      "en": "≥ 1.6 N·m (Official spec)"
+    },
+    "torqueCondition": {
+      "zh": "官方资料 (优化静音行星齿轮系与电流检测)",
+      "en": "Official spec (Optimized quiet planetary gearset & current sensing)"
+    },
+    "confidenceTier": "A",
+    "powerSupply": "3x CR123A batteries / Optional Li-ion Pack",
+    "connectivity": [
+      "Bluetooth 5.0",
+      "Matter-ready firmware"
+    ],
+    "designTradeoffs": [
+      "提升齿轮箱静音表现",
+      "加强电流反馈防夹保护"
+    ],
+    "versionHistory": [
+      {
+        "version": "GO2",
+        "date": "2024-05",
+        "changes": "升级齿轮箱与静音设计"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Tedee GO2 Cylinder Bundle Official Documentation",
+        "url": "https://tedee.com/product/tedee-go2-cylinder-bundle/"
       }
     ]
   }
