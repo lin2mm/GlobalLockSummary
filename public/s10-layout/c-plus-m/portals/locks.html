@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex,nofollow" />
+  <title>S10-M: 行业数据库入口模块线框图</title>
+  <link rel="stylesheet" href="../wireframe.css" />
+</head>
+<body>
+  <!-- 模块 M01: 顶部全局导航 (共用) -->
+  <header class="wf-header">
+    <div class="container wf-nav-wrap">
+      <a class="wf-logo" href="../index.html">[平台标志: 全球机械门锁开放工程平台]</a>
+      <div class="wf-nav-sections">
+        <ul class="wf-main-nav">
+          <li><a href="identify.html">现场作业</a></li>
+          <li><a href="design-guide.html">产品研发</a></li>
+          <li><a href="locks.html" class="is-active">行业数据库</a></li>
+        </ul>
+        <ul class="wf-sub-nav">
+          <li><a href="/zh/locks/index.html">全球数据库</a></li>
+          <li><a href="/zh/competitors.html">竞品</a></li>
+          <li><a href="/zh/adapters.html">资源</a></li>
+          <li><a href="/zh/search.html">搜索</a></li>
+        </ul>
+      </div>
+    </div>
+  </header>
+
+  <div class="wf-banner">
+    [架构线框图演示: 行业数据库入口 portals/locks.html · 组织地区/锁族/品牌/型号/标准/数据来源]
+  </div>
+
+  <main class="container" style="padding-top: 1.5rem;">
+    <!-- 模块 I01: 数据库页首说明与你将获得 -->
+    <section class="wf-module">
+      <div class="wf-module-header">
+        <span class="wf-module-id">I01</span>
+        <span class="wf-module-name">数据库页首说明与你将获得 (Header Purpose & Benefits)</span>
+      </div>
+      <div class="wf-module-duty">职责：说明全球锁族数据库定位，提供板块标准档案、关键公差与加装方案。</div>
+      <div class="wf-module-meta">内容来源: build.mjs 第 2050-2060 行 · 数据来源: 无</div>
+      <div class="wf-module-action">下一步动作: 查看行业层级检索路径 → 目标: #industry-taxonomy</div>
+    </section>
+
+    <!-- 模块 I02: 行业层级检索路径总览 -->
+    <section class="wf-module" id="industry-taxonomy">
+      <div class="wf-module-header">
+        <span class="wf-module-id">I02</span>
+        <span class="wf-module-name">行业层级检索路径 (Industry Research Taxonomy Flow)</span>
+      </div>
+      <div class="wf-module-duty">职责：呈现自顶向下的层级导航路径（地区 → 锁族 → 品牌与型号 → 标准 → 来源）。</div>
+      <div class="wf-module-meta">内容来源: content/pages/zh/index.md 第 155-180 行 · 数据来源: 无</div>
+      <div class="wf-grid-5" style="margin-top: 0.5rem;">
+        <div class="wf-sub-box">
+          <div class="wf-sub-box-title">1. 地区资料</div>
+          <div class="wf-sub-box-desc">8 大工业地理板块</div>
+          <div class="wf-module-action"><a href="#regions-block">板块下钻 ↓</a></div>
+        </div>
+        <div class="wf-sub-box">
+          <div class="wf-sub-box-title">2. 锁族分类</div>
+          <div class="wf-sub-box-desc">17 个标准锁族</div>
+          <div class="wf-module-action"><a href="#families-block">锁族清单 ↓</a></div>
+        </div>
+        <div class="wf-sub-box">
+          <div class="wf-sub-box-title">3. 品牌与型号</div>
+          <div class="wf-sub-box-desc">75 条实态图库样本</div>
+          <div class="wf-module-action"><a href="/zh/locks/index.html">图库卡片 →</a></div>
+        </div>
+        <div class="wf-sub-box">
+          <div class="wf-sub-box-title">4. 工程规范</div>
+          <div class="wf-sub-box-desc">DIN/EN/ANSI 标准</div>
+          <div class="wf-module-action"><a href="/zh/standards/index.html">标准索引 →</a></div>
+        </div>
+        <div class="wf-sub-box">
+          <div class="wf-sub-box-title">5. 资料中心</div>
+          <div class="wf-sub-box-desc">数据导出与可信度</div>
+          <div class="wf-module-action"><a href="/zh/data.html">数据中心 →</a></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 模块 I03: 宏观数据源统计与口径说明 -->
+    <section class="wf-module">
+      <div class="wf-module-header">
+        <span class="wf-module-id">I03</span>
+        <span class="wf-module-name">宏观数据源统计与口径说明 (Macro Metrics & Provenance)</span>
+      </div>
+      <div class="wf-module-duty">职责：呈现对账结果（8 地理板块 / 17 已收录锁族 / 75 图库记录），阐明口径与收录边界。</div>
+      <div class="wf-module-meta">内容来源: content/pages/zh/index.md 第 225-247 行 · 数据来源: gallery.json, lock-families/</div>
+      <div class="wf-module-action">下一步动作: 导出完整 JSON / CSV 数据包 → 目标: /zh/data.html</div>
+    </section>
+
+    <!-- 模块 I04: 八大工业地理板块下钻导航 -->
+    <section class="wf-module" id="regions-block">
+      <div class="wf-module-header">
+        <span class="wf-module-id">I04</span>
+        <span class="wf-module-name">八大工业地理板块下钻导航 (Eight Regional Divisions)</span>
+      </div>
+      <div class="wf-module-duty">职责：聚合欧陆、北美、澳英、东南亚、拉美、日韩、海湾、非南亚等板块的基准锁型与详情。</div>
+      <div class="wf-module-meta">内容来源: content/pages/zh/index.md 第 250-360 行 · 数据来源: content/catalog/gallery.json</div>
+      <div class="wf-module-action">下一步动作: 查阅非欧区域扩展资料库 → 目标: /zh/extended-resources.html</div>
+    </section>
+
+    <!-- 模块 I05: 十七个机械锁族分类与速查表入口 -->
+    <section class="wf-module" id="families-block">
+      <div class="wf-module-header">
+        <span class="wf-module-id">I05</span>
+        <span class="wf-module-name">十七个机械锁族分类与参数速查 (17 Lock Families & Table View)</span>
+      </div>
+      <div class="wf-module-duty">职责：提供 16 个建筑门锁族与 1 个挂锁搭扣族的解剖结构、公差矩阵与速查表入口。</div>
+      <div class="wf-module-meta">内容来源: build.mjs 第 540-580 行 · 数据来源: content/catalog/lock-families/</div>
+      <div class="wf-module-action">下一步动作: 打开锁族参数速查矩阵 (Table View) → 目标: /zh/locks/table.html</div>
+    </section>
+
+    <!-- 模块 I06: 国际锁具标准条目与核心规范索引 -->
+    <section class="wf-module">
+      <div class="wf-module-header">
+        <span class="wf-module-id">I06</span>
+        <span class="wf-module-name">国际锁具标准索引 (International Lock Standards Index)</span>
+      </div>
+      <div class="wf-module-duty">职责：收录 DIN 18251、DIN 18252、EN 12209、ANSI A156 等 17 项国际/国家标准的工程条目。</div>
+      <div class="wf-module-meta">内容来源: content/standards.json · 数据来源: content/standards.json</div>
+      <div class="wf-module-action">下一步动作: 浏览标准总览与分类代码 → 目标: /zh/standards/index.html</div>
+    </section>
+
+    <!-- 模块 I07: 成熟竞品数据库交叉索引 (不重复正文) -->
+    <section class="wf-module">
+      <div class="wf-module-header">
+        <span class="wf-module-id">I07</span>
+        <span class="wf-module-name">成熟竞品方案交叉索引 (Competitor Cross-Reference)</span>
+      </div>
+      <div class="wf-module-duty">职责：竞品主内容归属产品入口步骤 0；此处仅提供交叉索引，避免正文重复。</div>
+      <div class="wf-module-meta">内容来源: content/pages/zh/competitors.md · 数据来源: content/catalog/smart-locks.json</div>
+      <div class="wf-module-action">下一步动作: 前往产品研发入口之竞品专区 → 目标: /zh/competitors.html</div>
+    </section>
+
+    <!-- 模块 I08: 数据来源体系与四档可信度规范 -->
+    <section class="wf-module">
+      <div class="wf-module-header">
+        <span class="wf-module-id">I08</span>
+        <span class="wf-module-name">数据来源规范与可信度分级 (Sources & Confidence Framework)</span>
+      </div>
+      <div class="wf-module-duty">职责：定义四档工程置信度分级（官方资料、台架实测、二手参考、工程假设）与溯源要求。</div>
+      <div class="wf-module-meta">内容来源: content/pages/zh/sources-confidence.md · 数据来源: 无</div>
+      <div class="wf-module-action">下一步动作: 查阅可信度分级规范与各页审计状态 → 目标: /zh/sources-confidence.html</div>
+    </section>
+
+    <!-- 模块 I09: 数据中心与机器可读资源导出 -->
+    <section class="wf-module">
+      <div class="wf-module-header">
+        <span class="wf-module-id">I09</span>
+        <span class="wf-module-name">数据中心与资源下载 (Data Hub & Machine-Readable Exports)</span>
+      </div>
+      <div class="wf-module-duty">职责：提供 catalog.json、catalog.csv、facts.csv、standards.csv 与 API 访问。</div>
+      <div class="wf-module-meta">内容来源: content/pages/zh/data.md · 数据来源: _site/data/</div>
+      <div class="wf-module-action">下一步动作: 进入数据中心下载全量数据包 → 目标: /zh/data.html</div>
+    </section>
+  </main>
+
+  <!-- 模块 M08: 全局页脚 (共用) -->
+  <footer class="wf-footer">
+    <div class="container wf-footer-content">
+      <div>
+        <div style="font-weight: 800;">[模块 M08: 全局通用页脚]</div>
+        <div style="font-size: 0.8rem; color: var(--wf-gray);">职责: 呈现全站核心导航复本与机器可读数据下载。</div>
+      </div>
+      <div>
+        <a href="../index.html">返回首页</a> · <a href="identify.html">现场作业入口</a> · <a href="design-guide.html">产品研发入口</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

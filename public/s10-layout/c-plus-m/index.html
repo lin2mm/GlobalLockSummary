@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex,nofollow" />
+  <title>S10-M: C+ 首页模块线框图</title>
+  <link rel="stylesheet" href="wireframe.css" />
+</head>
+<body>
+  <!-- 模块 M01: 顶部全局导航 -->
+  <header class="wf-header">
+    <div class="container wf-nav-wrap">
+      <a class="wf-logo" href="index.html">[平台标志: 全球机械门锁开放工程平台]</a>
+      <div class="wf-nav-sections">
+        <ul class="wf-main-nav">
+          <li><a href="portals/identify.html">现场作业</a></li>
+          <li><a href="portals/design-guide.html">产品研发</a></li>
+          <li><a href="portals/locks.html">行业数据库</a></li>
+        </ul>
+        <ul class="wf-sub-nav">
+          <li><a href="/zh/locks/index.html">全球数据库</a></li>
+          <li><a href="/zh/competitors.html">竞品</a></li>
+          <li><a href="/zh/adapters.html">资源</a></li>
+          <li><a href="/zh/search.html">搜索</a></li>
+          <li><a href="/zh/site-map.html">设计路径</a></li>
+          <li><a href="/zh/field-issues.html">现场实录</a></li>
+          <li><a href="/zh/sources-confidence.html">数据与来源</a></li>
+        </ul>
+      </div>
+    </div>
+  </header>
+
+  <div class="wf-banner">
+    [架构线框图演示: 首页 index.html · 模块清单与层级布局 · 无视觉样式与图片]
+  </div>
+
+  <main class="container" style="padding-top: 1.5rem;">
+    <!-- 模块 M00: 研发参考声明 (顶部合规条) -->
+    <section class="wf-module">
+      <div class="wf-module-header">
+        <span class="wf-module-id">M00</span>
+        <span class="wf-module-name">研发参考声明 (Engineering Disclaimer)</span>
+      </div>
+      <div class="wf-module-duty">职责：明确全站工程资料性质，非法律与开模保证，提示未经标注数值为假设或待核。</div>
+      <div class="wf-module-meta">内容来源: src/layout.mjs 第 110-115 行 · 数据来源: 无</div>
+      <div class="wf-module-action">下一步动作: 查阅免责细则与反馈入口 → 目标: /zh/sources-confidence.html#feedback</div>
+    </section>
+
+    <!-- 模块 M02: 平台定位语与核心分层 -->
+    <section class="wf-module">
+      <div class="wf-module-header">
+        <span class="wf-module-id">M02</span>
+        <span class="wf-module-name">平台定位语与核心分层 (Hero Positioning & Layers)</span>
+      </div>
+      <div class="wf-module-duty">职责：阐明平台定位、服务对象、提供内容与资料边界，建立访客第一认知。</div>
+      <div class="wf-module-meta">内容来源: content/pages/zh/index.md 第 6-13 行 · 数据来源: 无</div>
+      <div class="wf-module-action">下一步动作: 选择任务入口锚点跳转 → 目标: #portals</div>
+    </section>
+
+    <!-- 模块 M03: 全站搜索栏 -->
+    <section class="wf-module">
+      <div class="wf-module-header">
+        <span class="wf-module-id">M03</span>
+        <span class="wf-module-name">全站搜索栏 (Global Search Bar)</span>
+      </div>
+      <div class="wf-module-duty">职责：单行紧凑输入框，支持快速检索锁族代号、标准号、品牌或地区。</div>
+      <div class="wf-module-meta">内容来源: content/pages/zh/index.md 第 71-77 行 · 数据来源: _site/data/search-index.json</div>
+      <div class="wf-module-action">下一步动作: GET 提交搜索词并跳转 → 目标: /zh/search.html</div>
+    </section>
+
+    <!-- 首屏分界线标识 (桌面端 1280 首屏必须看到 M00, M01, M02, M03, M04) -->
+    <div class="wf-fold-marker">
+      ▼ 桌面端 (1280px) 首屏视口分界线 (M00 ~ M04 必须处于首屏可见区域)
+    </div>
+
+    <!-- 模块 M04: 三大角色入口分流卡 -->
+    <section class="wf-module" id="portals">
+      <div class="wf-module-header">
+        <span class="wf-module-id">M04</span>
+        <span class="wf-module-name">三大角色任务入口卡 (Three Role Portals)</span>
+      </div>
+      <div class="wf-module-duty">职责：核心路由枢纽，分流现场安装、产品研发与行业决策三类工作流，各附 3 核心要点。</div>
+      <div class="wf-module-meta">内容来源: content/pages/zh/index.md 第 24-64 行 · 数据来源: 无</div>
+      <div class="wf-grid-3" style="margin-top: 0.5rem;">
+        <div class="wf-sub-box">
+          <div class="wf-sub-box-title">入口 1: 门锁识别与安装人员</div>
+          <div class="wf-sub-box-desc">要点：缩小锁型范围、识别结构卡阻、关键测量尺寸。</div>
+          <div class="wf-module-action"><a href="portals/identify.html">进入现场作业入口 →</a></div>
+        </div>
+        <div class="wf-sub-box">
+          <div class="wf-sub-box-title">入口 2: 智能锁产品与机械工程师</div>
+          <div class="wf-sub-box-desc">要点：七步工程流程、成熟竞品拆解、公差矩阵与电机选型。</div>
+          <div class="wf-module-action"><a href="portals/design-guide.html">进入产品研发入口 →</a></div>
+        </div>
+        <div class="wf-sub-box">
+          <div class="wf-sub-box-title">入口 3: 技术研究与产品决策人员</div>
+          <div class="wf-sub-box-desc">要点：8 大板块锁型档案、全球分布图谱、标准条款索引。</div>
+          <div class="wf-module-action"><a href="portals/locks.html">进入行业数据库入口 →</a></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 首屏分界线标识 (手机端 360px 视口分界线) -->
+    <div class="wf-fold-marker">
+      ▼ 手机端 (360px) 首屏视口分界线 (M00 ~ M03 必须可见，M04 首卡部分露头导流)
+    </div>
+
+    <!-- 模块 M05: 全球机械锁数据库总览与共享底座 -->
+    <section class="wf-module">
+      <div class="wf-module-header">
+        <span class="wf-module-id">M05</span>
+        <span class="wf-module-name">全球机械锁数据库总览 (Global Lock Database Overview)</span>
+      </div>
+      <div class="wf-module-duty">职责：呈现共享底座宏观指标（地理板块、已收录锁族、图库记录），引导探索完整数据库。</div>
+      <div class="wf-module-meta">内容来源: content/pages/zh/index.md 第 225-247 行 · 数据来源: gallery.json, lock-families/</div>
+      <div class="wf-module-action">下一步动作: 进入全球机械锁图库与速查表 → 目标: /zh/locks/index.html</div>
+    </section>
+
+    <!-- 模块 M06: 反馈入口与勘误说明 -->
+    <section class="wf-module">
+      <div class="wf-module-header">
+        <span class="wf-module-id">M06</span>
+        <span class="wf-module-name">反馈入口与勘误说明 (Feedback Widget & Guidelines)</span>
+      </div>
+      <div class="wf-module-duty">职责：免登录快速提交现场尺寸偏差、图纸修正或实测数据反馈。</div>
+      <div class="wf-module-meta">内容来源: src/layout.mjs 第 66-105 行 · 数据来源: 无</div>
+      <div class="wf-module-action">下一步动作: 唤起站内反馈表单或复制邮件 → 目标: #feedback</div>
+    </section>
+
+    <!-- 模块 M07: 许可说明与版权边界 -->
+    <section class="wf-module">
+      <div class="wf-module-header">
+        <span class="wf-module-id">M07</span>
+        <span class="wf-module-name">知识共享许可与版权边界 (CC License & Provenance Terms)</span>
+      </div>
+      <div class="wf-module-duty">职责：声明 CC BY 4.0 开放许可范围与第三方专利/标准非授权声明。</div>
+      <div class="wf-module-meta">内容来源: content/site.json · 数据来源: 无</div>
+      <div class="wf-module-action">下一步动作: 查阅来源与许可声明规范 → 目标: /zh/sources-confidence.html</div>
+    </section>
+  </main>
+
+  <!-- 模块 M08: 全局页脚 -->
+  <footer class="wf-footer">
+    <div class="container wf-footer-content">
+      <div>
+        <div style="font-weight: 800;">[模块 M08: 全局通用页脚]</div>
+        <div style="font-size: 0.8rem; color: var(--wf-gray);">职责: 呈现全站核心导航复本、机器可读数据下载与合规归属。</div>
+        <div class="wf-module-meta">内容来源: src/layout.mjs 第 190-213 行</div>
+      </div>
+      <div>
+        <a href="/zh/data.html">数据中心与下载 (Data Hub)</a> · <a href="/zh/site-map.html">设计路径全景</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

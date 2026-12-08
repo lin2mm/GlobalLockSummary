@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex,nofollow" />
+  <title>S10-M: 现场识别入口模块线框图</title>
+  <link rel="stylesheet" href="../wireframe.css" />
+</head>
+<body>
+  <!-- 模块 M01: 顶部全局导航 (共用) -->
+  <header class="wf-header">
+    <div class="container wf-nav-wrap">
+      <a class="wf-logo" href="../index.html">[平台标志: 全球机械门锁开放工程平台]</a>
+      <div class="wf-nav-sections">
+        <ul class="wf-main-nav">
+          <li><a href="identify.html" class="is-active">现场作业</a></li>
+          <li><a href="design-guide.html">产品研发</a></li>
+          <li><a href="locks.html">行业数据库</a></li>
+        </ul>
+        <ul class="wf-sub-nav">
+          <li><a href="/zh/locks/index.html">全球数据库</a></li>
+          <li><a href="/zh/competitors.html">竞品</a></li>
+          <li><a href="/zh/adapters.html">资源</a></li>
+          <li><a href="/zh/search.html">搜索</a></li>
+        </ul>
+      </div>
+    </div>
+  </header>
+
+  <div class="wf-banner">
+    [架构线框图演示: 现场作业入口 portals/identify.html · 按工作顺序编排 (识别→测量→公差→排雷→下一步)]
+  </div>
+
+  <main class="container" style="padding-top: 1.5rem;">
+    <!-- 模块 F01: 现场页首说明与你将获得 -->
+    <section class="wf-module">
+      <div class="wf-module-header">
+        <span class="wf-module-id">F01</span>
+        <span class="wf-module-name">现场页首说明与你将获得 (Header Purpose & Benefits)</span>
+      </div>
+      <div class="wf-module-duty">职责：说明工作台定位与三项核心收获（快速锁定大类、明确尺寸公差、评估安装可行性）。</div>
+      <div class="wf-module-meta">内容来源: content/pages/zh/identify.md 第 7-18 行 · 数据来源: 无</div>
+      <div class="wf-module-action">下一步动作: 浏览现场 5 步核验工作流 → 目标: #field-workflow</div>
+    </section>
+
+    <!-- 模块 F02: 现场 5 步工作流总览 -->
+    <section class="wf-module" id="field-workflow">
+      <div class="wf-module-header">
+        <span class="wf-module-id">F02</span>
+        <span class="wf-module-name">现场 5 步核验工作流 (5-Step Field Workflow)</span>
+      </div>
+      <div class="wf-module-duty">职责：按真实作业顺序排列五大核验环节（步骤 1 识别 → 步骤 2 构型 → 步骤 3 量规 → 步骤 4 公差 → 步骤 5 排雷）。</div>
+      <div class="wf-module-meta">内容来源: content/pages/zh/index.md 第 85-132 行 · 数据来源: 无</div>
+      <div class="wf-grid-5" style="margin-top: 0.5rem;">
+        <div class="wf-sub-box">
+          <div class="wf-sub-box-title">步骤 1 · 识别</div>
+          <div class="wf-sub-box-desc">问答过滤机械特征 / 拍照识别</div>
+          <div class="wf-module-action"><a href="#wizard">进入五问向导 ↓</a></div>
+        </div>
+        <div class="wf-sub-box">
+          <div class="wf-sub-box-title">步骤 2 · 构型</div>
+          <div class="wf-sub-box-desc">比对图库样本锁定锁型</div>
+          <div class="wf-module-action"><a href="/zh/locks/index.html">查阅图库 →</a></div>
+        </div>
+        <div class="wf-sub-box">
+          <div class="wf-sub-box-title">步骤 3 · 量规</div>
+          <div class="wf-sub-box-desc">实测方轴、背距、中心距、门厚</div>
+          <div class="wf-module-action"><a href="/zh/measure.html">量测指南 →</a></div>
+        </div>
+        <div class="wf-sub-box">
+          <div class="wf-sub-box-title">步骤 4 · 公差</div>
+          <div class="wf-sub-box-desc">核对锁芯伸出量与门缝间隙</div>
+          <div class="wf-module-action"><a href="/zh/engineering-matrices.html">比对公差 →</a></div>
+        </div>
+        <div class="wf-sub-box">
+          <div class="wf-sub-box-title">步骤 5 · 排雷</div>
+          <div class="wf-sub-box-desc">排查阻尼卡阻与下垂形成行动建议</div>
+          <div class="wf-module-action"><a href="/zh/field-issues.html">避坑实录 →</a></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 模块 F03: 交互式五问向导与拍照识别 -->
+    <section class="wf-module" id="wizard">
+      <div class="wf-module-header">
+        <span class="wf-module-id">F03</span>
+        <span class="wf-module-name">交互式五问向导与拍照识别 (Interactive Wizard & Photo ID)</span>
+      </div>
+      <div class="wf-module-duty">职责：5 个机械特征单选过滤缩小范围；拍照识别在表格记录为规划中·未实现。</div>
+      <div class="wf-module-meta">内容来源: content/pages/zh/identify.md 第 20-26 行 · 数据来源: content/catalog/lock-families/</div>
+      <div class="wf-module-action">下一步动作: 日本刻印速查反查 → 目标: /zh/japan-engravings.html</div>
+    </section>
+
+    <!-- 模块 F04: 现场测量规范与关键尺寸基准 -->
+    <section class="wf-module">
+      <div class="wf-module-header">
+        <span class="wf-module-id">F04</span>
+        <span class="wf-module-name">现场测量规范与关键尺寸基准 (Measurement Guide)</span>
+      </div>
+      <div class="wf-module-duty">职责：指导游标卡尺与直尺量测锁芯外径、伸出高度、方轴截面与门厚公差。</div>
+      <div class="wf-module-meta">内容来源: content/pages/zh/measure.md · 数据来源: content/catalog/gallery.json</div>
+      <div class="wf-module-action">下一步动作: 打开精准量测指南 → 目标: /zh/measure.html</div>
+    </section>
+
+    <!-- 模块 F05: 机械安装公差与兼容性红线判定 -->
+    <section class="wf-module">
+      <div class="wf-module-header">
+        <span class="wf-module-id">F05</span>
+        <span class="wf-module-name">机械安装公差与兼容性红线判定 (Tolerances & Red Lines)</span>
+      </div>
+      <div class="wf-module-duty">职责：比对防拔防护罩干涉、锁芯突出量阈值与改装阻断红线。</div>
+      <div class="wf-module-meta">内容来源: content/pages/zh/engineering-matrices.md · 数据来源: content/catalog/lock-families/</div>
+      <div class="wf-module-action">下一步动作: 查阅公差红线矩阵 → 目标: /zh/engineering-matrices.html</div>
+    </section>
+
+    <!-- 模块 F06: 现场避坑实录与装配风险排查 -->
+    <section class="wf-module">
+      <div class="wf-module-header">
+        <span class="wf-module-id">F06</span>
+        <span class="wf-module-name">现场避坑实录与装配风险排查 (Field Issues & Pitfalls)</span>
+      </div>
+      <div class="wf-module-duty">职责：排查门框下垂摩擦、偏心卡阻、天地杆阻力与二次扩孔防裂加固指南。</div>
+      <div class="wf-module-meta">内容来源: content/pages/zh/field-issues.md · 数据来源: content/catalog/field-issues.json</div>
+      <div class="wf-module-action">下一步动作: 查阅避坑实录清单 → 目标: /zh/field-issues.html</div>
+    </section>
+
+    <!-- 模块 F07: 手动判断顺序、限制说明与常见问题 -->
+    <section class="wf-module">
+      <div class="wf-module-header">
+        <span class="wf-module-id">F07</span>
+        <span class="wf-module-name">手动判断顺序、限制说明与常见问题 (Manual Inspection & FAQ)</span>
+      </div>
+      <div class="wf-module-duty">职责：锁匠经验法则、系统边界声明（向导做不到什么）与常见疑难解答。</div>
+      <div class="wf-module-meta">内容来源: content/pages/zh/identify.md 第 28-55 行 · 数据来源: 无</div>
+      <div class="wf-module-action">下一步动作: 返回首页或提交现场数据反馈 → 目标: /zh/sources-confidence.html#feedback</div>
+    </section>
+  </main>
+
+  <!-- 模块 M08: 全局页脚 (共用) -->
+  <footer class="wf-footer">
+    <div class="container wf-footer-content">
+      <div>
+        <div style="font-weight: 800;">[模块 M08: 全局通用页脚]</div>
+        <div style="font-size: 0.8rem; color: var(--wf-gray);">职责: 呈现全站核心导航复本与机器可读数据下载。</div>
+      </div>
+      <div>
+        <a href="../index.html">返回首页</a> · <a href="design-guide.html">产品研发入口</a> · <a href="locks.html">行业数据库入口</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
