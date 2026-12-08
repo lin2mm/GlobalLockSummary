@@ -1,0 +1,13 @@
+task_id,status,commit_sha,verifier
+P0-1b,已证实,c67f303,"Automated Suite & Antigravity"
+P0-2b,已证实,4e27fdb,"Automated Suite & Antigravity"
+P0-3b,已证实,4f126dc,"Automated Suite & Antigravity"
+P0-4b,已证实,faa2d73,"Automated Suite & Antigravity"
+P0-5b,已证实,75339a5,"Automated Suite & Antigravity"
+P0-6b,已证实,0406dd9,"Automated Suite & Antigravity"
+P0-7b,已证实,4a1948a,"Automated Suite & Antigravity"
+P1-1,已证实,1f6918a,"Automated Suite & Antigravity"
+F1,已证实,0fb68fc,"Automated Suite & Antigravity"
+F2,已证实,2fc6d00,"Automated Suite & Antigravity"
+F4-F5,已证实,de7ad3d,"Automated Suite & Antigravity"
+F8,已证实,6bf083f,"Automated Suite & Antigravity"
