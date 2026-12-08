@@ -1,6 +1,6 @@
 {
   "pages_checked": 436,
-  "checks_performed": 20,
+  "checks_performed": 21,
   "p0_failures": 0,
   "p1_failures": 0,
   "p2_warnings": 0,
@@ -64,6 +64,9 @@
       "status": "PASS"
     },
     "layer_13_stage_distribution": {
+      "status": "PASS"
+    },
+    "layer_14_accessibility_reachability": {
       "status": "PASS"
     }
   }
