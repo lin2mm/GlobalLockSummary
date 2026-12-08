@@ -4,9 +4,9 @@
     "product": "Nuki Smart Lock Ultra",
     "slot": "exploded",
     "source_url": "https://fccid.io/2BH6T012518(来源:fccid.io公开页面,未联网复核,待核)",
-    "author": "GlobalLockSummary (依据 FCC 公开申报资料 2BH6T012518(来源:fccid.io公开页面,未联网复核,待核))",
-    "license": "本站自绘（据 FCC 公开申报资料；授权待统一整理）",
-    "retrieved_date": "2026-09-16",
+    "author": "GlobalLockSummary (通用装配假设 2BH6T012518(来源:fccid.io公开页面,未联网复核,待核))",
+    "license": "本站示意(部件布局为通用假设,未据实物或说明书核对)",
+    "retrieved_date": "",
     "kind": "自绘示意图"
   },
   {
@@ -14,9 +14,9 @@
     "product": "SwitchBot Lock Pro",
     "slot": "exploded",
     "source_url": "https://fccid.io/2AKXB-W3500000",
-    "author": "GlobalLockSummary (依据 FCC 公开申报资料 2AKXB-W3500000)",
-    "license": "本站自绘（据 FCC 公开申报资料；授权待统一整理）",
-    "retrieved_date": "2026-09-16",
+    "author": "GlobalLockSummary (通用装配假设 2AKXB-W3500000)",
+    "license": "本站示意(部件布局为通用假设,未据实物或说明书核对)",
+    "retrieved_date": "",
     "kind": "自绘示意图"
   },
   {
@@ -24,9 +24,9 @@
     "product": "Level Bolt",
     "slot": "exploded",
     "source_url": "https://fccid.io/未获取",
-    "author": "GlobalLockSummary (依据 FCC 公开申报资料 未获取)",
-    "license": "本站自绘（据 FCC 公开申报资料；授权待统一整理）",
-    "retrieved_date": "2026-09-16",
+    "author": "GlobalLockSummary (通用装配假设 未获取)",
+    "license": "本站示意(部件布局为通用假设,未据实物或说明书核对)",
+    "retrieved_date": "",
     "kind": "自绘示意图"
   },
   {
@@ -35,8 +35,8 @@
     "slot": "exploded",
     "source_url": "https://tedee.com/product/tedee-black-smart-lock/",
     "author": "GlobalLockSummary (依据 Tedee 官方公开技术规格)",
-    "license": "本站自绘（据官方公开规格重绘；授权待统一整理）",
-    "retrieved_date": "2026-09-16",
+    "license": "本站示意(部件布局为通用假设,未据实物或说明书核对)",
+    "retrieved_date": "",
     "kind": "自绘示意图"
   },
   {
@@ -46,7 +46,7 @@
     "source_url": "https://nuki.io",
     "author": "GlobalLockSummary",
     "license": "本站自绘（授权待统一整理）",
-    "retrieved_date": "2026-09-16",
+    "retrieved_date": "",
     "kind": "自绘示意图"
   },
   {
@@ -56,7 +56,7 @@
     "source_url": "https://tedee.com",
     "author": "GlobalLockSummary",
     "license": "本站自绘（授权待统一整理）",
-    "retrieved_date": "2026-09-16",
+    "retrieved_date": "",
     "kind": "自绘示意图"
   },
   {
@@ -66,7 +66,7 @@
     "source_url": "https://www.switch-bot.com",
     "author": "GlobalLockSummary",
     "license": "本站自绘（授权待统一整理）",
-    "retrieved_date": "2026-09-16",
+    "retrieved_date": "",
     "kind": "自绘示意图"
   },
   {
@@ -76,7 +76,7 @@
     "source_url": "https://www.shelly.com/pages/shelly-loqed-smart-locks",
     "author": "GlobalLockSummary",
     "license": "本站自绘（授权待统一整理）",
-    "retrieved_date": "2026-09-16",
+    "retrieved_date": "",
     "kind": "自绘示意图"
   },
   {
@@ -86,7 +86,7 @@
     "source_url": "https://level.co",
     "author": "GlobalLockSummary",
     "license": "本站自绘（授权待统一整理）",
-    "retrieved_date": "2026-09-16",
+    "retrieved_date": "",
     "kind": "自绘示意图"
   },
   {
@@ -96,7 +96,7 @@
     "source_url": "https://august.com",
     "author": "GlobalLockSummary",
     "license": "本站自绘（授权待统一整理）",
-    "retrieved_date": "2026-09-16",
+    "retrieved_date": "",
     "kind": "自绘示意图"
   }
 ]

@@ -21,7 +21,7 @@ candidates = [
     {
         "product": "Nuki Smart Lock Ultra",
         "candidate_url": "https://apps.fcc.gov/oetcf/eas/reports/ViewExhibitReport.cfm?mode=Exhibits&RequestTimeout=500&calledFromFrame=N&application_id=...",
-        "author": "FCC Public Filings (2AA2U-SLU01)",
+        "author": "FCC Public Filings (2BH6T012518(来源:fccid.io公开页面,未联网复核,待核))",
         "license": "Public Domain (FCC Filing Internal Photos)",
         "has_confidential_mark": "no",
         "status": "自绘示意图依据公开申报"
@@ -52,7 +52,7 @@ candidates = [
     },
     {
         "product": "Level Bolt",
-        "candidate_url": "https://fccid.io/2AT2Y-BOLT/Internal-Photos/Internal-Photos-4518320",
+        "candidate_url": "https://fccid.io/未获取/Internal-Photos/Internal-Photos-4518320",
         "author": "FCC Public Filings",
         "license": "Public Domain (FCC Public Filing)",
         "has_confidential_mark": "no",
