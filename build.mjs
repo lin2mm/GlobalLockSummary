@@ -439,8 +439,8 @@ function lockIndexBody(lang) {
   const intro = `<div class="locks-portal-header" style="margin-bottom: 24px;">
     <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; margin-bottom: 16px;">
       <nav class="view-switch" style="display: inline-flex; background: #e2e8f0; padding: 3px; border-radius: 8px;">
-        <a href="/${lang}/locks/" class="view-switch__btn is-active" aria-current="page" style="padding: 6px 14px; border-radius: 6px; font-weight: 700; font-size: 0.85rem; text-decoration: none; background: #0f172a; color: #ffffff;">${isZh ? '🖼️ 图片卡视图' : '🖼️ Picture Cards'}</a>
-        <a href="/${lang}/locks/table" class="view-switch__btn" style="padding: 6px 14px; border-radius: 6px; font-weight: 600; font-size: 0.85rem; text-decoration: none; color: #475569;">${isZh ? '📊 表格速查' : '📊 Table View'}</a>
+        <a href="/${lang}/locks/" class="view-switch__btn is-active" aria-current="page" onclick="if(window.location.hash)this.href='/${lang}/locks/'+window.location.hash;" style="padding: 6px 14px; border-radius: 6px; font-weight: 700; font-size: 0.85rem; text-decoration: none; background: #0f172a; color: #ffffff;">${isZh ? '🖼️ 图片卡视图' : '🖼️ Picture Cards'}</a>
+        <a href="/${lang}/locks/table" class="view-switch__btn" onclick="if(window.location.hash)this.href='/${lang}/locks/table'+window.location.hash;" style="padding: 6px 14px; border-radius: 6px; font-weight: 600; font-size: 0.85rem; text-decoration: none; color: #475569;">${isZh ? '📊 表格速查' : '📊 Table View'}</a>
       </nav>
       <div style="font-size: 0.82rem; color: #64748b; background: #f8fafc; padding: 6px 12px; border: 1px dashed #cbd5e1; border-radius: 6px;">
         ℹ️ ${isZh ? '原表格已移至表格速查视图' : 'Original parameter matrix moved to Table View'}
@@ -454,9 +454,12 @@ function lockIndexBody(lang) {
       <button class="filter-pill" data-filter="all" style="padding: 4px 10px; border-radius: 999px; border: 1px solid #cbd5e1; background: #0f172a; color: #fff; font-size: 0.78rem; font-weight: 600; cursor: pointer;">${isZh ? '全部 (75)' : 'All (75)'}</button>
       <button class="filter-pill" data-filter="na" style="padding: 4px 10px; border-radius: 999px; border: 1px solid #cbd5e1; background: #fff; color: #334155; font-size: 0.78rem; font-weight: 600; cursor: pointer;">${isZh ? '🇺🇸 北美 (14)' : '🇺🇸 NA (14)'}</button>
       <button class="filter-pill" data-filter="europe5" style="padding: 4px 10px; border-radius: 999px; border: 1px solid #cbd5e1; background: #fff; color: #334155; font-size: 0.78rem; font-weight: 600; cursor: pointer;">${isZh ? '🇪🇺 欧陆 (16)' : '🇪🇺 Europe (16)'}</button>
-      <button class="filter-pill" data-filter="uk-anz" style="padding: 4px 10px; border-radius: 999px; border: 1px solid #cbd5e1; background: #fff; color: #334155; font-size: 0.78rem; font-weight: 600; cursor: pointer;">${isZh ? '🇦🇺🇬🇧 澳英 (16)' : '🇦🇺🇬🇧 UK/ANZ (16)'}</button>
+      <button class="filter-pill" data-filter="uk-anz" style="padding: 4px 10px; border-radius: 999px; border: 1px solid #cbd5e1; background: #fff; color: #334155; font-size: 0.78rem; font-weight: 600; cursor: pointer;">${isZh ? '🇦🇺🇬🇧 英澳纽 (16)' : '🇦🇺🇬🇧 UK/ANZ (16)'}</button>
       <button class="filter-pill" data-filter="sea" style="padding: 4px 10px; border-radius: 999px; border: 1px solid #cbd5e1; background: #fff; color: #334155; font-size: 0.78rem; font-weight: 600; cursor: pointer;">${isZh ? '🇸🇬 东南亚 (14)' : '🇸🇬 SEA (14)'}</button>
       <button class="filter-pill" data-filter="latam" style="padding: 4px 10px; border-radius: 999px; border: 1px solid #cbd5e1; background: #fff; color: #334155; font-size: 0.78rem; font-weight: 600; cursor: pointer;">${isZh ? '🌎 拉美 (10)' : '🌎 LatAm (10)'}</button>
+      <button class="filter-pill" data-filter="jp-kr" style="padding: 4px 10px; border-radius: 999px; border: 1px solid #cbd5e1; background: #fff; color: #334155; font-size: 0.78rem; font-weight: 600; cursor: pointer;">${isZh ? '🇯🇵 日韩 (1)' : '🇯🇵 JP/KR (1)'}</button>
+      <button class="filter-pill" data-filter="gcc" style="padding: 4px 10px; border-radius: 999px; border: 1px solid #cbd5e1; background: #fff; color: #334155; font-size: 0.78rem; font-weight: 600; cursor: pointer;">${isZh ? '🇦🇪 中东海湾 (2)' : '🇦🇪 GCC (2)'}</button>
+      <button class="filter-pill" data-filter="af-sa" style="padding: 4px 10px; border-radius: 999px; border: 1px solid #cbd5e1; background: #fff; color: #334155; font-size: 0.78rem; font-weight: 600; cursor: pointer;">${isZh ? '🇿🇦 非南亚 (2)' : '🇿🇦 Africa/SA (2)'}</button>
     </div>
   </div>`;
 
@@ -467,7 +470,54 @@ function lockIndexBody(lang) {
     const items = JSON.parse(readFileSync(galleryPath, 'utf8'));
     cardsHtml = `<div class="gallery-grid" style="display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 20px; margin-top: 20px;">
       ${items.map(item => renderGalleryCard(item, lang)).join('\n')}
-    </div>`;
+    </div>
+    <script>
+      (function() {
+        var pills = document.querySelectorAll('.locks-filter-bar .filter-pill');
+        var cards = document.querySelectorAll('.gallery-card');
+        function applyFilter(filter, updateHash) {
+          pills.forEach(function(p) {
+            if (p.getAttribute('data-filter') === filter) {
+              p.style.background = '#0f172a';
+              p.style.color = '#fff';
+            } else {
+              p.style.background = '#fff';
+              p.style.color = '#334155';
+            }
+          });
+          cards.forEach(function(card) {
+            var cardRegion = card.getAttribute('data-region') || '';
+            if (filter === 'all' || cardRegion === filter) {
+              card.style.display = 'flex';
+            } else {
+              card.style.display = 'none';
+            }
+          });
+          if (updateHash && window.location) {
+            if (filter === 'all') {
+              history.replaceState(null, '', window.location.pathname + window.location.search);
+            } else {
+              window.location.hash = 'block=' + encodeURIComponent(filter);
+            }
+          }
+        }
+        pills.forEach(function(pill) {
+          pill.addEventListener('click', function() {
+            var filter = this.getAttribute('data-filter');
+            applyFilter(filter, true);
+          });
+        });
+        function initFromHash() {
+          var h = window.location.hash.replace(/^#/, '');
+          var match = h.match(/block=([a-z0-9\-]+)/i);
+          if (match && match[1]) {
+            applyFilter(match[1].toLowerCase(), false);
+          }
+        }
+        window.addEventListener('hashchange', initFromHash);
+        initFromHash();
+      })();
+    </script>`;
   }
 
   const headings = [{ level: 2, id: 'gallery', text: isZh ? '锁型实拍图谱' : 'Photo Gallery' }];
@@ -487,8 +537,8 @@ function lockTableBody(lang) {
   const intro = `<div class="locks-portal-header" style="margin-bottom: 24px;">
     <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; margin-bottom: 16px;">
       <nav class="view-switch" style="display: inline-flex; background: #e2e8f0; padding: 3px; border-radius: 8px;">
-        <a href="/${lang}/locks/" class="view-switch__btn" style="padding: 6px 14px; border-radius: 6px; font-weight: 600; font-size: 0.85rem; text-decoration: none; color: #475569;">${isZh ? '🖼️ 图片卡视图' : '🖼️ Picture Cards'}</a>
-        <a href="/${lang}/locks/table" class="view-switch__btn is-active" aria-current="page" style="padding: 6px 14px; border-radius: 6px; font-weight: 700; font-size: 0.85rem; text-decoration: none; background: #0f172a; color: #ffffff;">${isZh ? '📊 表格速查' : '📊 Table View'}</a>
+        <a href="/${lang}/locks/" class="view-switch__btn" onclick="if(window.location.hash)this.href='/${lang}/locks/'+window.location.hash;" style="padding: 6px 14px; border-radius: 6px; font-weight: 600; font-size: 0.85rem; text-decoration: none; color: #475569;">${isZh ? '🖼️ 图片卡视图' : '🖼️ Picture Cards'}</a>
+        <a href="/${lang}/locks/table" class="view-switch__btn is-active" aria-current="page" onclick="if(window.location.hash)this.href='/${lang}/locks/table'+window.location.hash;" style="padding: 6px 14px; border-radius: 6px; font-weight: 700; font-size: 0.85rem; text-decoration: none; background: #0f172a; color: #ffffff;">${isZh ? '📊 表格速查' : '📊 Table View'}</a>
       </nav>
       <div style="font-size: 0.82rem; color: #64748b;">
         <a href="/data/catalog.json" style="color: #2563eb; text-decoration: underline; font-weight: 600;">📥 ${isZh ? '导出 JSON / CSV 数据' : 'Export JSON / CSV'}</a>
@@ -1603,8 +1653,13 @@ function galleryFragment(lang) {
       const rawTitle = (typeof step.title === 'object' ? (step.title[lang] || step.title.zh || step.title.en) : step.title) || '';
       // Strip leading number like "0. " because step.step will be prepended
       const cleanTitle = rawTitle.replace(/^\d+\.\s*/, '').trim();
-      const slug = step.slug ? step.slug.replace(/\.html$/, '') : 'site-map';
-      const stepTarget = `/${lang}/${slug}.html`;
+      let slug = step.slug ? step.slug.replace(/\.html$/, '') : 'site-map';
+      let stepTarget = `/${lang}/${slug}.html`;
+      if (step.step === 1) {
+        stepTarget = `/${lang}/locks/index.html`;
+      } else if (step.step === 2) {
+        stepTarget = `/${lang}/locks/table.html`;
+      }
       return `<a href="${stepTarget}" style="padding: 8px 12px; background: var(--th-bg, #0f172a); color: var(--th-fg, #ffffff); text-decoration: none; border-radius: var(--radius, 6px); font-size: 0.82rem; font-weight: 600; display: inline-flex; align-items: center; gap: 6px;">
         ${step.step}. ${escapeHtml(cleanTitle)} &rarr;
       </a>`;

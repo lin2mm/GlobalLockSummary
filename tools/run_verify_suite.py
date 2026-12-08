@@ -41,7 +41,8 @@ tests = [
     ("tests/accessible-name-guard.test.mjs", "layer_4_accessible_name"),
     ("tests/home-consistency.test.mjs", "layer_3_home_consistency"),
     ("tests/no-undefined-or-objects.test.mjs", "layer_1_token_integrity"),
-    ("tests/audit-full-verification.test.mjs", "layer_5_hardware_assets")
+    ("tests/audit-full-verification.test.mjs", "layer_5_hardware_assets"),
+    ("tests/p0-locks-view.test.mjs", "layer_7_locks_gallery_view")
 ]
 
 for script, layer in tests:

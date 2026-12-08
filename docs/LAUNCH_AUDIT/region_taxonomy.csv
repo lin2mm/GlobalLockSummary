@@ -1,0 +1,9 @@
+id,title_zh,block,regionCode_old,region,action
+EU-35,DOM Diamant 德系高精度圆盘锁芯 (高安防小众),europe5,eu,Europe (DIN/EN),Align regionCode from eu to europe5
+EU-36,法国 Fichet 独家圆柱异形防盗锁 (法系小众专用),europe5,eu,Europe (DIN/EN),Align regionCode from eu to europe5
+EU-37,Winkhaus blueChip 欧标机电复合锁芯 (工程主流),europe5,eu,Europe (DIN/EN),Align regionCode from eu to europe5
+EU-38,ASSA ABLOY OneFit 欧标模块化插芯锁 (欧陆主流标杆),europe5,eu,Europe (DIN/EN),Align regionCode from eu to europe5
+UK-02,Yale 经典英标 5 拨杆插芯防盗锁 (BS 3621 待核),uk-anz,oc,United Kingdom (BS 3621),Align regionCode from oc to uk-anz
+UK-03,ERA Fortress 经典五杠重型防盗插芯锁 (英式主流标杆，待核),uk-anz,uk,United Kingdom (BS 3621),Align regionCode from uk to uk-anz
+UK-04,Bramah 英国百年小众管状叶片箱体锁 (英伦古董小众，待核),uk-anz,uk,United Kingdom (BS 3621),Align regionCode from uk to uk-anz
+AU-39,Lane Security 澳式圆盘死锁 (零售主流),uk-anz,oc,Oceania & UK (AS/BS),Align regionCode from oc to uk-anz

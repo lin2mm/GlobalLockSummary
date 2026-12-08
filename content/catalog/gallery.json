@@ -226,7 +226,13 @@
     "gtmMarketZh": "北美第一优先市场（存量最大）",
     "gtmMarketEn": "High-priority regional target retrofit market",
     "gtmNotesZh": "北美存量单插销标杆（60/70mm背距），优先驱动内侧旋钮（Architecture A），需重点验证关门对齐与扁平传动尾轴扭矩阻力。",
-    "gtmNotesEn": "Standard residential installation base; prioritize non-destructive retrofit adapters."
+    "gtmNotesEn": "Standard residential installation base; prioritize non-destructive retrofit adapters.",
+    "blockLabel": {
+      "zh": "北美 (NA)",
+      "en": "North America (NA)"
+    },
+    "region_zh": "North America (ANSI/BHMA)",
+    "region_en": "North America (ANSI/BHMA)"
   },
   {
     "id": "US-28",
@@ -455,7 +461,13 @@
     "gtmMarketZh": "北美第一优先市场",
     "gtmMarketEn": "High-priority regional target retrofit market",
     "gtmNotesZh": "北美Kwikset主流标准孔位，适配旋钮转接头时需重点避免方向反转和间隙打滑问题。",
-    "gtmNotesEn": "Standard residential installation base; prioritize non-destructive retrofit adapters."
+    "gtmNotesEn": "Standard residential installation base; prioritize non-destructive retrofit adapters.",
+    "blockLabel": {
+      "zh": "北美 (NA)",
+      "en": "North America (NA)"
+    },
+    "region_zh": "North America (ANSI/BHMA)",
+    "region_en": "North America (ANSI/BHMA)"
   },
   {
     "id": "US-29",
@@ -684,7 +696,13 @@
     "gtmMarketZh": "北美第一优先市场",
     "gtmMarketEn": "High-priority regional target retrofit market",
     "gtmNotesZh": "北美整锁更换代表，用于区分加装改造与整锁替换边界，避免把整锁更换与retrofit概念混淆。",
-    "gtmNotesEn": "Standard residential installation base; prioritize non-destructive retrofit adapters."
+    "gtmNotesEn": "Standard residential installation base; prioritize non-destructive retrofit adapters.",
+    "blockLabel": {
+      "zh": "北美 (NA)",
+      "en": "North America (NA)"
+    },
+    "region_zh": "North America (ANSI/BHMA)",
+    "region_en": "North America (ANSI/BHMA)"
   },
   {
     "id": "US-30",
@@ -913,7 +931,13 @@
     "gtmMarketZh": "北美第一优先市场",
     "gtmMarketEn": "High-priority regional target retrofit market",
     "gtmNotesZh": "基础管式入口锁，改造难点在于必须分离验证碰锁斜舌 (Latch)（斜舌抓取）与Lock（闭锁状态），不能把单纯转把手误判为已解锁。",
-    "gtmNotesEn": "Standard residential installation base; prioritize non-destructive retrofit adapters."
+    "gtmNotesEn": "Standard residential installation base; prioritize non-destructive retrofit adapters.",
+    "blockLabel": {
+      "zh": "北美 (NA)",
+      "en": "North America (NA)"
+    },
+    "region_zh": "North America (ANSI/BHMA)",
+    "region_en": "North America (ANSI/BHMA)"
   },
   {
     "id": "US-31",
@@ -1142,7 +1166,13 @@
     "gtmMarketZh": "北美商业与多户住宅市场",
     "gtmMarketEn": "High-priority regional target retrofit market",
     "gtmNotesZh": "北美大型公寓、学校与办公楼主力锁体，属于大扭矩插芯锁代表样本。",
-    "gtmNotesEn": "Standard residential installation base; prioritize non-destructive retrofit adapters."
+    "gtmNotesEn": "Standard residential installation base; prioritize non-destructive retrofit adapters.",
+    "blockLabel": {
+      "zh": "北美 (NA)",
+      "en": "North America (NA)"
+    },
+    "region_zh": "North America (ANSI/BHMA A156.13)",
+    "region_en": "North America (ANSI/BHMA A156.13)"
   },
   {
     "id": "US-32",
@@ -1371,7 +1401,13 @@
     "gtmMarketZh": "北美租赁公寓集中采购市场",
     "gtmMarketEn": "High-priority regional target retrofit market",
     "gtmNotesZh": "多户公寓核心锁型，加装智能锁必须支持把手联动时的被动自由旋转（Clutching），否则内部齿轮打齿碎裂。",
-    "gtmNotesEn": "Standard residential installation base; prioritize non-destructive retrofit adapters."
+    "gtmNotesEn": "Standard residential installation base; prioritize non-destructive retrofit adapters.",
+    "blockLabel": {
+      "zh": "北美 (NA)",
+      "en": "North America (NA)"
+    },
+    "region_zh": "North America (ANSI/BHMA)",
+    "region_en": "North America (ANSI/BHMA)"
   },
   {
     "id": "AU-11",
@@ -1600,7 +1636,13 @@
     "gtmMarketZh": "澳洲高优先级市场",
     "gtmMarketEn": "High-priority regional target retrofit market",
     "gtmNotesZh": "澳洲存量最大的表面外装夜锁标杆，可直接驱动内侧旋钮，需重点防止安全释放机构（Safety release）与真实锁死状态混淆。",
-    "gtmNotesEn": "Standard residential installation base; prioritize non-destructive retrofit adapters."
+    "gtmNotesEn": "Standard residential installation base; prioritize non-destructive retrofit adapters.",
+    "blockLabel": {
+      "zh": "英澳纽 (UK/ANZ)",
+      "en": "UK & Australia/NZ"
+    },
+    "region_zh": "Australia & New Zealand (AS)",
+    "region_en": "Australia & New Zealand (AS)"
   },
   {
     "id": "AU-13",
@@ -1829,7 +1871,13 @@
     "gtmMarketZh": "澳洲高优先级市场",
     "gtmMarketEn": "High-priority regional target retrofit market",
     "gtmNotesZh": "澳洲双扣死锁，双向钥匙/旋钮需进行3次完整开闭循环验证，严格匹配钥匙几何与行程端点。",
-    "gtmNotesEn": "Standard residential installation base; prioritize non-destructive retrofit adapters."
+    "gtmNotesEn": "Standard residential installation base; prioritize non-destructive retrofit adapters.",
+    "blockLabel": {
+      "zh": "英澳纽 (UK/ANZ)",
+      "en": "UK & Australia/NZ"
+    },
+    "region_zh": "Australia & New Zealand (AS)",
+    "region_en": "Australia & New Zealand (AS)"
   },
   {
     "id": "AU-16",
@@ -2056,7 +2104,13 @@
     "gtmMarketZh": "澳洲高优先级市场",
     "gtmMarketEn": "High-priority regional target retrofit market",
     "gtmNotesZh": "澳洲双锁芯插销锁，双面钥匙需特别验证内侧紧急逃生手动Override通道是否被阻挡。",
-    "gtmNotesEn": "Standard residential installation base; prioritize non-destructive retrofit adapters."
+    "gtmNotesEn": "Standard residential installation base; prioritize non-destructive retrofit adapters.",
+    "blockLabel": {
+      "zh": "英澳纽 (UK/ANZ)",
+      "en": "UK & Australia/NZ"
+    },
+    "region_zh": "Australia & New Zealand (AS)",
+    "region_en": "Australia & New Zealand (AS)"
   },
   {
     "id": "AU-17",
@@ -2285,7 +2339,13 @@
     "gtmMarketZh": "澳洲高优先级市场",
     "gtmMarketEn": "High-priority regional target retrofit market",
     "gtmNotesZh": "澳洲Whitco双缸外装夜锁，锁舌伸出状态与内侧旋钮状态存在异步风险，需双向信号判定。",
-    "gtmNotesEn": "Standard residential installation base; prioritize non-destructive retrofit adapters."
+    "gtmNotesEn": "Standard residential installation base; prioritize non-destructive retrofit adapters.",
+    "blockLabel": {
+      "zh": "英澳纽 (UK/ANZ)",
+      "en": "UK & Australia/NZ"
+    },
+    "region_zh": "Australia & New Zealand (AS)",
+    "region_en": "Australia & New Zealand (AS)"
   },
   {
     "id": "AU-12",
@@ -2514,7 +2574,13 @@
     "gtmMarketZh": "澳洲高优先级市场",
     "gtmMarketEn": "High-priority regional target retrofit market",
     "gtmNotesZh": "澳洲数字自锁夜闩 (Dead碰锁斜舌 (碰锁斜舌 (Latch)))，内部采用专有电气与机械接口，属于非标准直接旋转加装样本。",
-    "gtmNotesEn": "Standard residential installation base; prioritize non-destructive retrofit adapters."
+    "gtmNotesEn": "Standard residential installation base; prioritize non-destructive retrofit adapters.",
+    "blockLabel": {
+      "zh": "英澳纽 (UK/ANZ)",
+      "en": "UK & Australia/NZ"
+    },
+    "region_zh": "Australia & New Zealand (AS)",
+    "region_en": "Australia & New Zealand (AS)"
   },
   {
     "id": "AU-14",
@@ -2743,7 +2809,13 @@
     "gtmMarketZh": "澳洲高优先级市场",
     "gtmMarketEn": "High-priority regional target retrofit market",
     "gtmNotesZh": "澳洲商业与住宅重型插芯锁（60mm背距），联动把手阻力大，需专用扁平传动尾轴转接驱动。",
-    "gtmNotesEn": "Standard residential installation base; prioritize non-destructive retrofit adapters."
+    "gtmNotesEn": "Standard residential installation base; prioritize non-destructive retrofit adapters.",
+    "blockLabel": {
+      "zh": "英澳纽 (UK/ANZ)",
+      "en": "UK & Australia/NZ"
+    },
+    "region_zh": "Australia & New Zealand (AS)",
+    "region_en": "Australia & New Zealand (AS)"
   },
   {
     "id": "AU-15",
@@ -2972,7 +3044,13 @@
     "gtmMarketZh": "澳洲高优先级市场",
     "gtmMarketEn": "High-priority regional target retrofit market",
     "gtmNotesZh": "澳洲89mm大背距加长插芯锁，深度较大，必须验证关门重载阻力与回弹力矩。",
-    "gtmNotesEn": "Standard residential installation base; prioritize non-destructive retrofit adapters."
+    "gtmNotesEn": "Standard residential installation base; prioritize non-destructive retrofit adapters.",
+    "blockLabel": {
+      "zh": "英澳纽 (UK/ANZ)",
+      "en": "UK & Australia/NZ"
+    },
+    "region_zh": "Australia & New Zealand (AS)",
+    "region_en": "Australia & New Zealand (AS)"
   },
   {
     "id": "AU-18",
@@ -3201,7 +3279,13 @@
     "gtmMarketZh": "澳洲高优先级市场",
     "gtmMarketEn": "High-priority regional target retrofit market",
     "gtmNotesZh": "澳式管式把手锁，方轴与回位弹簧强劲，需分别证明斜舌行程与锁定逻辑。",
-    "gtmNotesEn": "Standard residential installation base; prioritize non-destructive retrofit adapters."
+    "gtmNotesEn": "Standard residential installation base; prioritize non-destructive retrofit adapters.",
+    "blockLabel": {
+      "zh": "英澳纽 (UK/ANZ)",
+      "en": "UK & Australia/NZ"
+    },
+    "region_zh": "Australia & New Zealand (AS)",
+    "region_en": "Australia & New Zealand (AS)"
   },
   {
     "id": "EU-19",
@@ -3441,7 +3525,13 @@
     "gtmMarketZh": "欧洲大容量成熟市场",
     "gtmMarketEn": "High-priority regional target retrofit market",
     "gtmNotesZh": "欧洲标准双锁芯（30/30对称），作为Architecture B（替换锁芯）的核心基准，需关注钥匙厚度与360°/720°转数匹配。",
-    "gtmNotesEn": "Standard residential installation base; prioritize non-destructive retrofit adapters."
+    "gtmNotesEn": "Standard residential installation base; prioritize non-destructive retrofit adapters.",
+    "blockLabel": {
+      "zh": "欧陆 (Europe)",
+      "en": "Continental Europe"
+    },
+    "region_zh": "Continental Europe (DIN/EN)",
+    "region_en": "Continental Europe (DIN/EN)"
   },
   {
     "id": "EU-20",
@@ -3681,7 +3771,13 @@
     "gtmMarketZh": "欧洲大容量成熟市场",
     "gtmMarketEn": "High-priority regional target retrofit market",
     "gtmNotesZh": "欧洲非对称双锁芯（35/35），验证防拔护盖（Defender）与外露锁芯长度对电机贴合的干涉。",
-    "gtmNotesEn": "Standard residential installation base; prioritize non-destructive retrofit adapters."
+    "gtmNotesEn": "Standard residential installation base; prioritize non-destructive retrofit adapters.",
+    "blockLabel": {
+      "zh": "欧陆 (Europe)",
+      "en": "Continental Europe"
+    },
+    "region_zh": "Continental Europe (DIN/EN)",
+    "region_en": "Continental Europe (DIN/EN)"
   },
   {
     "id": "EU-21",
@@ -3921,7 +4017,13 @@
     "gtmMarketZh": "欧洲大容量成熟市场",
     "gtmMarketEn": "High-priority regional target retrofit market",
     "gtmNotesZh": "欧洲可拆卸旋钮锁芯（35/45），测试旋钮拆卸后的转轴直径与直接啮合齿轮适配器。",
-    "gtmNotesEn": "Standard residential installation base; prioritize non-destructive retrofit adapters."
+    "gtmNotesEn": "Standard residential installation base; prioritize non-destructive retrofit adapters.",
+    "blockLabel": {
+      "zh": "欧陆 (Europe)",
+      "en": "Continental Europe"
+    },
+    "region_zh": "Continental Europe (DIN/EN)",
+    "region_en": "Continental Europe (DIN/EN)"
   },
   {
     "id": "EU-22",
@@ -4161,7 +4263,13 @@
     "gtmMarketZh": "欧洲大容量成熟市场",
     "gtmMarketEn": "High-priority regional target retrofit market",
     "gtmNotesZh": "欧洲大偏心锁芯（40/50），内侧深度显著偏长，需重点测量门扇厚度与装饰盖间隙。",
-    "gtmNotesEn": "Standard residential installation base; prioritize non-destructive retrofit adapters."
+    "gtmNotesEn": "Standard residential installation base; prioritize non-destructive retrofit adapters.",
+    "blockLabel": {
+      "zh": "欧陆 (Europe)",
+      "en": "Continental Europe"
+    },
+    "region_zh": "Continental Europe (DIN/EN)",
+    "region_en": "Continental Europe (DIN/EN)"
   },
   {
     "id": "EU-23",
@@ -4401,7 +4509,13 @@
     "gtmMarketZh": "欧洲关键边界锁型",
     "gtmMarketEn": "High-priority regional target retrofit market",
     "gtmNotesZh": "欧洲/英国抬把手多点联动锁（Multipoint Lift-to-lock），电机单转钥匙无法自动抬把手，属于重大DIY失败边界样本。",
-    "gtmNotesEn": "Standard residential installation base; prioritize non-destructive retrofit adapters."
+    "gtmNotesEn": "Standard residential installation base; prioritize non-destructive retrofit adapters.",
+    "blockLabel": {
+      "zh": "欧陆 (Europe)",
+      "en": "Continental Europe"
+    },
+    "region_zh": "Continental Europe (DIN/EN)",
+    "region_en": "Continental Europe (DIN/EN)"
   },
   {
     "id": "EU-27",
@@ -4641,7 +4755,13 @@
     "gtmMarketZh": "德国与中欧高端住宅",
     "gtmMarketEn": "High-priority regional target retrofit market",
     "gtmNotesZh": "德系住宅入户大门标配，区别于普通抬把手锁，该锁为自动弹出死锁，改造核心在于电机能否克服双钩弹簧回拉阻力。",
-    "gtmNotesEn": "Standard residential installation base; prioritize non-destructive retrofit adapters."
+    "gtmNotesEn": "Standard residential installation base; prioritize non-destructive retrofit adapters.",
+    "blockLabel": {
+      "zh": "欧陆 (Europe)",
+      "en": "Continental Europe"
+    },
+    "region_zh": "Continental Europe (DIN 18251-3)",
+    "region_en": "Continental Europe (DIN 18251-3)"
   },
   {
     "id": "EU-28",
@@ -4881,7 +5001,13 @@
     "gtmMarketZh": "南欧历史存量市场",
     "gtmMarketEn": "High-priority regional target retrofit market",
     "gtmNotesZh": "南欧公寓大门庞大存量，加装改造通常与对讲系统（Intercom）联动，属于电控+机械混合样本。",
-    "gtmNotesEn": "Standard residential installation base; prioritize non-destructive retrofit adapters."
+    "gtmNotesEn": "Standard residential installation base; prioritize non-destructive retrofit adapters.",
+    "blockLabel": {
+      "zh": "欧陆 (Europe)",
+      "en": "Continental Europe"
+    },
+    "region_zh": "Continental Europe (Italy / Southern Europe)",
+    "region_en": "Continental Europe (Italy / Southern Europe)"
   },
   {
     "id": "EU-24",
@@ -5110,7 +5236,13 @@
     "gtmMarketZh": "英国本土存量市场",
     "gtmMarketEn": "High-priority regional target retrofit market",
     "gtmNotesZh": "英国传统5拨杆插芯呆锁（BS 3621，44mm背距），需长钥匙穿透且阻力大，通常无法直接由内侧旋钮电机驱动。",
-    "gtmNotesEn": "Standard residential installation base; prioritize non-destructive retrofit adapters."
+    "gtmNotesEn": "Standard residential installation base; prioritize non-destructive retrofit adapters.",
+    "blockLabel": {
+      "zh": "英澳纽 (UK/ANZ)",
+      "en": "UK & Australia/NZ"
+    },
+    "region_zh": "United Kingdom (BS 3621)",
+    "region_en": "United Kingdom (BS 3621)"
   },
   {
     "id": "EU-25",
@@ -5339,7 +5471,13 @@
     "gtmMarketZh": "英国本土存量市场",
     "gtmMarketEn": "High-priority regional target retrofit market",
     "gtmNotesZh": "英国5拨杆带把手斜舌插芯锁（56mm背距），方轴与钥匙孔分离，需避免把手未压下时锁舌卡死。",
-    "gtmNotesEn": "Standard residential installation base; prioritize non-destructive retrofit adapters."
+    "gtmNotesEn": "Standard residential installation base; prioritize non-destructive retrofit adapters.",
+    "blockLabel": {
+      "zh": "英澳纽 (UK/ANZ)",
+      "en": "UK & Australia/NZ"
+    },
+    "region_zh": "United Kingdom (BS 3621)",
+    "region_en": "United Kingdom (BS 3621)"
   },
   {
     "id": "EU-26",
@@ -5579,7 +5717,13 @@
     "gtmMarketZh": "英国本土存量市场",
     "gtmMarketEn": "High-priority regional target retrofit market",
     "gtmNotesZh": "英国Chubb/Union欧标插芯锁体，虽采用Euro锁芯但内部拨叉Cam角度专有，不可仅看外形判断兼容。",
-    "gtmNotesEn": "Standard residential installation base; prioritize non-destructive retrofit adapters."
+    "gtmNotesEn": "Standard residential installation base; prioritize non-destructive retrofit adapters.",
+    "blockLabel": {
+      "zh": "欧陆 (Europe)",
+      "en": "Continental Europe"
+    },
+    "region_zh": "Continental Europe (DIN/EN)",
+    "region_en": "Continental Europe (DIN/EN)"
   },
   {
     "id": "SG-01",
@@ -5806,7 +5950,13 @@
     "gtmMarketZh": "新加坡/东南亚数字锁存量",
     "gtmMarketEn": "High-priority regional target retrofit market",
     "gtmNotesZh": "新加坡/东南亚常见Yale数字插芯锁（60mm背距），整锁已集成电子把手与联动，不建议加装式改造。",
-    "gtmNotesEn": "Standard residential installation base; prioritize non-destructive retrofit adapters."
+    "gtmNotesEn": "Standard residential installation base; prioritize non-destructive retrofit adapters.",
+    "blockLabel": {
+      "zh": "东南亚 (SEA)",
+      "en": "Southeast Asia"
+    },
+    "region_zh": "Singapore & SE Asia",
+    "region_en": "Singapore & SE Asia"
   },
   {
     "id": "SG-02",
@@ -6033,7 +6183,13 @@
     "gtmMarketZh": "新加坡/东南亚数字锁存量",
     "gtmMarketEn": "High-priority regional target retrofit market",
     "gtmNotesZh": "新加坡Yale数字插芯锁，用于验证安装板与既有门孔干涉，属于整锁换装边界样本。",
-    "gtmNotesEn": "Standard residential installation base; prioritize non-destructive retrofit adapters."
+    "gtmNotesEn": "Standard residential installation base; prioritize non-destructive retrofit adapters.",
+    "blockLabel": {
+      "zh": "东南亚 (SEA)",
+      "en": "Southeast Asia"
+    },
+    "region_zh": "Singapore & SE Asia",
+    "region_en": "Singapore & SE Asia"
   },
   {
     "id": "SG-03",
@@ -6260,7 +6416,13 @@
     "gtmMarketZh": "东南亚加装存量",
     "gtmMarketEn": "High-priority regional target retrofit market",
     "gtmNotesZh": "东南亚外装贴门数字锁，常用于旧木门补强，内部驱动机构封闭，需实测旋钮物理输出。",
-    "gtmNotesEn": "Standard residential installation base; prioritize non-destructive retrofit adapters."
+    "gtmNotesEn": "Standard residential installation base; prioritize non-destructive retrofit adapters.",
+    "blockLabel": {
+      "zh": "东南亚 (SEA)",
+      "en": "Southeast Asia"
+    },
+    "region_zh": "Singapore & SE Asia",
+    "region_en": "Singapore & SE Asia"
   },
   {
     "id": "SG-04",
@@ -6487,7 +6649,13 @@
     "gtmMarketZh": "东南亚/东亚推拉锁市场",
     "gtmMarketEn": "High-priority regional target retrofit market",
     "gtmNotesZh": "三星推拉式插芯数字锁，开门动作与把手推拉强绑定，非直接旋转架构所能覆盖。",
-    "gtmNotesEn": "Standard residential installation base; prioritize non-destructive retrofit adapters."
+    "gtmNotesEn": "Standard residential installation base; prioritize non-destructive retrofit adapters.",
+    "blockLabel": {
+      "zh": "东南亚 (SEA)",
+      "en": "Southeast Asia"
+    },
+    "region_zh": "Singapore & SE Asia",
+    "region_en": "Singapore & SE Asia"
   },
   {
     "id": "SG-05",
@@ -6714,7 +6882,13 @@
     "gtmMarketZh": "东南亚加装存量",
     "gtmMarketEn": "High-priority regional target retrofit market",
     "gtmNotesZh": "三星小型外装数字锁，门内无外露旋钮，属于不推荐加装式改造的边界案例。",
-    "gtmNotesEn": "Standard residential installation base; prioritize non-destructive retrofit adapters."
+    "gtmNotesEn": "Standard residential installation base; prioritize non-destructive retrofit adapters.",
+    "blockLabel": {
+      "zh": "东南亚 (SEA)",
+      "en": "Southeast Asia"
+    },
+    "region_zh": "Singapore & SE Asia",
+    "region_en": "Singapore & SE Asia"
   },
   {
     "id": "SG-06",
@@ -6941,7 +7115,13 @@
     "gtmMarketZh": "东南亚高层住宅铁闸市场",
     "gtmMarketEn": "High-priority regional target retrofit market",
     "gtmNotesZh": "Zigbang推拉锁，新加坡铁闸门与木门净距常小于80mm，易发生门闸把手碰撞。",
-    "gtmNotesEn": "Standard residential installation base; prioritize non-destructive retrofit adapters."
+    "gtmNotesEn": "Standard residential installation base; prioritize non-destructive retrofit adapters.",
+    "blockLabel": {
+      "zh": "东南亚 (SEA)",
+      "en": "Southeast Asia"
+    },
+    "region_zh": "Singapore & SE Asia",
+    "region_en": "Singapore & SE Asia"
   },
   {
     "id": "SG-07",
@@ -7168,7 +7348,13 @@
     "gtmMarketZh": "东南亚/国内整锁市场",
     "gtmMarketEn": "High-priority regional target retrofit market",
     "gtmNotesZh": "Aqara A100数字整锁，不可与U200加装电机混淆，用于展示完整锁体接口与门孔要求。",
-    "gtmNotesEn": "Standard residential installation base; prioritize non-destructive retrofit adapters."
+    "gtmNotesEn": "Standard residential installation base; prioritize non-destructive retrofit adapters.",
+    "blockLabel": {
+      "zh": "东南亚 (SEA)",
+      "en": "Southeast Asia"
+    },
+    "region_zh": "Singapore & SE Asia",
+    "region_en": "Singapore & SE Asia"
   },
   {
     "id": "SG-08",
@@ -7395,7 +7581,13 @@
     "gtmMarketZh": "东亚/东南亚存量市场",
     "gtmMarketEn": "High-priority regional target retrofit market",
     "gtmNotesZh": "Gateman韩国/东南亚经典数字锁，原机已自带电机离合，强行加装会造成电机驱动冲突。",
-    "gtmNotesEn": "Standard residential installation base; prioritize non-destructive retrofit adapters."
+    "gtmNotesEn": "Standard residential installation base; prioritize non-destructive retrofit adapters.",
+    "blockLabel": {
+      "zh": "东南亚 (SEA)",
+      "en": "Southeast Asia"
+    },
+    "region_zh": "Singapore & SE Asia",
+    "region_en": "Singapore & SE Asia"
   },
   {
     "id": "SG-09",
@@ -7622,7 +7814,13 @@
     "gtmMarketZh": "东南亚主流品牌存量",
     "gtmMarketEn": "High-priority regional target retrofit market",
     "gtmNotesZh": "凯迪仕推拉数字锁，面板与门边空间占用大，侧重铁闸门间隙与门孔开孔考量。",
-    "gtmNotesEn": "Standard residential installation base; prioritize non-destructive retrofit adapters."
+    "gtmNotesEn": "Standard residential installation base; prioritize non-destructive retrofit adapters.",
+    "blockLabel": {
+      "zh": "东南亚 (SEA)",
+      "en": "Southeast Asia"
+    },
+    "region_zh": "Singapore & SE Asia",
+    "region_en": "Singapore & SE Asia"
   },
   {
     "id": "SG-10",
@@ -7849,7 +8047,13 @@
     "gtmMarketZh": "东南亚主流品牌存量",
     "gtmMarketEn": "High-priority regional target retrofit market",
     "gtmNotesZh": "飞利浦Alpha系列推拉整锁，属于整锁替换架构，供工程师比对开孔图谱。",
-    "gtmNotesEn": "Standard residential installation base; prioritize non-destructive retrofit adapters."
+    "gtmNotesEn": "Standard residential installation base; prioritize non-destructive retrofit adapters.",
+    "blockLabel": {
+      "zh": "东南亚 (SEA)",
+      "en": "Southeast Asia"
+    },
+    "region_zh": "Singapore & SE Asia",
+    "region_en": "Singapore & SE Asia"
   },
   {
     "id": "LA-01",
@@ -8068,7 +8272,13 @@
     "gtmMarketZh": "拉美新兴大容量市场",
     "gtmMarketEn": "High-priority regional target retrofit market",
     "gtmNotesZh": "拉美最大存量市场（巴西/哥伦比亚/阿根廷）。窄背距（40/45mm）是核心挑战，电机旋转半径必须小于 38mm 以免撞击门框防风条。",
-    "gtmNotesEn": "Standard residential installation base; prioritize non-destructive retrofit adapters."
+    "gtmNotesEn": "Standard residential installation base; prioritize non-destructive retrofit adapters.",
+    "blockLabel": {
+      "zh": "拉美 (LatAm)",
+      "en": "Latin America"
+    },
+    "region_zh": "Latin America (ABNT NBR 14913)",
+    "region_en": "Latin America (ABNT NBR 14913)"
   },
   {
     "id": "LA-02",
@@ -8287,7 +8497,13 @@
     "gtmMarketZh": "拉美新兴市场",
     "gtmMarketEn": "High-priority regional target retrofit market",
     "gtmNotesZh": "智利与安第斯地区木门与金属门存量极大。旋钮阻力偏大（需 1.5 N·m 以上力矩），需配备专用大直径防滑转接件。",
-    "gtmNotesEn": "Standard residential installation base; prioritize non-destructive retrofit adapters."
+    "gtmNotesEn": "Standard residential installation base; prioritize non-destructive retrofit adapters.",
+    "blockLabel": {
+      "zh": "拉美 (LatAm)",
+      "en": "Latin America"
+    },
+    "region_zh": "Latin America (Chile / Peru / Andean)",
+    "region_en": "Latin America (Chile / Peru / Andean)"
   },
   {
     "id": "LA-03",
@@ -8514,7 +8730,13 @@
     "gtmMarketZh": "巴西全国存量普及锁",
     "gtmMarketEn": "High-priority regional target retrofit market",
     "gtmNotesZh": "巴西几乎每扇防盗木门均在主锁上方配有 1~2 把 Stam Tetra 副锁。其核心难点是十字异形钥匙夹持与 40mm 极窄回转半径。",
-    "gtmNotesEn": "Standard residential installation base; prioritize non-destructive retrofit adapters."
+    "gtmNotesEn": "Standard residential installation base; prioritize non-destructive retrofit adapters.",
+    "blockLabel": {
+      "zh": "拉美 (LatAm)",
+      "en": "Latin America"
+    },
+    "region_zh": "Latin America (Brazil ABNT)",
+    "region_en": "Latin America (Brazil ABNT)"
   },
   {
     "id": "LA-04",
@@ -8741,7 +8963,13 @@
     "gtmMarketZh": "拉美中高端住宅大门",
     "gtmMarketEn": "High-priority regional target retrofit market",
     "gtmNotesZh": "拉美高端独立大门主流锁，没有传统下压把手（多配高大实木或铜拉手），加装智能锁只需驱动中央锁芯，改装潜力极大。",
-    "gtmNotesEn": "Standard residential installation base; prioritize non-destructive retrofit adapters."
+    "gtmNotesEn": "Standard residential installation base; prioritize non-destructive retrofit adapters.",
+    "blockLabel": {
+      "zh": "拉美 (LatAm)",
+      "en": "Latin America"
+    },
+    "region_zh": "Latin America (Brazil / Argentina)",
+    "region_en": "Latin America (Brazil / Argentina)"
   },
   {
     "id": "US-33",
@@ -8962,7 +9190,13 @@
     "gtmMarketZh": "北美高净值住宅",
     "gtmMarketEn": "High-priority regional target retrofit market",
     "gtmNotesZh": "北美高端住宅与商业首选高安全死锁，防撬阻力高，改装电机需预留冗余扭矩。",
-    "gtmNotesEn": "Standard residential installation base; prioritize non-destructive retrofit adapters."
+    "gtmNotesEn": "Standard residential installation base; prioritize non-destructive retrofit adapters.",
+    "blockLabel": {
+      "zh": "北美 (NA)",
+      "en": "North America (NA)"
+    },
+    "region_zh": "North America (ANSI/BHMA A156.36)",
+    "region_en": "North America (ANSI/BHMA A156.36)"
   },
   {
     "id": "US-34",
@@ -9183,7 +9417,13 @@
     "gtmMarketZh": "加拿大全境主流住宅",
     "gtmMarketEn": "High-priority regional target retrofit market",
     "gtmNotesZh": "加拿大出海第一主流标杆，严寒气候下门框热胀冷缩易导致锁舌卡阻，需强化公差。",
-    "gtmNotesEn": "Standard residential installation base; prioritize non-destructive retrofit adapters."
+    "gtmNotesEn": "Standard residential installation base; prioritize non-destructive retrofit adapters.",
+    "blockLabel": {
+      "zh": "北美 (NA)",
+      "en": "North America (NA)"
+    },
+    "region_zh": "North America (Canada / US)",
+    "region_en": "North America (Canada / US)"
   },
   {
     "id": "US-35",
@@ -9404,7 +9644,13 @@
     "gtmMarketZh": "北美现代公寓与独栋别墅",
     "gtmMarketEn": "High-priority regional target retrofit market",
     "gtmNotesZh": "北美设计师豪宅主流五金，内侧超薄水滴造型，对夹具咬合深浅提出高要求。",
-    "gtmNotesEn": "Standard residential installation base; prioritize non-destructive retrofit adapters."
+    "gtmNotesEn": "Standard residential installation base; prioritize non-destructive retrofit adapters.",
+    "blockLabel": {
+      "zh": "北美 (NA)",
+      "en": "North America (NA)"
+    },
+    "region_zh": "North America (ANSI/BHMA)",
+    "region_en": "North America (ANSI/BHMA)"
   },
   {
     "id": "US-36",
@@ -9625,7 +9871,13 @@
     "gtmMarketZh": "北美实木大门市场",
     "gtmMarketEn": "High-priority regional target retrofit market",
     "gtmNotesZh": "厚实木大门主流，需在包装内预置 50mm 厚门专用加长尾轴与螺丝配件包。",
-    "gtmNotesEn": "Standard residential installation base; prioritize non-destructive retrofit adapters."
+    "gtmNotesEn": "Standard residential installation base; prioritize non-destructive retrofit adapters.",
+    "blockLabel": {
+      "zh": "北美 (NA)",
+      "en": "North America (NA)"
+    },
+    "region_zh": "North America (ANSI/BHMA Grade 2)",
+    "region_en": "North America (ANSI/BHMA Grade 2)"
   },
   {
     "id": "EU-29",
@@ -9857,7 +10109,13 @@
     "gtmMarketZh": "德国/奥地利主流入户门",
     "gtmMarketEn": "High-priority regional target retrofit market",
     "gtmNotesZh": "德国中高端住宅顶流，应急离合标杆，是所有欧洲加装智能锁出海必测基准。",
-    "gtmNotesEn": "Standard residential installation base; prioritize non-destructive retrofit adapters."
+    "gtmNotesEn": "Standard residential installation base; prioritize non-destructive retrofit adapters.",
+    "blockLabel": {
+      "zh": "欧陆 (Europe)",
+      "en": "Continental Europe"
+    },
+    "region_zh": "Continental Europe (DIN 18252)",
+    "region_en": "Continental Europe (DIN 18252)"
   },
   {
     "id": "EU-30",
@@ -10089,7 +10347,13 @@
     "gtmMarketZh": "中欧/阿尔卑斯地区精品住宅",
     "gtmMarketEn": "High-priority regional target retrofit market",
     "gtmNotesZh": "超低机械转动阻力，能将智能锁续航提升 30% 以上，极度推荐欧洲高端用户使用。",
-    "gtmNotesEn": "Standard residential installation base; prioritize non-destructive retrofit adapters."
+    "gtmNotesEn": "Standard residential installation base; prioritize non-destructive retrofit adapters.",
+    "blockLabel": {
+      "zh": "欧陆 (Europe)",
+      "en": "Continental Europe"
+    },
+    "region_zh": "Continental Europe (Austria / Germany)",
+    "region_en": "Continental Europe (Austria / Germany)"
   },
   {
     "id": "EU-31",
@@ -10321,7 +10585,13 @@
     "gtmMarketZh": "法国公寓入户门",
     "gtmMarketEn": "High-priority regional target retrofit market",
     "gtmNotesZh": "法国出海第一必测五金。注意法标 70mm 中心距不同于德国的 72mm，面板避让需重新校验。",
-    "gtmNotesEn": "Standard residential installation base; prioritize non-destructive retrofit adapters."
+    "gtmNotesEn": "Standard residential installation base; prioritize non-destructive retrofit adapters.",
+    "blockLabel": {
+      "zh": "欧陆 (Europe)",
+      "en": "Continental Europe"
+    },
+    "region_zh": "Continental Europe (France / Belgium)",
+    "region_en": "Continental Europe (France / Belgium)"
   },
   {
     "id": "EU-32",
@@ -10553,7 +10823,13 @@
     "gtmMarketZh": "地中海沿岸商用与公寓门",
     "gtmMarketEn": "High-priority regional target retrofit market",
     "gtmNotesZh": "意大利与西班牙常见商用窄门，需提供偏心垫板以防电机擦碰门套。",
-    "gtmNotesEn": "Standard residential installation base; prioritize non-destructive retrofit adapters."
+    "gtmNotesEn": "Standard residential installation base; prioritize non-destructive retrofit adapters.",
+    "blockLabel": {
+      "zh": "欧陆 (Europe)",
+      "en": "Continental Europe"
+    },
+    "region_zh": "Continental Europe (Italy / Spain)",
+    "region_en": "Continental Europe (Italy / Spain)"
   },
   {
     "id": "AU-19",
@@ -10774,7 +11050,13 @@
     "gtmMarketZh": "澳洲新房联排与独栋住宅",
     "gtmMarketEn": "High-priority regional target retrofit market",
     "gtmNotesZh": "澳洲新房大门标配，内部机械拨钮具有三级闭锁逻辑，需专用异形驱动转盘。",
-    "gtmNotesEn": "Standard residential installation base; prioritize non-destructive retrofit adapters."
+    "gtmNotesEn": "Standard residential installation base; prioritize non-destructive retrofit adapters.",
+    "blockLabel": {
+      "zh": "英澳纽 (UK/ANZ)",
+      "en": "UK & Australia/NZ"
+    },
+    "region_zh": "Australia & New Zealand (AS)",
+    "region_en": "Australia & New Zealand (AS)"
   },
   {
     "id": "UK-01",
@@ -10995,7 +11277,13 @@
     "gtmMarketZh": "英国传统木质外门",
     "gtmMarketEn": "High-priority regional target retrofit market",
     "gtmNotesZh": "英国老式红砖房主流防盗锁，加装智能锁难度极高，属于典型整锁更换或外挂边界样本。",
-    "gtmNotesEn": "Standard residential installation base; prioritize non-destructive retrofit adapters."
+    "gtmNotesEn": "Standard residential installation base; prioritize non-destructive retrofit adapters.",
+    "blockLabel": {
+      "zh": "英澳纽 (UK/ANZ)",
+      "en": "UK & Australia/NZ"
+    },
+    "region_zh": "United Kingdom (BS 3621)",
+    "region_en": "United Kingdom (BS 3621)"
   },
   {
     "id": "JP-43",
@@ -11216,7 +11504,13 @@
     "gtmMarketZh": "日本关西与全境公寓住宅",
     "gtmMarketEn": "High-priority regional target retrofit market",
     "gtmNotesZh": "日本公寓大容量存量，可使用 SwitchBot 标配阶梯夹具直接套入，适配率高达 95%。",
-    "gtmNotesEn": "Standard residential installation base; prioritize non-destructive retrofit adapters."
+    "gtmNotesEn": "Standard residential installation base; prioritize non-destructive retrofit adapters.",
+    "blockLabel": {
+      "zh": "日韩东亚 (JP/KR)",
+      "en": "Japan & Korea"
+    },
+    "region_zh": "Japan & East Asia (JIS)",
+    "region_en": "Japan & East Asia (JIS)"
   },
   {
     "id": "SG-44",
@@ -11435,7 +11729,13 @@
     "gtmMarketZh": "新加坡新交付组屋 (BTO)",
     "gtmMarketEn": "High-priority regional target retrofit market",
     "gtmNotesZh": "新加坡新组屋主流，薄型机身是唯一能够避免两门相撞的设计红线。",
-    "gtmNotesEn": "Standard residential installation base; prioritize non-destructive retrofit adapters."
+    "gtmNotesEn": "Standard residential installation base; prioritize non-destructive retrofit adapters.",
+    "blockLabel": {
+      "zh": "东南亚 (SEA)",
+      "en": "Southeast Asia"
+    },
+    "region_zh": "Singapore & SE Asia",
+    "region_en": "Singapore & SE Asia"
   },
   {
     "id": "LA-45",
@@ -11654,7 +11954,13 @@
     "gtmMarketZh": "巴西各首府高档公寓",
     "gtmMarketEn": "High-priority regional target retrofit market",
     "gtmNotesZh": "巴西最容易改装的标准五金，锁芯与欧洲 DIN 兼容度高，可直接沿用欧标加装锁方案。",
-    "gtmNotesEn": "Standard residential installation base; prioritize non-destructive retrofit adapters."
+    "gtmNotesEn": "Standard residential installation base; prioritize non-destructive retrofit adapters.",
+    "blockLabel": {
+      "zh": "拉美 (LatAm)",
+      "en": "Latin America"
+    },
+    "region_zh": "Latin America (Brazil ABNT NBR 14913)",
+    "region_en": "Latin America (Brazil ABNT NBR 14913)"
   },
   {
     "id": "LA-46",
@@ -11873,7 +12179,13 @@
     "gtmMarketZh": "巴西、阿根廷、乌拉圭入户门",
     "gtmMarketEn": "High-priority regional target retrofit market",
     "gtmNotesZh": "南共市（Mercosur）通用标准五金，方轴孔 8mm，是出海拉美极具公信力的测试基准。",
-    "gtmNotesEn": "Standard residential installation base; prioritize non-destructive retrofit adapters."
+    "gtmNotesEn": "Standard residential installation base; prioritize non-destructive retrofit adapters.",
+    "blockLabel": {
+      "zh": "拉美 (LatAm)",
+      "en": "Latin America"
+    },
+    "region_zh": "Latin America (Mercosur)",
+    "region_en": "Latin America (Mercosur)"
   },
   {
     "id": "LA-47",
@@ -12092,7 +12404,13 @@
     "gtmMarketZh": "拉美经济适用房与大众住宅",
     "gtmMarketEn": "High-priority regional target retrofit market",
     "gtmNotesZh": "拉美下沉大市场极高保有量，电机安装时必须预留边缘防撞衬垫。",
-    "gtmNotesEn": "Standard residential installation base; prioritize non-destructive retrofit adapters."
+    "gtmNotesEn": "Standard residential installation base; prioritize non-destructive retrofit adapters.",
+    "blockLabel": {
+      "zh": "拉美 (LatAm)",
+      "en": "Latin America"
+    },
+    "region_zh": "Latin America (Brazil ABNT)",
+    "region_en": "Latin America (Brazil ABNT)"
   },
   {
     "id": "LA-48",
@@ -12311,7 +12629,13 @@
     "gtmMarketZh": "智利圣地亚哥与秘鲁利马住宅",
     "gtmMarketEn": "High-priority regional target retrofit market",
     "gtmNotesZh": "智利与秘鲁主流大门五金，防地震晃动脱扣，改装需专用双向大抓手夹具。",
-    "gtmNotesEn": "Standard residential installation base; prioritize non-destructive retrofit adapters."
+    "gtmNotesEn": "Standard residential installation base; prioritize non-destructive retrofit adapters.",
+    "blockLabel": {
+      "zh": "拉美 (LatAm)",
+      "en": "Latin America"
+    },
+    "region_zh": "Latin America (Chile / Peru / Andean)",
+    "region_en": "Latin America (Chile / Peru / Andean)"
   },
   {
     "id": "US-37",
@@ -12514,7 +12838,13 @@
       "gearboxSpecEn": "Recommended gear reduction ratio 120:1 to 180:1; planetary metal gearbox"
     },
     "featuresZh": "主要观察：ANSI 1级重型铸造锁壳/可换锁芯；主要风险：商业重门沉重回弹；最低验证：开门/关门各3次。",
-    "featuresEn": "Engineering field note: US-31 mechanism verification & retrofit compliance."
+    "featuresEn": "Engineering field note: US-31 mechanism verification & retrofit compliance.",
+    "blockLabel": {
+      "zh": "北美 (NA)",
+      "en": "North America (NA)"
+    },
+    "region_zh": "North America (ANSI/BHMA)",
+    "region_en": "North America (ANSI/BHMA)"
   },
   {
     "id": "US-38",
@@ -12717,7 +13047,13 @@
       "gearboxSpecEn": "Recommended gear reduction ratio 120:1 to 180:1; planetary metal gearbox"
     },
     "featuresZh": "主要观察：美标 ANSI A156.13 1级高安防重型插芯/高强度弹簧；主要风险：下压阻力大；最低验证：5次复验。",
-    "featuresEn": "Engineering field note: US-32 mechanism verification & retrofit compliance."
+    "featuresEn": "Engineering field note: US-32 mechanism verification & retrofit compliance.",
+    "blockLabel": {
+      "zh": "北美 (NA)",
+      "en": "North America (NA)"
+    },
+    "region_zh": "North America (ANSI/BHMA)",
+    "region_en": "North America (ANSI/BHMA)"
   },
   {
     "id": "US-39",
@@ -12920,7 +13256,13 @@
       "gearboxSpecEn": "Recommended gear reduction ratio 120:1 to 180:1; planetary metal gearbox"
     },
     "featuresZh": "主要观察：锻造黄铜面板/双向执手回弹；主要风险：锁芯螺纹间隙；最低验证：3次开合测试。",
-    "featuresEn": "Engineering field note: US-33 mechanism verification & retrofit compliance."
+    "featuresEn": "Engineering field note: US-33 mechanism verification & retrofit compliance.",
+    "blockLabel": {
+      "zh": "北美 (NA)",
+      "en": "North America (NA)"
+    },
+    "region_zh": "North America (ANSI/BHMA)",
+    "region_en": "North America (ANSI/BHMA)"
   },
   {
     "id": "US-40",
@@ -13123,7 +13465,13 @@
       "gearboxSpecEn": "Recommended gear reduction ratio 120:1 to 180:1; planetary metal gearbox"
     },
     "featuresZh": "主要观察：垂直双联锁舌 (Vertical Interlocking Pins)；主要风险：普通横向智能锁完全无法适配；最低验证：旋钮垂直联动测试。",
-    "featuresEn": "Engineering field note: US-34 mechanism verification & retrofit compliance."
+    "featuresEn": "Engineering field note: US-34 mechanism verification & retrofit compliance.",
+    "blockLabel": {
+      "zh": "北美 (NA)",
+      "en": "North America (NA)"
+    },
+    "region_zh": "North America (ANSI/BHMA)",
+    "region_en": "North America (ANSI/BHMA)"
   },
   {
     "id": "EU-35",
@@ -13134,7 +13482,7 @@
       "en": "DOM Diamant Disc-Detainer High Security Cylinder (Niche Ultra-High End)"
     },
     "region": "Europe (DIN/EN)",
-    "regionCode": "eu",
+    "regionCode": "europe5",
     "block": "europe5",
     "image": "/assets/img/ui/no-photo.svg",
     "features": "主要观察：无弹珠旋转盘式结构/钥匙头部极其粗厚；主要风险：改装马达夹持抓手无法塞入；最低验证：夹爪同心度测试。",
@@ -13337,7 +13685,13 @@
       "gearboxSpecEn": "Recommended gear reduction ratio 120:1 to 180:1; planetary metal gearbox"
     },
     "featuresZh": "主要观察：无弹珠旋转盘式结构/钥匙头部极其粗厚；主要风险：改装马达夹持抓手无法塞入；最低验证：夹爪同心度测试。",
-    "featuresEn": "Engineering field note: EU-35 mechanism verification & retrofit compliance."
+    "featuresEn": "Engineering field note: EU-35 mechanism verification & retrofit compliance.",
+    "blockLabel": {
+      "zh": "欧陆 (Europe)",
+      "en": "Continental Europe"
+    },
+    "region_zh": "Europe (DIN/EN)",
+    "region_en": "Europe (DIN/EN)"
   },
   {
     "id": "EU-36",
@@ -13348,7 +13702,7 @@
       "en": "Fichet Sans-Souci Proprietary French Round Cylinder (Niche Proprietary)"
     },
     "region": "Europe (DIN/EN)",
-    "regionCode": "eu",
+    "regionCode": "europe5",
     "block": "europe5",
     "image": "/assets/img/ui/no-photo.svg",
     "features": "主要观察：非标准圆柱形截面 (Non-DIN Round Body)；主要风险：欧标水滴底板完全不兼容；最低验证：专用转接法兰适配。",
@@ -13551,7 +13905,13 @@
       "gearboxSpecEn": "Recommended gear reduction ratio 120:1 to 180:1; planetary metal gearbox"
     },
     "featuresZh": "主要观察：非标准圆柱形截面 (Non-DIN Round Body)；主要风险：欧标水滴底板完全不兼容；最低验证：专用转接法兰适配。",
-    "featuresEn": "Engineering field note: EU-36 mechanism verification & retrofit compliance."
+    "featuresEn": "Engineering field note: EU-36 mechanism verification & retrofit compliance.",
+    "blockLabel": {
+      "zh": "欧陆 (Europe)",
+      "en": "Continental Europe"
+    },
+    "region_zh": "Europe (DIN/EN)",
+    "region_en": "Europe (DIN/EN)"
   },
   {
     "id": "EU-37",
@@ -13562,7 +13922,7 @@
       "en": "Winkhaus blueChip Mechatronic DIN Cylinder"
     },
     "region": "Europe (DIN/EN)",
-    "regionCode": "eu",
+    "regionCode": "europe5",
     "block": "europe5",
     "image": "/assets/img/ui/no-photo.svg",
     "features": "主要观察：标准 DIN 18252 葫芦形/内置感应芯片；主要风险：钥匙柄厚度干涉；最低验证：3次插拔感应测试。",
@@ -13765,7 +14125,13 @@
       "gearboxSpecEn": "Recommended gear reduction ratio 120:1 to 180:1; planetary metal gearbox"
     },
     "featuresZh": "主要观察：标准 DIN 18252 葫芦形/内置感应芯片；主要风险：钥匙柄厚度干涉；最低验证：3次插拔感应测试。",
-    "featuresEn": "Engineering field note: EU-37 mechanism verification & retrofit compliance."
+    "featuresEn": "Engineering field note: EU-37 mechanism verification & retrofit compliance.",
+    "blockLabel": {
+      "zh": "欧陆 (Europe)",
+      "en": "Continental Europe"
+    },
+    "region_zh": "Europe (DIN/EN)",
+    "region_en": "Europe (DIN/EN)"
   },
   {
     "id": "EU-38",
@@ -13776,7 +14142,7 @@
       "en": "ASSA ABLOY OneFit Modular Euro Mortise Lock (Universal Mainstream)"
     },
     "region": "Europe (DIN/EN)",
-    "regionCode": "eu",
+    "regionCode": "europe5",
     "block": "europe5",
     "image": "/assets/img/ui/no-photo.svg",
     "features": "主要观察：DIN 18251 规格/可换面板与可调左右开向；主要风险：锁体沉深 85mm；最低验证：5次手柄回弹测试。",
@@ -13979,7 +14345,13 @@
       "gearboxSpecEn": "Recommended gear reduction ratio 120:1 to 180:1; planetary metal gearbox"
     },
     "featuresZh": "主要观察：DIN 18251 规格/可换面板与可调左右开向；主要风险：锁体沉深 85mm；最低验证：5次手柄回弹测试。",
-    "featuresEn": "Engineering field note: EU-38 mechanism verification & retrofit compliance."
+    "featuresEn": "Engineering field note: EU-38 mechanism verification & retrofit compliance.",
+    "blockLabel": {
+      "zh": "欧陆 (Europe)",
+      "en": "Continental Europe"
+    },
+    "region_zh": "Europe (DIN/EN)",
+    "region_en": "Europe (DIN/EN)"
   },
   {
     "id": "UK-02",
@@ -13990,7 +14362,7 @@
       "en": "Yale British Standard 5-Lever Mortice Deadlock (Pending)"
     },
     "region": "United Kingdom (BS 3621)",
-    "regionCode": "oc",
+    "regionCode": "uk-anz",
     "block": "uk-anz",
     "image": "/assets/img/ui/no-photo.svg",
     "features": "主要观察：Bunnings 澳洲最普及零售死锁/60mm背距；主要风险：扁平尾轴打滑；最低验证：开合各3次。",
@@ -14185,7 +14557,13 @@
     "featuresEn": "Engineering field note: AU-39 mechanism verification & retrofit compliance.",
     "sourceUrl": "未获取",
     "sourceTitle": "待核",
-    "status": "needs-review"
+    "status": "needs-review",
+    "blockLabel": {
+      "zh": "英澳纽 (UK/ANZ)",
+      "en": "UK & Australia/NZ"
+    },
+    "region_zh": "United Kingdom (BS 3621)",
+    "region_en": "United Kingdom (BS 3621)"
   },
   {
     "id": "UK-03",
@@ -14196,7 +14574,7 @@
       "en": "ERA Fortress British Standard 5-Lever Mortice Deadlock (Pending)"
     },
     "region": "United Kingdom (BS 3621)",
-    "regionCode": "uk",
+    "regionCode": "uk-anz",
     "block": "uk-anz",
     "image": "/assets/img/ui/no-photo.svg",
     "features": "主要观察：BS 3621:2017 认证/纯机械杠杆片机构；主要风险：无旋钮直接驱动，需原厂替换；最低验证：机械钥匙双向转动测试。",
@@ -14391,7 +14769,13 @@
     "featuresEn": "Engineering field note: AU-40 mechanism verification & retrofit compliance.",
     "sourceUrl": "未获取",
     "sourceTitle": "待核 (Pending field verification)",
-    "status": "needs-review"
+    "status": "needs-review",
+    "blockLabel": {
+      "zh": "英澳纽 (UK/ANZ)",
+      "en": "UK & Australia/NZ"
+    },
+    "region_zh": "United Kingdom (BS 3621)",
+    "region_en": "United Kingdom (BS 3621)"
   },
   {
     "id": "UK-04",
@@ -14402,7 +14786,7 @@
       "en": "Bramah Radial Sliding Vane Rim Box Lock (Pending)"
     },
     "region": "United Kingdom (BS 3621)",
-    "regionCode": "uk",
+    "regionCode": "uk-anz",
     "block": "uk-anz",
     "image": "/assets/img/ui/no-photo.svg",
     "features": "主要观察：辐射滑动叶片/极罕见管状钥匙孔；主要风险：现代加装锁完全无法识别；最低验证：手工定制传动头。",
@@ -14597,7 +14981,13 @@
     "featuresEn": "Engineering field note: AU-41 mechanism verification & retrofit compliance.",
     "sourceUrl": "未获取",
     "sourceTitle": "待核 (Pending field verification)",
-    "status": "needs-review"
+    "status": "needs-review",
+    "blockLabel": {
+      "zh": "英澳纽 (UK/ANZ)",
+      "en": "UK & Australia/NZ"
+    },
+    "region_zh": "United Kingdom (BS 3621)",
+    "region_en": "United Kingdom (BS 3621)"
   },
   {
     "id": "SG-42",
@@ -14798,7 +15188,13 @@
       "gearboxSpecEn": "Recommended gear reduction ratio 120:1 to 180:1; planetary metal gearbox"
     },
     "featuresZh": "主要观察：高精度铣珠孔/超紧凑锁壳；主要风险：锁体沉深仅 64mm；最低验证：原厂旋钮联动测试。",
-    "featuresEn": "Engineering field note: SG-42 mechanism verification & retrofit compliance."
+    "featuresEn": "Engineering field note: SG-42 mechanism verification & retrofit compliance.",
+    "blockLabel": {
+      "zh": "东南亚 (SEA)",
+      "en": "Southeast Asia"
+    },
+    "region_zh": "East & Southeast Asia (JIS/SS)",
+    "region_en": "East & Southeast Asia (JIS/SS)"
   },
   {
     "id": "SG-43",
@@ -14999,7 +15395,13 @@
       "gearboxSpecEn": "Recommended gear reduction ratio 120:1 to 180:1; planetary metal gearbox"
     },
     "featuresZh": "主要观察：超窄栅栏间隙/外双面钥匙柱；主要风险：内外门把手碰撞间距 <75mm；最低验证：超薄机身 32mm 闭合测试。",
-    "featuresEn": "Engineering field note: SG-43 mechanism verification & retrofit compliance."
+    "featuresEn": "Engineering field note: SG-43 mechanism verification & retrofit compliance.",
+    "blockLabel": {
+      "zh": "东南亚 (SEA)",
+      "en": "Southeast Asia"
+    },
+    "region_zh": "East & Southeast Asia (JIS/SS)",
+    "region_en": "East & Southeast Asia (JIS/SS)"
   },
   {
     "id": "SG-45",
@@ -15200,7 +15602,13 @@
       "gearboxSpecEn": "Recommended gear reduction ratio 120:1 to 180:1; planetary metal gearbox"
     },
     "featuresZh": "主要观察：圆柱通孔 32mm 明装/内侧垂直把手；主要风险：外机孔距不符；最低验证：3次按键离合测试。",
-    "featuresEn": "Engineering field note: SG-44 mechanism verification & retrofit compliance."
+    "featuresEn": "Engineering field note: SG-44 mechanism verification & retrofit compliance.",
+    "blockLabel": {
+      "zh": "东南亚 (SEA)",
+      "en": "Southeast Asia"
+    },
+    "region_zh": "East & Southeast Asia (JIS/SS)",
+    "region_en": "East & Southeast Asia (JIS/SS)"
   },
   {
     "id": "LA-49",
@@ -15401,7 +15809,13 @@
       "gearboxSpecEn": "Recommended gear reduction ratio 120:1 to 180:1; planetary metal gearbox"
     },
     "featuresZh": "主要观察：ABNT NBR 14913 标准/55mm 背距/铸造钢制锁舌；主要风险：把手反弹阻力大；最低验证：开门/关门各5次。",
-    "featuresEn": "Engineering field note: LA-45 mechanism verification & retrofit compliance."
+    "featuresEn": "Engineering field note: LA-45 mechanism verification & retrofit compliance.",
+    "blockLabel": {
+      "zh": "拉美 (LatAm)",
+      "en": "Latin America"
+    },
+    "region_zh": "Latin America (ABNT NBR)",
+    "region_en": "Latin America (ABNT NBR)"
   },
   {
     "id": "LA-50",
@@ -15602,7 +16016,13 @@
       "gearboxSpecEn": "Recommended gear reduction ratio 120:1 to 180:1; planetary metal gearbox"
     },
     "featuresZh": "主要观察：十字钥匙孔/四向排珠；主要风险：原装钥匙无法被现代加装转接头夹持；最低验证：双向钥匙转动测试。",
-    "featuresEn": "Engineering field note: LA-46 mechanism verification & retrofit compliance."
+    "featuresEn": "Engineering field note: LA-46 mechanism verification & retrofit compliance.",
+    "blockLabel": {
+      "zh": "拉美 (LatAm)",
+      "en": "Latin America"
+    },
+    "region_zh": "Latin America (ABNT NBR)",
+    "region_en": "Latin America (ABNT NBR)"
   },
   {
     "id": "GCC-01",
@@ -15612,7 +16032,7 @@
       "zh": "海湾厚木门英标 85mm 中心距重型插芯锁 (GCC BS 85mm Heavy Mortise)",
       "en": "GCC British Standard 85mm Heavy-Duty Mortise Lock"
     },
-    "region": "阿联酋 / 沙特阿拉伯 (UAE / KSA)",
+    "region": "United Arab Emirates & Saudi Arabia (UAE / KSA)",
     "regionCode": "gcc",
     "block": "gcc",
     "image": "/assets/img/hero/hero-na-deadbolt.png",
@@ -15824,7 +16244,13 @@
     "statusZh": "主流基准",
     "statusEn": "Mainstream Benchmark",
     "regionZh": "阿联酋 / 沙特阿拉伯 (UAE / KSA)",
-    "regionEn": "/  (UAE / KSA)"
+    "regionEn": "/  (UAE / KSA)",
+    "blockLabel": {
+      "zh": "中东海湾 (GCC)",
+      "en": "Gulf States (GCC)"
+    },
+    "region_zh": "阿联酋 / 沙特阿拉伯 (UAE / KSA)",
+    "region_en": "United Arab Emirates & Saudi Arabia (UAE / KSA)"
   },
   {
     "id": "GCC-02",
@@ -15834,7 +16260,7 @@
       "zh": "中东意式多方向防盗联动插芯锁 (Italian Heavy Multipoint Mortise)",
       "en": "GCC Italian Style Multi-point Armored Lock"
     },
-    "region": "阿联酋 / 沙特 / 卡塔尔 (UAE / KSA / Qatar)",
+    "region": "UAE / Saudi Arabia / Qatar (GCC)",
     "regionCode": "gcc",
     "block": "gcc",
     "image": "/assets/img/hero/hero-europe-eurocylinder.jpg",
@@ -16044,7 +16470,13 @@
     "statusZh": "主流基准",
     "statusEn": "Mainstream Benchmark",
     "regionZh": "阿联酋 / 沙特 / 卡塔尔 (UAE / KSA / Qatar)",
-    "regionEn": "/  /  (UAE / KSA / Qatar)"
+    "regionEn": "/  /  (UAE / KSA / Qatar)",
+    "blockLabel": {
+      "zh": "中东海湾 (GCC)",
+      "en": "Gulf States (GCC)"
+    },
+    "region_zh": "阿联酋 / 沙特 / 卡塔尔 (UAE / KSA / Qatar)",
+    "region_en": "UAE / Saudi Arabia / Qatar (GCC)"
   },
   {
     "id": "AF-01",
@@ -16054,7 +16486,7 @@
       "zh": "印度与南亚 Godrej 经典三插销外装防撬夜锁 (Godrej Tribolt Rim Deadbolt)",
       "en": "Godrej Classic Tribolt Rim Deadbolt (India / South Asia)"
     },
-    "region": "印度 / 南亚 / 东非 (India / South Asia / East Africa)",
+    "region": "India, South Asia & East Africa",
     "regionCode": "af-sa",
     "block": "af-sa",
     "image": "/assets/img/indigenous/uk-nightlatch.jpg",
@@ -16228,7 +16660,13 @@
     "statusZh": "主流基准",
     "statusEn": "Mainstream Benchmark",
     "regionZh": "印度 / 南亚 / 东非 (India / South Asia / East Africa)",
-    "regionEn": "/  /  (India / South Asia / East Africa)"
+    "regionEn": "/  /  (India / South Asia / East Africa)",
+    "blockLabel": {
+      "zh": "非南亚 (Africa/SA)",
+      "en": "Africa & South Asia"
+    },
+    "region_zh": "印度 / 南亚 / 东非 (India / South Asia / East Africa)",
+    "region_en": "India, South Asia & East Africa"
   },
   {
     "id": "AF-02",
@@ -16238,7 +16676,7 @@
       "zh": "非洲南非 Union 经典两拨杆实木门防盗插芯锁 (Union 2-Lever Mortice)",
       "en": "Union 2-Lever Classic Mortice Lock (South Africa / Nigeria)"
     },
-    "region": "南非 / 尼日利亚 / 肯尼亚 (South Africa / Nigeria / Kenya)",
+    "region": "South Africa, Nigeria & Kenya",
     "regionCode": "af-sa",
     "block": "af-sa",
     "image": "/assets/img/hero/hero-anz-lockwood001.jpg",
@@ -16409,7 +16847,13 @@
     "statusZh": "主流基准",
     "statusEn": "Mainstream Benchmark",
     "regionZh": "南非 / 尼日利亚 / 肯尼亚 (South Africa / Nigeria / Kenya)",
-    "regionEn": "/  /  (South Africa / Nigeria / Kenya)"
+    "regionEn": "/  /  (South Africa / Nigeria / Kenya)",
+    "blockLabel": {
+      "zh": "非南亚 (Africa/SA)",
+      "en": "Africa & South Asia"
+    },
+    "region_zh": "南非 / 尼日利亚 / 肯尼亚 (South Africa / Nigeria / Kenya)",
+    "region_en": "South Africa, Nigeria & Kenya"
   },
   {
     "id": "AU-39",
@@ -16420,7 +16864,7 @@
       "en": "Lane Security Round Rose Deadbolt (Australian Mainstream)"
     },
     "region": "Oceania & UK (AS/BS)",
-    "regionCode": "oc",
+    "regionCode": "uk-anz",
     "block": "uk-anz",
     "image": "/assets/img/ui/no-photo.svg",
     "features": "主要观察：Bunnings 澳洲最普及零售死锁/60mm背距；主要风险：扁平尾轴打滑；最低验证：开合各3次。",
@@ -16615,6 +17059,12 @@
     "featuresEn": "No photo available yet. Common Australian round rose deadbolt.",
     "sourceUrl": "https://www.bunnings.com.au",
     "sourceTitle": "Bunnings Australia",
-    "status": "R1"
+    "status": "R1",
+    "blockLabel": {
+      "zh": "英澳纽 (UK/ANZ)",
+      "en": "UK & Australia/NZ"
+    },
+    "region_zh": "Oceania & UK (AS/BS)",
+    "region_en": "Oceania & UK (AS/BS)"
   }
 ]
