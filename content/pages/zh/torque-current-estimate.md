@@ -164,10 +164,10 @@ slug: "torque-current-estimate.html"
 | :--- | :---: | :--- | :---: | :--- |
 | `euro-cylinder-mortise` 欧标插芯锁体 | 0.8 ~ 1.5 N·m | 正常单锁点插销回转阻力 | **官方资料** | [DIN 18251 标准规范](/zh/standards/din-18251) |
 | `euro-multipoint` 欧标多点联动防盗锁 | 1.8 ~ 2.5 N·m | 克服 3~5 个蘑菇头偏心锁点摩擦力与胶条弹性反弹力 | **工程假设** | 待核 (见多点锁现场避坑实录) |
-| `us-deadbolt` 美标 ANSI 单缸插销死锁 | 0.6 ~ 1.2 N·m | 门扇无下沉正常对准工况 | **官方资料** | [ANSI/BHMA A156.36](/zh/standards/ansi-bhma-a156-36) |
+| `us-deadbolt` 美标 ANSI 单缸插销死锁 | 0.6 ~ 1.2 N·m | 门扇无下沉正常对准工况 | **官方资料** | [ANSI/BHMA A156.36](/zh/standards/ansi-a156-36) |
 | `us-deadbolt-misaligned` 美标插销卡阻工况 | 1.5 ~ 2.2 N·m | 门扇下沉 ±2.5mm 引发扣盒剪切摩擦卡死 | **二手参考** | 行业台架评测综合报告 |
 | `au-deadlatch` 澳式表面安装活舌死锁 | 1.2 ~ 1.8 N·m | Lockwood 001 弹簧双扣大旋钮阻力 | **工程假设** | 待核 (五金实操手册估算) |
-| `jp-miwa-case` 日式插芯锁体 (MIWA LA/MA) | 0.4 ~ 0.8 N·m | 日式精工精密弹子锁芯轻回转阻力 | **官方资料** | [JIS A 1510 规范](/zh/standards/jis-a-1510) |
+| `jp-miwa-case` 日式插芯锁体 (MIWA LA/MA) | 0.4 ~ 0.8 N·m | 日式精工精密弹子锁芯轻回转阻力 | **官方资料** | [JIS A 1510 规范](/zh/standards/jp-jis-a4702) |
 | `sg-metal-gate-lock` 新加坡 HDB 金属防盗闸锁 | 1.0 ~ 1.6 N·m | 双面钥匙驱动偏心拨块机构 | **工程假设** | 待核 (现场工单汇总) |
 
 ### 表 B：竞品标称扭矩与供电驱动条件 (Competitor Rated Torques)
