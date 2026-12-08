@@ -53,7 +53,7 @@ description: 面向智能门锁硬件工程师、产品决策者与专业安装�
         <h3 class="task-card-title">研发 · 机械 · 产品经理</h3>
       </div>
       <ul class="task-card-features">
-        <li>七步研发路径：覆盖从拆解到量产验证的工程流程</li>
+        <li>七步研发路径：覆盖从竞品拆解、结构识别到台架验证的工程分析</li>
         <li>竞品拆解：主流后装电驱结构、离合与减速箱数据</li>
         <li>机械结构与尺寸资料：全球标准锁族图谱与公差矩阵</li>
         <li>工程矩阵：驱动扭矩估算、电机选型与传感器设计</li>
@@ -151,14 +151,14 @@ description: 面向智能门锁硬件工程师、产品决策者与专业安装�
         <span>传感器与门框</span>
       </a>
       <span class="flow-arrow-sep">→</span>
-      <a class="flow-node-item" href="/zh/patent-avoidance">
+      <a class="flow-node-item" href="/zh/drive-protection">
         <span class="flow-node-step">步骤 5</span>
         <span>安全合规</span>
       </a>
       <span class="flow-arrow-sep">→</span>
       <a class="flow-node-item" href="/zh/open-items">
         <span class="flow-node-step">步骤 6</span>
-        <span>测试验证</span>
+        <span>验证缺口与待核清单</span>
       </a>
     </div>
   </div>

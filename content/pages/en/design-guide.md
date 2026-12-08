@@ -11,7 +11,7 @@ lang: "en"
     <li>Mechanical taxonomy: Classification of 6 lock mechanisms and retrofit feasibility tiers</li>
     <li>Critical tolerances: Essential design datums for spindles, cylinder projections, and door gaps</li>
     <li>Electromechanical modeling: Baseline torque profiles, powertrain sizing, and battery specs</li>
-    <li>Compliance &amp; safety: Patent avoidance principles and emergency escape regulatory standards</li>
+    <li>Compliance &amp; safety: Conform to European regulatory directives and emergency egress codes, implementing motor drive protection</li>
   </ul>
   <div class="entry-page-nav-actions">
     <a class="btn btn-primary" href="/en/torque-current-estimate">Next Step: Torque &amp; Current Estimation &rarr;</a>
@@ -103,7 +103,7 @@ lang: "en"
       2. Measure 5 Numbers: Critical Dimensional Benchmarks
     </h2>
     <p style="font-size: 0.88rem; color: #475569; margin-bottom: 14px;">
-      <b>Conclusion:</b> 90% of retrofit installation failures stem from geometric interference or angular eccentricity. 5 physical dimensions must be verified prior to dispatch. European strike box pocket depth remains unacquired in official literature and must be measured on site.
+      <b>Conclusion:</b> Common failure causes include geometric interference and angular eccentricity. 5 physical dimensions must be verified prior to dispatch. European strike box pocket depth remains unacquired in official literature and must be measured on site.
     </p>
 
     <div style="overflow-x: auto; margin-bottom: 14px;">

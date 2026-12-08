@@ -53,7 +53,7 @@ description: Open engineering platform for smart lock hardware engineers, produc
         <h3 class="task-card-title">R&amp;D &middot; Mechanical &middot; Product Managers</h3>
       </div>
       <ul class="task-card-features">
-        <li>7-step engineering flow: Full lifecycle from teardown to validation</li>
+        <li>7-step engineering flow: Covering teardown analysis, lock identification, and bench validation</li>
         <li>Competitor teardowns: Powertrain gear trains, clutches, and motor specs</li>
         <li>Mechanical &amp; dimension data: Global standard lock profiles and tolerances</li>
         <li>Engineering matrices: Torque calculation, motor selection, and sensor design</li>
@@ -151,14 +151,14 @@ description: Open engineering platform for smart lock hardware engineers, produc
         <span>Sensors &amp; Frame</span>
       </a>
       <span class="flow-arrow-sep">&rarr;</span>
-      <a class="flow-node-item" href="/en/patent-avoidance">
+      <a class="flow-node-item" href="/en/drive-protection">
         <span class="flow-node-step">Step 5</span>
         <span>Safety &amp; Compliance</span>
       </a>
       <span class="flow-arrow-sep">&rarr;</span>
       <a class="flow-node-item" href="/en/open-items">
         <span class="flow-node-step">Step 6</span>
-        <span>Testing &amp; Validation</span>
+        <span>Validation Gaps &amp; Open Items</span>
       </a>
     </div>
   </div>

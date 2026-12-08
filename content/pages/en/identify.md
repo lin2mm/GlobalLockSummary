@@ -8,7 +8,7 @@ description: A five-question guided identification of the lock in your door, the
   <ul class="entry-page-benefits">
     <li>Narrow down lock family: Answer 5 physical questions to identify mechanical geometry</li>
     <li>Measurement guidance: Identify critical dimensions and tolerances required before installation</li>
-    <li>Retrofit architecture matching: Discover compatible retrofit adapter mechanisms for your door</li>
+    <li>Indicate potential retrofit directions, requiring further measurement verification</li>
   </ul>
   <div class="entry-page-nav-actions">
     <a class="btn btn-primary" href="/en/measure">Next Step: Measurement Guide &rarr;</a>
