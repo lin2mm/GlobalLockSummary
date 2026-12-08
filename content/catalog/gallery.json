@@ -33,7 +33,7 @@
       "hasSchematic": true,
       "drillingTemplate": "TPL-NA-US-27",
       "recommendedClearance": "≥ 3.0mm (Door to Frame Gap)",
-      "requiredTorque": "≥ 1.2 N·m (Motor torque)",
+      "requiredTorque": "未获取",
       "steps": {
         "zh": [
           "步骤 1：原门五金基准校验 —— 测量背距 (Backset)、门厚与面板沉槽深度",
@@ -261,7 +261,7 @@
       "hasSchematic": true,
       "drillingTemplate": "TPL-NA-US-28",
       "recommendedClearance": "≥ 3.0mm (Door to Frame Gap)",
-      "requiredTorque": "≥ 1.2 N·m (Motor torque)",
+      "requiredTorque": "未获取",
       "steps": {
         "zh": [
           "步骤 1：原门五金基准校验 —— 测量背距 (Backset)、门厚与面板沉槽深度",
@@ -496,7 +496,7 @@
       "hasSchematic": true,
       "drillingTemplate": "TPL-NA-US-29",
       "recommendedClearance": "≥ 3.0mm (Door to Frame Gap)",
-      "requiredTorque": "≥ 1.2 N·m (Motor torque)",
+      "requiredTorque": "未获取",
       "steps": {
         "zh": [
           "步骤 1：原门五金基准校验 —— 测量背距 (Backset)、门厚与面板沉槽深度",
@@ -731,7 +731,7 @@
       "hasSchematic": true,
       "drillingTemplate": "TPL-NA-US-30",
       "recommendedClearance": "≥ 3.0mm (Door to Frame Gap)",
-      "requiredTorque": "≥ 1.2 N·m (Motor torque)",
+      "requiredTorque": "未获取",
       "steps": {
         "zh": [
           "步骤 1：原门五金基准校验 —— 测量背距 (Backset)、门厚与面板沉槽深度",
@@ -966,7 +966,7 @@
       "hasSchematic": false,
       "drillingTemplate": "TPL-NA-US-31",
       "recommendedClearance": "≥ 3.0mm (Door to Frame Gap)",
-      "requiredTorque": "≥ 1.2 N·m (Motor torque)",
+      "requiredTorque": "未获取",
       "steps": {
         "zh": [
           "步骤 1：原门五金基准校验 —— 测量背距 (Backset)、门厚与面板沉槽深度",
@@ -1201,7 +1201,7 @@
       "hasSchematic": false,
       "drillingTemplate": "TPL-NA-US-32",
       "recommendedClearance": "≥ 3.0mm (Door to Frame Gap)",
-      "requiredTorque": "≥ 1.2 N·m (Motor torque)",
+      "requiredTorque": "未获取",
       "steps": {
         "zh": [
           "步骤 1：原门五金基准校验 —— 测量背距 (Backset)、门厚与面板沉槽深度",
@@ -1436,7 +1436,7 @@
       "hasSchematic": true,
       "drillingTemplate": "TPL-UK-ANZ-AU-11",
       "recommendedClearance": "≥ 3.0mm (Door to Frame Gap)",
-      "requiredTorque": "≥ 1.2 N·m (Motor torque)",
+      "requiredTorque": "未获取",
       "steps": {
         "zh": [
           "步骤 1：原门五金基准校验 —— 测量背距 (Backset)、门厚与面板沉槽深度",
@@ -1671,7 +1671,7 @@
       "hasSchematic": true,
       "drillingTemplate": "TPL-UK-ANZ-AU-13",
       "recommendedClearance": "≥ 3.0mm (Door to Frame Gap)",
-      "requiredTorque": "≥ 1.2 N·m (Motor torque)",
+      "requiredTorque": "未获取",
       "steps": {
         "zh": [
           "步骤 1：原门五金基准校验 —— 测量背距 (Backset)、门厚与面板沉槽深度",
@@ -1906,7 +1906,7 @@
       "hasSchematic": true,
       "drillingTemplate": "TPL-UK-ANZ-AU-16",
       "recommendedClearance": "≥ 3.0mm (Door to Frame Gap)",
-      "requiredTorque": "≥ 1.2 N·m (Motor torque)",
+      "requiredTorque": "未获取",
       "steps": {
         "zh": [
           "步骤 1：原门五金基准校验 —— 测量背距 (Backset)、门厚与面板沉槽深度",
@@ -2139,7 +2139,7 @@
       "hasSchematic": true,
       "drillingTemplate": "TPL-UK-ANZ-AU-17",
       "recommendedClearance": "≥ 3.0mm (Door to Frame Gap)",
-      "requiredTorque": "≥ 1.2 N·m (Motor torque)",
+      "requiredTorque": "未获取",
       "steps": {
         "zh": [
           "步骤 1：原门五金基准校验 —— 测量背距 (Backset)、门厚与面板沉槽深度",
@@ -2374,7 +2374,7 @@
       "hasSchematic": true,
       "drillingTemplate": "TPL-UK-ANZ-AU-12",
       "recommendedClearance": "≥ 3.0mm (Door to Frame Gap)",
-      "requiredTorque": "≥ 1.2 N·m (Motor torque)",
+      "requiredTorque": "未获取",
       "steps": {
         "zh": [
           "步骤 1：原门五金基准校验 —— 测量背距 (Backset)、门厚与面板沉槽深度",
@@ -2609,7 +2609,7 @@
       "hasSchematic": true,
       "drillingTemplate": "TPL-UK-ANZ-AU-14",
       "recommendedClearance": "≥ 3.0mm (Door to Frame Gap)",
-      "requiredTorque": "≥ 1.2 N·m (Motor torque)",
+      "requiredTorque": "未获取",
       "steps": {
         "zh": [
           "步骤 1：原门五金基准校验 —— 测量背距 (Backset)、门厚与面板沉槽深度",
@@ -2844,7 +2844,7 @@
       "hasSchematic": true,
       "drillingTemplate": "TPL-UK-ANZ-AU-15",
       "recommendedClearance": "≥ 3.0mm (Door to Frame Gap)",
-      "requiredTorque": "≥ 1.2 N·m (Motor torque)",
+      "requiredTorque": "未获取",
       "steps": {
         "zh": [
           "步骤 1：原门五金基准校验 —— 测量背距 (Backset)、门厚与面板沉槽深度",
@@ -3079,7 +3079,7 @@
       "hasSchematic": true,
       "drillingTemplate": "TPL-UK-ANZ-AU-18",
       "recommendedClearance": "≥ 3.0mm (Door to Frame Gap)",
-      "requiredTorque": "≥ 1.2 N·m (Motor torque)",
+      "requiredTorque": "未获取",
       "steps": {
         "zh": [
           "步骤 1：原门五金基准校验 —— 测量背距 (Backset)、门厚与面板沉槽深度",
@@ -3314,7 +3314,7 @@
       "hasSchematic": true,
       "drillingTemplate": "TPL-EUROPE5-EU-19",
       "recommendedClearance": "≥ 3.0mm (Door to Frame Gap)",
-      "requiredTorque": "≥ 1.2 N·m (Motor torque)",
+      "requiredTorque": "未获取",
       "steps": {
         "zh": [
           "步骤 1：原门五金基准校验 —— 测量背距 (Backset)、门厚与面板沉槽深度",
@@ -3560,7 +3560,7 @@
       "hasSchematic": true,
       "drillingTemplate": "TPL-EUROPE5-EU-20",
       "recommendedClearance": "≥ 3.0mm (Door to Frame Gap)",
-      "requiredTorque": "≥ 1.2 N·m (Motor torque)",
+      "requiredTorque": "未获取",
       "steps": {
         "zh": [
           "步骤 1：原门五金基准校验 —— 测量背距 (Backset)、门厚与面板沉槽深度",
@@ -3806,7 +3806,7 @@
       "hasSchematic": true,
       "drillingTemplate": "TPL-EUROPE5-EU-21",
       "recommendedClearance": "≥ 3.0mm (Door to Frame Gap)",
-      "requiredTorque": "≥ 1.2 N·m (Motor torque)",
+      "requiredTorque": "未获取",
       "steps": {
         "zh": [
           "步骤 1：原门五金基准校验 —— 测量背距 (Backset)、门厚与面板沉槽深度",
@@ -4052,7 +4052,7 @@
       "hasSchematic": true,
       "drillingTemplate": "TPL-EUROPE5-EU-22",
       "recommendedClearance": "≥ 3.0mm (Door to Frame Gap)",
-      "requiredTorque": "≥ 1.2 N·m (Motor torque)",
+      "requiredTorque": "未获取",
       "steps": {
         "zh": [
           "步骤 1：原门五金基准校验 —— 测量背距 (Backset)、门厚与面板沉槽深度",
@@ -4298,7 +4298,7 @@
       "hasSchematic": true,
       "drillingTemplate": "TPL-EUROPE5-EU-23",
       "recommendedClearance": "≥ 3.0mm (Door to Frame Gap)",
-      "requiredTorque": "≥ 1.2 N·m (Motor torque)",
+      "requiredTorque": "未获取",
       "steps": {
         "zh": [
           "步骤 1：原门五金基准校验 —— 测量背距 (Backset)、门厚与面板沉槽深度",
@@ -4544,7 +4544,7 @@
       "hasSchematic": false,
       "drillingTemplate": "TPL-EUROPE5-EU-27",
       "recommendedClearance": "≥ 3.0mm (Door to Frame Gap)",
-      "requiredTorque": "≥ 1.2 N·m (Motor torque)",
+      "requiredTorque": "未获取",
       "steps": {
         "zh": [
           "步骤 1：原门五金基准校验 —— 测量背距 (Backset)、门厚与面板沉槽深度",
@@ -4790,7 +4790,7 @@
       "hasSchematic": false,
       "drillingTemplate": "TPL-EUROPE5-EU-28",
       "recommendedClearance": "≥ 3.0mm (Door to Frame Gap)",
-      "requiredTorque": "≥ 1.2 N·m (Motor torque)",
+      "requiredTorque": "未获取",
       "steps": {
         "zh": [
           "步骤 1：原门五金基准校验 —— 测量背距 (Backset)、门厚与面板沉槽深度",
@@ -5036,7 +5036,7 @@
       "hasSchematic": true,
       "drillingTemplate": "TPL-UK-ANZ-EU-24",
       "recommendedClearance": "≥ 3.0mm (Door to Frame Gap)",
-      "requiredTorque": "≥ 1.2 N·m (Motor torque)",
+      "requiredTorque": "未获取",
       "steps": {
         "zh": [
           "步骤 1：原门五金基准校验 —— 测量背距 (Backset)、门厚与面板沉槽深度",
@@ -5271,7 +5271,7 @@
       "hasSchematic": true,
       "drillingTemplate": "TPL-UK-ANZ-EU-25",
       "recommendedClearance": "≥ 3.0mm (Door to Frame Gap)",
-      "requiredTorque": "≥ 1.2 N·m (Motor torque)",
+      "requiredTorque": "未获取",
       "steps": {
         "zh": [
           "步骤 1：原门五金基准校验 —— 测量背距 (Backset)、门厚与面板沉槽深度",
@@ -5506,7 +5506,7 @@
       "hasSchematic": true,
       "drillingTemplate": "TPL-EUROPE5-EU-26",
       "recommendedClearance": "≥ 3.0mm (Door to Frame Gap)",
-      "requiredTorque": "≥ 1.2 N·m (Motor torque)",
+      "requiredTorque": "未获取",
       "steps": {
         "zh": [
           "步骤 1：原门五金基准校验 —— 测量背距 (Backset)、门厚与面板沉槽深度",
@@ -5752,7 +5752,7 @@
       "hasSchematic": true,
       "drillingTemplate": "TPL-SEA-SG-01",
       "recommendedClearance": "≥ 3.0mm (Door to Frame Gap)",
-      "requiredTorque": "≥ 1.2 N·m (Motor torque)",
+      "requiredTorque": "未获取",
       "steps": {
         "zh": [
           "步骤 1：原门五金基准校验 —— 测量背距 (Backset)、门厚与面板沉槽深度",
@@ -5985,7 +5985,7 @@
       "hasSchematic": true,
       "drillingTemplate": "TPL-SEA-SG-02",
       "recommendedClearance": "≥ 3.0mm (Door to Frame Gap)",
-      "requiredTorque": "≥ 1.2 N·m (Motor torque)",
+      "requiredTorque": "未获取",
       "steps": {
         "zh": [
           "步骤 1：原门五金基准校验 —— 测量背距 (Backset)、门厚与面板沉槽深度",
@@ -6218,7 +6218,7 @@
       "hasSchematic": true,
       "drillingTemplate": "TPL-SEA-SG-03",
       "recommendedClearance": "≥ 3.0mm (Door to Frame Gap)",
-      "requiredTorque": "≥ 1.2 N·m (Motor torque)",
+      "requiredTorque": "未获取",
       "steps": {
         "zh": [
           "步骤 1：原门五金基准校验 —— 测量背距 (Backset)、门厚与面板沉槽深度",
@@ -6451,7 +6451,7 @@
       "hasSchematic": true,
       "drillingTemplate": "TPL-SEA-SG-04",
       "recommendedClearance": "≥ 3.0mm (Door to Frame Gap)",
-      "requiredTorque": "≥ 1.2 N·m (Motor torque)",
+      "requiredTorque": "未获取",
       "steps": {
         "zh": [
           "步骤 1：原门五金基准校验 —— 测量背距 (Backset)、门厚与面板沉槽深度",
@@ -6684,7 +6684,7 @@
       "hasSchematic": true,
       "drillingTemplate": "TPL-SEA-SG-05",
       "recommendedClearance": "≥ 3.0mm (Door to Frame Gap)",
-      "requiredTorque": "≥ 1.2 N·m (Motor torque)",
+      "requiredTorque": "未获取",
       "steps": {
         "zh": [
           "步骤 1：原门五金基准校验 —— 测量背距 (Backset)、门厚与面板沉槽深度",
@@ -6917,7 +6917,7 @@
       "hasSchematic": true,
       "drillingTemplate": "TPL-SEA-SG-06",
       "recommendedClearance": "≥ 3.0mm (Door to Frame Gap)",
-      "requiredTorque": "≥ 1.2 N·m (Motor torque)",
+      "requiredTorque": "未获取",
       "steps": {
         "zh": [
           "步骤 1：原门五金基准校验 —— 测量背距 (Backset)、门厚与面板沉槽深度",
@@ -7150,7 +7150,7 @@
       "hasSchematic": true,
       "drillingTemplate": "TPL-SEA-SG-07",
       "recommendedClearance": "≥ 3.0mm (Door to Frame Gap)",
-      "requiredTorque": "≥ 1.2 N·m (Motor torque)",
+      "requiredTorque": "未获取",
       "steps": {
         "zh": [
           "步骤 1：原门五金基准校验 —— 测量背距 (Backset)、门厚与面板沉槽深度",
@@ -7383,7 +7383,7 @@
       "hasSchematic": true,
       "drillingTemplate": "TPL-SEA-SG-08",
       "recommendedClearance": "≥ 3.0mm (Door to Frame Gap)",
-      "requiredTorque": "≥ 1.2 N·m (Motor torque)",
+      "requiredTorque": "未获取",
       "steps": {
         "zh": [
           "步骤 1：原门五金基准校验 —— 测量背距 (Backset)、门厚与面板沉槽深度",
@@ -7616,7 +7616,7 @@
       "hasSchematic": true,
       "drillingTemplate": "TPL-SEA-SG-09",
       "recommendedClearance": "≥ 3.0mm (Door to Frame Gap)",
-      "requiredTorque": "≥ 1.2 N·m (Motor torque)",
+      "requiredTorque": "未获取",
       "steps": {
         "zh": [
           "步骤 1：原门五金基准校验 —— 测量背距 (Backset)、门厚与面板沉槽深度",
@@ -7849,7 +7849,7 @@
       "hasSchematic": true,
       "drillingTemplate": "TPL-SEA-SG-10",
       "recommendedClearance": "≥ 3.0mm (Door to Frame Gap)",
-      "requiredTorque": "≥ 1.2 N·m (Motor torque)",
+      "requiredTorque": "未获取",
       "steps": {
         "zh": [
           "步骤 1：原门五金基准校验 —— 测量背距 (Backset)、门厚与面板沉槽深度",
@@ -8074,7 +8074,7 @@
       "hasSchematic": false,
       "drillingTemplate": "TPL-LATAM-LA-01",
       "recommendedClearance": "≥ 3.0mm (Door to Frame Gap)",
-      "requiredTorque": "≥ 1.2 N·m (Motor torque)",
+      "requiredTorque": "未获取",
       "steps": {
         "zh": [
           "步骤 1：原门五金基准校验 —— 测量背距 (Backset)、门厚与面板沉槽深度",
@@ -8299,7 +8299,7 @@
       "hasSchematic": false,
       "drillingTemplate": "TPL-LATAM-LA-02",
       "recommendedClearance": "≥ 3.0mm (Door to Frame Gap)",
-      "requiredTorque": "≥ 1.2 N·m (Motor torque)",
+      "requiredTorque": "未获取",
       "steps": {
         "zh": [
           "步骤 1：原门五金基准校验 —— 测量背距 (Backset)、门厚与面板沉槽深度",
@@ -8532,7 +8532,7 @@
       "hasSchematic": false,
       "drillingTemplate": "TPL-LATAM-LA-03",
       "recommendedClearance": "≥ 3.0mm (Door to Frame Gap)",
-      "requiredTorque": "≥ 1.2 N·m (Motor torque)",
+      "requiredTorque": "未获取",
       "steps": {
         "zh": [
           "步骤 1：原门五金基准校验 —— 测量背距 (Backset)、门厚与面板沉槽深度",
@@ -8765,7 +8765,7 @@
       "hasSchematic": false,
       "drillingTemplate": "TPL-LATAM-LA-04",
       "recommendedClearance": "≥ 3.0mm (Door to Frame Gap)",
-      "requiredTorque": "≥ 1.2 N·m (Motor torque)",
+      "requiredTorque": "未获取",
       "steps": {
         "zh": [
           "步骤 1：原门五金基准校验 —— 测量背距 (Backset)、门厚与面板沉槽深度",
@@ -8983,7 +8983,7 @@
       "hasSchematic": false,
       "drillingTemplate": "TPL-NA-US-33",
       "recommendedClearance": "≥ 3.0mm (Door to Frame Gap)",
-      "requiredTorque": "≥ 1.2 N·m (Motor torque)",
+      "requiredTorque": "未获取",
       "steps": {
         "zh": [
           "步骤 1：原门五金基准校验 —— 测量背距 (Backset)、门厚与面板沉槽深度",
@@ -9210,7 +9210,7 @@
       "hasSchematic": false,
       "drillingTemplate": "TPL-NA-US-34",
       "recommendedClearance": "≥ 3.0mm (Door to Frame Gap)",
-      "requiredTorque": "≥ 1.2 N·m (Motor torque)",
+      "requiredTorque": "未获取",
       "steps": {
         "zh": [
           "步骤 1：原门五金基准校验 —— 测量背距 (Backset)、门厚与面板沉槽深度",
@@ -9437,7 +9437,7 @@
       "hasSchematic": false,
       "drillingTemplate": "TPL-NA-US-35",
       "recommendedClearance": "≥ 3.0mm (Door to Frame Gap)",
-      "requiredTorque": "≥ 1.2 N·m (Motor torque)",
+      "requiredTorque": "未获取",
       "steps": {
         "zh": [
           "步骤 1：原门五金基准校验 —— 测量背距 (Backset)、门厚与面板沉槽深度",
@@ -9664,7 +9664,7 @@
       "hasSchematic": false,
       "drillingTemplate": "TPL-NA-US-36",
       "recommendedClearance": "≥ 3.0mm (Door to Frame Gap)",
-      "requiredTorque": "≥ 1.2 N·m (Motor torque)",
+      "requiredTorque": "未获取",
       "steps": {
         "zh": [
           "步骤 1：原门五金基准校验 —— 测量背距 (Backset)、门厚与面板沉槽深度",
@@ -9891,7 +9891,7 @@
       "hasSchematic": false,
       "drillingTemplate": "TPL-EUROPE5-EU-37",
       "recommendedClearance": "≥ 3.0mm (Door to Frame Gap)",
-      "requiredTorque": "≥ 1.2 N·m (Motor torque)",
+      "requiredTorque": "未获取",
       "steps": {
         "zh": [
           "步骤 1：原门五金基准校验 —— 测量背距 (Backset)、门厚与面板沉槽深度",
@@ -10129,7 +10129,7 @@
       "hasSchematic": false,
       "drillingTemplate": "TPL-EUROPE5-EU-38",
       "recommendedClearance": "≥ 3.0mm (Door to Frame Gap)",
-      "requiredTorque": "≥ 1.2 N·m (Motor torque)",
+      "requiredTorque": "未获取",
       "steps": {
         "zh": [
           "步骤 1：原门五金基准校验 —— 测量背距 (Backset)、门厚与面板沉槽深度",
@@ -10367,7 +10367,7 @@
       "hasSchematic": false,
       "drillingTemplate": "TPL-EUROPE5-EU-39",
       "recommendedClearance": "≥ 3.0mm (Door to Frame Gap)",
-      "requiredTorque": "≥ 1.2 N·m (Motor torque)",
+      "requiredTorque": "未获取",
       "steps": {
         "zh": [
           "步骤 1：原门五金基准校验 —— 测量背距 (Backset)、门厚与面板沉槽深度",
@@ -10605,7 +10605,7 @@
       "hasSchematic": false,
       "drillingTemplate": "TPL-EUROPE5-EU-40",
       "recommendedClearance": "≥ 3.0mm (Door to Frame Gap)",
-      "requiredTorque": "≥ 1.2 N·m (Motor torque)",
+      "requiredTorque": "未获取",
       "steps": {
         "zh": [
           "步骤 1：原门五金基准校验 —— 测量背距 (Backset)、门厚与面板沉槽深度",
@@ -10843,7 +10843,7 @@
       "hasSchematic": false,
       "drillingTemplate": "TPL-UK-ANZ-AU-41",
       "recommendedClearance": "≥ 3.0mm (Door to Frame Gap)",
-      "requiredTorque": "≥ 1.2 N·m (Motor torque)",
+      "requiredTorque": "未获取",
       "steps": {
         "zh": [
           "步骤 1：原门五金基准校验 —— 测量背距 (Backset)、门厚与面板沉槽深度",
@@ -11070,7 +11070,7 @@
       "hasSchematic": false,
       "drillingTemplate": "TPL-UK-ANZ-UK-42",
       "recommendedClearance": "≥ 3.0mm (Door to Frame Gap)",
-      "requiredTorque": "≥ 1.2 N·m (Motor torque)",
+      "requiredTorque": "未获取",
       "steps": {
         "zh": [
           "步骤 1：原门五金基准校验 —— 测量背距 (Backset)、门厚与面板沉槽深度",
@@ -11297,7 +11297,7 @@
       "hasSchematic": false,
       "drillingTemplate": "TPL-JP-KR-JP-43",
       "recommendedClearance": "≥ 3.0mm (Door to Frame Gap)",
-      "requiredTorque": "≥ 1.2 N·m (Motor torque)",
+      "requiredTorque": "未获取",
       "steps": {
         "zh": [
           "步骤 1：原门五金基准校验 —— 测量背距 (Backset)、门厚与面板沉槽深度",
@@ -11524,7 +11524,7 @@
       "hasSchematic": false,
       "drillingTemplate": "TPL-SEA-SG-44",
       "recommendedClearance": "≥ 3.0mm (Door to Frame Gap)",
-      "requiredTorque": "≥ 1.2 N·m (Motor torque)",
+      "requiredTorque": "未获取",
       "steps": {
         "zh": [
           "步骤 1：原门五金基准校验 —— 测量背距 (Backset)、门厚与面板沉槽深度",
@@ -11749,7 +11749,7 @@
       "hasSchematic": false,
       "drillingTemplate": "TPL-LATAM-LA-45",
       "recommendedClearance": "≥ 3.0mm (Door to Frame Gap)",
-      "requiredTorque": "≥ 1.2 N·m (Motor torque)",
+      "requiredTorque": "未获取",
       "steps": {
         "zh": [
           "步骤 1：原门五金基准校验 —— 测量背距 (Backset)、门厚与面板沉槽深度",
@@ -11974,7 +11974,7 @@
       "hasSchematic": false,
       "drillingTemplate": "TPL-LATAM-LA-46",
       "recommendedClearance": "≥ 3.0mm (Door to Frame Gap)",
-      "requiredTorque": "≥ 1.2 N·m (Motor torque)",
+      "requiredTorque": "未获取",
       "steps": {
         "zh": [
           "步骤 1：原门五金基准校验 —— 测量背距 (Backset)、门厚与面板沉槽深度",
@@ -12199,7 +12199,7 @@
       "hasSchematic": false,
       "drillingTemplate": "TPL-LATAM-LA-47",
       "recommendedClearance": "≥ 3.0mm (Door to Frame Gap)",
-      "requiredTorque": "≥ 1.2 N·m (Motor torque)",
+      "requiredTorque": "未获取",
       "steps": {
         "zh": [
           "步骤 1：原门五金基准校验 —— 测量背距 (Backset)、门厚与面板沉槽深度",
@@ -12424,7 +12424,7 @@
       "hasSchematic": false,
       "drillingTemplate": "TPL-LATAM-LA-48",
       "recommendedClearance": "≥ 3.0mm (Door to Frame Gap)",
-      "requiredTorque": "≥ 1.2 N·m (Motor torque)",
+      "requiredTorque": "未获取",
       "steps": {
         "zh": [
           "步骤 1：原门五金基准校验 —— 测量背距 (Backset)、门厚与面板沉槽深度",
@@ -12656,7 +12656,7 @@
       "hasSchematic": false,
       "drillingTemplate": "TPL-NA-US-31",
       "recommendedClearance": "≥ 3.0mm (Door to Frame Gap)",
-      "requiredTorque": "≥ 1.2 N·m (Motor torque)",
+      "requiredTorque": "未获取",
       "steps": {
         "zh": [
           "步骤 1：原门五金基准校验 —— 测量背距 (Backset)、门厚与面板沉槽深度",
@@ -12865,7 +12865,7 @@
       "hasSchematic": false,
       "drillingTemplate": "TPL-NA-US-32",
       "recommendedClearance": "≥ 3.0mm (Door to Frame Gap)",
-      "requiredTorque": "≥ 1.2 N·m (Motor torque)",
+      "requiredTorque": "未获取",
       "steps": {
         "zh": [
           "步骤 1：原门五金基准校验 —— 测量背距 (Backset)、门厚与面板沉槽深度",
@@ -13074,7 +13074,7 @@
       "hasSchematic": false,
       "drillingTemplate": "TPL-NA-US-33",
       "recommendedClearance": "≥ 3.0mm (Door to Frame Gap)",
-      "requiredTorque": "≥ 1.2 N·m (Motor torque)",
+      "requiredTorque": "未获取",
       "steps": {
         "zh": [
           "步骤 1：原门五金基准校验 —— 测量背距 (Backset)、门厚与面板沉槽深度",
@@ -13283,7 +13283,7 @@
       "hasSchematic": false,
       "drillingTemplate": "TPL-NA-US-34",
       "recommendedClearance": "≥ 3.0mm (Door to Frame Gap)",
-      "requiredTorque": "≥ 1.2 N·m (Motor torque)",
+      "requiredTorque": "未获取",
       "steps": {
         "zh": [
           "步骤 1：原门五金基准校验 —— 测量背距 (Backset)、门厚与面板沉槽深度",
@@ -13492,7 +13492,7 @@
       "hasSchematic": false,
       "drillingTemplate": "TPL-EUROPE5-EU-35",
       "recommendedClearance": "≥ 3.0mm (Door to Frame Gap)",
-      "requiredTorque": "≥ 1.2 N·m (Motor torque)",
+      "requiredTorque": "未获取",
       "steps": {
         "zh": [
           "步骤 1：原门五金基准校验 —— 测量背距 (Backset)、门厚与面板沉槽深度",
@@ -13712,7 +13712,7 @@
       "hasSchematic": false,
       "drillingTemplate": "TPL-EUROPE5-EU-36",
       "recommendedClearance": "≥ 3.0mm (Door to Frame Gap)",
-      "requiredTorque": "≥ 1.2 N·m (Motor torque)",
+      "requiredTorque": "未获取",
       "steps": {
         "zh": [
           "步骤 1：原门五金基准校验 —— 测量背距 (Backset)、门厚与面板沉槽深度",
@@ -13932,7 +13932,7 @@
       "hasSchematic": false,
       "drillingTemplate": "TPL-EUROPE5-EU-37",
       "recommendedClearance": "≥ 3.0mm (Door to Frame Gap)",
-      "requiredTorque": "≥ 1.2 N·m (Motor torque)",
+      "requiredTorque": "未获取",
       "steps": {
         "zh": [
           "步骤 1：原门五金基准校验 —— 测量背距 (Backset)、门厚与面板沉槽深度",
@@ -14152,7 +14152,7 @@
       "hasSchematic": false,
       "drillingTemplate": "TPL-EUROPE5-EU-38",
       "recommendedClearance": "≥ 3.0mm (Door to Frame Gap)",
-      "requiredTorque": "≥ 1.2 N·m (Motor torque)",
+      "requiredTorque": "未获取",
       "steps": {
         "zh": [
           "步骤 1：原门五金基准校验 —— 测量背距 (Backset)、门厚与面板沉槽深度",
@@ -14372,7 +14372,7 @@
       "hasSchematic": false,
       "drillingTemplate": "TPL-UK-ANZ-AU-39",
       "recommendedClearance": "≥ 3.0mm (Door to Frame Gap)",
-      "requiredTorque": "≥ 1.2 N·m (Motor torque)",
+      "requiredTorque": "未获取",
       "steps": {
         "zh": [
           "步骤 1：原门五金基准校验 —— 测量背距 (Backset)、门厚与面板沉槽深度",
@@ -14584,7 +14584,7 @@
       "hasSchematic": false,
       "drillingTemplate": "TPL-UK-ANZ-AU-40",
       "recommendedClearance": "≥ 3.0mm (Door to Frame Gap)",
-      "requiredTorque": "≥ 1.2 N·m (Motor torque)",
+      "requiredTorque": "未获取",
       "steps": {
         "zh": [
           "步骤 1：原门五金基准校验 —— 测量背距 (Backset)、门厚与面板沉槽深度",
@@ -14796,7 +14796,7 @@
       "hasSchematic": false,
       "drillingTemplate": "TPL-UK-ANZ-AU-41",
       "recommendedClearance": "≥ 3.0mm (Door to Frame Gap)",
-      "requiredTorque": "≥ 1.2 N·m (Motor torque)",
+      "requiredTorque": "未获取",
       "steps": {
         "zh": [
           "步骤 1：原门五金基准校验 —— 测量背距 (Backset)、门厚与面板沉槽深度",
@@ -15008,7 +15008,7 @@
       "hasSchematic": false,
       "drillingTemplate": "TPL-SEA-SG-42",
       "recommendedClearance": "≥ 3.0mm (Door to Frame Gap)",
-      "requiredTorque": "≥ 1.2 N·m (Motor torque)",
+      "requiredTorque": "未获取",
       "steps": {
         "zh": [
           "步骤 1：原门五金基准校验 —— 测量背距 (Backset)、门厚与面板沉槽深度",
@@ -15215,7 +15215,7 @@
       "hasSchematic": false,
       "drillingTemplate": "TPL-SEA-SG-43",
       "recommendedClearance": "≥ 3.0mm (Door to Frame Gap)",
-      "requiredTorque": "≥ 1.2 N·m (Motor torque)",
+      "requiredTorque": "未获取",
       "steps": {
         "zh": [
           "步骤 1：原门五金基准校验 —— 测量背距 (Backset)、门厚与面板沉槽深度",
@@ -15422,7 +15422,7 @@
       "hasSchematic": false,
       "drillingTemplate": "TPL-SEA-SG-44",
       "recommendedClearance": "≥ 3.0mm (Door to Frame Gap)",
-      "requiredTorque": "≥ 1.2 N·m (Motor torque)",
+      "requiredTorque": "未获取",
       "steps": {
         "zh": [
           "步骤 1：原门五金基准校验 —— 测量背距 (Backset)、门厚与面板沉槽深度",
@@ -15629,7 +15629,7 @@
       "hasSchematic": false,
       "drillingTemplate": "TPL-LATAM-LA-45",
       "recommendedClearance": "≥ 3.0mm (Door to Frame Gap)",
-      "requiredTorque": "≥ 1.2 N·m (Motor torque)",
+      "requiredTorque": "未获取",
       "steps": {
         "zh": [
           "步骤 1：原门五金基准校验 —— 测量背距 (Backset)、门厚与面板沉槽深度",
@@ -15836,7 +15836,7 @@
       "hasSchematic": false,
       "drillingTemplate": "TPL-LATAM-LA-46",
       "recommendedClearance": "≥ 3.0mm (Door to Frame Gap)",
-      "requiredTorque": "≥ 1.2 N·m (Motor torque)",
+      "requiredTorque": "未获取",
       "steps": {
         "zh": [
           "步骤 1：原门五金基准校验 —— 测量背距 (Backset)、门厚与面板沉槽深度",
@@ -16207,7 +16207,7 @@
       "hasSchematic": false,
       "drillingTemplate": "TPL-GCC-GCC-01",
       "recommendedClearance": "≥ 3.0mm (Door to Frame Gap)",
-      "requiredTorque": "≥ 1.2 N·m (Motor torque)",
+      "requiredTorque": "未获取",
       "steps": {
         "zh": [
           "步骤 1：原门五金基准校验 —— 测量背距 (Backset)、门厚与面板沉槽深度",
@@ -16433,7 +16433,7 @@
       "hasSchematic": false,
       "drillingTemplate": "TPL-GCC-GCC-02",
       "recommendedClearance": "≥ 3.0mm (Door to Frame Gap)",
-      "requiredTorque": "≥ 1.2 N·m (Motor torque)",
+      "requiredTorque": "未获取",
       "steps": {
         "zh": [
           "步骤 1：原门五金基准校验 —— 测量背距 (Backset)、门厚与面板沉槽深度",
@@ -16623,7 +16623,7 @@
       "hasSchematic": false,
       "drillingTemplate": "TPL-AF-SA-AF-01",
       "recommendedClearance": "≥ 3.0mm (Door to Frame Gap)",
-      "requiredTorque": "≥ 1.2 N·m (Motor torque)",
+      "requiredTorque": "未获取",
       "steps": {
         "zh": [
           "步骤 1：原门五金基准校验 —— 测量背距 (Backset)、门厚与面板沉槽深度",
@@ -16810,7 +16810,7 @@
       "hasSchematic": false,
       "drillingTemplate": "TPL-AF-SA-AF-02",
       "recommendedClearance": "≥ 3.0mm (Door to Frame Gap)",
-      "requiredTorque": "≥ 1.2 N·m (Motor torque)",
+      "requiredTorque": "未获取",
       "steps": {
         "zh": [
           "步骤 1：原门五金基准校验 —— 测量背距 (Backset)、门厚与面板沉槽深度",
@@ -16874,7 +16874,7 @@
       "hasSchematic": false,
       "drillingTemplate": "TPL-UK-ANZ-AU-39",
       "recommendedClearance": "≥ 3.0mm (Door to Frame Gap)",
-      "requiredTorque": "≥ 1.2 N·m (Motor torque)",
+      "requiredTorque": "未获取",
       "steps": {
         "zh": [
           "步骤 1：原门五金基准校验 —— 测量背距 (Backset)、门厚与面板沉槽深度",

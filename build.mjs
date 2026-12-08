@@ -821,7 +821,7 @@ function lockPage(fam, lang) {
           </ol>
           <div style="display: flex; gap: 15px; margin-top: 10px; font-size: 0.78rem; color: #64748b; flex-wrap: wrap;">
             <span>📐 ${lang === 'zh' ? '建议门缝间隙' : 'Recommended Clearance'}: <b>${escapeHtml(s.installationGuide.recommendedClearance)}</b></span>
-            <span>⚡ ${lang === 'zh' ? '最低电机扭矩' : 'Required Stall Torque'}: <b>${escapeHtml(s.installationGuide.requiredTorque)}</b></span>
+            ${s.installationGuide.requiredTorque && s.installationGuide.requiredTorque !== "未获取" ? `<span>⚡ ${lang === "zh" ? "最低电机扭矩" : "Required Stall Torque"}: <b>${escapeHtml(s.installationGuide.requiredTorque)}</b></span>` : ""}
             <span>📄 ${lang === 'zh' ? '打样模板编号' : 'Drilling Template ID'}: <b>${escapeHtml(s.installationGuide.drillingTemplate)}</b></span>
           </div>
         </div>
