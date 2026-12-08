@@ -1694,11 +1694,7 @@ function galleryFragment(lang) {
     </div>`;
   })();
 
-  const homeHeroHeader = `
-  <header class="home-hero" style="margin-bottom: 24px;">
-    <h1 style="font-size: 1.85rem; font-weight: 800; color: var(--th-bg, #0f172a); margin: 0 0 10px; line-height: 1.25;">${escapeHtml(h1Title)}</h1>
-    <p style="font-size: 0.95rem; color: #475569; margin: 0; line-height: 1.5; max-width: 860px;">${escapeHtml(h1Subtitle)}</p>
-  </header>`;
+  const homeHeroHeader = "";
 
   return `
   ${homeHeroHeader}

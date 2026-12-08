@@ -1,57 +1,135 @@
 ---
-title: Open Knowledge Base & Visual Gallery of World Mechanical Door Locks
-description: Visual engineering catalog of global mechanical door locks for smart lock retrofit designers: authentic door-mounted reference photos, critical tolerances, and field pitfalls.
+title: Global Mechanical Lock Identification, Retrofit Compatibility & Smart Lock Engineering Platform
+description: Open engineering platform for smart lock hardware engineers, product leaders, and locksmiths: documenting 8 global industrial divisions, mechanical tolerances, powertrain sizing, and a 7-step retrofit engineering lifecycle.
 ---
 
+<header class="home-hero-header">
+  <h1 class="home-hero-title">Global Mechanical Lock Identification, Retrofit Compatibility & Smart Lock Engineering Platform</h1>
+  <p class="home-hero-desc">Open engineering platform for smart lock hardware engineers, product leaders, and locksmiths: documenting 8 global industrial divisions, mechanical tolerances, powertrain sizing, and a 7-step retrofit engineering lifecycle.</p>
+  <div class="hero-task-chain" aria-label="Core Engineering Task Chain">
+  <a class="task-chain-node" href="/en/identify">Identify Lock</a>
+  <span class="task-chain-arrow">→</span>
+  <a class="task-chain-node" href="/en/measure">Extract Dimensions &amp; Specs</a>
+  <span class="task-chain-arrow">→</span>
+  <a class="task-chain-node" href="/en/engineering-matrices">Assess Feasibility</a>
+  <span class="task-chain-arrow">→</span>
+  <a class="task-chain-node" href="/en/design-guide">Select Architecture &amp; Powertrain</a>
+  <span class="task-chain-arrow">→</span>
+  <a class="task-chain-node" href="/en/open-items">Design, Test &amp; Validate</a>
+</div>
+</header>
 
-<section class="task-portal-section" aria-label="What do you want to accomplish at GlobalLockSummary?" style="margin: 24px 0 32px; padding: 24px; background: #ffffff; border: 1.5px solid var(--color-border, #cbd5e1); border-radius: 12px; box-shadow: 0 4px 12px rgba(11,29,71,0.04);">
-  <h2 style="font-size: 1.45rem; font-weight: 800; color: var(--color-primary-dark, #0B1D47); margin-top: 0; margin-bottom: 0.5rem; letter-spacing: -0.01em;">What do you want to accomplish at GlobalLockSummary?</h2>
-  <p style="font-size: 0.92rem; color: var(--color-text-muted, #475569); margin-bottom: 1.5rem; line-height: 1.5;">Three parallel professional workflows with direct access to hardware data and specs:</p>
-  
-  <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px;">
-    <!-- 01 Installer -->
-    <div style="background: var(--color-bg-subtle, #f8fafc); border: 1px solid var(--color-border-subtle, #e2e8f0); border-radius: 8px; padding: 18px; display: flex; flex-direction: column; justify-content: space-between;">
-      <div>
-        <div style="font-size: 0.75rem; font-weight: 700; color: var(--color-primary, #1d4ed8); text-transform: uppercase; margin-bottom: 6px;">01 · Installer / Locksmith / Field Technician</div>
-        <h3 style="font-size: 1.05rem; color: var(--color-text, #0f172a); margin: 0 0 8px; font-weight: 700; line-height: 1.4;">Identify lock and verify compatibility</h3>
-        <div style="font-size: 0.82rem; color: var(--color-text-muted, #475569); margin-bottom: 14px; line-height: 1.6;">
-          <strong>Path:</strong> <a href="/en/identify" style="color: var(--color-primary, #1d4ed8); text-decoration: underline;">Identify</a> → <a href="/en/locks" style="color: var(--color-primary, #1d4ed8); text-decoration: underline;">Catalog</a> → <a href="/en/measure" style="color: var(--color-primary, #1d4ed8); text-decoration: underline;">Measure</a> → <a href="/en/engineering-matrices" style="color: var(--color-primary, #1d4ed8); text-decoration: underline;">Compatibility</a>
-        </div>
+<section class="home-section" aria-label="What do you want to accomplish at GlobalLockSummary?">
+  <h2 class="home-section-title">What do you want to accomplish at GlobalLockSummary?</h2>
+  <p class="home-section-desc">Three parallel professional workflows with direct access to hardware data and specs:</p>
+  <div class="task-card-grid">
+    <div class="ui-card task-card">
+      <div class="task-card-header">
+        <span class="task-card-tag">01 · Installer / Locksmith / Field Technician</span>
+        <h3 class="task-card-title">Identify lock and verify compatibility</h3>
+        <p class="task-card-path"><strong>Path:</strong> <a href="/en/identify">Identify</a> → <a href="/en/locks">Catalog</a> → <a href="/en/measure">Measure</a> → <a href="/en/engineering-matrices">Compatibility</a></p>
       </div>
-      <a href="/en/identify" style="display: inline-block; text-align: center; background: var(--color-primary, #1d4ed8); color: #ffffff; padding: 10px 14px; border-radius: 6px; font-weight: 700; text-decoration: none; font-size: 0.88rem;">Identify Lock & Check Compatibility →</a>
+      <a class="btn btn-primary" href="/en/identify">Identify Lock &amp; Check Compatibility →</a>
     </div>
 
-    <!-- 02 Mechanical Engineer -->
-    <div style="background: var(--color-bg-subtle, #f8fafc); border: 1px solid var(--color-border-subtle, #e2e8f0); border-radius: 8px; padding: 18px; display: flex; flex-direction: column; justify-content: space-between;">
-      <div>
-        <div style="font-size: 0.75rem; font-weight: 700; color: var(--color-primary, #1d4ed8); text-transform: uppercase; margin-bottom: 6px;">02 · Product Manager / Mechanical Engineer / R&D</div>
-        <h3 style="font-size: 1.05rem; color: var(--color-text, #0f172a); margin: 0 0 8px; font-weight: 700; line-height: 1.4;">Research and design</h3>
-        <div style="font-size: 0.82rem; color: var(--color-text-muted, #475569); margin-bottom: 14px; line-height: 1.6;">
-          <strong>Path:</strong> <a href="/en/competitors" style="color: var(--color-primary, #1d4ed8); text-decoration: underline;">Competitors</a> → <a href="/en/design-guide" style="color: var(--color-primary, #1d4ed8); text-decoration: underline;">Architecture</a> → <a href="/en/torque-current-estimate" style="color: var(--color-primary, #1d4ed8); text-decoration: underline;">Torque & Motor</a> → <a href="/en/adapters" style="color: var(--color-primary, #1d4ed8); text-decoration: underline;">Adapters</a> → <a href="/en/field-issues" style="color: var(--color-primary, #1d4ed8); text-decoration: underline;">Testing</a>
-        </div>
+    <div class="ui-card task-card">
+      <div class="task-card-header">
+        <span class="task-card-tag">02 · Product Manager / Mechanical Engineer / R&D</span>
+        <h3 class="task-card-title">Research and design</h3>
+        <p class="task-card-path"><strong>Path:</strong> <a href="/en/competitors">Competitors</a> → <a href="/en/design-guide">Architecture</a> → <a href="/en/torque-current-estimate">Torque &amp; Motor</a> → <a href="/en/adapters">Adapters</a> → <a href="/en/field-issues">Testing</a></p>
       </div>
-      <a href="/en/design-guide" style="display: inline-block; text-align: center; background: var(--color-primary-dark, #0B1D47); color: #ffffff; padding: 10px 14px; border-radius: 6px; font-weight: 700; text-decoration: none; font-size: 0.88rem;">Research & Design →</a>
+      <a class="btn btn-primary" href="/en/design-guide">Research &amp; Design →</a>
     </div>
 
-    <!-- 03 Researcher -->
-    <div style="background: var(--color-bg-subtle, #f8fafc); border: 1px solid var(--color-border-subtle, #e2e8f0); border-radius: 8px; padding: 18px; display: flex; flex-direction: column; justify-content: space-between;">
-      <div>
-        <div style="font-size: 0.75rem; font-weight: 700; color: var(--color-primary, #1d4ed8); text-transform: uppercase; margin-bottom: 6px;">03 · Researcher / Product Strategist / Sourcing</div>
-        <h3 style="font-size: 1.05rem; color: var(--color-text, #0f172a); margin: 0 0 8px; font-weight: 700; line-height: 1.4;">Explore and compare</h3>
-        <div style="font-size: 0.82rem; color: var(--color-text-muted, #475569); margin-bottom: 14px; line-height: 1.6;">
-          <strong>Path:</strong> <a href="/en/locks" style="color: var(--color-primary, #1d4ed8); text-decoration: underline;">Catalog</a> → <a href="/en/competitors" style="color: var(--color-primary, #1d4ed8); text-decoration: underline;">Competitors</a> → <a href="/en/competitors-timeline" style="color: var(--color-primary, #1d4ed8); text-decoration: underline;">Timeline</a> → <a href="/en/standards" style="color: var(--color-primary, #1d4ed8); text-decoration: underline;">Standards</a> → <a href="/en/data" style="color: var(--color-primary, #1d4ed8); text-decoration: underline;">Data Hub</a>
-        </div>
+    <div class="ui-card task-card">
+      <div class="task-card-header">
+        <span class="task-card-tag">03 · Researcher / Product Strategist / Sourcing</span>
+        <h3 class="task-card-title">Explore and compare</h3>
+        <p class="task-card-path"><strong>Path:</strong> <a href="/en/locks">Catalog</a> → <a href="/en/competitors">Competitors</a> → <a href="/en/competitors-timeline">Timeline</a> → <a href="/en/standards">Standards</a> → <a href="/en/data">Data Hub</a></p>
       </div>
-      <a href="/en/data" style="display: inline-block; text-align: center; background: #334155; color: #ffffff; padding: 10px 14px; border-radius: 6px; font-weight: 700; text-decoration: none; font-size: 0.88rem;">Explore & Compare →</a>
+      <a class="btn btn-primary" href="/en/data">Explore &amp; Compare →</a>
     </div>
-  </div>
-
-  <div style="margin-top: 18px; padding-top: 14px; border-top: 1px solid var(--color-border-subtle, #e2e8f0); font-size: 0.85rem; color: var(--color-text-muted, #475569); text-align: center;">
-    Unsure where to begin? <a href="/en/search" style="color: var(--color-primary, #1d4ed8); font-weight: 700; text-decoration: underline;">Search brands, lock models, dimensions, or technical queries →</a>
   </div>
 </section>
-</div>
 
+<div class="home-search-bar" role="search">
+  <form action="/en/search" method="get" class="search-form">
+    <input type="search" name="q" class="search-input" placeholder="Search brands, lock models, dimensions, or technical queries…" aria-label="Search brands, lock models, dimensions, or technical queries…" />
+    <button type="submit" class="btn btn-primary search-btn">Search</button>
+  </form>
+</div>
 
 {{gallery}}
 
+<section class="home-section" aria-label="Featured Competitor Benchmarks">
+  <h2 class="home-section-title">Featured Competitor Benchmarks</h2>
+  <p class="home-section-desc">Powertrain benchmarks and mechanical transmission profiles of leading global retrofit locks:</p>
+  <div class="competitor-spotlight-grid">
+    <div class="ui-card competitor-spotlight-card">
+      <div class="competitor-spotlight-media">
+        <img src="/assets/competitors/photos/switchbot-lock-pro-front.jpg" alt="SwitchBot Lock Pro" loading="lazy" width="220" height="220" />
+      </div>
+      <div class="competitor-spotlight-body">
+        <h3 class="competitor-spotlight-title">SwitchBot Lock Pro</h3>
+        <p class="competitor-spotlight-spec">Thumbturn Clamp / Unibody Aluminum / DC Geared Motor</p>
+        <a class="btn btn-secondary" href="/en/competitors-switchbot-lock-pro">Tear-down Specs →</a>
+      </div>
+    </div>
+    <div class="ui-card competitor-spotlight-card">
+      <div class="competitor-spotlight-media">
+        <img src="/assets/competitors/photos/nuki-smart-lock-ultra-front.webp" alt="Nuki Smart Lock Ultra" loading="lazy" width="220" height="220" />
+      </div>
+      <div class="competitor-spotlight-body">
+        <h3 class="competitor-spotlight-title">Nuki Smart Lock Ultra</h3>
+        <p class="competitor-spotlight-spec">Semi-replacement (Dedicated Cylinder) / Brushless Motor / Li-ion</p>
+        <a class="btn btn-secondary" href="/en/competitors-nuki-smart-lock-ultra">Tear-down Specs →</a>
+      </div>
+    </div>
+    <div class="ui-card competitor-spotlight-card">
+      <div class="competitor-spotlight-media">
+        <img src="/assets/competitors/photos/loqed-touch-front.jpg" alt="LOQED Touch Smart Lock" loading="lazy" width="220" height="220" />
+      </div>
+      <div class="competitor-spotlight-body">
+        <h3 class="competitor-spotlight-title">LOQED Touch Smart Lock</h3>
+        <p class="competitor-spotlight-spec">Full Replacement / Heavy Mortise / High-ratio Metal Gearbox</p>
+        <a class="btn btn-secondary" href="/en/competitors-loqed-touch">Tear-down Specs →</a>
+      </div>
+    </div>
+    <div class="ui-card competitor-spotlight-card">
+      <div class="competitor-spotlight-media">
+        <img src="/assets/competitors/photos/yale-linus-l2-front.jpg" alt="Yale Linus Smart Lock L2" loading="lazy" width="220" height="220" />
+      </div>
+      <div class="competitor-spotlight-body">
+        <h3 class="competitor-spotlight-title">Yale Linus Smart Lock L2</h3>
+        <p class="competitor-spotlight-spec">Euro Thumbturn/Key Clamp / Emergency Clutch / Matter</p>
+        <a class="btn btn-secondary" href="/en/competitors-yale-linus-l2">Tear-down Specs →</a>
+      </div>
+    </div>
+  </div>
+  <div class="section-footer-cta">
+    <a class="btn btn-secondary" href="/en/competitors">View All 12 Retrofit Smart Lock Benchmarks &amp; Specs →</a>
+  </div>
+</section>
+
+<section class="home-section" aria-label="Four-Tier Data Confidence Architecture">
+  <h2 class="home-section-title">Four-Tier Data Confidence Architecture</h2>
+  <p class="home-section-desc">All repository specifications strictly conform to four rigorous confidence tiers:</p>
+  <div class="confidence-badges-bar">
+    <div class="confidence-badge-item">
+      <span class="badge badge--verified">★ Verified</span>
+      <span class="confidence-desc">Manufacturer official datasheet, standard specification, and physical bench test</span>
+    </div>
+    <div class="confidence-badge-item">
+      <span class="badge badge--pending">Pending Review</span>
+      <span class="confidence-desc">Lacks verified primary source or awaiting physical teardown measurement</span>
+    </div>
+    <div class="confidence-badge-item">
+      <span class="badge badge--hypo">Engineering Hypothesis</span>
+      <span class="confidence-desc">Calculated via classical mechanics and gear train equations</span>
+    </div>
+    <div class="confidence-badge-item">
+      <span class="badge badge--unacquired">Unacquired</span>
+      <span class="confidence-desc">No public data disclosed; synthetic placeholder values strictly prohibited</span>
+    </div>
+  </div>
+</section>
