@@ -81,8 +81,8 @@ lang: "zh"
 
 <div style="background: #f1f5f9; border-left: 4px solid #2563eb; border-radius: 0 8px 8px 0; padding: 16px 20px; margin-bottom: 24px;">
   <ul style="font-size: 0.88rem; color: #1e293b; line-height: 1.7; margin: 0; padding-left: 20px;">
-    <li><b>传动轴向深度的权衡：</b>机身凸出若大于 60mm，极易在推拉门或反向平开门打到门框，必须优先控制厚度。</li>
-    <li><b>防脱落与扭矩反作用力支点：</b>输出扭矩达 1.5 N·m 以上时，单纯依靠双面背胶极易撕裂，必须具备金属底板或螺栓机械卡位。</li>
+    <li><b>传动轴向深度的权衡：</b>机身凸出若大于 60mm，在推拉门或反向平开门工况下存在碰撞门框风险，建议优先评估厚度包络。</li>
+    <li><b>防脱落与扭矩反作用力支点：</b>输出扭矩达到较高水平时，单纯依靠胶粘固定可能存在剥离形变风险，工程上通常推荐采用专用底板或机械夹紧结构。</li>
     <li><b>机械应急钥匙通路保留：</b>设计倾向于优先兼容带有双向应急离合器 (Danger Function) 的欧标锁芯，防止电机卡滞导致锁死室外。</li>
   </ul>
 </div>
@@ -92,6 +92,6 @@ lang: "zh"
 </div>
 
 <div style="margin: 24px 0; text-align: center;">
-  <img src="/assets/img/competitors/own/tedee-pro-annotated.svg" alt="Tedee PRO 实验室结构实测标注图" style="max-width: 100%; height: auto; border-radius: 8px; border: 1px solid #334155; box-shadow: 0 4px 12px rgba(0,0,0,0.15);" />
-  <div style="font-size: 0.8rem; color: #64748b; margin-top: 8px;">📷 <b>实物台架结构标注图</b>：Tedee PRO 实验室结构实测标注图 (自测自绘矢量归档 &middot; CC BY 4.0)</div>
+  <img src="/assets/img/competitors/own/tedee-pro-annotated.svg" alt="Tedee PRO 自绘结构示意图" style="max-width: 100%; height: auto; border-radius: 8px; border: 1px solid #334155; box-shadow: 0 4px 12px rgba(0,0,0,0.15);" />
+  <div style="font-size: 0.8rem; color: #64748b; margin-top: 8px;">📐 <b>自绘结构示意图</b>：Tedee PRO 自绘结构示意图 (依据官方几何规格自绘 &middot; CC BY 4.0)</div>
 </div>

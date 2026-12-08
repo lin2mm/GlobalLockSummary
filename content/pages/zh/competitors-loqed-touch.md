@@ -21,7 +21,7 @@ lang: "zh"
   </div>
   <h1 style="margin: 0 0 10px; font-size: 1.75rem; font-weight: 800; letter-spacing: -0.02em; color: #ffffff;">LOQED Touch Smart Lock</h1>
   <p style="margin: 0; font-size: 0.94rem; color: #cbd5e1; line-height: 1.5; max-width: 820px;">
-    设计思路：<b>专为欧洲重载多点联动门锁打造，彻底淘汰物理钥匙孔，通过 SKG 3 星最高安全等级认证</b>
+    设计思路：<b>专为欧洲重载多点联动门锁打造，采用全无钥匙设计方案，标称具备 SKG 3 星认证（待核）</b>
   </p>
 </div>
 
@@ -57,7 +57,7 @@ lang: "zh"
 
 <div style="background: #f1f5f9; border-left: 4px solid #2563eb; border-radius: 0 8px 8px 0; padding: 16px 20px; margin-bottom: 24px;">
   <ul style="font-size: 0.88rem; color: #1e293b; line-height: 1.7; margin: 0; padding-left: 20px;">
-    <li><b>多点锁的扭矩储备门槛：</b>驱动带上下天地钩与偏心防撬栓的欧洲入户门，峰值扭矩必须预留 ≥ 2.0 N·m，并配备 8 节电池供电。</li><li><b>面板一体化消除剪切应力：</b>将电机紧固于双通长螺栓连接的金属面板上，彻底消除后装锁单边扭力倾斜风险。</li><li><b>无钥匙应急后手方案：</b>彻底取消锁孔时，必须配备外置 9V 紧急供电触点与电容式备用跳密码。</li>
+    <li><b>多点锁的扭矩储备门槛：</b>驱动带上下天地钩与偏心防撬栓的欧洲入户门，建议扭矩余量预留 ≥ 2.0 N·m（参考设计建议），LOQED 原厂配备 8 节 AA 电池供电。</li><li><b>面板一体化消除剪切应力：</b>将电机紧固于双通长螺栓连接的金属面板上，设计用于缓解后装锁单边扭力倾斜风险。</li><li><b>无钥匙应急后手方案：</b>取消物理锁孔的设计方向下，需配备外置 9V 紧急供电触点与备用跳密码等应急通路。</li>
   </ul>
 </div>
 
