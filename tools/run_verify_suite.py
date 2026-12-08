@@ -44,7 +44,8 @@ tests = [
     ("tests/audit-full-verification.test.mjs", "layer_5_hardware_assets"),
     ("tests/p0-locks-view.test.mjs", "layer_7_locks_gallery_view"),
     ("tools/check_images.mjs", "layer_8_image_integrity_and_alt"),
-    ("tests/p0-image-fixture-fail.test.mjs", "layer_8_image_fixture_guard")
+    ("tests/p0-image-fixture-fail.test.mjs", "layer_8_image_fixture_guard"),
+    ("tests/p0-no-html-internal-links.test.mjs", "layer_9_clean_internal_urls")
 ]
 
 for script, layer in tests:

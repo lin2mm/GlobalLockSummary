@@ -105,7 +105,19 @@ export function applyLinkTargets(html, defaultTarget = "_blank", lang = "zh") {
   let result = html.replace(/<a\b([^>]*?)>([\s\S]*?)<\/a>/gi, (match, attrs, innerContent) => {
     const hrefMatch = attrs.match(/\bhref\s*=\s*["']([^"']*?)["']/i);
     if (!hrefMatch) return match;
-    const href = hrefMatch[1].trim();
+    let href = hrefMatch[1].trim();
+
+    // P0-4b: Normalize internal links by stripping .html extension
+    if (!href.startsWith("http://") && !href.startsWith("https://") && !href.startsWith("//") && !href.startsWith("mailto:") && !href.startsWith("tel:") && !href.startsWith("javascript:")) {
+      const cleanHref = href.replace(/(\/|^)([^/?#]+)\.html([?#]|$)/g, (m, slash, name, rest) => {
+        if (name === "index") return slash + rest;
+        return slash + name + rest;
+      });
+      if (cleanHref !== href) {
+        attrs = attrs.replace(hrefMatch[0], `href="${cleanHref}"`);
+        href = cleanHref;
+      }
+    }
 
     if (!href || href.startsWith("#") || href.startsWith("mailto:") || href.startsWith("tel:") || href.startsWith("javascript:")) {
       return match;

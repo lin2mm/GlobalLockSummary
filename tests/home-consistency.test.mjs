@@ -47,17 +47,17 @@ test('H4 Anti-Regression: Home page must contain <details class="extended-region
   const detailsBlockZh = homeZh.match(/<details class="extended-regions-details"[\s\S]*?<\/details>/i);
   assert.ok(detailsBlockZh, 'details element must be found in zh home');
   const dHtml = detailsBlockZh[0];
-  assert.ok(dHtml.includes('categories/jp-kr.html'), 'Japan/Korea must be inside details');
-  assert.ok(dHtml.includes('categories/sea.html'), 'SEA must be inside details');
-  assert.ok(dHtml.includes('categories/gcc.html'), 'GCC must be inside details');
-  assert.ok(dHtml.includes('categories/latam.html'), 'LatAm must be inside details');
-  assert.ok(dHtml.includes('categories/af-sa.html'), 'Africa/SA must be inside details');
+  assert.ok(dHtml.includes('categories/jp-kr'), 'Japan/Korea must be inside details');
+  assert.ok(dHtml.includes('categories/sea'), 'SEA must be inside details');
+  assert.ok(dHtml.includes('categories/gcc'), 'GCC must be inside details');
+  assert.ok(dHtml.includes('categories/latam'), 'LatAm must be inside details');
+  assert.ok(dHtml.includes('categories/af-sa'), 'Africa/SA must be inside details');
 
   console.log('✓ H4 Details Folding Verified: 5 non-European divisions properly enclosed in <details>.');
 });
 
 test('Deliberate Fixture Test: Unfolded home page missing <details> must fail', () => {
-  const badMock = '<div class="gallery-portal-grid"><a href="/zh/categories/jp-kr.html">JP</a></div>';
+  const badMock = '<div class="gallery-portal-grid"><a href="/zh/categories/jp-kr">JP</a></div>';
   const hasDetails = badMock.includes('class="extended-regions-details"');
   assert.equal(hasDetails, false, 'Fixture correctly detects missing details element');
   console.log('[FIXTURE PASS]: Missing details folding correctly caught.');
