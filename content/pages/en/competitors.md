@@ -288,7 +288,7 @@ lang: "en"
 ## All Documented Competitors
 
 
-## 12 款主流竞品实物图鉴与直达 (Product Packshots Gallery)
+## 12 Leading Retrofit Smart Lock Packshots Gallery
 
 <div class="competitor-grid-cards" style="display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: 16px; margin: 20px 0;">
   <div style="background: #ffffff; border: 1px solid #e2e8f0; border-radius: 8px; padding: 12px; text-align: center; box-shadow: 0 1px 3px rgba(0,0,0,0.05);">
