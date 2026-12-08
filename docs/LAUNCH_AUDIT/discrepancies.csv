@@ -1,0 +1,6 @@
+Item,Value_A_and_Source,Value_B_and_Source,Impact
+Yale Linus L2 重量,"662 g (Yale Linus L2 Datasheet / Brochure)","648 g (Yale Official Support / Spec FAQ)",门板承重与双面胶贴合剪切受力差异微小（约2%），对安装无实质负面影响
+Yale Linus L2 外形尺寸,"51.7 × 146.2 × 45.75 mm (Yale 官方数据手册，标明不含旋钮)","52 × 146 × 46 mm (Yale 官方营销宣传册四舍五入值)",尺寸差异小于1mm，四舍五入口径不同，不影响门框避让间距
+Danalock V3 外形尺寸,"59 × 59 × 68 mm (Danalock 官方产品规格表，外凸深度68mm)","59 × 59 mm (Salto 官方收录简报，仅标注截面宽高)",深度缺失会导致后装评估漏判与门内侧把手干涉
+Tedee PRO 扭矩,"2.0 Nm (Tedee 官方技术规格表与产品页)","1.5 N·m (Tedee 2022年官方研发博客测试达标值，文中注明工作扭矩≤1.2Nm寿命超10年)",标称额定扭矩与博客测试安全裕度口径差异，直接影响重载多点锁驱动选型
+Tedee PRO 续航,"Up to 6-10 months (Tedee 官方技术规格表，日均8次开锁基准)","标称14个月 (部分评测渠道在日均3次开锁低频工况下的估算值)",使用频次模型差异影响换电/充电维护周期预期

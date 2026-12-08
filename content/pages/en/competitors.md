@@ -180,7 +180,7 @@ lang: "en"
     ⚠️ Data Classification: [Secondary Reference &middot; Vendor Self-Reported]
   </div>
   <div style="font-size: 0.88rem; color: #78350f; line-height: 1.6;">
-    Data in this section is compiled from Tedee's official blog post published on March 21, 2022: <i>"The best smart locks for 2022: tedee, Nuki, Danalock, and Linus compared"</i> (baseline survey date: March 17, 2022).
+    Data in this section is compiled from Tedee's official blog post published on March 21, 2022: <i>"The best smart locks for 2022: tedee, Nuki, Danalock, and Linus compared"</i> (baseline survey date: March 17, 2022; <a href="https://tedee.com/the-best-smart-locks-for-2022-tedee-nuki-danalock-and-linus-compared/" target="_blank" rel="noopener noreferrer" style="color: #2563eb; text-decoration: underline;">Tedee Official Blog Post ↗</a>).
     The author states at the beginning: <i>"This article is not an objective market report and reflects our own perspective."</i>
     We strictly follow engineering neutrality: <b>no third-party images or paragraphs are copied; all charts are self-drawn SVGs; all specifications serve as historical literature snapshots rather than independent lab certifications</b>.
     For full analysis, see the dedicated literature page: <a href="/en/tedee-2022-smart-locks-compared" style="color: #2563eb; text-decoration: underline; font-weight: 600;">Tedee 2022 Smart Lock Literature &amp; Matrix &rarr;</a>
@@ -277,5 +277,6 @@ lang: "en"
   <a href="/en/competitors-level-bolt" style="padding: 16px; background: #ffffff; border: 1px solid #cbd5e1; border-radius: 8px; text-decoration: none; color: #0f172a; display: block; box-shadow: 0 1px 3px rgba(0,0,0,0.05);">
     <div style="font-size: 0.76rem; font-weight: 700; color: #0284c7; text-transform: uppercase; margin-bottom: 4px;">Invisible In-Bore Architecture</div>
     <div style="font-weight: 700; font-size: 1.05rem; margin-bottom: 6px;">Level Bolt (Invisible Core)</div>
-    <div style="font-size: 0.82rem; color: #64748b;">Fully concealed inside ANSI 54mm bore, zero exterior visual alteration.</div>
+    <div style="font-size: 0.82rem; color: #64748b; margin-bottom: 6px;">Fully concealed inside ANSI 54mm (2-1/8") bore, zero exterior visual alteration.</div>
+    <div style="font-size: 0.76rem; color: #2563eb; text-decoration: underline;">Official Spec Source: level.co/level-bolt ↗</div>
   </a>
