@@ -11,4 +11,3 @@ npm-debug.log*
 *.swp
 .idea/
 .vscode/
-docs/LAUNCH_AUDIT/site_text/
