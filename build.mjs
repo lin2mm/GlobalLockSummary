@@ -459,7 +459,7 @@ function lockIndexBody(lang) {
       </div>
     </div>
     <p style="color: #475569; font-size: 0.95rem; margin: 0 0 16px;">
-      ${escapeHtml(isZh ? '收录全球 75 款主流门锁实拍样件与结构剖析，支持按大区、锁型与标准快速筛选。' : 'Catalog of 75 mechanical door locks with field photos and assembly diagrams.')}
+      ${escapeHtml(isZh ? '收录全球 75 款主流门锁图像资料（含 25 款现场门态实拍、37 款官方产品图及 13 款工程结构示意），支持按大区、锁型与标准快速筛选。' : 'Catalog of 75 mechanical door locks (including 25 field installation photos, 37 official product images, and 13 engineering schematics).')}
     </p>
     <div class="locks-filter-bar" style="background: #f1f5f9; padding: 12px 16px; border-radius: 8px; border: 1px solid #e2e8f0; display: flex; flex-wrap: wrap; gap: 10px; align-items: center;">
       <span style="font-size: 0.82rem; font-weight: 700; color: #0f172a;">${isZh ? '快捷筛选:' : 'Filter:'}</span>
