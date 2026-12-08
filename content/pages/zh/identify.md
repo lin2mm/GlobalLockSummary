@@ -3,6 +3,19 @@ title: 识别我的锁
 description: 五道题引导识别你门上的锁，然后给出在购买智能锁或替换件之前必须测量的准确参数。
 ---
 
+<div class="entry-page-intro">
+  <div class="entry-page-purpose">📌 本页用途：通过结构特征交互式缩小门锁分类范围，获取针对性测量与改造建议。</div>
+  <ul class="entry-page-benefits">
+    <li>交互式缩小锁型范围：回答 5 个机械特征问题，快速锁定门锁大类</li>
+    <li>关键量测指引：明确告知后续需要测量的准确尺寸与工程公差</li>
+    <li>后装架构匹配：推荐适用于当前门锁结构的智能锁加装与转接方案</li>
+  </ul>
+  <div class="entry-page-nav-actions">
+    <a class="btn btn-primary" href="/zh/measure">下一步：获取精准测量指南 →</a>
+    <a class="back-home-link" href="/zh/">← 返回首页</a>
+  </div>
+</div>
+
 回答关于眼前这扇门的五个问题。向导会缩小锁族范围，然后告诉你必须测量哪些尺寸、以及哪些改造架构适用。
 
 你的回答不会上传到任何地方——全部在浏览器内运行。

@@ -1679,6 +1679,7 @@ function galleryFragment(lang) {
 
     return `<div id="design-pipeline" class="home-engineer-flow" style="background: var(--table-zebra-bg, #f8fafc); border: 1px solid var(--table-border, #cbd5e1); border-radius: var(--radius, 8px); padding: 18px 20px; margin-bottom: 24px;">
       <div style="font-size: 0.92rem; font-weight: 700; color: var(--th-bg, #0f172a); margin-bottom: 10px; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 10px;">
+        <div style="width: 100%; margin-bottom: 6px; font-size: 0.84rem; color: var(--color-text-muted, #475569);">${isZh ? '任务链是成果总览，七步是工程执行方法。' : 'The task chain is the overview of deliverables; the seven steps are the engineering execution method.'}</div>
         <span style="display: flex; align-items: center; gap: 6px;">🚀 <strong>${isZh ? '智能门锁后装研发 7 步标准闭环路径：' : 'Smart Lock Retrofit 7-Step Design Flow:'}</strong></span>
         <a href="/${lang}/site-map.html" style="font-size: 0.82rem; color: #2563eb; font-weight: 600; text-decoration: underline;">${isZh ? '全站地图与索引树 →' : 'Site Map &amp; Index Tree &rarr;'}</a>
       </div>
@@ -2045,7 +2046,20 @@ emitPage({
       description: lang === 'zh'
         ? '全球机械门锁锁族目录：结构、必测参数与公差、相关标准与可用改造架构。'
         : 'Catalog of the world\'s mechanical door lock families: anatomy, required measurements with tolerances, standards and retrofit architectures.',
-      bodyHtml: `<h1>${lang === 'zh' ? '锁型图库' : 'Lock Catalog'}</h1>\n${li.html}`,
+      bodyHtml: `<h1>${lang === 'zh' ? '锁型图库' : 'Lock Catalog'}</h1>
+<div class="entry-page-intro">
+  <div class="entry-page-purpose">${lang === 'zh' ? '📌 本页用途：收录全球主流工业地理板块机械门锁族目录，提供结构原理、几何公差与加装方案。' : '📌 Purpose: Comprehensive catalog of global mechanical door lock families, detailing anatomy, critical tolerances, and retrofit viability.'}</div>
+  <ul class="entry-page-benefits">
+    <li>${lang === 'zh' ? '17 大机械锁族全收录：覆盖欧洲、北美、亚太、海湾等主流区域构型' : '17 standardized lock families: Comprehensive coverage across Europe, North America, APAC, and GCC'}</li>
+    <li>${lang === 'zh' ? '关键量测参数与公差：明确背距、锁芯外径、方轴截面与门厚要求' : 'Critical measurements &amp; tolerances: Standard backset, cylinder dimensions, spindle sizes, and door thickness'}</li>
+    <li>${lang === 'zh' ? '适用标准与改造架构：关联 EN、ANSI、JIS 规范并指引适配电机总成' : 'Applicable standards &amp; retrofit architectures: Direct cross-reference to EN, ANSI, JIS specs and adapter kits'}</li>
+  </ul>
+  <div class="entry-page-nav-actions">
+    <a class="btn btn-primary" href="/${lang}/locks/table">${lang === 'zh' ? '下一步：进入锁型参数速查表 →' : 'Next Step: View Lock Parameter Table &rarr;'}</a>
+    <a class="back-home-link" href="/${lang}/">${lang === 'zh' ? '← 返回首页' : '&larr; Return to Homepage'}</a>
+  </div>
+</div>
+${li.html}`,
       breadcrumbs: [...homeCrumb, { label: lang === 'zh' ? '锁型图库' : 'Lock Catalog' }],
       headings: li.headings,
       jsonLd: [{ '@context': 'https://schema.org', '@type': 'ItemList', name: 'Lock families', numberOfItems: families.length, itemListElement: families.map((f, i) => ({ '@type': 'ListItem', position: i + 1, name: f.title[lang] || f.title.en, url: `${BASE_URL}/${urlFor(lang, 'locks/' + f.id + '.html')}` })) }],

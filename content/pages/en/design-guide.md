@@ -5,6 +5,20 @@ layout: "default"
 lang: "en"
 ---
 
+<div class="entry-page-intro">
+  <div class="entry-page-purpose">📌 Purpose: Hardware and mechanical engineering guide providing design decisions, technical assumptions, and compliance principles.</div>
+  <ul class="entry-page-benefits">
+    <li>Mechanical taxonomy: Classification of 6 lock mechanisms and retrofit feasibility tiers</li>
+    <li>Critical tolerances: Essential design datums for spindles, cylinder projections, and door gaps</li>
+    <li>Electromechanical modeling: Baseline torque profiles, powertrain sizing, and battery specs</li>
+    <li>Compliance &amp; safety: Patent avoidance principles and emergency escape regulatory standards</li>
+  </ul>
+  <div class="entry-page-nav-actions">
+    <a class="btn btn-primary" href="/en/torque-current-estimate">Next Step: Torque &amp; Current Estimation &rarr;</a>
+    <a class="back-home-link" href="/en/">&larr; Return to Homepage</a>
+  </div>
+</div>
+
 <div class="design-guide-container" style="max-width: 960px; margin: 0 auto; line-height: 1.6; color: #1e293b;">
 
   <div class="hero-summary" style="background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 8px; padding: 18px 20px; margin-bottom: 24px;">

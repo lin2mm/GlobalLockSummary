@@ -3,6 +3,19 @@ title: Identify your lock
 description: A five-question guided identification of the lock in your door, then the exact measurements to take before you buy a smart lock or a replacement.
 ---
 
+<div class="entry-page-intro">
+  <div class="entry-page-purpose">📌 Purpose: Interactively narrow down lock classification to obtain tailored measurement and retrofit guidance.</div>
+  <ul class="entry-page-benefits">
+    <li>Narrow down lock family: Answer 5 physical questions to identify mechanical geometry</li>
+    <li>Measurement guidance: Identify critical dimensions and tolerances required before installation</li>
+    <li>Retrofit architecture matching: Discover compatible retrofit adapter mechanisms for your door</li>
+  </ul>
+  <div class="entry-page-nav-actions">
+    <a class="btn btn-primary" href="/en/measure">Next Step: Measurement Guide &rarr;</a>
+    <a class="back-home-link" href="/en/">&larr; Return to Homepage</a>
+  </div>
+</div>
+
 Answer five questions about the door in front of you. The wizard narrows down the lock family, then tells you exactly what to measure and which retrofit architectures fit.
 
 Nothing you answer is uploaded anywhere — it runs in your browser.

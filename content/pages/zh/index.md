@@ -19,35 +19,178 @@ description: 面向智能门锁硬件工程师、产品决策者与专业安装�
 </div>
 </header>
 
-<section class="home-section" aria-label="你来 GlobalLockSummary 想完成什么任务？">
-  <h2 class="home-section-title">你来 GlobalLockSummary 想完成什么任务？</h2>
-  <p class="home-section-desc">三大专业路径并列互通，无排他门槛，直达现场工程实态与核心数据：</p>
+<section class="home-section" aria-label="网站能为你做什么？">
+  <h2 class="home-section-title">网站能为你做什么？</h2>
+  <p class="home-section-desc">选择一个目标，直接进入对应工具、数据和工作流程。</p>
   <div class="task-card-grid">
+    <!-- Card 1: Field -->
     <div class="ui-card task-card">
       <div class="task-card-header">
-        <span class="task-card-tag">01 · 门锁识别与安装人员 (Installer / Locksmith / Field Technician)</span>
-        <h3 class="task-card-title">识别门锁并检查兼容性</h3>
-        <p class="task-card-path"><strong>执行路径：</strong><a href="/zh/identify">识别</a> → <a href="/zh/locks">锁型库</a> → <a href="/zh/measure">测量</a> → <a href="/zh/engineering-matrices">兼容性判断</a></p>
+        <span class="task-card-tag">现场 · 我家的一把锁</span>
+        <h3 class="task-card-title">安装人员 · 租客 · 房主</h3>
       </div>
-      <a class="btn btn-primary" href="/zh/identify">识别门锁并检查兼容性 →</a>
+      <ul class="task-card-features">
+        <li>缩小锁型范围：通过特征判断锁芯与锁体类型</li>
+        <li>识别问题：快速排查倒角、偏心与锁舌卡阻</li>
+        <li>关键测量尺寸：中心距、背距、方轴与门厚量测</li>
+        <li>锁型资料：查阅对应机械结构与开孔定义</li>
+      </ul>
+      <div class="task-card-footer">
+        <a class="btn btn-primary" href="/zh/identify">开始识别我的门锁 →</a>
+        <div class="task-card-sublinks">
+          <span>辅助入口：</span>
+          <a href="/zh/measure">测量指南</a> · 
+          <a href="/zh/japan-engravings">日本刻印速查</a> · 
+          <a href="/zh/drilling-templates">开孔模板</a>
+        </div>
+      </div>
     </div>
 
+    <!-- Card 2: Product -->
     <div class="ui-card task-card">
       <div class="task-card-header">
-        <span class="task-card-tag">02 · 智能锁产品与机械工程师 (Product Manager / Mechanical Engineer / R&D)</span>
-        <h3 class="task-card-title">研究与设计</h3>
-        <p class="task-card-path"><strong>执行路径：</strong><a href="/zh/competitors">竞品</a> → <a href="/zh/design-guide">机械架构</a> → <a href="/zh/torque-current-estimate">扭矩与电机</a> → <a href="/zh/adapters">转接</a> → <a href="/zh/field-issues">测试</a></p>
+        <span class="task-card-tag">产品 · 一款智能锁</span>
+        <h3 class="task-card-title">研发 · 机械 · 产品经理</h3>
       </div>
-      <a class="btn btn-primary" href="/zh/design-guide">研究与设计 →</a>
+      <ul class="task-card-features">
+        <li>七步研发路径：覆盖从拆解到量产验证的工程流程</li>
+        <li>竞品拆解：主流后装电驱结构、离合与减速箱数据</li>
+        <li>机械结构与尺寸资料：全球标准锁族图谱与公差矩阵</li>
+        <li>工程矩阵：驱动扭矩估算、电机选型与传感器设计</li>
+      </ul>
+      <div class="task-card-footer">
+        <a class="btn btn-primary" href="/zh/design-guide">进入研发设计路径 →</a>
+        <div class="task-card-sublinks">
+          <span>辅助入口：</span>
+          <a href="/zh/torque-current-estimate">扭矩与电流</a> · 
+          <a href="/zh/patent-avoidance">专利规避</a> · 
+          <a href="/zh/field-issues">避坑实录</a>
+        </div>
+      </div>
     </div>
 
+    <!-- Card 3: Industry -->
     <div class="ui-card task-card">
       <div class="task-card-header">
-        <span class="task-card-tag">03 · 技术研究与产品决策人员 (Researcher / Product Strategist / Sourcing)</span>
-        <h3 class="task-card-title">探索与对比</h3>
-        <p class="task-card-path"><strong>执行路径：</strong><a href="/zh/locks">锁型库</a> → <a href="/zh/competitors">竞品对比</a> → <a href="/zh/competitors-timeline">技术演进</a> → <a href="/zh/standards">标准</a> → <a href="/zh/data">数据中心</a></p>
+        <span class="task-card-tag">行业 · 全球锁具数据库</span>
+        <h3 class="task-card-title">研究 · 决策</h3>
       </div>
-      <a class="btn btn-primary" href="/zh/data">探索与对比 →</a>
+      <ul class="task-card-features">
+        <li>锁型图库：8 大工业地理板块 17 大锁族图谱</li>
+        <li>地区资料：欧美亚澳各区域主流锁具结构分布</li>
+        <li>品牌与型号：全球核心锁具品牌规格与对应方案</li>
+        <li>标准与来源：EN、ANSI、JIS 标准条目与原始文献</li>
+      </ul>
+      <div class="task-card-footer">
+        <a class="btn btn-primary" href="/zh/locks">探索全球锁具数据库 →</a>
+        <div class="task-card-sublinks">
+          <span>辅助入口：</span>
+          <a href="/zh/competitors">竞品库</a> · 
+          <a href="/zh/standards">标准库</a> · 
+          <a href="/zh/data">数据下载</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Interactive Flow Diagrams -->
+  <!-- Flow 1: Field Flow (5 nodes) -->
+  <div class="interactive-flow-section">
+    <h3 class="interactive-flow-title">现场流程：快速识别与无损后装排雷</h3>
+    <p class="interactive-flow-desc">面向门前现场与安装人员的轻量判断路径，点击任意节点直达专业页面：</p>
+    <div class="interactive-flow-track">
+      <a class="flow-node-item" href="/zh/identify">
+        <span>拍照识别门锁<span class="flow-node-badge-pending">规划中·未实现</span></span>
+      </a>
+      <span class="flow-arrow-sep">→</span>
+      <a class="flow-node-item" href="/zh/locks">
+        <span>进入锁型图库，确认机械结构</span>
+      </a>
+      <span class="flow-arrow-sep">→</span>
+      <a class="flow-node-item" href="/zh/measure">
+        <span>测量尺寸与安装空间</span>
+      </a>
+      <span class="flow-arrow-sep">→</span>
+      <a class="flow-node-item" href="/zh/engineering-matrices">
+        <span>检查机械兼容性</span>
+      </a>
+      <span class="flow-arrow-sep">→</span>
+      <a class="flow-node-item" href="/zh/field-issues">
+        <span>判断后装方案与限制</span>
+      </a>
+    </div>
+  </div>
+
+  <!-- Flow 2: Product Engineering Flow (7 nodes with steps 0-6) -->
+  <div class="interactive-flow-section">
+    <h3 class="interactive-flow-title">产品流程：智能锁后装研发 7 步工程闭环</h3>
+    <p class="interactive-flow-desc">面向研发、机械与产品经理的闭环设计流程，点击对应步骤直接进入工程模块：</p>
+    <div class="interactive-flow-track">
+      <a class="flow-node-item" href="/zh/competitors">
+        <span class="flow-node-step">步骤 0</span>
+        <span>竞品研究</span>
+      </a>
+      <span class="flow-arrow-sep">→</span>
+      <a class="flow-node-item" href="/zh/locks">
+        <span class="flow-node-step">步骤 1</span>
+        <span>机械结构识别</span>
+      </a>
+      <span class="flow-arrow-sep">→</span>
+      <a class="flow-node-item" href="/zh/locks/table">
+        <span class="flow-node-step">步骤 2</span>
+        <span>尺寸分析</span>
+      </a>
+      <span class="flow-arrow-sep">→</span>
+      <a class="flow-node-item" href="/zh/torque-current-estimate">
+        <span class="flow-node-step">步骤 3</span>
+        <span>扭矩与电流</span>
+      </a>
+      <span class="flow-arrow-sep">→</span>
+      <a class="flow-node-item" href="/zh/doorframe-sensor-module">
+        <span class="flow-node-step">步骤 4</span>
+        <span>传感器与门框</span>
+      </a>
+      <span class="flow-arrow-sep">→</span>
+      <a class="flow-node-item" href="/zh/patent-avoidance">
+        <span class="flow-node-step">步骤 5</span>
+        <span>安全合规</span>
+      </a>
+      <span class="flow-arrow-sep">→</span>
+      <a class="flow-node-item" href="/zh/open-items">
+        <span class="flow-node-step">步骤 6</span>
+        <span>测试验证</span>
+      </a>
+    </div>
+  </div>
+
+  <!-- Flow 3: Industry Research Flow (6 nodes) -->
+  <div class="interactive-flow-section">
+    <h3 class="interactive-flow-title">行业流程：全球锁具格局与技术演进研究</h3>
+    <p class="interactive-flow-desc">面向技术研究与决策人员的全球横向全景，点击任意节点切入专业资料库：</p>
+    <div class="interactive-flow-track">
+      <a class="flow-node-item" href="/zh/extended-resources">
+        <span>全球地区锁型资料</span>
+      </a>
+      <span class="flow-arrow-sep">→</span>
+      <a class="flow-node-item" href="/zh/locks">
+        <span>机械锁型与结构分类</span>
+      </a>
+      <span class="flow-arrow-sep">→</span>
+      <a class="flow-node-item" href="/zh/competitors">
+        <span>全球智能锁竞品数据库</span>
+      </a>
+      <span class="flow-arrow-sep">→</span>
+      <a class="flow-node-item" href="/zh/competitors-timeline">
+        <span>技术演进与产品趋势</span>
+      </a>
+      <span class="flow-arrow-sep">→</span>
+      <a class="flow-node-item" href="/zh/standards">
+        <span>地区标准与工程规范</span>
+      </a>
+      <span class="flow-arrow-sep">→</span>
+      <a class="flow-node-item" href="/zh/data-hub">
+        <span>来源、数据与资料中心</span>
+      </a>
     </div>
   </div>
 </section>
@@ -61,6 +204,15 @@ description: 面向智能门锁硬件工程师、产品决策者与专业安装�
 
 {{gallery}}
 
+<div class="supporting-resources-bar">
+  <span class="supporting-resources-title">支撑资源：</span>
+  <div class="supporting-resources-links">
+    <a href="/zh/sources-confidence">数据与来源</a>
+    <a href="/zh/field-issues">现场实录</a>
+    <a href="/zh/adapters">转接工具</a>
+  </div>
+</div>
+
 <section class="home-section" aria-label="竞品研究精选">
   <h2 class="home-section-title">竞品研究精选</h2>
   <p class="home-section-desc">已核验实物图鉴的全球主流后装智能锁动力架构与机械传动基准：</p>
@@ -70,6 +222,7 @@ description: 面向智能门锁硬件工程师、产品决策者与专业安装�
         <img src="/assets/competitors/photos/switchbot-lock-pro-front.jpg" alt="SwitchBot Lock Pro" loading="lazy" width="220" height="220" />
       </div>
       <div class="competitor-spotlight-body">
+        <div style="margin-bottom: 4px;"><span class="badge badge--pending" style="font-size: 0.68rem;">来源待核·许可未核实</span></div>
         <h3 class="competitor-spotlight-title">SwitchBot Lock Pro</h3>
         <p class="competitor-spotlight-spec">免换锁芯夹持旋钮 / 铝合金一体机身 / 直流减速电机</p>
         <a class="btn btn-secondary" href="/zh/competitors-switchbot-lock-pro">查看技术拆解 →</a>
@@ -80,6 +233,7 @@ description: 面向智能门锁硬件工程师、产品决策者与专业安装�
         <img src="/assets/competitors/photos/nuki-smart-lock-ultra-front.webp" alt="Nuki Smart Lock Ultra" loading="lazy" width="220" height="220" />
       </div>
       <div class="competitor-spotlight-body">
+        <div style="margin-bottom: 4px;"><span class="badge badge--pending" style="font-size: 0.68rem;">来源待核·许可未核实</span></div>
         <h3 class="competitor-spotlight-title">Nuki Smart Lock Ultra</h3>
         <p class="competitor-spotlight-spec">半换锁（专用高安全锁芯） / 无刷电机 / 内置锂电</p>
         <a class="btn btn-secondary" href="/zh/competitors-nuki-smart-lock-ultra">查看技术拆解 →</a>
@@ -90,6 +244,7 @@ description: 面向智能门锁硬件工程师、产品决策者与专业安装�
         <img src="/assets/competitors/photos/loqed-touch-front.jpg" alt="LOQED Touch Smart Lock" loading="lazy" width="220" height="220" />
       </div>
       <div class="competitor-spotlight-body">
+        <div style="margin-bottom: 4px;"><span class="badge badge--pending" style="font-size: 0.68rem;">来源待核·许可未核实</span></div>
         <h3 class="competitor-spotlight-title">LOQED Touch Smart Lock</h3>
         <p class="competitor-spotlight-spec">整锁替换方案 / 欧标重型插芯 / 金属高齿比齿轮箱</p>
         <a class="btn btn-secondary" href="/zh/competitors-loqed-touch">查看技术拆解 →</a>
@@ -100,6 +255,7 @@ description: 面向智能门锁硬件工程师、产品决策者与专业安装�
         <img src="/assets/competitors/photos/yale-linus-l2-front.jpg" alt="Yale Linus Smart Lock L2" loading="lazy" width="220" height="220" />
       </div>
       <div class="competitor-spotlight-body">
+        <div style="margin-bottom: 4px;"><span class="badge badge--pending" style="font-size: 0.68rem;">来源待核·许可未核实</span></div>
         <h3 class="competitor-spotlight-title">Yale Linus Smart Lock L2</h3>
         <p class="competitor-spotlight-spec">欧标内侧旋钮/钥匙夹装 / 双离合锁芯协同 / Matter</p>
         <a class="btn btn-secondary" href="/zh/competitors-yale-linus-l2">查看技术拆解 →</a>

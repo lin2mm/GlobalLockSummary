@@ -426,3 +426,7 @@ GlobalLockSummary/
    - All internal navigation anchors, sitemap.xml `<loc>`, canonical links, hreflang alternates, and llms.txt references strictly omit `.html` extension (aligning with Cloudflare Pages 308 redirect normalization rules).
    - Machine-readable JSON mirrors are backed up at `/data/pages/euro-locks-overview.zh.json` and `.en.json`.
 | **62** | 第五轮工程研发与数据真实性严密准则 (K11 Rigor Rules) (K11 Rigor Rules) | 1. **全仓检索铁律**：声明“缺失/没有记录”之前，必须全仓搜索并列出搜过的文件路径与具体命令；<br>2. **统一来源登记准则**：来源登记以全仓综合记录为准（`gallery.json`, `image_sources.json`, `photo_manifest.csv`, `provenance_map.json`），严禁只查阅单一文件；<br>3. **多通道联网判别规范**：不得仅因单个工具（如 curl）失败就轻率断言“不能联网”，必须逐一测试平台代理、连接器、node fetch、curl 与包管理器通道；<br>4. **配色审查与量化计算准则**：修改配色之前必须先执行全站颜色盘点；报告中的一切对比度数值必须由 Python/Node 脚本实际计算并输出终端原文，严禁口算或估计；<br>5. **物理真实性第一**：自绘或示意图必须带有“示意·待核”水印且严禁冒充申报或实物图；无物理实测来源的参数统一标注“工程假设”或“未获取”。 | `docs/01_METHODOLOGY_AND_CONTEXT_MEMORY.md`, `docs/IMAGE_ACQUISITION_METHOD.md`, `docs/COLOR_AUDIT.md` |
+
+
+## Rule 63: 平台定位与工程闭环准则 (GlobalLockSummary Platform Mission & Engineering Closed-Loop)
+GlobalLockSummary 是全球机械门锁识别、后装兼容性分析与智能锁工程设计平台。所有页面、入口、数据库和工程流程都必须服务于:识别真实机械门锁 → 获取可靠结构与尺寸数据 → 判断后装可行性 → 支持机械架构与驱动方案设计 → 完成工程测试与验证。不得将平台降级为普通智能锁介绍、营销或资讯网站。

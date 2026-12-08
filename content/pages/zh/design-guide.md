@@ -5,6 +5,20 @@ layout: "default"
 lang: "zh"
 ---
 
+<div class="entry-page-intro">
+  <div class="entry-page-purpose">📌 本页用途：为智能锁硬件与机械工程师提供研发设计决策参考、技术假设与准入要点。</div>
+  <ul class="entry-page-benefits">
+    <li>机械锁型工程分类：提炼 6 大机械构造与加装可行性分级</li>
+    <li>关键量测与公差参数：明确方轴、锁芯伸出量与门厚等核心基准</li>
+    <li>扭矩与电路动力假设：提供传动阻力估算与电机/电池设计参数</li>
+    <li>合规与安规要点：规避专利纠纷并遵循海外准入与紧急逃生标准</li>
+  </ul>
+  <div class="entry-page-nav-actions">
+    <a class="btn btn-primary" href="/zh/torque-current-estimate">下一步：扭矩与电机电流估算 →</a>
+    <a class="back-home-link" href="/zh/">← 返回首页</a>
+  </div>
+</div>
+
 <div class="design-guide-container" style="max-width: 960px; margin: 0 auto; line-height: 1.6; color: #1e293b;">
 
   <div class="hero-summary" style="background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 8px; padding: 18px 20px; margin-bottom: 24px;">
