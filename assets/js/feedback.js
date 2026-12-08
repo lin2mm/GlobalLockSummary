@@ -183,7 +183,7 @@
           // Genuine success requires ok: true AND stored: true
           if (data.ok && data.stored) {
             if (status) {
-              var succMsg = isZh ? '提交成功！工单号：' : 'Submitted successfully! Ticket: ';
+              var succMsg = isZh ? '已收到，工单号：' : 'Received, Ticket: ';
               // Internal notify status not exposed to visitors
               status.textContent = succMsg + (data.ticket || '');
               status.className = 'feedback__status feedback__status--ok';
