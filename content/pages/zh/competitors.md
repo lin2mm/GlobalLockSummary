@@ -181,7 +181,7 @@ lang: "zh"
   </div>
   <div style="font-size: 0.88rem; color: #78350f; line-height: 1.6;">
     本节数据采集自 Tedee 于 2022 年 3 月 21 日发表的官方博客文章《The best smart locks for 2022: tedee, Nuki, Danalock, and Linus compared》（数据采集基准日：2022-03-17）。
-    作者在原文开头明确自述“本文章并非完全客观的市场报告，带有主观产品倾向”。
+    作者在原文开头自述“本文章并非客观中立的市场报告，带有主观产品倾向”。
     本站严格遵守客观工程规范，<b>不转存第三方图片与段落，全部图表自绘，所有测试数值仅作为历史文献快照引用，不作为独立实验室公证结论</b>。
     详细完整评测请参阅专用文献页：<a href="/zh/tedee-2022-smart-locks-compared" style="color: #2563eb; text-decoration: underline; font-weight: 600;">Tedee 2022 智能锁横向对比文献与兼容矩阵 →</a>
   </div>
@@ -277,5 +277,5 @@ lang: "zh"
   <a href="/zh/competitors-level-bolt" style="padding: 16px; background: #ffffff; border: 1px solid #cbd5e1; border-radius: 8px; text-decoration: none; color: #0f172a; display: block; box-shadow: 0 1px 3px rgba(0,0,0,0.05);">
     <div style="font-size: 0.76rem; font-weight: 700; color: #0284c7; text-transform: uppercase; margin-bottom: 4px;">Invisible In-Bore Architecture</div>
     <div style="font-weight: 700; font-size: 1.05rem; margin-bottom: 6px;">Level Bolt (隐形锁芯)</div>
-    <div style="font-size: 0.82rem; color: #64748b;">完全隐藏于 ANSI 54mm 门孔内，门内外五金零改装痕迹。</div>
+    <div style="font-size: 0.82rem; color: #64748b;">内置隐藏于 ANSI 54mm (2-1/8") 门孔内，门内外保留原装机械把手与执手五金。</div>
   </a>
