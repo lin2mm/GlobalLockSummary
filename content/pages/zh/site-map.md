@@ -81,3 +81,11 @@ lang: "zh"
   <li><a href="/zh/competitor-reviews">全球外部对比与评测文献索引</a>：15 篇海内外独立评测、权威机构认证与厂商自述文献</li>
   <li><a href="/zh/data">原始数据中心与机读文件下载</a>：facts.json、catalog.json、timeline.json</li>
 </ul>
+
+## 更多资料与索引导航
+
+- 词汇与规范说明：[五金工程术语词汇表](/zh/glossary) · [全球机械门锁数据来源与可信度分级规范](/zh/sources-confidence)
+- 模块与技术专题：[门框独立传感微瓦级低功耗方案](/zh/frame-module) · [门框门位与锁舌检测传感器模块](/zh/doorframe-sensor-module)
+- 项目与版权政策：[数据与开放下载汇总](/zh/data-hub) · [数据贡献与测试提报指引](/zh/contribute) · [知识共享许可与版权声明](/zh/copyright-policy)
+
+- 五金与竞品扩展：[相邻五金加装调研](/zh/adjacent-products) · [海外电商防盗锁统计](/zh/bestseller-matrix) · [锁型识别指南](/zh/identify) · [专利规避分析](/zh/patent-avoidance) · [实物测绘照片库](/zh/photo)

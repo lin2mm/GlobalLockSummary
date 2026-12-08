@@ -49,7 +49,8 @@ tests = [
     ("tests/p0-archive-tags.test.mjs", "layer_10_archive_tags_integrity"),
     ("tests/f2-no-duplicate-words-h1.test.mjs", "layer_11_no_duplicate_words_h1"),
     ("tests/r2_fixture_guard.test.mjs", "layer_12_r2_fixture"),
-    ("tests/p1_stage_distribution.test.mjs", "layer_13_stage_distribution")
+    ("tests/p1_stage_distribution.test.mjs", "layer_13_stage_distribution"),
+    ("tests/p0_accessibility_unreachable.test.mjs", "layer_14_accessibility_reachability")
 ]
 
 for script, layer in tests:

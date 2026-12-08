@@ -81,3 +81,11 @@ lang: "en"
   <li><a href="/en/competitor-reviews">Global Competitor Reviews &amp; Literature Index</a>: 15 curated teardowns and lab audits</li>
   <li><a href="/en/data">Data Hub &amp; Downloads</a>: facts.json, catalog.json, timeline.json</li>
 </ul>
+
+## Extended Engineering Resources
+
+- Standards & Glossary: [Hardware Engineering Glossary](/en/glossary) · [Data Sources & Confidence Taxonomy](/en/sources-confidence)
+- Specialized Modules: [Frame Sensing Module Architecture](/en/frame-module) · [Door Position & Bolt Sensing](/en/doorframe-sensor-module)
+- Data & Policies: [Data Hub & Downloads](/en/data-hub) · [Engineering Contribution Guide](/en/contribute) · [License & Copyright Policy](/en/copyright-policy)
+
+- Extended Hardware & Research: [Adjacent Hardware Retrofit](/en/adjacent-products) · [Bestseller Lock Compatibility Matrix](/en/bestseller-matrix) · [Lock Identification Guide](/en/identify) · [Patent Avoidance Pathways](/en/patent-avoidance) · [Physical Hardware Photo Index](/en/photo)

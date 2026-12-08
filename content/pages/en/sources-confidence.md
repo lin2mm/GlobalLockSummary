@@ -175,3 +175,7 @@ lang: "en"
   </section>
 
 </div>
+
+### Hardware Standards & Engineering References Index
+
+[src-din-18252](/en/sources/src-din-18252) · [src-din-18251](/en/sources/src-din-18251) · [src-en-12209](/en/sources/src-en-12209) · [src-en-1303](/en/sources/src-en-1303) · [src-ss-312](/en/sources/src-ss-312) · [src-en-179-1125](/en/sources/src-en-179-1125) · [src-nuki-spec](/en/sources/src-nuki-spec) · [src-tedee-spec](/en/sources/src-tedee-spec) · [src-tedee-2022](/en/sources/src-tedee-2022) · [src-current-estimate-formula](/en/sources/src-current-estimate-formula) · [src-motor-blog-ref](/en/sources/src-motor-blog-ref) · [src-eu-red-cybersecurity](/en/sources/src-eu-red-cybersecurity) · [src-eu-cra-regulation](/en/sources/src-eu-cra-regulation) · [src-eu-battery-regulation](/en/sources/src-eu-battery-regulation) · [src-iec-62133-un383](/en/sources/src-iec-62133-un383) · [src-field-measurement](/en/sources/src-field-measurement) · [src-as-4145-2](/en/sources/src-as-4145-2) · [src-ti-drv8213](/en/sources/src-ti-drv8213) · [src-assa-switch-contacts](/en/sources/src-assa-switch-contacts) · [src-interlink-fsr400](/en/sources/src-interlink-fsr400) · [src-ti-ldc0851](/en/sources/src-ti-ldc0851) · [src-omron-d2hw](/en/sources/src-omron-d2hw) · [src-ttlock-api](/en/sources/src-ttlock-api) · [src-august-spec](/en/sources/src-august-spec) · [src-bs-3621](/en/sources/src-bs-3621) · [src-pas-24](/en/sources/src-pas-24) · [src-era-catalog](/en/sources/src-era-catalog) · [src-tedee-2022-comparison](/en/sources/src-tedee-2022-comparison)
