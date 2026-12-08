@@ -74,3 +74,26 @@
 - **方案 A**：天然具备完全线性的纯 HTML 结构，禁用 CSS 时内容自上而下完整流式排版，所有超链接均直接可用。
 - **方案 B**：利用 HTML 单选框（Radio）与 Label 实现纯 CSS 驱动交互。在 CSS 完全禁用的降级模式下，通过 `@supports not (display: grid)` 与基础样式回退，3 个角色的专区面板全部按顺序直接向下展开，用户无须任何脚本即可直接浏览完整内容。
 - **方案 C**：路由分流大卡片内嵌标准 HTML 原生超链接 `href="portals/..."`，在禁用样式或无脚本环境下，用户可通过标准的文本链接顺畅跳转至对应的现场、产品或锁型工作台。
+
+---
+
+## 六、发布前必须删除
+
+为了在 `sync-kp` 预览站中供评审预览，S10 原型已被临时复制至站点的公开静态资源托管目录中：
+- **静态资源复制目标路径**：`public/s10-layout/`
+
+### 1. 发布生产分支前的检查命令
+在合并或发布到生产分支之前，必须运行以下命令，确保静态目录下不存在该临时预览目录：
+```bash
+test ! -d public/s10-layout && echo "CHECK PASSED: public/s10-layout is absent." || echo "CHECK FAILED: public/s10-layout must be removed!"
+```
+
+### 2. 删除方式与操作规范
+- 必须通过**新增一个普通提交**来删除该目录，严禁使用 `git reset`、`git rebase`、`git squash` 或 `git push --force` 等破坏性操作。
+- 删除操作标准流程示例：
+  ```bash
+  rm -rf public/s10-layout
+  git add public/s10-layout
+  git commit -m "chore: remove s10-layout static preview assets before production release"
+  git push origin arena/sync-kp
+  ```
