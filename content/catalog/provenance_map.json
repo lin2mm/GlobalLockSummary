@@ -1350,57 +1350,12 @@
     "status": "已登记"
   },
   {
-    "file": "assets/competitors/photos/nuki-smart-lock-ultra-front.webp",
-    "record_origin": "image_sources.json",
-    "source_url": "https://nuki.io/en/products/smart-lock-ultra",
-    "license": "未核实",
-    "kind": "官方图",
-    "size_bytes": 661622,
-    "status": "已登记"
-  },
-  {
-    "file": "assets/competitors/photos/switchbot-lock-pro-front.jpg",
-    "record_origin": "image_sources.json",
-    "source_url": "https://us.switch-bot.com/products/switchbot-lock-pro",
-    "license": "未核实",
-    "kind": "官方图",
-    "size_bytes": 554061,
-    "status": "已登记"
-  },
-  {
-    "file": "assets/competitors/photos/yale-linus-l2-front.jpg",
-    "record_origin": "image_sources.json",
-    "source_url": "https://www.amazon.co.uk/Yale-Keyless-Installation-Real-time-Compatible/dp/B0DC6SKZ72",
-    "license": "未核实",
-    "kind": "经销商图",
-    "size_bytes": 68430,
-    "status": "已登记"
-  },
-  {
-    "file": "assets/competitors/photos/tedee-pro-front.jpg",
-    "record_origin": "image_sources.json",
-    "source_url": "https://www.orbitadigital.com/en/access-controls/locks/cerraduras-electricas/52330-tedee-tedee-pro-silver-tedee-pro-smart-lock-for-keyless-door-access-silver-colour.html",
-    "license": "未核实",
-    "kind": "经销商图",
-    "size_bytes": 15506,
-    "status": "已登记"
-  },
-  {
     "file": "assets/competitors/photos/august-wifi-front.webp",
     "record_origin": "image_sources.json",
     "source_url": "https://www.newegg.com/august-home-aug-sl05-m01-s01-wifi/p/N82E16881494001",
     "license": "未核实",
     "kind": "经销商图",
     "size_bytes": 16348,
-    "status": "已登记"
-  },
-  {
-    "file": "assets/competitors/photos/tedee-go2-front.png",
-    "record_origin": "image_sources.json",
-    "source_url": "https://tedee.me/products/tedee-go",
-    "license": "未核实",
-    "kind": "官方图",
-    "size_bytes": 75418,
     "status": "已登记"
   },
   {
@@ -1428,6 +1383,78 @@
     "license": "未核实",
     "kind": "官方图",
     "size_bytes": 44855,
+    "status": "已登记"
+  },
+  {
+    "file": "assets/competitors/photos/nuki-smart-lock-ultra-front.webp",
+    "record_origin": "image_sources.json",
+    "source_url": "https://nuki.io/en/products/smart-lock-ultra",
+    "license": "未核实",
+    "kind": "官方图",
+    "size_bytes": 661622,
+    "status": "已登记"
+  },
+  {
+    "file": "assets/competitors/photos/switchbot-lock-pro-front.jpg",
+    "record_origin": "image_sources.json",
+    "source_url": "https://us.switch-bot.com/products/switchbot-lock-pro",
+    "license": "未核实",
+    "kind": "官方图",
+    "size_bytes": 554061,
+    "status": "已登记"
+  },
+  {
+    "file": "assets/competitors/photos/tedee-go2-front.png",
+    "record_origin": "image_sources.json",
+    "source_url": "https://tedee.me/products/tedee-go",
+    "license": "未核实",
+    "kind": "官方图",
+    "size_bytes": 75418,
+    "status": "已登记"
+  },
+  {
+    "file": "assets/competitors/photos/tedee-pro-front.jpg",
+    "record_origin": "image_sources.json",
+    "source_url": "https://shop.jdkbenelux.com/en/Tedee-PRO-Silver/TedeePRO",
+    "license": "未核实",
+    "kind": "经销商图",
+    "size_bytes": 160176,
+    "status": "已登记"
+  },
+  {
+    "file": "assets/competitors/photos/yale-linus-l2-front.jpg",
+    "record_origin": "image_sources.json",
+    "source_url": "https://www.amazon.co.uk/Yale-Keyless-Installation-Real-time-Compatible/dp/B0DC6SKZ72",
+    "license": "未核实",
+    "kind": "经销商图",
+    "size_bytes": 68430,
+    "status": "已登记"
+  },
+  {
+    "file": "assets/competitors/photos/nuki-3-front.jpg",
+    "record_origin": "image_sources.json",
+    "source_url": "https://ebay.com/itm/204216221925",
+    "license": "未核实",
+    "kind": "第三方实物图",
+    "size_bytes": 14753,
+    "status": "已登记"
+  },
+  {
+    "file": "assets/competitors/photos/nuki-4-pro-front.jpg",
+    "record_origin": "image_sources.json",
+    "source_url": "https://www.home2link.nl/en/nuki-smart-lock-pro-40-white.html",
+    "license": "未核实",
+    "kind": "经销商图",
+    "size_bytes": 16793,
+    "status": "已登记"
+  },
+  {
+    "file": "assets/competitors/photos/tedee-go-front.jpg",
+    "record_origin": "image_sources.json",
+    "source_url": "https://www.amazon.it/tedee-Go-elettronica-automatico-certificato/dp/B0CM3W6GV7",
+    "license": "未核实",
+    "kind": "经销商图",
+    "size_bytes": 154519,
     "status": "已登记"
   }
 ]

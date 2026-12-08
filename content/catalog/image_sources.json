@@ -2002,7 +2002,7 @@
     "type": "经销商图",
     "source_url": "https://www.amazon.co.uk/Yale-Keyless-Installation-Real-time-Compatible/dp/B0DC6SKZ72",
     "source_page": "https://www.amazon.co.uk/Yale-Keyless-Installation-Real-time-Compatible/dp/B0DC6SKZ72",
-    "author": "ASSA ABLOY / Yale Home UK",
+    "author": "ASSA ABLOY / Yale Home UK / Amazon UK",
     "license": "未核实",
     "retrieved_date": "2026-12-08",
     "note": "站内技术图解/示意留存登记"
@@ -2012,9 +2012,9 @@
     "product": "Tedee Pro Front",
     "file": "assets/competitors/photos/tedee-pro-front.jpg",
     "type": "经销商图",
-    "source_url": "https://www.orbitadigital.com/en/access-controls/locks/cerraduras-electricas/52330-tedee-tedee-pro-silver-tedee-pro-smart-lock-for-keyless-door-access-silver-colour.html",
-    "source_page": "https://www.orbitadigital.com/en/access-controls/locks/cerraduras-electricas/52330-tedee-tedee-pro-silver-tedee-pro-smart-lock-for-keyless-door-access-silver-colour.html",
-    "author": "Tedee Sp. z o.o. / Orbita Digital",
+    "source_url": "https://shop.jdkbenelux.com/en/Tedee-PRO-Silver/TedeePRO",
+    "source_page": "https://shop.jdkbenelux.com/en/Tedee-PRO-Silver/TedeePRO",
+    "author": "Tedee Sp. z o.o. / JDK Benelux",
     "license": "未核实",
     "retrieved_date": "2026-12-08",
     "note": "站内技术图解/示意留存登记"
@@ -2038,7 +2038,7 @@
     "type": "官方图",
     "source_url": "https://tedee.me/products/tedee-go",
     "source_page": "https://tedee.me/products/tedee-go",
-    "author": "Tedee Sp. z o.o.",
+    "author": "Tedee Sp. z o.o. / Tedee ME",
     "license": "未核实",
     "retrieved_date": "2026-12-08",
     "note": "站内技术图解/示意留存登记"
@@ -2075,6 +2075,42 @@
     "source_url": "https://loqed.com/en/product/loqed-touch-smart-lock-black-edition/",
     "source_page": "https://loqed.com/en/product/loqed-touch-smart-lock-black-edition/",
     "author": "LOQED B.V.",
+    "license": "未核实",
+    "retrieved_date": "2026-12-08",
+    "note": "站内技术图解/示意留存登记"
+  },
+  {
+    "id": "nuki-3-front",
+    "product": "Nuki 3 Front",
+    "file": "assets/competitors/photos/nuki-3-front.jpg",
+    "type": "第三方实物图",
+    "source_url": "https://ebay.com/itm/204216221925",
+    "source_page": "https://ebay.com/itm/204216221925",
+    "author": "Nuki Home Solutions GmbH / eBay Seller",
+    "license": "未核实",
+    "retrieved_date": "2026-12-08",
+    "note": "站内技术图解/示意留存登记"
+  },
+  {
+    "id": "nuki-4-pro-front",
+    "product": "Nuki 4 Pro Front",
+    "file": "assets/competitors/photos/nuki-4-pro-front.jpg",
+    "type": "经销商图",
+    "source_url": "https://www.home2link.nl/en/nuki-smart-lock-pro-40-white.html",
+    "source_page": "https://www.home2link.nl/en/nuki-smart-lock-pro-40-white.html",
+    "author": "Nuki Home Solutions GmbH / Home2Link",
+    "license": "未核实",
+    "retrieved_date": "2026-12-08",
+    "note": "站内技术图解/示意留存登记"
+  },
+  {
+    "id": "tedee-go-front",
+    "product": "Tedee Go Front",
+    "file": "assets/competitors/photos/tedee-go-front.jpg",
+    "type": "经销商图",
+    "source_url": "https://www.amazon.it/tedee-Go-elettronica-automatico-certificato/dp/B0CM3W6GV7",
+    "source_page": "https://www.amazon.it/tedee-Go-elettronica-automatico-certificato/dp/B0CM3W6GV7",
+    "author": "Tedee Sp. z o.o. / Amazon IT",
     "license": "未核实",
     "retrieved_date": "2026-12-08",
     "note": "站内技术图解/示意留存登记"

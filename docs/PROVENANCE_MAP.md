@@ -1,6 +1,6 @@
 # 全站图片来源与权属总表 (Image Provenance Map)
 
-**总收录图片资产数：** 159 张  
+**总收录图片资产数：** 162 张  
 **体积异常过小图片（< 5KB）数：** 0 张  
 
 ## 1. 资产明细汇总
@@ -15,12 +15,15 @@
 | `assets/competitors/photos/loqed-touch-exploded.svg` | internal_svg | 本站自研工程矢量图 | CC BY 4.0 (本站自有矢量图) | 自绘/示意 | 3032 B | 已登记 |
 | `assets/competitors/photos/loqed-touch-front.jpg` | image_sources.json | https://loqed.com/en/product/loqed-touch-smart-lock-black-edition/ | 未核实 | 官方图 | 44855 B | 已登记 |
 | `assets/competitors/photos/nuki-3-exploded.svg` | internal_svg | 本站自研工程矢量图 | CC BY 4.0 (本站自有矢量图) | 自绘/示意 | 3017 B | 已登记 |
+| `assets/competitors/photos/nuki-3-front.jpg` | image_sources.json | https://ebay.com/itm/204216221925 | 未核实 | 第三方实物图 | 14753 B | 已登记 |
+| `assets/competitors/photos/nuki-4-pro-front.jpg` | image_sources.json | https://www.home2link.nl/en/nuki-smart-lock-pro-40-white.html | 未核实 | 经销商图 | 16793 B | 已登记 |
 | `assets/competitors/photos/nuki-smart-lock-ultra-front.webp` | image_sources.json | https://nuki.io/en/products/smart-lock-ultra | 未核实 | 官方图 | 661622 B | 已登记 |
 | `assets/competitors/photos/switchbot-lock-pro-exploded.svg` | internal_svg | 本站自研工程矢量图 | CC BY 4.0 (本站自有矢量图) | 自绘/示意 | 3030 B | 已登记 |
 | `assets/competitors/photos/switchbot-lock-pro-front.jpg` | image_sources.json | https://us.switch-bot.com/products/switchbot-lock-pro | 未核实 | 官方图 | 554061 B | 已登记 |
+| `assets/competitors/photos/tedee-go-front.jpg` | image_sources.json | https://www.amazon.it/tedee-Go-elettronica-automatico-certificato/dp/B0CM3W6GV7 | 未核实 | 经销商图 | 154519 B | 已登记 |
 | `assets/competitors/photos/tedee-go2-front.png` | image_sources.json | https://tedee.me/products/tedee-go | 未核实 | 官方图 | 75418 B | 已登记 |
 | `assets/competitors/photos/tedee-pro-exploded.svg` | internal_svg | 本站自研工程矢量图 | CC BY 4.0 (本站自有矢量图) | 自绘/示意 | 3024 B | 已登记 |
-| `assets/competitors/photos/tedee-pro-front.jpg` | image_sources.json | https://www.orbitadigital.com/en/access-controls/locks/cerraduras-electricas/52330-tedee-tedee-pro-silver-tedee-pro-smart-lock-for-keyless-door-access-silver-colour.html | 未核实 | 经销商图 | 15506 B | 已登记 |
+| `assets/competitors/photos/tedee-pro-front.jpg` | image_sources.json | https://shop.jdkbenelux.com/en/Tedee-PRO-Silver/TedeePRO | 未核实 | 经销商图 | 160176 B | 已登记 |
 | `assets/competitors/photos/yale-linus-l2-front.jpg` | image_sources.json | https://www.amazon.co.uk/Yale-Keyless-Installation-Real-time-Compatible/dp/B0DC6SKZ72 | 未核实 | 经销商图 | 68430 B | 已登记 |
 | `assets/img/brands/august.svg` | internal_svg | 本站自研工程矢量图 | CC BY 4.0 (本站自有矢量图) | 自绘/示意 | 572 B | 已登记 |
 | `assets/img/brands/danalock.svg` | internal_svg | 本站自研工程矢量图 | CC BY 4.0 (本站自有矢量图) | 自绘/示意 | 698 B | 已登记 |
