@@ -26,6 +26,13 @@ lang: "en"
   <b>Key Takeaway:</b> August 4th Gen fits within ⌀72 x 54 mm via high-precision planetary reduction and 2x CR123A cells, using 3 color-coded wing adapters to fit Schlage, Kwikset, and Baldwin flat tailpieces.
 </div>
 
+
+<div class="competitor-photo-card" style="margin: 1.5rem 0; text-align: center; background: #ffffff; padding: 1rem; border: 1px solid #e2e8f0; border-radius: 8px;">
+  <img src="/assets/competitors/photos/august-wifi-front.webp" alt="August Wi-Fi Smart Lock Product Photo" style="max-height: 280px; width: auto; object-fit: contain; border-radius: 4px;" />
+  <div style="font-size: 0.8rem; color: #64748b; margin-top: 8px;">Photo: August Wi-Fi (Source: Newegg Distributor, License unverified)</div>
+</div>
+
+
 ## Key Hardware Specifications
 
 <table style="width: 100%; border-collapse: collapse; font-size: 0.86rem; margin-bottom: 24px;">

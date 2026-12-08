@@ -1,3 +1,11 @@
+
+
+<div class="competitor-photo-card" style="margin: 1.5rem 0; text-align: center; background: #ffffff; padding: 1rem; border: 1px solid #e2e8f0; border-radius: 8px;">
+  <img src="/assets/competitors/photos/nuki-smart-lock-ultra-front.webp" alt="Nuki Smart Lock Ultra Authentic Product Photo" style="max-height: 280px; width: auto; object-fit: contain; border-radius: 4px;" />
+  <div style="font-size: 0.8rem; color: #64748b; margin-top: 8px;">Photo: Nuki Smart Lock Ultra (Source: nuki.io Official, License unverified)</div>
+</div>
+
+
 ---
 title: "Nuki Smart Lock Ultra Teardown & Retrofit Engineering Analysis"
 description: "Engineering teardown of Nuki Smart Lock Ultra: physical dimensions, mounting mechanics, powertrain torque conditions, and version iteration log."

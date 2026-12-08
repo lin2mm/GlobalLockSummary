@@ -1,3 +1,11 @@
+
+
+<div class="competitor-photo-card" style="margin: 1.5rem 0; text-align: center; background: #ffffff; padding: 1rem; border: 1px solid #e2e8f0; border-radius: 8px;">
+  <img src="/assets/competitors/photos/tedee-go2-front.png" alt="Tedee GO2 Authentic Product Photo" style="max-height: 280px; width: auto; object-fit: contain; border-radius: 4px;" />
+  <div style="font-size: 0.8rem; color: #64748b; margin-top: 8px;">Photo: Tedee GO2 (Source: tedee.me Official, License unverified)</div>
+</div>
+
+
 ---
 title: "Tedee GO2 Architecture Teardown & Retrofit Analysis"
 description: "In-depth engineering teardown of Tedee GO2, covering physical dimensions, mounting mechanics, torque benchmark conditions, and generational evolution."

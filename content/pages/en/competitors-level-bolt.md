@@ -26,6 +26,13 @@ lang: "en"
   <b>Key Takeaway:</b> Level Bolt preserves existing exterior deadbolt hardware unaltered; a single 3V CR2 lithium cell is housed inside the hollow bolt itself, accessible by unscrewing the bolt cap.
 </div>
 
+
+<div class="competitor-photo-card" style="margin: 1.5rem 0; text-align: center; background: #ffffff; padding: 1rem; border: 1px solid #e2e8f0; border-radius: 8px;">
+  <img src="/assets/competitors/photos/level-bolt-front.jpg" alt="Level Bolt Product Photo" style="max-height: 280px; width: auto; object-fit: contain; border-radius: 4px;" />
+  <div style="font-size: 0.8rem; color: #64748b; margin-top: 8px;">Photo: Level Bolt (Source: Amazon Distributor, License unverified)</div>
+</div>
+
+
 ## Key Hardware Specifications
 
 <table style="width: 100%; border-collapse: collapse; font-size: 0.86rem; margin-bottom: 24px;">

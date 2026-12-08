@@ -1,3 +1,11 @@
+
+
+<div class="competitor-photo-card" style="margin: 1.5rem 0; text-align: center; background: #ffffff; padding: 1rem; border: 1px solid #e2e8f0; border-radius: 8px;">
+  <img src="/assets/competitors/photos/yale-linus-l2-front.jpg" alt="Yale Linus Smart Lock L2 Authorized Product Photo" style="max-height: 280px; width: auto; object-fit: contain; border-radius: 4px;" />
+  <div style="font-size: 0.8rem; color: #64748b; margin-top: 8px;">Photo: Yale Linus L2 (Source: Yale Home UK Distributor, License unverified)</div>
+</div>
+
+
 ---
 title: "Yale Linus Smart Lock L2 Teardown & Retrofit Engineering Analysis"
 description: "Engineering teardown of Yale Linus Smart Lock L2: physical dimensions, mounting mechanics, powertrain torque conditions, and version iteration log."

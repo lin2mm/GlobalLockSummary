@@ -26,6 +26,13 @@ lang: "zh"
   <b>本页重点：</b>August 4th Gen 通过高精度齿轮箱和 2 节 CR123A 锂电池实现 ⌀72 × 54 mm 极小体积，利用三种颜色翼状轴套（Wing Adapters）兼容 Schlage/Kwikset/Baldwin 扁平尾轴。
 </div>
 
+
+<div class="competitor-photo-card" style="margin: 1.5rem 0; text-align: center; background: #ffffff; padding: 1rem; border: 1px solid #e2e8f0; border-radius: 8px;">
+  <img src="/assets/competitors/photos/august-wifi-front.webp" alt="August Wi-Fi Smart Lock 实物分销图" style="max-height: 280px; width: auto; object-fit: contain; border-radius: 4px;" />
+  <div style="font-size: 0.8rem; color: #64748b; margin-top: 8px;">实物图：August Wi-Fi (来源: Newegg 经销商图, 许可未核实)</div>
+</div>
+
+
 ## 核心硬件参数一览
 
 <table style="width: 100%; border-collapse: collapse; font-size: 0.86rem; margin-bottom: 24px;">

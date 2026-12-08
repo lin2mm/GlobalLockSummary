@@ -1,3 +1,11 @@
+
+
+<div class="competitor-photo-card" style="margin: 1.5rem 0; text-align: center; background: #ffffff; padding: 1rem; border: 1px solid #e2e8f0; border-radius: 8px;">
+  <img src="/assets/competitors/photos/yale-linus-l2-front.jpg" alt="Yale Linus Smart Lock L2 官方授权产品图" style="max-height: 280px; width: auto; object-fit: contain; border-radius: 4px;" />
+  <div style="font-size: 0.8rem; color: #64748b; margin-top: 8px;">实物图：Yale Linus L2 (来源: Yale Home UK 经销商图, 许可未核实)</div>
+</div>
+
+
 ---
 title: "Yale Linus Smart Lock L2 架构拆解与后装工程分析"
 description: "深度拆解 Yale Linus Smart Lock L2 的物理外形尺寸、安装方式透视、动力总成扭矩测试条件与版本迭代历史。"

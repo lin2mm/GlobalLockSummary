@@ -26,6 +26,13 @@ lang: "zh"
   <b>本页重点：</b>Level Bolt 实现门内外零视觉改变，1 节 CR2 锂电池巧妙藏于锁舌伸出部空心腔内，通过 3 种尾轴转接套件兼容原装机械锁把手。
 </div>
 
+
+<div class="competitor-photo-card" style="margin: 1.5rem 0; text-align: center; background: #ffffff; padding: 1rem; border: 1px solid #e2e8f0; border-radius: 8px;">
+  <img src="/assets/competitors/photos/level-bolt-front.jpg" alt="Level Bolt 实物分销图" style="max-height: 280px; width: auto; object-fit: contain; border-radius: 4px;" />
+  <div style="font-size: 0.8rem; color: #64748b; margin-top: 8px;">实物图：Level Bolt (来源: Amazon 经销商图, 许可未核实)</div>
+</div>
+
+
 ## 核心硬件参数一览
 
 <table style="width: 100%; border-collapse: collapse; font-size: 0.86rem; margin-bottom: 24px;">
