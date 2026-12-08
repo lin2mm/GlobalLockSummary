@@ -17,6 +17,9 @@ lang: "zh"
   <a href="/zh/site-map" style="color: #cbd5e1; text-decoration: underline;">查看全站 7 步地图 →</a>
 </div>
 
+<div class="competitor-summary-count" style="margin-bottom: 16px; padding: 8px 14px; background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 6px; font-size: 0.85rem; font-weight: 600; color: #0b1d47;">
+  📊 <strong>数据库概况：</strong>共收录 8 个品牌、12 款产品
+</div>
 <div class="overview-header" style="background: #0f172a; color: #ffffff; padding: 24px; border-radius: 8px; margin-bottom: 24px;">
   <div style="display: inline-block; padding: 3px 8px; background: #1e293b; border: 1px solid #334155; border-radius: 4px; font-size: 0.72rem; font-weight: 700; color: #38bdf8; text-transform: uppercase; margin-bottom: 10px;">
     Hardware Teardown &middot; 竞品方案横评
