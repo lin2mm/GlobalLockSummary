@@ -114,7 +114,7 @@
     },
     "connectivity": "BLE 5.0, Apple HomeKit, Bridge (Thread on GO2)",
     "designTradeoffs": {
-      "zh": "极致 Ø45mm 圆柱体积，内部空间无法容纳干电池，电芯不可由用户徒手快速拆换",
+      "zh": "紧凑 Ø45mm 圆柱体积，内部空间无法容纳干电池，电芯不可由用户徒手快速拆换",
       "en": "Ultra-small Dia 45mm form factor prevents user-replaceable standard batteries"
     },
     "versionHistory": [
@@ -325,7 +325,7 @@
       "en": "SKG*** Dutch 3-star certified"
     },
     "designTradeoffs": {
-      "zh": "彻底舍弃外部物理机械钥匙孔，依靠外门把手应急接触极柱防断电",
+      "zh": "采用舍弃外部物理机械钥匙孔的设计路线，依靠外门把手应急接触极柱防断电",
       "en": "Completely removes exterior mechanical keyway, uses emergency battery contact terminals"
     },
     "versionHistory": [

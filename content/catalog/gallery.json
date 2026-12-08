@@ -3447,8 +3447,8 @@
           "Bricard Chifral S2 (Série 70 兼容型双离合锁芯)",
           "ISEO R6 Plus 双向同转防锁死锁芯"
         ],
-        "lockoutRiskWarning": "严禁在无离合锁芯内侧常插钥匙加装智能锁，一旦电机故障将导致室外彻底锁死无法破门",
-        "lockoutRiskWarningZh": "严禁在无离合锁芯内侧常插钥匙加装智能锁，一旦电机故障将导致室外彻底锁死无法破门",
+        "lockoutRiskWarning": "严禁在无离合锁芯内侧常插钥匙加装智能锁，一旦电机故障将导致室外发生无法机械开锁风险",
+        "lockoutRiskWarningZh": "严禁在无离合锁芯内侧常插钥匙加装智能锁，一旦电机故障将导致室外发生无法机械开锁风险",
         "lockoutRiskWarningEn": "CRITICAL: Never install retrofit motor over a non-emergency clutch cylinder. A dead battery or motor jam will permanently lock out occupants.",
         "approvedModelsZh": [
           "ABUS Bravus 1000 / 2000 / 4000 MX (带 Not- und Gefahrenfunktion)",
@@ -3693,8 +3693,8 @@
           "Bricard Chifral S2 (Série 70 兼容型双离合锁芯)",
           "ISEO R6 Plus 双向同转防锁死锁芯"
         ],
-        "lockoutRiskWarning": "严禁在无离合锁芯内侧常插钥匙加装智能锁，一旦电机故障将导致室外彻底锁死无法破门",
-        "lockoutRiskWarningZh": "严禁在无离合锁芯内侧常插钥匙加装智能锁，一旦电机故障将导致室外彻底锁死无法破门",
+        "lockoutRiskWarning": "严禁在无离合锁芯内侧常插钥匙加装智能锁，一旦电机故障将导致室外发生无法机械开锁风险",
+        "lockoutRiskWarningZh": "严禁在无离合锁芯内侧常插钥匙加装智能锁，一旦电机故障将导致室外发生无法机械开锁风险",
         "lockoutRiskWarningEn": "CRITICAL: Never install retrofit motor over a non-emergency clutch cylinder. A dead battery or motor jam will permanently lock out occupants.",
         "approvedModelsZh": [
           "ABUS Bravus 1000 / 2000 / 4000 MX (带 Not- und Gefahrenfunktion)",
@@ -3939,8 +3939,8 @@
           "Bricard Chifral S2 (Série 70 兼容型双离合锁芯)",
           "ISEO R6 Plus 双向同转防锁死锁芯"
         ],
-        "lockoutRiskWarning": "严禁在无离合锁芯内侧常插钥匙加装智能锁，一旦电机故障将导致室外彻底锁死无法破门",
-        "lockoutRiskWarningZh": "严禁在无离合锁芯内侧常插钥匙加装智能锁，一旦电机故障将导致室外彻底锁死无法破门",
+        "lockoutRiskWarning": "严禁在无离合锁芯内侧常插钥匙加装智能锁，一旦电机故障将导致室外发生无法机械开锁风险",
+        "lockoutRiskWarningZh": "严禁在无离合锁芯内侧常插钥匙加装智能锁，一旦电机故障将导致室外发生无法机械开锁风险",
         "lockoutRiskWarningEn": "CRITICAL: Never install retrofit motor over a non-emergency clutch cylinder. A dead battery or motor jam will permanently lock out occupants.",
         "approvedModelsZh": [
           "ABUS Bravus 1000 / 2000 / 4000 MX (带 Not- und Gefahrenfunktion)",
@@ -4185,8 +4185,8 @@
           "Bricard Chifral S2 (Série 70 兼容型双离合锁芯)",
           "ISEO R6 Plus 双向同转防锁死锁芯"
         ],
-        "lockoutRiskWarning": "严禁在无离合锁芯内侧常插钥匙加装智能锁，一旦电机故障将导致室外彻底锁死无法破门",
-        "lockoutRiskWarningZh": "严禁在无离合锁芯内侧常插钥匙加装智能锁，一旦电机故障将导致室外彻底锁死无法破门",
+        "lockoutRiskWarning": "严禁在无离合锁芯内侧常插钥匙加装智能锁，一旦电机故障将导致室外发生无法机械开锁风险",
+        "lockoutRiskWarningZh": "严禁在无离合锁芯内侧常插钥匙加装智能锁，一旦电机故障将导致室外发生无法机械开锁风险",
         "lockoutRiskWarningEn": "CRITICAL: Never install retrofit motor over a non-emergency clutch cylinder. A dead battery or motor jam will permanently lock out occupants.",
         "approvedModelsZh": [
           "ABUS Bravus 1000 / 2000 / 4000 MX (带 Not- und Gefahrenfunktion)",
@@ -4431,8 +4431,8 @@
           "Bricard Chifral S2 (Série 70 兼容型双离合锁芯)",
           "ISEO R6 Plus 双向同转防锁死锁芯"
         ],
-        "lockoutRiskWarning": "严禁在无离合锁芯内侧常插钥匙加装智能锁，一旦电机故障将导致室外彻底锁死无法破门",
-        "lockoutRiskWarningZh": "严禁在无离合锁芯内侧常插钥匙加装智能锁，一旦电机故障将导致室外彻底锁死无法破门",
+        "lockoutRiskWarning": "严禁在无离合锁芯内侧常插钥匙加装智能锁，一旦电机故障将导致室外发生无法机械开锁风险",
+        "lockoutRiskWarningZh": "严禁在无离合锁芯内侧常插钥匙加装智能锁，一旦电机故障将导致室外发生无法机械开锁风险",
         "lockoutRiskWarningEn": "CRITICAL: Never install retrofit motor over a non-emergency clutch cylinder. A dead battery or motor jam will permanently lock out occupants.",
         "approvedModelsZh": [
           "ABUS Bravus 1000 / 2000 / 4000 MX (带 Not- und Gefahrenfunktion)",
@@ -4677,8 +4677,8 @@
           "Bricard Chifral S2 (Série 70 兼容型双离合锁芯)",
           "ISEO R6 Plus 双向同转防锁死锁芯"
         ],
-        "lockoutRiskWarning": "严禁在无离合锁芯内侧常插钥匙加装智能锁，一旦电机故障将导致室外彻底锁死无法破门",
-        "lockoutRiskWarningZh": "严禁在无离合锁芯内侧常插钥匙加装智能锁，一旦电机故障将导致室外彻底锁死无法破门",
+        "lockoutRiskWarning": "严禁在无离合锁芯内侧常插钥匙加装智能锁，一旦电机故障将导致室外发生无法机械开锁风险",
+        "lockoutRiskWarningZh": "严禁在无离合锁芯内侧常插钥匙加装智能锁，一旦电机故障将导致室外发生无法机械开锁风险",
         "lockoutRiskWarningEn": "CRITICAL: Never install retrofit motor over a non-emergency clutch cylinder. A dead battery or motor jam will permanently lock out occupants.",
         "approvedModelsZh": [
           "ABUS Bravus 1000 / 2000 / 4000 MX (带 Not- und Gefahrenfunktion)",
@@ -4923,8 +4923,8 @@
           "Bricard Chifral S2 (Série 70 兼容型双离合锁芯)",
           "ISEO R6 Plus 双向同转防锁死锁芯"
         ],
-        "lockoutRiskWarning": "严禁在无离合锁芯内侧常插钥匙加装智能锁，一旦电机故障将导致室外彻底锁死无法破门",
-        "lockoutRiskWarningZh": "严禁在无离合锁芯内侧常插钥匙加装智能锁，一旦电机故障将导致室外彻底锁死无法破门",
+        "lockoutRiskWarning": "严禁在无离合锁芯内侧常插钥匙加装智能锁，一旦电机故障将导致室外发生无法机械开锁风险",
+        "lockoutRiskWarningZh": "严禁在无离合锁芯内侧常插钥匙加装智能锁，一旦电机故障将导致室外发生无法机械开锁风险",
         "lockoutRiskWarningEn": "CRITICAL: Never install retrofit motor over a non-emergency clutch cylinder. A dead battery or motor jam will permanently lock out occupants.",
         "approvedModelsZh": [
           "ABUS Bravus 1000 / 2000 / 4000 MX (带 Not- und Gefahrenfunktion)",
@@ -5639,8 +5639,8 @@
           "Bricard Chifral S2 (Série 70 兼容型双离合锁芯)",
           "ISEO R6 Plus 双向同转防锁死锁芯"
         ],
-        "lockoutRiskWarning": "严禁在无离合锁芯内侧常插钥匙加装智能锁，一旦电机故障将导致室外彻底锁死无法破门",
-        "lockoutRiskWarningZh": "严禁在无离合锁芯内侧常插钥匙加装智能锁，一旦电机故障将导致室外彻底锁死无法破门",
+        "lockoutRiskWarning": "严禁在无离合锁芯内侧常插钥匙加装智能锁，一旦电机故障将导致室外发生无法机械开锁风险",
+        "lockoutRiskWarningZh": "严禁在无离合锁芯内侧常插钥匙加装智能锁，一旦电机故障将导致室外发生无法机械开锁风险",
         "lockoutRiskWarningEn": "CRITICAL: Never install retrofit motor over a non-emergency clutch cylinder. A dead battery or motor jam will permanently lock out occupants.",
         "approvedModelsZh": [
           "ABUS Bravus 1000 / 2000 / 4000 MX (带 Not- und Gefahrenfunktion)",
@@ -10031,8 +10031,8 @@
           "Bricard Chifral S2 (Série 70 兼容型双离合锁芯)",
           "ISEO R6 Plus 双向同转防锁死锁芯"
         ],
-        "lockoutRiskWarning": "严禁在无离合锁芯内侧常插钥匙加装智能锁，一旦电机故障将导致室外彻底锁死无法破门",
-        "lockoutRiskWarningZh": "严禁在无离合锁芯内侧常插钥匙加装智能锁，一旦电机故障将导致室外彻底锁死无法破门",
+        "lockoutRiskWarning": "严禁在无离合锁芯内侧常插钥匙加装智能锁，一旦电机故障将导致室外发生无法机械开锁风险",
+        "lockoutRiskWarningZh": "严禁在无离合锁芯内侧常插钥匙加装智能锁，一旦电机故障将导致室外发生无法机械开锁风险",
         "lockoutRiskWarningEn": "CRITICAL: Never install retrofit motor over a non-emergency clutch cylinder. A dead battery or motor jam will permanently lock out occupants.",
         "approvedModelsZh": [
           "ABUS Bravus 1000 / 2000 / 4000 MX (带 Not- und Gefahrenfunktion)",
@@ -10269,8 +10269,8 @@
           "Bricard Chifral S2 (Série 70 兼容型双离合锁芯)",
           "ISEO R6 Plus 双向同转防锁死锁芯"
         ],
-        "lockoutRiskWarning": "严禁在无离合锁芯内侧常插钥匙加装智能锁，一旦电机故障将导致室外彻底锁死无法破门",
-        "lockoutRiskWarningZh": "严禁在无离合锁芯内侧常插钥匙加装智能锁，一旦电机故障将导致室外彻底锁死无法破门",
+        "lockoutRiskWarning": "严禁在无离合锁芯内侧常插钥匙加装智能锁，一旦电机故障将导致室外发生无法机械开锁风险",
+        "lockoutRiskWarningZh": "严禁在无离合锁芯内侧常插钥匙加装智能锁，一旦电机故障将导致室外发生无法机械开锁风险",
         "lockoutRiskWarningEn": "CRITICAL: Never install retrofit motor over a non-emergency clutch cylinder. A dead battery or motor jam will permanently lock out occupants.",
         "approvedModelsZh": [
           "ABUS Bravus 1000 / 2000 / 4000 MX (带 Not- und Gefahrenfunktion)",
@@ -10507,8 +10507,8 @@
           "Bricard Chifral S2 (Série 70 兼容型双离合锁芯)",
           "ISEO R6 Plus 双向同转防锁死锁芯"
         ],
-        "lockoutRiskWarning": "严禁在无离合锁芯内侧常插钥匙加装智能锁，一旦电机故障将导致室外彻底锁死无法破门",
-        "lockoutRiskWarningZh": "严禁在无离合锁芯内侧常插钥匙加装智能锁，一旦电机故障将导致室外彻底锁死无法破门",
+        "lockoutRiskWarning": "严禁在无离合锁芯内侧常插钥匙加装智能锁，一旦电机故障将导致室外发生无法机械开锁风险",
+        "lockoutRiskWarningZh": "严禁在无离合锁芯内侧常插钥匙加装智能锁，一旦电机故障将导致室外发生无法机械开锁风险",
         "lockoutRiskWarningEn": "CRITICAL: Never install retrofit motor over a non-emergency clutch cylinder. A dead battery or motor jam will permanently lock out occupants.",
         "approvedModelsZh": [
           "ABUS Bravus 1000 / 2000 / 4000 MX (带 Not- und Gefahrenfunktion)",
@@ -10745,8 +10745,8 @@
           "Bricard Chifral S2 (Série 70 兼容型双离合锁芯)",
           "ISEO R6 Plus 双向同转防锁死锁芯"
         ],
-        "lockoutRiskWarning": "严禁在无离合锁芯内侧常插钥匙加装智能锁，一旦电机故障将导致室外彻底锁死无法破门",
-        "lockoutRiskWarningZh": "严禁在无离合锁芯内侧常插钥匙加装智能锁，一旦电机故障将导致室外彻底锁死无法破门",
+        "lockoutRiskWarning": "严禁在无离合锁芯内侧常插钥匙加装智能锁，一旦电机故障将导致室外发生无法机械开锁风险",
+        "lockoutRiskWarningZh": "严禁在无离合锁芯内侧常插钥匙加装智能锁，一旦电机故障将导致室外发生无法机械开锁风险",
         "lockoutRiskWarningEn": "CRITICAL: Never install retrofit motor over a non-emergency clutch cylinder. A dead battery or motor jam will permanently lock out occupants.",
         "approvedModelsZh": [
           "ABUS Bravus 1000 / 2000 / 4000 MX (带 Not- und Gefahrenfunktion)",
@@ -13625,8 +13625,8 @@
           "Bricard Chifral S2 (Série 70 兼容型双离合锁芯)",
           "ISEO R6 Plus 双向同转防锁死锁芯"
         ],
-        "lockoutRiskWarning": "严禁在无离合锁芯内侧常插钥匙加装智能锁，一旦电机故障将导致室外彻底锁死无法破门",
-        "lockoutRiskWarningZh": "严禁在无离合锁芯内侧常插钥匙加装智能锁，一旦电机故障将导致室外彻底锁死无法破门",
+        "lockoutRiskWarning": "严禁在无离合锁芯内侧常插钥匙加装智能锁，一旦电机故障将导致室外发生无法机械开锁风险",
+        "lockoutRiskWarningZh": "严禁在无离合锁芯内侧常插钥匙加装智能锁，一旦电机故障将导致室外发生无法机械开锁风险",
         "lockoutRiskWarningEn": "CRITICAL: Never install retrofit motor over a non-emergency clutch cylinder. A dead battery or motor jam will permanently lock out occupants.",
         "approvedModelsZh": [
           "ABUS Bravus 1000 / 2000 / 4000 MX (带 Not- und Gefahrenfunktion)",
@@ -13845,8 +13845,8 @@
           "Bricard Chifral S2 (Série 70 兼容型双离合锁芯)",
           "ISEO R6 Plus 双向同转防锁死锁芯"
         ],
-        "lockoutRiskWarning": "严禁在无离合锁芯内侧常插钥匙加装智能锁，一旦电机故障将导致室外彻底锁死无法破门",
-        "lockoutRiskWarningZh": "严禁在无离合锁芯内侧常插钥匙加装智能锁，一旦电机故障将导致室外彻底锁死无法破门",
+        "lockoutRiskWarning": "严禁在无离合锁芯内侧常插钥匙加装智能锁，一旦电机故障将导致室外发生无法机械开锁风险",
+        "lockoutRiskWarningZh": "严禁在无离合锁芯内侧常插钥匙加装智能锁，一旦电机故障将导致室外发生无法机械开锁风险",
         "lockoutRiskWarningEn": "CRITICAL: Never install retrofit motor over a non-emergency clutch cylinder. A dead battery or motor jam will permanently lock out occupants.",
         "approvedModelsZh": [
           "ABUS Bravus 1000 / 2000 / 4000 MX (带 Not- und Gefahrenfunktion)",
@@ -14065,8 +14065,8 @@
           "Bricard Chifral S2 (Série 70 兼容型双离合锁芯)",
           "ISEO R6 Plus 双向同转防锁死锁芯"
         ],
-        "lockoutRiskWarning": "严禁在无离合锁芯内侧常插钥匙加装智能锁，一旦电机故障将导致室外彻底锁死无法破门",
-        "lockoutRiskWarningZh": "严禁在无离合锁芯内侧常插钥匙加装智能锁，一旦电机故障将导致室外彻底锁死无法破门",
+        "lockoutRiskWarning": "严禁在无离合锁芯内侧常插钥匙加装智能锁，一旦电机故障将导致室外发生无法机械开锁风险",
+        "lockoutRiskWarningZh": "严禁在无离合锁芯内侧常插钥匙加装智能锁，一旦电机故障将导致室外发生无法机械开锁风险",
         "lockoutRiskWarningEn": "CRITICAL: Never install retrofit motor over a non-emergency clutch cylinder. A dead battery or motor jam will permanently lock out occupants.",
         "approvedModelsZh": [
           "ABUS Bravus 1000 / 2000 / 4000 MX (带 Not- und Gefahrenfunktion)",
@@ -14285,8 +14285,8 @@
           "Bricard Chifral S2 (Série 70 兼容型双离合锁芯)",
           "ISEO R6 Plus 双向同转防锁死锁芯"
         ],
-        "lockoutRiskWarning": "严禁在无离合锁芯内侧常插钥匙加装智能锁，一旦电机故障将导致室外彻底锁死无法破门",
-        "lockoutRiskWarningZh": "严禁在无离合锁芯内侧常插钥匙加装智能锁，一旦电机故障将导致室外彻底锁死无法破门",
+        "lockoutRiskWarning": "严禁在无离合锁芯内侧常插钥匙加装智能锁，一旦电机故障将导致室外发生无法机械开锁风险",
+        "lockoutRiskWarningZh": "严禁在无离合锁芯内侧常插钥匙加装智能锁，一旦电机故障将导致室外发生无法机械开锁风险",
         "lockoutRiskWarningEn": "CRITICAL: Never install retrofit motor over a non-emergency clutch cylinder. A dead battery or motor jam will permanently lock out occupants.",
         "approvedModelsZh": [
           "ABUS Bravus 1000 / 2000 / 4000 MX (带 Not- und Gefahrenfunktion)",

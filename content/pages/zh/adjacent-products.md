@@ -41,7 +41,7 @@ lang: "zh"
         <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">采用干簧管（Reed Switch）或霍尔元件贴在门框，磁铁贴在门扇边缘检测开合</td>
         <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">可信度 B<br/>(智能家居公开规格)</td>
         <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">纳安级零功耗待机（无运动时完全断开，磁铁靠近接通触发外部中断）</td>
-        <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">只能感知门扇相对位置，完全无法检测锁舌是否伸出以及是否真正插入防盗扣盒</td>
+        <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">只能感知门扇相对位置，完全无法检测锁舌是否伸出以及是否到位插入防盗扣盒</td>
       </tr>
       <tr>
         <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-weight: 600;">2. 悬窗/推拉窗电动扣</td>

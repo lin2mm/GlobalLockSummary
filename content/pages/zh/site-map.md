@@ -89,3 +89,5 @@ lang: "zh"
 - 项目与版权政策：[数据与开放下载汇总](/zh/data-hub) · [数据贡献与测试提报指引](/zh/contribute) · [知识共享许可与版权声明](/zh/copyright-policy)
 
 - 五金与竞品扩展：[相邻五金加装调研](/zh/adjacent-products) · [海外电商防盗锁统计](/zh/bestseller-matrix) · [锁型识别指南](/zh/identify) · [专利规避分析](/zh/patent-avoidance) · [实物测绘照片库](/zh/photo)
+
+- 核心参考与技术导引：[8大标杆品牌拆解](/zh/competitors-brands) · [加装设备方案速查](/zh/devices) · [Retrofit 改装方案库](/zh/retrofit) · [全球标准与测试规范](/zh/standards)

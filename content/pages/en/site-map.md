@@ -89,3 +89,5 @@ lang: "en"
 - Data & Policies: [Data Hub & Downloads](/en/data-hub) · [Engineering Contribution Guide](/en/contribute) · [License & Copyright Policy](/en/copyright-policy)
 
 - Extended Hardware & Research: [Adjacent Hardware Retrofit](/en/adjacent-products) · [Bestseller Lock Compatibility Matrix](/en/bestseller-matrix) · [Lock Identification Guide](/en/identify) · [Patent Avoidance Pathways](/en/patent-avoidance) · [Physical Hardware Photo Index](/en/photo)
+
+- Core Engineering Reference: [Brand Architecture Teardown](/en/competitors-brands) · [Retrofit Devices Index](/en/devices) · [Retrofit Solutions Library](/en/retrofit) · [Global Standards & Testing](/en/standards)

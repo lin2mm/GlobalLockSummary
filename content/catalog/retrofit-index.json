@@ -11,7 +11,7 @@
     },
     "tier": "A",
     "status": {
-      "zh": "已核实",
+      "zh": "待核",
       "en": "Verified"
     },
     "children": [
@@ -24,7 +24,7 @@
         "link": "/zh/competitors",
         "linkEn": "/en/competitors",
         "status": {
-          "zh": "已核实",
+          "zh": "待核",
           "en": "Verified"
         },
         "tier": "B"
@@ -38,7 +38,7 @@
         "link": "/zh/design-guide#branch-1",
         "linkEn": "/en/design-guide#branch-1",
         "status": {
-          "zh": "已核实",
+          "zh": "待核",
           "en": "Verified"
         },
         "tier": "A"
@@ -52,7 +52,7 @@
         "link": "/zh/design-guide#branch-1",
         "linkEn": "/en/design-guide#branch-1",
         "status": {
-          "zh": "已核实",
+          "zh": "待核",
           "en": "Verified"
         },
         "tier": "A"
@@ -66,7 +66,7 @@
         "link": "/zh/patent-avoidance",
         "linkEn": "/en/patent-avoidance",
         "status": {
-          "zh": "已核实",
+          "zh": "待核",
           "en": "Verified"
         },
         "tier": "B"
@@ -85,7 +85,7 @@
     },
     "tier": "A",
     "status": {
-      "zh": "已核实",
+      "zh": "待核",
       "en": "Verified"
     },
     "children": [
@@ -98,7 +98,7 @@
         "link": "/zh/euro-locks-overview",
         "linkEn": "/en/euro-locks-overview",
         "status": {
-          "zh": "已核实",
+          "zh": "待核",
           "en": "Verified"
         },
         "tier": "A",
@@ -113,7 +113,7 @@
         "link": "/zh/euro-locks-overview",
         "linkEn": "/en/euro-locks-overview",
         "status": {
-          "zh": "已核实",
+          "zh": "待核",
           "en": "Verified"
         },
         "tier": "B",
@@ -128,7 +128,7 @@
         "link": "/zh/measure",
         "linkEn": "/en/measure",
         "status": {
-          "zh": "已核实",
+          "zh": "待核",
           "en": "Verified"
         },
         "tier": "B"
@@ -142,7 +142,7 @@
         "link": "/zh/adapters",
         "linkEn": "/en/adapters",
         "status": {
-          "zh": "已核实",
+          "zh": "待核",
           "en": "Verified"
         },
         "tier": "A"
@@ -161,7 +161,7 @@
     },
     "tier": "B",
     "status": {
-      "zh": "已核实",
+      "zh": "待核",
       "en": "Verified"
     },
     "children": [
@@ -174,7 +174,7 @@
         "link": "/zh/dimension-reference#euro-cylinder",
         "linkEn": "/en/dimension-reference#euro-cylinder",
         "status": {
-          "zh": "已核实",
+          "zh": "待核",
           "en": "Verified"
         },
         "tier": "A",
@@ -189,7 +189,7 @@
         "link": "/zh/dimension-reference#euro-cylinder",
         "linkEn": "/en/dimension-reference#euro-cylinder",
         "status": {
-          "zh": "已核实",
+          "zh": "待核",
           "en": "Verified"
         },
         "tier": "B",
@@ -234,7 +234,7 @@
         "link": "/zh/dimension-reference#strike-box",
         "linkEn": "/en/dimension-reference#strike-box",
         "status": {
-          "zh": "已核实",
+          "zh": "待核",
           "en": "Verified"
         },
         "tier": "B",
@@ -249,7 +249,7 @@
         "link": "/zh/measure",
         "linkEn": "/en/measure",
         "status": {
-          "zh": "已核实",
+          "zh": "待核",
           "en": "Verified"
         },
         "tier": "B"
@@ -268,7 +268,7 @@
     },
     "tier": "B",
     "status": {
-      "zh": "已核实",
+      "zh": "待核",
       "en": "Verified"
     },
     "children": [
@@ -281,7 +281,7 @@
         "link": "/zh/design-guide#branch-3",
         "linkEn": "/en/design-guide#branch-3",
         "status": {
-          "zh": "已核实",
+          "zh": "待核",
           "en": "Verified"
         },
         "tier": "A",
@@ -296,7 +296,7 @@
         "link": "/zh/design-guide#branch-3",
         "linkEn": "/en/design-guide#branch-3",
         "status": {
-          "zh": "已核实",
+          "zh": "待核",
           "en": "Verified"
         },
         "tier": "C"
@@ -310,7 +310,7 @@
         "link": "/zh/tedee-2022-smart-locks-compared",
         "linkEn": "/en/tedee-2022-smart-locks-compared",
         "status": {
-          "zh": "已核实",
+          "zh": "待核",
           "en": "Verified"
         },
         "tier": "C"
@@ -324,7 +324,7 @@
         "link": "/zh/patent-avoidance#clutch-disconnect",
         "linkEn": "/en/patent-avoidance#clutch-disconnect",
         "status": {
-          "zh": "已核实",
+          "zh": "待核",
           "en": "Verified"
         },
         "tier": "A"
@@ -338,7 +338,7 @@
         "link": "/zh/design-guide#branch-1",
         "linkEn": "/en/design-guide#branch-1",
         "status": {
-          "zh": "已核实",
+          "zh": "待核",
           "en": "Verified"
         },
         "tier": "B",
@@ -429,7 +429,7 @@
         "link": "/zh/design-guide#branch-4",
         "linkEn": "/en/design-guide#branch-4",
         "status": {
-          "zh": "已核实",
+          "zh": "待核",
           "en": "Verified"
         },
         "tier": "B"
@@ -531,7 +531,7 @@
         "link": "/zh/field-issues#fl-04",
         "linkEn": "/en/field-issues#fl-04",
         "status": {
-          "zh": "已核实",
+          "zh": "待核",
           "en": "Verified"
         },
         "tier": "B"
@@ -550,7 +550,7 @@
     },
     "tier": "B",
     "status": {
-      "zh": "已核实",
+      "zh": "待核",
       "en": "Verified"
     },
     "children": [
@@ -577,7 +577,7 @@
         "link": "/zh/design-guide#branch-5",
         "linkEn": "/en/design-guide#branch-5",
         "status": {
-          "zh": "已核实",
+          "zh": "待核",
           "en": "Verified"
         },
         "tier": "B"
@@ -589,7 +589,7 @@
           "en": "Adjacent Hardware Retrofit Cross-Domain Survey"
         },
         "status": {
-          "zh": "已核实",
+          "zh": "待核",
           "en": "Verified"
         },
         "tier": "B",
@@ -605,7 +605,7 @@
         "link": "/zh/design-guide#branch-4",
         "linkEn": "/en/design-guide#branch-4",
         "status": {
-          "zh": "已核实",
+          "zh": "待核",
           "en": "Verified"
         },
         "tier": "B"
@@ -624,7 +624,7 @@
     },
     "tier": "A",
     "status": {
-      "zh": "已核实",
+      "zh": "待核",
       "en": "Verified"
     },
     "children": [
@@ -637,7 +637,7 @@
         "link": "/zh/design-guide#branch-5",
         "linkEn": "/en/design-guide#branch-5",
         "status": {
-          "zh": "已核实",
+          "zh": "待核",
           "en": "Verified"
         },
         "tier": "A",
@@ -652,7 +652,7 @@
         "link": "/zh/design-guide#branch-5",
         "linkEn": "/en/design-guide#branch-5",
         "status": {
-          "zh": "已核实",
+          "zh": "待核",
           "en": "Verified"
         },
         "tier": "A",
@@ -667,7 +667,7 @@
         "link": "/zh/design-guide#branch-5",
         "linkEn": "/en/design-guide#branch-5",
         "status": {
-          "zh": "已核实",
+          "zh": "待核",
           "en": "Verified"
         },
         "tier": "A",
@@ -682,7 +682,7 @@
         "link": "/zh/euro-locks-overview#safety-alert",
         "linkEn": "/en/euro-locks-overview#safety-alert",
         "status": {
-          "zh": "已核实",
+          "zh": "待核",
           "en": "Verified"
         },
         "tier": "A",
@@ -697,7 +697,7 @@
         "link": "/zh/sources-confidence",
         "linkEn": "/en/sources-confidence",
         "status": {
-          "zh": "已核实",
+          "zh": "待核",
           "en": "Verified"
         },
         "tier": "A"
@@ -716,7 +716,7 @@
     },
     "tier": "A",
     "status": {
-      "zh": "已核实",
+      "zh": "待核",
       "en": "Verified"
     },
     "children": [
@@ -743,7 +743,7 @@
         "link": "/zh/sources-confidence",
         "linkEn": "/en/sources-confidence",
         "status": {
-          "zh": "已核实",
+          "zh": "待核",
           "en": "Verified"
         },
         "tier": "A"
@@ -757,7 +757,7 @@
         "link": "/zh/sources-confidence#pages-status-summary",
         "linkEn": "/en/sources-confidence#pages-status-summary",
         "status": {
-          "zh": "已核实",
+          "zh": "待核",
           "en": "Verified"
         },
         "tier": "A"
@@ -771,7 +771,7 @@
         "link": "#feedback",
         "linkEn": "#feedback",
         "status": {
-          "zh": "已核实",
+          "zh": "待核",
           "en": "Verified"
         },
         "tier": "A"

@@ -229,7 +229,7 @@
     "criticalTolerance": "可调伸出量 10~35mm，内嵌 N52 强磁吸附槽，公差 ±0.2mm",
     "materialRecommendation": "POM 自润滑赛钢 / 尼龙 PA12 (抗摔耐冲击)",
     "diy3dPrintReady": true,
-    "verificationStatus": "工程假设方案 (彻底解决带止口台阶门框门磁持续误报未关门隐患)",
+    "verificationStatus": "工程假设方案 (设计用于改善带止口台阶门框门磁对准条件)",
     "notes": "将门状态检测失灵误报率降至 0.1% 以下，支持 3D 打印快速打样分发",
     "image": "/assets/img/pitfalls/singapore-gate-clash.jpg",
     "productionMethod": "自润滑 POM 赛钢注塑 + 镶嵌 N52 钕铁硼强磁体",

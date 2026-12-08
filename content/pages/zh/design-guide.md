@@ -118,7 +118,7 @@ lang: "zh"
           <tr>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-weight: 600;">3. 背距与中心距 (Backset & PZ)</td>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">背距 35/45/55/65 mm；中心距 PZ 72/92 mm（英国多点未获取，需实测） <a href="/zh/dimension-reference#euro-mortise" target="_blank" rel="noopener noreferrer" aria-label="在新标签页打开" style="color: #2563eb; text-decoration: underline; font-weight: 600; font-size: 0.80rem; margin-left: 6px;">↗</a> <a href="/zh/dimension-reference#multipoint" target="_blank" rel="noopener noreferrer" aria-label="在新标签页打开" style="color: #2563eb; text-decoration: underline; font-weight: 600; font-size: 0.80rem; margin-left: 6px;">↗</a></td>
-            <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">窄背距 (<40mm) 极易导致电机外壳与门框碰擦</td>
+            <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">窄背距 (<40mm) 存在电机外壳碰擦门框风险</td>
             <td style="padding: 8px 10px; border: 1px solid #e2e8f0; color: #d97706; font-weight: 600;">B 级 (DIN) / E 级待核</td>
           </tr>
           <tr>

@@ -21,7 +21,7 @@ lang: "zh"
   </div>
   <h1 style="margin: 0 0 10px; font-size: 1.75rem; font-weight: 800; letter-spacing: -0.02em; color: #ffffff;">Tedee PRO</h1>
   <p style="margin: 0; font-size: 0.94rem; color: #cbd5e1; line-height: 1.5; max-width: 820px;">
-    设计思路：<b>极致 Ø45mm 圆柱体积，内部空间无法容纳干电池</b>
+    设计思路：<b>紧凑 Ø45mm 圆柱体积，内部空间无法容纳干电池</b>
   </p>
 </div>
 

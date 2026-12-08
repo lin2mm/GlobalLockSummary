@@ -117,7 +117,7 @@ lang: "zh"
         <td style="padding: 10px 12px; border: 1px solid #e2e8f0; font-size: 0.82rem; font-weight: 600; color: #0f172a;">2.0 N·m (官方标称)</td>
         <td style="padding: 10px 12px; border: 1px solid #e2e8f0; font-size: 0.82rem;">内置 3000mAh 聚合物锂电池 (Micro-USB/磁吸充电)</td>
         <td style="padding: 10px 12px; border: 1px solid #e2e8f0; font-size: 0.80rem;">BLE 5.0, Apple HomeKit, Bridge (Thread on GO2)</td>
-        <td style="padding: 10px 12px; border: 1px solid #e2e8f0; font-size: 0.80rem; color: #475569;">极致 Ø45mm 圆柱体积，内部空间无法容纳干电池，电芯不可由用户徒手快速拆换</td>
+        <td style="padding: 10px 12px; border: 1px solid #e2e8f0; font-size: 0.80rem; color: #475569;">紧凑 Ø45mm 圆柱体积，内部空间无法容纳干电池，电芯不可由用户徒手快速拆换</td>
         <td style="padding: 10px 12px; border: 1px solid #e2e8f0; font-size: 0.78rem;">
           <a href="https://tedee.com/product-info/tedee-pro/" target="_blank" rel="noopener noreferrer" style="color: #2563eb; text-decoration: underline;">Tedee Official Hardware Specifications & Whitepaper ↗</a>
         </td>
