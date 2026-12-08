@@ -124,8 +124,8 @@
       "zh": "许可"
     },
     "licenseText": {
-      "en": "Text and data are CC BY 4.0. Cite as “GlobalLockSummary” with a link. Brand names and standards codes belong to their owners.",
-      "zh": "文字与数据采用 CC BY 4.0 许可，引用请注明 “GlobalLockSummary” 并附链接。品牌名与标准编号归各自权利人所有。"
+      "en": "Text and proprietary data are CC BY 4.0. Cite as “GlobalLockSummary” with a link. Third-party hardware photos and diagrams remain copyright of their respective owners or licenses as attributed. Brand names and standards codes belong to their owners.",
+      "zh": "本站文字与自有数据遵循 CC BY 4.0 许可，引用请注明 “GlobalLockSummary” 并附链接。第三方硬件实物照片与图纸保留原权利人版权或遵循对应来源协议，详见图源标注。品牌名与标准编号归各自权利人所有。"
     },
     "disclaimer": {
       "en": "Reference data only. Verify against the original standard and a physical measurement before manufacturing, installing, or relying on any lock. Fire-rated and escape-route doors must keep a certified, mechanically operable egress path.",

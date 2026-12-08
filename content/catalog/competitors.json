@@ -104,10 +104,10 @@
       "en": "2.0 N·m (Official spec) / 1.2-1.5 N·m (2022 blog)"
     },
     "torqueCondition": {
-      "zh": "官方标称 2.0 N·m；二手参考 1.2~1.5 N·m (Tedee 2022 博文评测)",
-      "en": "Official spec 2.0 N·m; Secondary reference 1.2-1.5 N·m (Tedee 2022 blog)"
+      "zh": "待核 (官方标称/无沙箱联网复核) 2.0 N·m；二手参考 1.2~1.5 N·m (Tedee 2022 博文评测)",
+      "en": "Pending (Official claim, unverified in sandbox) 2.0 N·m; Secondary reference 1.2-1.5 N·m (Tedee 2022 blog)"
     },
-    "confidenceTier": "A",
+    "confidenceTier": "B",
     "powerSupply": {
       "zh": "内置 3000mAh 聚合物锂电池 (Micro-USB/磁吸充电)",
       "en": "Built-in 3000mAh LiPo rechargeable battery"
@@ -243,10 +243,10 @@
       "en": "≥ 1.6 N·m (Official spec)"
     },
     "torqueCondition": {
-      "zh": "官方资料 (专有可充电锂电池包在 20°C 额定工况)",
-      "en": "Official spec (Rechargeable Li-ion pack at 20°C rated condition)"
+      "zh": "待核 (官方宣称/无沙箱联网复核) (专有可充电锂电池包在 20°C 额定工况)",
+      "en": "Pending (Official claim, unverified in sandbox) (Rechargeable Li-ion pack at 20°C rated condition)"
     },
-    "confidenceTier": "A",
+    "confidenceTier": "B",
     "powerSupply": {
       "zh": "可插拔独立锂电池包 (USB-C 充电)",
       "en": "Removable custom Li-ion battery pack with USB-C"
@@ -311,10 +311,10 @@
       "en": "≥ 2.0 N·m (Official spec)"
     },
     "torqueCondition": {
-      "zh": "官方资料 (欧洲多点联动锁驱动总成，8 节 AA 电池)",
-      "en": "Official spec (Multipoint lock powertrain, 8x AA batteries)"
+      "zh": "待核 (官方宣称/无沙箱联网复核) (欧洲多点联动锁驱动总成，8 节 AA 电池)",
+      "en": "Pending (Official claim, unverified in sandbox) (Multipoint lock powertrain, 8x AA batteries)"
     },
-    "confidenceTier": "A",
+    "confidenceTier": "B",
     "powerSupply": {
       "zh": "8 节 AA 碱性电池",
       "en": "8x AA alkaline batteries"
@@ -367,12 +367,12 @@
       "en": "Euro profile, UK oval, Swiss round, US deadbolt thumbturn"
     },
     "ratedTorqueNm": {
-      "zh": "≥ 1.6 N·m (官方宣传)",
-      "en": "≥ 1.6 N·m (Official claim)"
+      "zh": "未获取",
+      "en": "Unacquired"
     },
     "torqueCondition": {
-      "zh": "官方资料 (双动力系统与自适应夹头)",
-      "en": "Official material (Dual power motor system)"
+      "zh": "待核 (零售商页面称 20 kgf·cm 约 1.96 N·m，待核官方来源)",
+      "en": "Pending (Retailer page claims 20 kgf·cm approx 1.96 N·m, pending official verification)"
     },
     "confidenceTier": "B",
     "powerSupply": {
@@ -436,7 +436,7 @@
     },
     "torqueCondition": {
       "zh": "官方规格未披露具体扭矩值",
-      "en": "Official spec does not disclose torque value"
+      "en": "Pending (Official claim, unverified in sandbox) does not disclose torque value"
     },
     "confidenceTier": "B",
     "powerSupply": {
@@ -502,7 +502,7 @@
     },
     "torqueCondition": {
       "zh": "官方规格未披露具体扭矩值",
-      "en": "Official spec does not disclose torque value"
+      "en": "Pending (Official claim, unverified in sandbox) does not disclose torque value"
     },
     "confidenceTier": "B",
     "powerSupply": {
@@ -562,10 +562,10 @@
       "en": "≥ 1.2 N·m (Nominal working torque)"
     },
     "torqueCondition": {
-      "zh": "官方资料 (Nuki 官方技术规格页 / Power Pack 额定工况)",
-      "en": "Official spec (Nuki official technical specs / Power Pack rated)"
+      "zh": "待核 (官方宣称/无沙箱联网复核) (Nuki 官方技术规格页 / Power Pack 额定工况)",
+      "en": "Pending (Official claim, unverified in sandbox) (Nuki official technical specs / Power Pack rated)"
     },
-    "confidenceTier": "A",
+    "confidenceTier": "B",
     "powerSupply": "4x AA alkaline / Nuki Power Pack (2500mAh NiMH)",
     "connectivity": [
       "Bluetooth 5.0",
@@ -611,10 +611,10 @@
       "en": "≥ 1.2 N·m (Stall up to 1.5 N·m)"
     },
     "torqueCondition": {
-      "zh": "官方资料 (额定电压下实测堵转扭矩可达 1.5 N·m)",
-      "en": "Official spec (Stall torque up to 1.5 N·m at rated voltage)"
+      "zh": "待核 (官方宣称/无沙箱联网复核) (额定电压下实测堵转扭矩可达 1.5 N·m)",
+      "en": "Pending (Official claim, unverified in sandbox) (Stall torque up to 1.5 N·m at rated voltage)"
     },
-    "confidenceTier": "A",
+    "confidenceTier": "B",
     "powerSupply": "Nuki Power Pack included (2500mAh rechargeable)",
     "connectivity": [
       "Matter over Thread",
@@ -660,10 +660,10 @@
       "en": "≥ 1.6 N·m (Official spec)"
     },
     "torqueCondition": {
-      "zh": "官方资料 (同 PRO 电机总成，优化减速比)",
-      "en": "Official spec (Same motor powertrain, optimized reduction ratio)"
+      "zh": "待核 (官方宣称/无沙箱联网复核) (同 PRO 电机总成，优化减速比)",
+      "en": "Pending (Official claim, unverified in sandbox) (Same motor powertrain, optimized reduction ratio)"
     },
-    "confidenceTier": "A",
+    "confidenceTier": "B",
     "powerSupply": "3x CR123A lithium primary batteries",
     "connectivity": [
       "Bluetooth 5.0",
@@ -709,10 +709,10 @@
       "en": "≥ 1.6 N·m (Official spec)"
     },
     "torqueCondition": {
-      "zh": "官方资料 (优化静音行星齿轮系与电流检测)",
-      "en": "Official spec (Optimized quiet planetary gearset & current sensing)"
+      "zh": "待核 (官方宣称/无沙箱联网复核) (优化静音行星齿轮系与电流检测)",
+      "en": "Pending (Official claim, unverified in sandbox) (Optimized quiet planetary gearset & current sensing)"
     },
-    "confidenceTier": "A",
+    "confidenceTier": "B",
     "powerSupply": "3x CR123A batteries / Optional Li-ion Pack",
     "connectivity": [
       "Bluetooth 5.0",

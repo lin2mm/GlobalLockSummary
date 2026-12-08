@@ -38,5 +38,9 @@
 
   <!-- Notice -->
   <rect x="25" y="315" width="550" height="30" fill="#1e293b" rx="4"/>
-  <text x="35" y="334" fill="#cbd5e1" font-family="sans-serif" font-size="10">📌 声明：本图为依据官方公开机构拆解重绘的【自绘示意图】，非实物拍摄图，仅作研发装配参考。</text>
+  <text x="35" y="334" fill="#cbd5e1" font-family="sans-serif" font-size="10">📌 声明：本图为本站示意(部件布局为通用假设,未据实物或说明书核对)。</text>
+  <!-- Watermark -->
+  <g opacity="0.15" transform="rotate(-20 300 180)">
+    <text x="300" y="180" fill="#ffffff" font-family="sans-serif" font-size="54" font-weight="900" text-anchor="middle">示意 &middot; 待核</text>
+  </g>
 </svg>
