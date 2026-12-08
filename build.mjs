@@ -787,7 +787,7 @@ function lockPage(fam, lang) {
           <h3 style="margin: 0; font-size: 1.12rem; font-weight: 700; color: #0f172a; display: inline-flex; align-items: center; gap: 8px;">
             ${escapeHtml(sTitle)}
           </h3>
-          <span class="gallery-card__status" style="background: #f0fdf4; color: #166534; border: 1px solid #bbf7d0; font-weight: 700; font-size: 0.72rem; padding: 2px 8px; border-radius: 4px;">${escapeHtml(lang === 'zh' ? (s.statusZh || s.status || '已核实') : (s.statusEn || s.status || 'Verified'))}</span>
+          <span class="gallery-card__status" style="background: #f0fdf4; color: #166534; border: 1px solid #bbf7d0; font-weight: 700; font-size: 0.72rem; padding: 2px 8px; border-radius: 4px;">${escapeHtml(lang === 'zh' ? (s.statusZh || s.status || '已核实') : (s.statusEn || (s.status === '待核' ? 'Pending' : (s.status === '未获取' ? 'Unacquired' : (s.status === '工程假设' ? 'Hypothesis' : 'Verified')))))}</span>
         </div>
         <div class="lock-detail-sample__tier3-header" style="background: #0f172a; color: #f8fafc; padding: 8px 14px; border-radius: 6px 6px 0 0; font-size: 0.78rem; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase; display: flex; justify-content: space-between; align-items: center; margin-bottom: -1px;">
           <span>${lang === 'zh' ? '实操工程规范与安装案例' : 'Engineering Specifications & Installation'}</span>

@@ -53,7 +53,8 @@ tests = [
     ("tests/p0_accessibility_unreachable.test.mjs", "layer_14_accessibility_reachability"),
     ("tests/p0_max_depth.test.mjs", "layer_15_max_click_depth"),
     ("tests/p0_image_sources_verify.test.mjs", "layer_16_image_sources_license"),
-    ("tests/p0_engineering_matrices_guard.test.mjs", "layer_17_engineering_matrices_and_kmap")
+    ("tests/p0_engineering_matrices_guard.test.mjs", "layer_17_engineering_matrices_and_kmap"),
+    ("tests/p0_image_provenance_coverage.test.mjs", "layer_18_image_provenance_coverage")
 ]
 
 for script, layer in tests:

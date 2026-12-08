@@ -52,4 +52,5 @@
     <text x="550" y="207" fill="#dc2626" text-anchor="middle">Not Supported in US</text>
     <text x="690" y="207" fill="#dc2626" text-anchor="middle">Not Supported (Requires Assure)</text>
   </g>
+  <text x="50%" y="95%" font-size="14" fill="#64748b" opacity="0.6" text-anchor="middle" font-family="sans-serif">示意·待核 (本站示意，非官方图)</text>
 </svg>

@@ -251,7 +251,7 @@ with open("docs/LAUNCH_AUDIT/competitor-image-assets.csv", "w", newline="", enco
     for r in assets_rows:
         writer.writerow(r)
 
-# 5. Clean F4: All "据/依据 FCC 公开申报资料" in image_sources.json and competitor_master.csv
+# 5. Clean F4: All "据/本站工程示意图(非申报原件)" in image_sources.json and competitor_master.csv
 with open("content/catalog/image_sources.json", "r", encoding="utf-8") as f:
     img_sources = json.load(f)
 
@@ -263,7 +263,7 @@ for s in img_sources:
     lic = s.get("license", "")
     auth = s.get("author", "")
     s["license"] = "本站示意(部件布局为通用假设,未据实物或说明书核对)" if "FCC" in lic or "重绘" in lic else lic
-    s["author"] = auth.replace("依据 FCC 公开申报资料 2BH6T012518", "通用装配假设").replace("依据 FCC 公开申报资料", "通用装配假设")
+    s["author"] = auth.replace("本站工程示意图(非申报原件) 2BH6T012518", "通用装配假设").replace("本站工程示意图(非申报原件)", "通用装配假设")
     s["retrieved_date"] = ""
 
 with open("content/catalog/image_sources.json", "w", encoding="utf-8") as f:

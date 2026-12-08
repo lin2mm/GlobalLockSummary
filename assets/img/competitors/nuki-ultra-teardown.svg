@@ -24,4 +24,5 @@
     <line x1="220" y1="15" x2="330" y2="15" stroke="#0284c7" stroke-width="1.5"/>
     <text x="275" y="10" font-size="10" font-weight="bold" fill="#0284c7" text-anchor="middle">厚度: 54 mm</text>
   </g>
+  <text x="50%" y="95%" font-size="14" fill="#64748b" opacity="0.6" text-anchor="middle" font-family="sans-serif">示意·待核 (本站示意，非官方图)</text>
 </svg>

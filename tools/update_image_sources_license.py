@@ -6,7 +6,7 @@ sources = [
     "product": "Nuki Smart Lock Ultra",
     "slot": "exploded",
     "source_url": "https://fccid.io/2BH6T012518(来源:fccid.io公开页面,未联网复核,待核)",
-    "author": "GlobalLockSummary (依据 FCC 公开申报资料 2BH6T012518(来源:fccid.io公开页面,未联网复核,待核))",
+    "author": "GlobalLockSummary (本站工程示意图(非申报原件) 2BH6T012518(来源:fccid.io公开页面,未联网复核,待核))",
     "license": "本站自绘（据 FCC 公开申报资料；授权待统一整理）",
     "retrieved_date": "2026-09-16",
     "kind": "自绘示意图"
@@ -16,7 +16,7 @@ sources = [
     "product": "SwitchBot Lock Pro",
     "slot": "exploded",
     "source_url": "https://fccid.io/2AKXB-W3500000",
-    "author": "GlobalLockSummary (依据 FCC 公开申报资料 2AKXB-W3500000)",
+    "author": "GlobalLockSummary (本站工程示意图(非申报原件) 2AKXB-W3500000)",
     "license": "本站自绘（据 FCC 公开申报资料；授权待统一整理）",
     "retrieved_date": "2026-09-16",
     "kind": "自绘示意图"
@@ -26,7 +26,7 @@ sources = [
     "product": "Level Bolt",
     "slot": "exploded",
     "source_url": "https://fccid.io/未获取",
-    "author": "GlobalLockSummary (依据 FCC 公开申报资料 未获取)",
+    "author": "GlobalLockSummary (本站工程示意图(非申报原件) 未获取)",
     "license": "本站自绘（据 FCC 公开申报资料；授权待统一整理）",
     "retrieved_date": "2026-09-16",
     "kind": "自绘示意图"
