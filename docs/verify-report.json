@@ -1,13 +1,13 @@
 {
-  "pages_checked": 436,
-  "checks_performed": 22,
+  "pages_checked": 442,
+  "checks_performed": 24,
   "p0_failures": 0,
   "p1_failures": 0,
   "p2_warnings": 0,
   "layers": {
     "layer_1_static": {
       "status": "PASS",
-      "details": "Built 436 pages"
+      "details": "Built 442 pages"
     },
     "layer_1_h1": {
       "status": "PASS"
@@ -70,6 +70,12 @@
       "status": "PASS"
     },
     "layer_15_max_click_depth": {
+      "status": "PASS"
+    },
+    "layer_16_image_sources_license": {
+      "status": "PASS"
+    },
+    "layer_17_engineering_matrices_and_kmap": {
       "status": "PASS"
     }
   }

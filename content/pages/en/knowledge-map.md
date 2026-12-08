@@ -27,6 +27,46 @@ lang: "en"
   <a href="#relational-view" style="display: inline-block; padding: 8px 16px; background: #0f172a; color: #ffffff; border-radius: 6px; font-weight: 700; font-size: 0.88rem; text-decoration: none;">View B: Relational Map &darr;</a>
 </div>
 
+
+<!-- Interactive Search & Filter Component for Engineering Knowledge Map -->
+<div class="knowledge-map-filter" style="margin: 20px 0; padding: 16px; background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 8px;">
+  <div style="font-size: 0.92rem; font-weight: 700; color: #0b1d47; margin-bottom: 8px;">🔍 Interactive Search &amp; Filter</div>
+  <div style="display: flex; gap: 10px; flex-wrap: wrap;">
+    <input type="text" id="kmap-search-input" placeholder="Search node keywords (e.g. Backset, Torque, Tailpiece, Nuki)..." style="flex: 1; min-width: 240px; padding: 8px 12px; border: 1.5px solid #cbd5e1; border-radius: 6px; font-size: 0.88rem;" oninput="filterKnowledgeMap(this.value)">
+    <button onclick="toggleAllBranches(true)" style="padding: 8px 14px; background: #0284c7; color: white; border: none; border-radius: 6px; font-weight: 700; font-size: 0.82rem; cursor: pointer;">Expand All</button>
+    <button onclick="toggleAllBranches(false)" style="padding: 8px 14px; background: #64748b; color: white; border: none; border-radius: 6px; font-weight: 700; font-size: 0.82rem; cursor: pointer;">Collapse All</button>
+  </div>
+  <div id="kmap-search-status" style="margin-top: 8px; font-size: 0.78rem; color: #64748b;"></div>
+</div>
+
+<script>
+function filterKnowledgeMap(query) {
+  const q = query.trim().toLowerCase();
+  const details = document.querySelectorAll('#tree-view details, #relational-view > div > div');
+  let matched = 0;
+  details.forEach(el => {
+    const text = el.textContent.toLowerCase();
+    if (!q || text.includes(q)) {
+      el.style.display = '';
+      if (q && el.tagName === 'DETAILS') el.open = true;
+      matched++;
+    } else {
+      el.style.display = 'none';
+    }
+  });
+  const status = document.getElementById('kmap-search-status');
+  if (status) {
+    status.textContent = q ? `Matched ${matched} knowledge nodes` : '';
+  }
+}
+
+function toggleAllBranches(open) {
+  document.querySelectorAll('#tree-view details').forEach(d => {
+    d.open = open;
+  });
+}
+</script>
+
 <h2 id="tree-view">View A: Hierarchical Tree View</h2>
 
 <div style="background: #ffffff; border: 1.5px solid #cbd5e1; border-radius: 8px; padding: 20px; margin-bottom: 32px;">
