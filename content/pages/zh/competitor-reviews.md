@@ -99,7 +99,7 @@ lang: "zh"
       <td style="padding: 8px; border: 1px solid #e2e8f0;">Tedee Official Blog<br><span style="color: #64748b; font-size: 0.78rem;">2022-03-21</span></td>
       <td style="padding: 8px; border: 1px solid #e2e8f0;"><b>Tedee PRO / Nuki 3.0 / Danalock V3 / Yale Linus</b><br><span style="display: inline-block; padding: 2px 6px; background: #f1f5f9; border-radius: 4px; font-size: 0.74rem; color: #475569;">厂商自述 (Vendor Self-Reported)</span></td>
       <td style="padding: 8px; border: 1px solid #e2e8f0; line-height: 1.5;">Tedee 官方从外凸深度、减速箱扭矩、锁芯兼容性与电池寿命多维度横评四家标杆产品，存在鲜明的主观产品偏好。</td>
-      <td style="padding: 8px; border: 1px solid #e2e8f0; color: #334155; font-size: 0.8rem; line-height: 1.4;">声称四款样品实测扭矩均达 1.2 N·m，Tedee PRO 标称 1.8 N·m，但未公布标准实验室台架工况。</td>
+      <td style="padding: 8px; border: 1px solid #e2e8f0; color: #334155; font-size: 0.8rem; line-height: 1.4;">声称四款样品实测扭矩均达 1.2 N·m，Tedee PRO 官方标称 2.0 N·m（2022年博文实测称可达 1.5 N·m），但未公布标准实验室台架工况。</td>
     </tr>
     <tr>
       <td style="padding: 8px; border: 1px solid #e2e8f0; font-weight: 600;">

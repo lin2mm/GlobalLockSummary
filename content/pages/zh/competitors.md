@@ -114,7 +114,7 @@ lang: "zh"
         <td style="padding: 10px 12px; border: 1px solid #e2e8f0; font-family: ui-monospace, monospace; font-size: 0.80rem;">45 × 45 × 45 mm</td>
         <td style="padding: 10px 12px; border: 1px solid #e2e8f0; font-size: 0.82rem;">模组化锁芯轴向锁紧螺钉或专用内旋钮轴套</td>
         <td style="padding: 10px 12px; border: 1px solid #e2e8f0; font-size: 0.82rem;">欧标锁芯 (GERDA 模组芯)、北欧椭圆、瑞士 RZ 22mm</td>
-        <td style="padding: 10px 12px; border: 1px solid #e2e8f0; font-size: 0.82rem; font-weight: 600; color: #0f172a;">≥ 1.8 N·m (峰值堵转可达 2.2 N·m)</td>
+        <td style="padding: 10px 12px; border: 1px solid #e2e8f0; font-size: 0.82rem; font-weight: 600; color: #0f172a;">2.0 N·m (官方标称)</td>
         <td style="padding: 10px 12px; border: 1px solid #e2e8f0; font-size: 0.82rem;">内置 3000mAh 聚合物锂电池 (Micro-USB/磁吸充电)</td>
         <td style="padding: 10px 12px; border: 1px solid #e2e8f0; font-size: 0.80rem;">BLE 5.0, Apple HomeKit, Bridge (Thread on GO2)</td>
         <td style="padding: 10px 12px; border: 1px solid #e2e8f0; font-size: 0.80rem; color: #475569;">极致 Ø45mm 圆柱体积，内部空间无法容纳干电池，电芯不可由用户徒手快速拆换</td>
@@ -236,7 +236,7 @@ lang: "zh"
       <td style="padding: 8px; border: 1px solid #e2e8f0; font-weight: 600;">标称扭矩 (厂商自述)</td>
       <td style="padding: 8px; border: 1px solid #e2e8f0;">1.5 N·m (原文声称实测 1.2 N·m)</td>
       <td style="padding: 8px; border: 1px solid #e2e8f0;">≥ 1.2 N·m</td>
-      <td style="padding: 8px; border: 1px solid #e2e8f0;">1.8 N·m (文章称可达 1.5 N·m)</td>
+      <td style="padding: 8px; border: 1px solid #e2e8f0;">2.0 N·m 官方标称 (2022文章称可达 1.5 N·m)</td>
       <td style="padding: 8px; border: 1px solid #e2e8f0;">1.5 N·m (文章称实测 1.2 N·m)</td>
     </tr>
     <tr>

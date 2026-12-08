@@ -199,7 +199,7 @@
       <td style="padding: 8px; border: 1px solid #e2e8f0;"><span style="background: #e0f2fe; color: #0369a1; padding: 2px 6px; border-radius: 4px; font-weight: 600;">2020-06</span></td>
       <td style="padding: 8px; border: 1px solid #e2e8f0;">更换专用模组化欧标锁芯 (GERDA 模组芯) 或轴套适配器</td>
       <td style="padding: 8px; border: 1px solid #e2e8f0;">⌀45 × 54 mm (净重约 196g，内置 3000 mAh 锂聚合物电芯)</td>
-      <td style="padding: 8px; border: 1px solid #e2e8f0;">≥ 1.8 N·m (峰值堵转 2.2 N·m) (全金属行星减速箱，12V 动力充放电平台)</td>
+      <td style="padding: 8px; border: 1px solid #e2e8f0;">2.0 N·m (官方标称) (全金属行星减速箱，12V 动力充放电平台)</td>
       <td style="padding: 8px; border: 1px solid #e2e8f0;">内置 3000mAh 聚合物锂电池 (Micro-USB/磁吸充电)<br><span style="color: #64748b;">BLE 5.0, Apple HomeKit</span></td>
       <td style="padding: 8px; border: 1px solid #e2e8f0;">全球最小 Ø45mm 紧凑圆柱体，全金属行星齿轮箱与 GERDA 锁芯深度配合</td>
     </tr>

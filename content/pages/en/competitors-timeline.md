@@ -199,7 +199,7 @@
       <td style="padding: 8px; border: 1px solid #e2e8f0;"><span style="background: #e0f2fe; color: #0369a1; padding: 2px 6px; border-radius: 4px; font-weight: 600;">2020-06</span></td>
       <td style="padding: 8px; border: 1px solid #e2e8f0;">Replaces cylinder with GERDA modular cylinder or adapter</td>
       <td style="padding: 8px; border: 1px solid #e2e8f0;">⌀45 × 54 mm (net weight 196g, built-in 3000 mAh LiPo battery)</td>
-      <td style="padding: 8px; border: 1px solid #e2e8f0;">≥ 1.8 N·m (peak stall 2.2 N·m) (All-metal planetary gearbox under 12V battery burst)</td>
+      <td style="padding: 8px; border: 1px solid #e2e8f0;">2.0 N·m (Official Spec) (All-metal planetary gearbox under 12V battery burst)</td>
       <td style="padding: 8px; border: 1px solid #e2e8f0;">Built-in 3000mAh Li-Po battery (Micro-USB/magnetic dock)<br><span style="color: #64748b;">BLE 5.0, Apple HomeKit</span></td>
       <td style="padding: 8px; border: 1px solid #e2e8f0;">World smallest 45mm diameter cylinder, all-metal planetary gearbox</td>
     </tr>

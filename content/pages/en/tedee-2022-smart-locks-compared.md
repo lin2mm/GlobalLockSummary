@@ -62,7 +62,7 @@ slug: "tedee-2022-smart-locks-compared.html"
           <td style="padding: 10px 14px; border: 1px solid #e2e8f0;">Compact cylinder</td>
           <td style="padding: 10px 14px; border: 1px solid #e2e8f0; font-family: monospace;">Dia 45 x 45 x 55 mm</td>
           <td style="padding: 10px 14px; border: 1px solid #e2e8f0;">196 g</td>
-          <td style="padding: 10px 14px; border: 1px solid #e2e8f0; font-weight: 600; color: #059669;">1.5 - 1.8 N.m</td>
+          <td style="padding: 10px 14px; border: 1px solid #e2e8f0; font-weight: 600; color: #059669;">1.5 N·m (2022 Blog) / 2.0 N·m (Official Spec)</td>
           <td style="padding: 10px 14px; border: 1px solid #e2e8f0;">Built-in 3000mAh LiPo rechargeable (6-10 months)</td>
         </tr>
         <tr style="background: #0f172a; color: #ffffff;">

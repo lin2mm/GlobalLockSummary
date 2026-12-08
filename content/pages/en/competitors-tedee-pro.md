@@ -44,7 +44,7 @@ lang: "en"
     <li><b>Dimensions: </b>45 &times; 45 &times; 45 mm</li>
     <li><b>Mounting Interface: </b>Modular cylinder set-screw clamping or shaft adapter</li>
     <li><b>Compatible Locks: </b>Euro profile (GERDA modular), Nordic oval, Swiss RZ</li>
-    <li><b>Rated Torque: </b>≥ 1.8 N·m (Peak stall up to 2.2 N·m) (All-metal planetary gearbox under 12V battery burst)</li>
+    <li><b>Rated Torque: </b>2.0 N·m (Official Spec) (All-metal planetary gearbox under 12V battery burst)</li>
     <li><b>Power Supply: </b>Built-in 3000mAh LiPo rechargeable battery</li>
     <li><b>Connectivity: </b>BLE 5.0, Apple HomeKit, Bridge (Thread on GO2)</li>
   </ul>

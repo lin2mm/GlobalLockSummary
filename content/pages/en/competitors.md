@@ -114,7 +114,7 @@ lang: "en"
         <td style="padding: 10px 12px; border: 1px solid #e2e8f0; font-family: ui-monospace, monospace; font-size: 0.80rem;">45 × 45 × 45 mm</td>
         <td style="padding: 10px 12px; border: 1px solid #e2e8f0; font-size: 0.82rem;">Modular cylinder set-screw clamping or shaft adapter</td>
         <td style="padding: 10px 12px; border: 1px solid #e2e8f0; font-size: 0.82rem;">Euro profile (GERDA modular), Nordic oval, Swiss RZ</td>
-        <td style="padding: 10px 12px; border: 1px solid #e2e8f0; font-size: 0.82rem; font-weight: 600; color: #0f172a;">≥ 1.8 N·m (Peak stall up to 2.2 N·m)</td>
+        <td style="padding: 10px 12px; border: 1px solid #e2e8f0; font-size: 0.82rem; font-weight: 600; color: #0f172a;">2.0 N·m (Official Spec)</td>
         <td style="padding: 10px 12px; border: 1px solid #e2e8f0; font-size: 0.82rem;">Built-in 3000mAh LiPo rechargeable battery</td>
         <td style="padding: 10px 12px; border: 1px solid #e2e8f0; font-size: 0.80rem;">BLE 5.0, Apple HomeKit, Bridge (Thread on GO2)</td>
         <td style="padding: 10px 12px; border: 1px solid #e2e8f0; font-size: 0.80rem; color: #475569;">Ultra-small Dia 45mm form factor prevents user-replaceable standard batteries</td>
@@ -236,7 +236,7 @@ lang: "en"
       <td style="padding: 8px; border: 1px solid #e2e8f0; font-weight: 600;">Nominal Torque (Claimed)</td>
       <td style="padding: 8px; border: 1px solid #e2e8f0;">1.5 N·m (Article claimed 1.2 N·m tested)</td>
       <td style="padding: 8px; border: 1px solid #e2e8f0;">≥ 1.2 N·m</td>
-      <td style="padding: 8px; border: 1px solid #e2e8f0;">1.8 N·m (Article claimed up to 1.5 N·m)</td>
+      <td style="padding: 8px; border: 1px solid #e2e8f0;">2.0 N·m Official Spec (2022 article claimed up to 1.5 N·m)</td>
       <td style="padding: 8px; border: 1px solid #e2e8f0;">1.5 N·m (Article claimed 1.2 N·m tested)</td>
     </tr>
     <tr>

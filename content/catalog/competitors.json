@@ -100,12 +100,12 @@
       "en": "Euro profile (GERDA modular), Nordic oval, Swiss RZ"
     },
     "ratedTorqueNm": {
-      "zh": "≥ 1.8 N·m (峰值堵转可达 2.2 N·m)",
-      "en": "≥ 1.8 N·m (Peak stall up to 2.2 N·m)"
+      "zh": "2.0 N·m (官方技术规格)",
+      "en": "2.0 N·m (Official technical specification)"
     },
     "torqueCondition": {
-      "zh": "全金属行星减速箱，额定 12V 充放电平台",
-      "en": "All-metal planetary gearbox under 12V battery burst"
+      "zh": "官方产品技术规格表标称；2022年博文测试安全门槛 1.2 N·m，文中称可达 1.5 N·m",
+      "en": "Official spec sheet nominal; 2022 blog tested safe margin 1.2 N·m, claiming up to 1.5 N·m"
     },
     "confidenceTier": "B",
     "powerSupply": {

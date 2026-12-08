@@ -62,7 +62,7 @@ slug: "tedee-2022-smart-locks-compared.html"
           <td style="padding: 10px 14px; border: 1px solid #e2e8f0;">紧凑圆柱型</td>
           <td style="padding: 10px 14px; border: 1px solid #e2e8f0; font-family: monospace;">Ø45 × 45 × 55 mm</td>
           <td style="padding: 10px 14px; border: 1px solid #e2e8f0;">196 g</td>
-          <td style="padding: 10px 14px; border: 1px solid #e2e8f0; font-weight: 600; color: #059669;">1.5 ~ 1.8 N·m (宣称值)</td>
+          <td style="padding: 10px 14px; border: 1px solid #e2e8f0; font-weight: 600; color: #059669;">1.5 N·m (2022博文测试值) / 2.0 N·m (官方标称)</td>
           <td style="padding: 10px 14px; border: 1px solid #e2e8f0;">内置 3000mAh 可充电锂电池（约 6-10 个月）</td>
         </tr>
         <tr style="background: #0f172a; color: #ffffff;">
