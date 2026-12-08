@@ -1,0 +1,1433 @@
+[
+  {
+    "file": "assets/img/favicon.svg",
+    "record_origin": "internal_svg",
+    "source_url": "本站自研工程矢量图",
+    "license": "CC BY 4.0 (本站自有矢量图)",
+    "kind": "自绘/示意",
+    "size_bytes": 457,
+    "status": "已登记"
+  },
+  {
+    "file": "assets/img/brands/august.svg",
+    "record_origin": "internal_svg",
+    "source_url": "本站自研工程矢量图",
+    "license": "CC BY 4.0 (本站自有矢量图)",
+    "kind": "自绘/示意",
+    "size_bytes": 572,
+    "status": "已登记"
+  },
+  {
+    "file": "assets/img/brands/danalock.svg",
+    "record_origin": "internal_svg",
+    "source_url": "本站自研工程矢量图",
+    "license": "CC BY 4.0 (本站自有矢量图)",
+    "kind": "自绘/示意",
+    "size_bytes": 698,
+    "status": "已登记"
+  },
+  {
+    "file": "assets/img/brands/nuki.svg",
+    "record_origin": "internal_svg",
+    "source_url": "本站自研工程矢量图",
+    "license": "CC BY 4.0 (本站自有矢量图)",
+    "kind": "自绘/示意",
+    "size_bytes": 527,
+    "status": "已登记"
+  },
+  {
+    "file": "assets/img/brands/level.svg",
+    "record_origin": "internal_svg",
+    "source_url": "本站自研工程矢量图",
+    "license": "CC BY 4.0 (本站自有矢量图)",
+    "kind": "自绘/示意",
+    "size_bytes": 303,
+    "status": "已登记"
+  },
+  {
+    "file": "assets/img/brands/loqed.svg",
+    "record_origin": "internal_svg",
+    "source_url": "本站自研工程矢量图",
+    "license": "CC BY 4.0 (本站自有矢量图)",
+    "kind": "自绘/示意",
+    "size_bytes": 304,
+    "status": "已登记"
+  },
+  {
+    "file": "assets/img/brands/switchbot.svg",
+    "record_origin": "internal_svg",
+    "source_url": "本站自研工程矢量图",
+    "license": "CC BY 4.0 (本站自有矢量图)",
+    "kind": "自绘/示意",
+    "size_bytes": 323,
+    "status": "已登记"
+  },
+  {
+    "file": "assets/img/brands/tedee.svg",
+    "record_origin": "internal_svg",
+    "source_url": "本站自研工程矢量图",
+    "license": "CC BY 4.0 (本站自有矢量图)",
+    "kind": "自绘/示意",
+    "size_bytes": 490,
+    "status": "已登记"
+  },
+  {
+    "file": "assets/img/brands/yale.svg",
+    "record_origin": "internal_svg",
+    "source_url": "本站自研工程矢量图",
+    "license": "CC BY 4.0 (本站自有矢量图)",
+    "kind": "自绘/示意",
+    "size_bytes": 519,
+    "status": "已登记"
+  },
+  {
+    "file": "assets/img/competitors/battery-compare-2022.en.svg",
+    "record_origin": "internal_svg",
+    "source_url": "本站自研工程矢量图",
+    "license": "CC BY 4.0 (本站自有矢量图)",
+    "kind": "自绘/示意",
+    "size_bytes": 2033,
+    "status": "已登记"
+  },
+  {
+    "file": "assets/img/competitors/battery-compare-2022.zh.svg",
+    "record_origin": "internal_svg",
+    "source_url": "本站自研工程矢量图",
+    "license": "CC BY 4.0 (本站自有矢量图)",
+    "kind": "自绘/示意",
+    "size_bytes": 2031,
+    "status": "已登记"
+  },
+  {
+    "file": "assets/img/competitors/compatibility-matrix-2022.en.svg",
+    "record_origin": "internal_svg",
+    "source_url": "本站自研工程矢量图",
+    "license": "CC BY 4.0 (本站自有矢量图)",
+    "kind": "自绘/示意",
+    "size_bytes": 4117,
+    "status": "已登记"
+  },
+  {
+    "file": "assets/img/competitors/compatibility-matrix-2022.zh.svg",
+    "record_origin": "internal_svg",
+    "source_url": "本站自研工程矢量图",
+    "license": "CC BY 4.0 (本站自有矢量图)",
+    "kind": "自绘/示意",
+    "size_bytes": 4161,
+    "status": "已登记"
+  },
+  {
+    "file": "assets/img/competitors/dimensions-compare-2022.en.svg",
+    "record_origin": "internal_svg",
+    "source_url": "本站自研工程矢量图",
+    "license": "CC BY 4.0 (本站自有矢量图)",
+    "kind": "自绘/示意",
+    "size_bytes": 3618,
+    "status": "已登记"
+  },
+  {
+    "file": "assets/img/competitors/dimensions-compare-2022.zh.svg",
+    "record_origin": "internal_svg",
+    "source_url": "本站自研工程矢量图",
+    "license": "CC BY 4.0 (本站自有矢量图)",
+    "kind": "自绘/示意",
+    "size_bytes": 3708,
+    "status": "已登记"
+  },
+  {
+    "file": "assets/img/competitors/nuki-ultra-teardown.svg",
+    "record_origin": "internal_svg",
+    "source_url": "本站自研工程矢量图",
+    "license": "CC BY 4.0 (本站自有矢量图)",
+    "kind": "自绘/示意",
+    "size_bytes": 2050,
+    "status": "已登记"
+  },
+  {
+    "file": "assets/img/competitors/tedee-pro-teardown.svg",
+    "record_origin": "internal_svg",
+    "source_url": "本站自研工程矢量图",
+    "license": "CC BY 4.0 (本站自有矢量图)",
+    "kind": "自绘/示意",
+    "size_bytes": 1809,
+    "status": "已登记"
+  },
+  {
+    "file": "assets/img/competitors/timeline-roadmap.en.svg",
+    "record_origin": "internal_svg",
+    "source_url": "本站自研工程矢量图",
+    "license": "CC BY 4.0 (本站自有矢量图)",
+    "kind": "自绘/示意",
+    "size_bytes": 6476,
+    "status": "已登记"
+  },
+  {
+    "file": "assets/img/competitors/timeline-roadmap.zh.svg",
+    "record_origin": "internal_svg",
+    "source_url": "本站自研工程矢量图",
+    "license": "CC BY 4.0 (本站自有矢量图)",
+    "kind": "自绘/示意",
+    "size_bytes": 6488,
+    "status": "已登记"
+  },
+  {
+    "file": "assets/img/competitors/own/danalock-v3-annotated.svg",
+    "record_origin": "internal_svg",
+    "source_url": "本站自研工程矢量图",
+    "license": "CC BY 4.0 (本站自有矢量图)",
+    "kind": "自绘/示意",
+    "size_bytes": 4370,
+    "status": "已登记"
+  },
+  {
+    "file": "assets/img/competitors/own/nuki-4-pro-annotated.svg",
+    "record_origin": "internal_svg",
+    "source_url": "本站自研工程矢量图",
+    "license": "CC BY 4.0 (本站自有矢量图)",
+    "kind": "自绘/示意",
+    "size_bytes": 4358,
+    "status": "已登记"
+  },
+  {
+    "file": "assets/img/competitors/own/tedee-pro-annotated.svg",
+    "record_origin": "internal_svg",
+    "source_url": "本站自研工程矢量图",
+    "license": "CC BY 4.0 (本站自有矢量图)",
+    "kind": "自绘/示意",
+    "size_bytes": 4368,
+    "status": "已登记"
+  },
+  {
+    "file": "assets/img/competitors/own/yale-linus-l2-annotated.svg",
+    "record_origin": "internal_svg",
+    "source_url": "本站自研工程矢量图",
+    "license": "CC BY 4.0 (本站自有矢量图)",
+    "kind": "自绘/示意",
+    "size_bytes": 4355,
+    "status": "已登记"
+  },
+  {
+    "file": "assets/img/diagrams/AU-11_schematic.svg",
+    "record_origin": "internal_svg",
+    "source_url": "本站自研工程矢量图",
+    "license": "CC BY 4.0 (本站自有矢量图)",
+    "kind": "自绘/示意",
+    "size_bytes": 2430,
+    "status": "已登记"
+  },
+  {
+    "file": "assets/img/diagrams/AU-12_schematic.svg",
+    "record_origin": "internal_svg",
+    "source_url": "本站自研工程矢量图",
+    "license": "CC BY 4.0 (本站自有矢量图)",
+    "kind": "自绘/示意",
+    "size_bytes": 2450,
+    "status": "已登记"
+  },
+  {
+    "file": "assets/img/diagrams/AU-13_schematic.svg",
+    "record_origin": "internal_svg",
+    "source_url": "本站自研工程矢量图",
+    "license": "CC BY 4.0 (本站自有矢量图)",
+    "kind": "自绘/示意",
+    "size_bytes": 2382,
+    "status": "已登记"
+  },
+  {
+    "file": "assets/img/diagrams/AU-14_schematic.svg",
+    "record_origin": "internal_svg",
+    "source_url": "本站自研工程矢量图",
+    "license": "CC BY 4.0 (本站自有矢量图)",
+    "kind": "自绘/示意",
+    "size_bytes": 2120,
+    "status": "已登记"
+  },
+  {
+    "file": "assets/img/diagrams/AU-15_schematic.svg",
+    "record_origin": "internal_svg",
+    "source_url": "本站自研工程矢量图",
+    "license": "CC BY 4.0 (本站自有矢量图)",
+    "kind": "自绘/示意",
+    "size_bytes": 2132,
+    "status": "已登记"
+  },
+  {
+    "file": "assets/img/diagrams/AU-16_schematic.svg",
+    "record_origin": "internal_svg",
+    "source_url": "本站自研工程矢量图",
+    "license": "CC BY 4.0 (本站自有矢量图)",
+    "kind": "自绘/示意",
+    "size_bytes": 1916,
+    "status": "已登记"
+  },
+  {
+    "file": "assets/img/diagrams/AU-17_schematic.svg",
+    "record_origin": "internal_svg",
+    "source_url": "本站自研工程矢量图",
+    "license": "CC BY 4.0 (本站自有矢量图)",
+    "kind": "自绘/示意",
+    "size_bytes": 2454,
+    "status": "已登记"
+  },
+  {
+    "file": "assets/img/diagrams/AU-18_schematic.svg",
+    "record_origin": "internal_svg",
+    "source_url": "本站自研工程矢量图",
+    "license": "CC BY 4.0 (本站自有矢量图)",
+    "kind": "自绘/示意",
+    "size_bytes": 2187,
+    "status": "已登记"
+  },
+  {
+    "file": "assets/img/diagrams/EU-19_schematic.svg",
+    "record_origin": "internal_svg",
+    "source_url": "本站自研工程矢量图",
+    "license": "CC BY 4.0 (本站自有矢量图)",
+    "kind": "自绘/示意",
+    "size_bytes": 1978,
+    "status": "已登记"
+  },
+  {
+    "file": "assets/img/diagrams/EU-20_schematic.svg",
+    "record_origin": "internal_svg",
+    "source_url": "本站自研工程矢量图",
+    "license": "CC BY 4.0 (本站自有矢量图)",
+    "kind": "自绘/示意",
+    "size_bytes": 1978,
+    "status": "已登记"
+  },
+  {
+    "file": "assets/img/diagrams/EU-21_schematic.svg",
+    "record_origin": "internal_svg",
+    "source_url": "本站自研工程矢量图",
+    "license": "CC BY 4.0 (本站自有矢量图)",
+    "kind": "自绘/示意",
+    "size_bytes": 2011,
+    "status": "已登记"
+  },
+  {
+    "file": "assets/img/diagrams/EU-22_schematic.svg",
+    "record_origin": "internal_svg",
+    "source_url": "本站自研工程矢量图",
+    "license": "CC BY 4.0 (本站自有矢量图)",
+    "kind": "自绘/示意",
+    "size_bytes": 2019,
+    "status": "已登记"
+  },
+  {
+    "file": "assets/img/diagrams/EU-23_schematic.svg",
+    "record_origin": "internal_svg",
+    "source_url": "本站自研工程矢量图",
+    "license": "CC BY 4.0 (本站自有矢量图)",
+    "kind": "自绘/示意",
+    "size_bytes": 2332,
+    "status": "已登记"
+  },
+  {
+    "file": "assets/img/diagrams/EU-24_schematic.svg",
+    "record_origin": "internal_svg",
+    "source_url": "本站自研工程矢量图",
+    "license": "CC BY 4.0 (本站自有矢量图)",
+    "kind": "自绘/示意",
+    "size_bytes": 2159,
+    "status": "已登记"
+  },
+  {
+    "file": "assets/img/diagrams/EU-25_schematic.svg",
+    "record_origin": "internal_svg",
+    "source_url": "本站自研工程矢量图",
+    "license": "CC BY 4.0 (本站自有矢量图)",
+    "kind": "自绘/示意",
+    "size_bytes": 2159,
+    "status": "已登记"
+  },
+  {
+    "file": "assets/img/diagrams/EU-26_schematic.svg",
+    "record_origin": "internal_svg",
+    "source_url": "本站自研工程矢量图",
+    "license": "CC BY 4.0 (本站自有矢量图)",
+    "kind": "自绘/示意",
+    "size_bytes": 2153,
+    "status": "已登记"
+  },
+  {
+    "file": "assets/img/diagrams/SG-01_schematic.svg",
+    "record_origin": "internal_svg",
+    "source_url": "本站自研工程矢量图",
+    "license": "CC BY 4.0 (本站自有矢量图)",
+    "kind": "自绘/示意",
+    "size_bytes": 2406,
+    "status": "已登记"
+  },
+  {
+    "file": "assets/img/diagrams/SG-02_schematic.svg",
+    "record_origin": "internal_svg",
+    "source_url": "本站自研工程矢量图",
+    "license": "CC BY 4.0 (本站自有矢量图)",
+    "kind": "自绘/示意",
+    "size_bytes": 2406,
+    "status": "已登记"
+  },
+  {
+    "file": "assets/img/diagrams/SG-03_schematic.svg",
+    "record_origin": "internal_svg",
+    "source_url": "本站自研工程矢量图",
+    "license": "CC BY 4.0 (本站自有矢量图)",
+    "kind": "自绘/示意",
+    "size_bytes": 2414,
+    "status": "已登记"
+  },
+  {
+    "file": "assets/img/diagrams/SG-04_schematic.svg",
+    "record_origin": "internal_svg",
+    "source_url": "本站自研工程矢量图",
+    "license": "CC BY 4.0 (本站自有矢量图)",
+    "kind": "自绘/示意",
+    "size_bytes": 2548,
+    "status": "已登记"
+  },
+  {
+    "file": "assets/img/diagrams/SG-05_schematic.svg",
+    "record_origin": "internal_svg",
+    "source_url": "本站自研工程矢量图",
+    "license": "CC BY 4.0 (本站自有矢量图)",
+    "kind": "自绘/示意",
+    "size_bytes": 2442,
+    "status": "已登记"
+  },
+  {
+    "file": "assets/img/diagrams/SG-06_schematic.svg",
+    "record_origin": "internal_svg",
+    "source_url": "本站自研工程矢量图",
+    "license": "CC BY 4.0 (本站自有矢量图)",
+    "kind": "自绘/示意",
+    "size_bytes": 2433,
+    "status": "已登记"
+  },
+  {
+    "file": "assets/img/diagrams/SG-07_schematic.svg",
+    "record_origin": "internal_svg",
+    "source_url": "本站自研工程矢量图",
+    "license": "CC BY 4.0 (本站自有矢量图)",
+    "kind": "自绘/示意",
+    "size_bytes": 2406,
+    "status": "已登记"
+  },
+  {
+    "file": "assets/img/diagrams/SG-08_schematic.svg",
+    "record_origin": "internal_svg",
+    "source_url": "本站自研工程矢量图",
+    "license": "CC BY 4.0 (本站自有矢量图)",
+    "kind": "自绘/示意",
+    "size_bytes": 2406,
+    "status": "已登记"
+  },
+  {
+    "file": "assets/img/diagrams/SG-09_schematic.svg",
+    "record_origin": "internal_svg",
+    "source_url": "本站自研工程矢量图",
+    "license": "CC BY 4.0 (本站自有矢量图)",
+    "kind": "自绘/示意",
+    "size_bytes": 2406,
+    "status": "已登记"
+  },
+  {
+    "file": "assets/img/diagrams/SG-10_schematic.svg",
+    "record_origin": "internal_svg",
+    "source_url": "本站自研工程矢量图",
+    "license": "CC BY 4.0 (本站自有矢量图)",
+    "kind": "自绘/示意",
+    "size_bytes": 2406,
+    "status": "已登记"
+  },
+  {
+    "file": "assets/img/diagrams/US-27_schematic.svg",
+    "record_origin": "internal_svg",
+    "source_url": "本站自研工程矢量图",
+    "license": "CC BY 4.0 (本站自有矢量图)",
+    "kind": "自绘/示意",
+    "size_bytes": 2227,
+    "status": "已登记"
+  },
+  {
+    "file": "assets/img/diagrams/US-28_schematic.svg",
+    "record_origin": "internal_svg",
+    "source_url": "本站自研工程矢量图",
+    "license": "CC BY 4.0 (本站自有矢量图)",
+    "kind": "自绘/示意",
+    "size_bytes": 2205,
+    "status": "已登记"
+  },
+  {
+    "file": "assets/img/diagrams/US-29_schematic.svg",
+    "record_origin": "internal_svg",
+    "source_url": "本站自研工程矢量图",
+    "license": "CC BY 4.0 (本站自有矢量图)",
+    "kind": "自绘/示意",
+    "size_bytes": 2207,
+    "status": "已登记"
+  },
+  {
+    "file": "assets/img/diagrams/US-30_schematic.svg",
+    "record_origin": "internal_svg",
+    "source_url": "本站自研工程矢量图",
+    "license": "CC BY 4.0 (本站自有矢量图)",
+    "kind": "自绘/示意",
+    "size_bytes": 2193,
+    "status": "已登记"
+  },
+  {
+    "file": "assets/img/diagrams/euro-profile-comparison-en.svg",
+    "record_origin": "internal_svg",
+    "source_url": "本站自研工程矢量图",
+    "license": "CC BY 4.0 (本站自有矢量图)",
+    "kind": "自绘/示意",
+    "size_bytes": 9081,
+    "status": "已登记"
+  },
+  {
+    "file": "assets/img/diagrams/euro-profile-comparison-zh.svg",
+    "record_origin": "internal_svg",
+    "source_url": "本站自研工程矢量图",
+    "license": "CC BY 4.0 (本站自有矢量图)",
+    "kind": "自绘/示意",
+    "size_bytes": 9160,
+    "status": "已登记"
+  },
+  {
+    "file": "assets/img/diagrams/euro-profile-comparison.svg",
+    "record_origin": "internal_svg",
+    "source_url": "本站自研工程矢量图",
+    "license": "CC BY 4.0 (本站自有矢量图)",
+    "kind": "自绘/示意",
+    "size_bytes": 9081,
+    "status": "已登记"
+  },
+  {
+    "file": "assets/img/fcc/aqara-u200-internal.svg",
+    "record_origin": "internal_svg",
+    "source_url": "本站自研工程矢量图",
+    "license": "CC BY 4.0 (本站自有矢量图)",
+    "kind": "自绘/示意",
+    "size_bytes": 3603,
+    "status": "已登记"
+  },
+  {
+    "file": "assets/img/fcc/level-bolt-internal.svg",
+    "record_origin": "internal_svg",
+    "source_url": "本站自研工程矢量图",
+    "license": "CC BY 4.0 (本站自有矢量图)",
+    "kind": "自绘/示意",
+    "size_bytes": 3576,
+    "status": "已登记"
+  },
+  {
+    "file": "assets/img/fcc/nuki-smart-lock-ultra-internal.svg",
+    "record_origin": "internal_svg",
+    "source_url": "本站自研工程矢量图",
+    "license": "CC BY 4.0 (本站自有矢量图)",
+    "kind": "自绘/示意",
+    "size_bytes": 3586,
+    "status": "已登记"
+  },
+  {
+    "file": "assets/img/fcc/switchbot-lock-pro-internal.svg",
+    "record_origin": "internal_svg",
+    "source_url": "本站自研工程矢量图",
+    "license": "CC BY 4.0 (本站自有矢量图)",
+    "kind": "自绘/示意",
+    "size_bytes": 3616,
+    "status": "已登记"
+  },
+  {
+    "file": "assets/img/gallery/au-11_real.jpg",
+    "record_origin": "image_sources.json",
+    "source_url": "https://globallocksummary.pages.dev/sources",
+    "license": "未核实",
+    "kind": "工程示意/实测图",
+    "size_bytes": 29851,
+    "status": "已登记"
+  },
+  {
+    "file": "assets/img/gallery/au-12_real.jpg",
+    "record_origin": "image_sources.json",
+    "source_url": "https://globallocksummary.pages.dev/sources",
+    "license": "未核实",
+    "kind": "工程示意/实测图",
+    "size_bytes": 7590,
+    "status": "已登记"
+  },
+  {
+    "file": "assets/img/gallery/au-13_real.jpg",
+    "record_origin": "image_sources.json",
+    "source_url": "https://globallocksummary.pages.dev/sources",
+    "license": "未核实",
+    "kind": "工程示意/实测图",
+    "size_bytes": 48544,
+    "status": "已登记"
+  },
+  {
+    "file": "assets/img/gallery/au-14_real.jpg",
+    "record_origin": "image_sources.json",
+    "source_url": "https://globallocksummary.pages.dev/sources",
+    "license": "未核实",
+    "kind": "工程示意/实测图",
+    "size_bytes": 17886,
+    "status": "已登记"
+  },
+  {
+    "file": "assets/img/gallery/au-15_real.jpg",
+    "record_origin": "image_sources.json",
+    "source_url": "https://globallocksummary.pages.dev/sources",
+    "license": "未核实",
+    "kind": "工程示意/实测图",
+    "size_bytes": 37638,
+    "status": "已登记"
+  },
+  {
+    "file": "assets/img/gallery/au-16_real.jpg",
+    "record_origin": "image_sources.json",
+    "source_url": "https://globallocksummary.pages.dev/sources",
+    "license": "未核实",
+    "kind": "工程示意/实测图",
+    "size_bytes": 13206,
+    "status": "已登记"
+  },
+  {
+    "file": "assets/img/gallery/au-17_real.png",
+    "record_origin": "image_sources.json",
+    "source_url": "https://globallocksummary.pages.dev/sources",
+    "license": "未核实",
+    "kind": "工程示意/实测图",
+    "size_bytes": 884013,
+    "status": "已登记"
+  },
+  {
+    "file": "assets/img/gallery/au-18_real.png",
+    "record_origin": "image_sources.json",
+    "source_url": "https://globallocksummary.pages.dev/sources",
+    "license": "未核实",
+    "kind": "工程示意/实测图",
+    "size_bytes": 1150259,
+    "status": "已登记"
+  },
+  {
+    "file": "assets/img/gallery/eu-19_real.jpg",
+    "record_origin": "image_sources.json",
+    "source_url": "https://globallocksummary.pages.dev/sources",
+    "license": "未核实",
+    "kind": "工程示意/实测图",
+    "size_bytes": 117964,
+    "status": "已登记"
+  },
+  {
+    "file": "assets/img/gallery/eu-20_real.jpg",
+    "record_origin": "image_sources.json",
+    "source_url": "https://globallocksummary.pages.dev/sources",
+    "license": "未核实",
+    "kind": "工程示意/实测图",
+    "size_bytes": 172166,
+    "status": "已登记"
+  },
+  {
+    "file": "assets/img/gallery/eu-21_real.jpg",
+    "record_origin": "image_sources.json",
+    "source_url": "https://globallocksummary.pages.dev/sources",
+    "license": "未核实",
+    "kind": "工程示意/实测图",
+    "size_bytes": 175909,
+    "status": "已登记"
+  },
+  {
+    "file": "assets/img/gallery/eu-22_real.jpg",
+    "record_origin": "image_sources.json",
+    "source_url": "https://globallocksummary.pages.dev/sources",
+    "license": "未核实",
+    "kind": "工程示意/实测图",
+    "size_bytes": 14236,
+    "status": "已登记"
+  },
+  {
+    "file": "assets/img/gallery/eu-23_real.webp",
+    "record_origin": "image_sources.json",
+    "source_url": "https://globallocksummary.pages.dev/sources",
+    "license": "未核实",
+    "kind": "工程示意/实测图",
+    "size_bytes": 55372,
+    "status": "已登记"
+  },
+  {
+    "file": "assets/img/gallery/eu-24_real.webp",
+    "record_origin": "image_sources.json",
+    "source_url": "https://globallocksummary.pages.dev/sources",
+    "license": "未核实",
+    "kind": "工程示意/实测图",
+    "size_bytes": 14118,
+    "status": "已登记"
+  },
+  {
+    "file": "assets/img/gallery/eu-25_real.png",
+    "record_origin": "image_sources.json",
+    "source_url": "https://globallocksummary.pages.dev/sources",
+    "license": "未核实",
+    "kind": "工程示意/实测图",
+    "size_bytes": 25011,
+    "status": "已登记"
+  },
+  {
+    "file": "assets/img/gallery/eu-26_real.webp",
+    "record_origin": "image_sources.json",
+    "source_url": "https://globallocksummary.pages.dev/sources",
+    "license": "未核实",
+    "kind": "工程示意/实测图",
+    "size_bytes": 39596,
+    "status": "已登记"
+  },
+  {
+    "file": "assets/img/gallery/eu-cisa-rim_real.jpg",
+    "record_origin": "image_sources.json",
+    "source_url": "https://globallocksummary.pages.dev/sources",
+    "license": "未核实",
+    "kind": "工程示意/实测图",
+    "size_bytes": 25786,
+    "status": "已登记"
+  },
+  {
+    "file": "assets/img/gallery/eu-kfv-multipoint_real.jpg",
+    "record_origin": "image_sources.json",
+    "source_url": "https://globallocksummary.pages.dev/sources",
+    "license": "未核实",
+    "kind": "工程示意/实测图",
+    "size_bytes": 17639,
+    "status": "已登记"
+  },
+  {
+    "file": "assets/img/gallery/jp-goal-lx-real.jpg",
+    "record_origin": "image_sources.json",
+    "source_url": "https://globallocksummary.pages.dev/sources",
+    "license": "未核实",
+    "kind": "工程示意/实测图",
+    "size_bytes": 34281,
+    "status": "已登记"
+  },
+  {
+    "file": "assets/img/gallery/latam-rolete-pivotante_real.webp",
+    "record_origin": "image_sources.json",
+    "source_url": "https://globallocksummary.pages.dev/sources",
+    "license": "未核实",
+    "kind": "工程示意/实测图",
+    "size_bytes": 10626,
+    "status": "已登记"
+  },
+  {
+    "file": "assets/img/gallery/latam-stam-tetra_real.png",
+    "record_origin": "image_sources.json",
+    "source_url": "https://globallocksummary.pages.dev/sources",
+    "license": "未核实",
+    "kind": "工程示意/实测图",
+    "size_bytes": 108311,
+    "status": "已登记"
+  },
+  {
+    "file": "assets/img/gallery/sg-01_real.jpg",
+    "record_origin": "image_sources.json",
+    "source_url": "https://globallocksummary.pages.dev/sources",
+    "license": "未核实",
+    "kind": "工程示意/实测图",
+    "size_bytes": 5229,
+    "status": "已登记"
+  },
+  {
+    "file": "assets/img/gallery/sg-02_real.png",
+    "record_origin": "image_sources.json",
+    "source_url": "https://globallocksummary.pages.dev/sources",
+    "license": "未核实",
+    "kind": "工程示意/实测图",
+    "size_bytes": 313587,
+    "status": "已登记"
+  },
+  {
+    "file": "assets/img/gallery/sg-03_real.png",
+    "record_origin": "image_sources.json",
+    "source_url": "https://globallocksummary.pages.dev/sources",
+    "license": "未核实",
+    "kind": "工程示意/实测图",
+    "size_bytes": 112184,
+    "status": "已登记"
+  },
+  {
+    "file": "assets/img/gallery/sg-04_real.webp",
+    "record_origin": "image_sources.json",
+    "source_url": "https://globallocksummary.pages.dev/sources",
+    "license": "未核实",
+    "kind": "工程示意/实测图",
+    "size_bytes": 31976,
+    "status": "已登记"
+  },
+  {
+    "file": "assets/img/gallery/sg-05_real.webp",
+    "record_origin": "image_sources.json",
+    "source_url": "https://globallocksummary.pages.dev/sources",
+    "license": "未核实",
+    "kind": "工程示意/实测图",
+    "size_bytes": 11384,
+    "status": "已登记"
+  },
+  {
+    "file": "assets/img/gallery/sg-06_real.jpg",
+    "record_origin": "image_sources.json",
+    "source_url": "https://globallocksummary.pages.dev/sources",
+    "license": "未核实",
+    "kind": "工程示意/实测图",
+    "size_bytes": 20556,
+    "status": "已登记"
+  },
+  {
+    "file": "assets/img/gallery/sg-07_real.png",
+    "record_origin": "image_sources.json",
+    "source_url": "https://globallocksummary.pages.dev/sources",
+    "license": "未核实",
+    "kind": "工程示意/实测图",
+    "size_bytes": 568070,
+    "status": "已登记"
+  },
+  {
+    "file": "assets/img/gallery/sg-08_real.jpg",
+    "record_origin": "image_sources.json",
+    "source_url": "https://globallocksummary.pages.dev/sources",
+    "license": "未核实",
+    "kind": "工程示意/实测图",
+    "size_bytes": 29243,
+    "status": "已登记"
+  },
+  {
+    "file": "assets/img/gallery/sg-09_real.webp",
+    "record_origin": "image_sources.json",
+    "source_url": "https://globallocksummary.pages.dev/sources",
+    "license": "未核实",
+    "kind": "工程示意/实测图",
+    "size_bytes": 20136,
+    "status": "已登记"
+  },
+  {
+    "file": "assets/img/gallery/sg-10_real.jpg",
+    "record_origin": "image_sources.json",
+    "source_url": "https://globallocksummary.pages.dev/sources",
+    "license": "未核实",
+    "kind": "工程示意/实测图",
+    "size_bytes": 28659,
+    "status": "已登记"
+  },
+  {
+    "file": "assets/img/gallery/us-27_real.jpg",
+    "record_origin": "image_sources.json",
+    "source_url": "https://globallocksummary.pages.dev/sources",
+    "license": "未核实",
+    "kind": "工程示意/实测图",
+    "size_bytes": 56428,
+    "status": "已登记"
+  },
+  {
+    "file": "assets/img/gallery/us-28_real.webp",
+    "record_origin": "image_sources.json",
+    "source_url": "https://globallocksummary.pages.dev/sources",
+    "license": "未核实",
+    "kind": "工程示意/实测图",
+    "size_bytes": 108748,
+    "status": "已登记"
+  },
+  {
+    "file": "assets/img/gallery/us-29_real.jpg",
+    "record_origin": "image_sources.json",
+    "source_url": "https://globallocksummary.pages.dev/sources",
+    "license": "未核实",
+    "kind": "工程示意/实测图",
+    "size_bytes": 51457,
+    "status": "已登记"
+  },
+  {
+    "file": "assets/img/gallery/us-30_real.jpg",
+    "record_origin": "image_sources.json",
+    "source_url": "https://globallocksummary.pages.dev/sources",
+    "license": "未核实",
+    "kind": "工程示意/实测图",
+    "size_bytes": 5901,
+    "status": "已登记"
+  },
+  {
+    "file": "assets/img/gallery/us-interconnected_real.jpg",
+    "record_origin": "image_sources.json",
+    "source_url": "https://globallocksummary.pages.dev/sources",
+    "license": "未核实",
+    "kind": "工程示意/实测图",
+    "size_bytes": 45665,
+    "status": "已登记"
+  },
+  {
+    "file": "assets/img/gallery/us-schlage-l9000_real.jpg",
+    "record_origin": "image_sources.json",
+    "source_url": "https://globallocksummary.pages.dev/sources",
+    "license": "未核实",
+    "kind": "工程示意/实测图",
+    "size_bytes": 24841,
+    "status": "已登记"
+  },
+  {
+    "file": "assets/img/hero/hero-anz-lockwood001.jpg",
+    "record_origin": "image_sources.json",
+    "source_url": "https://globallocksummary.pages.dev/sources",
+    "license": "未核实",
+    "kind": "工程示意/实测图",
+    "size_bytes": 51247,
+    "status": "已登记"
+  },
+  {
+    "file": "assets/img/hero/hero-sea-hdb.jpg",
+    "record_origin": "image_sources.json",
+    "source_url": "https://globallocksummary.pages.dev/sources",
+    "license": "未核实",
+    "kind": "工程示意/实测图",
+    "size_bytes": 193116,
+    "status": "已登记"
+  },
+  {
+    "file": "assets/img/hero/hero-europe-eurocylinder.jpg",
+    "record_origin": "image_sources.json",
+    "source_url": "https://globallocksummary.pages.dev/sources",
+    "license": "未核实",
+    "kind": "工程示意/实测图",
+    "size_bytes": 17547,
+    "status": "已登记"
+  },
+  {
+    "file": "assets/img/hero/hero-jp-miwa-door.jpg",
+    "record_origin": "image_sources.json",
+    "source_url": "https://globallocksummary.pages.dev/sources",
+    "license": "未核实",
+    "kind": "工程示意/实测图",
+    "size_bytes": 186784,
+    "status": "已登记"
+  },
+  {
+    "file": "assets/img/hero/hero-latam-abnt.webp",
+    "record_origin": "image_sources.json",
+    "source_url": "https://globallocksummary.pages.dev/sources",
+    "license": "未核实",
+    "kind": "工程示意/实测图",
+    "size_bytes": 22228,
+    "status": "已登记"
+  },
+  {
+    "file": "assets/img/hero/hero-na-deadbolt.jpg",
+    "record_origin": "image_sources.json",
+    "source_url": "https://globallocksummary.pages.dev/sources",
+    "license": "未核实",
+    "kind": "工程示意/实测图",
+    "size_bytes": 9149,
+    "status": "已登记"
+  },
+  {
+    "file": "assets/img/hero/hero-na-deadbolt.png",
+    "record_origin": "image_sources.json",
+    "source_url": "https://globallocksummary.pages.dev/sources",
+    "license": "未核实",
+    "kind": "工程示意/实测图",
+    "size_bytes": 523654,
+    "status": "已登记"
+  },
+  {
+    "file": "assets/img/hero/hero-sea-hdb.webp",
+    "record_origin": "image_sources.json",
+    "source_url": "https://globallocksummary.pages.dev/sources",
+    "license": "未核实",
+    "kind": "工程示意/实测图",
+    "size_bytes": 130182,
+    "status": "已登记"
+  },
+  {
+    "file": "assets/img/indigenous/au-lockwood-001.jpg",
+    "record_origin": "image_sources.json",
+    "source_url": "https://globallocksummary.pages.dev/sources",
+    "license": "未核实",
+    "kind": "工程示意/实测图",
+    "size_bytes": 19969,
+    "status": "已登记"
+  },
+  {
+    "file": "assets/img/indigenous/de-dornmass-pz.png",
+    "record_origin": "image_sources.json",
+    "source_url": "https://globallocksummary.pages.dev/sources",
+    "license": "未核实",
+    "kind": "工程示意/实测图",
+    "size_bytes": 148224,
+    "status": "已登记"
+  },
+  {
+    "file": "assets/img/indigenous/de-gefahrenfunktion.jpg",
+    "record_origin": "image_sources.json",
+    "source_url": "https://globallocksummary.pages.dev/sources",
+    "license": "未核实",
+    "kind": "工程示意/实测图",
+    "size_bytes": 21280,
+    "status": "已登记"
+  },
+  {
+    "file": "assets/img/indigenous/de-stulp.jpg",
+    "record_origin": "image_sources.json",
+    "source_url": "https://globallocksummary.pages.dev/sources",
+    "license": "未核实",
+    "kind": "工程示意/实测图",
+    "size_bytes": 34198,
+    "status": "已登记"
+  },
+  {
+    "file": "assets/img/indigenous/fr-en-applique.jpg",
+    "record_origin": "image_sources.json",
+    "source_url": "https://globallocksummary.pages.dev/sources",
+    "license": "未核实",
+    "kind": "工程示意/实测图",
+    "size_bytes": 7030,
+    "status": "已登记"
+  },
+  {
+    "file": "assets/img/indigenous/fr-entraxe-70.png",
+    "record_origin": "image_sources.json",
+    "source_url": "https://globallocksummary.pages.dev/sources",
+    "license": "未核实",
+    "kind": "工程示意/实测图",
+    "size_bytes": 48357,
+    "status": "已登记"
+  },
+  {
+    "file": "assets/img/indigenous/gcc-saso-mortise.jpg",
+    "record_origin": "image_sources.json",
+    "source_url": "https://globallocksummary.pages.dev/sources",
+    "license": "未核实",
+    "kind": "工程示意/实测图",
+    "size_bytes": 12161,
+    "status": "已登记"
+  },
+  {
+    "file": "assets/img/indigenous/in-godrej-rim.jpg",
+    "record_origin": "image_sources.json",
+    "source_url": "https://globallocksummary.pages.dev/sources",
+    "license": "未核实",
+    "kind": "工程示意/实测图",
+    "size_bytes": 64436,
+    "status": "已登记"
+  },
+  {
+    "file": "assets/img/indigenous/jp-miwa-13la.jpg",
+    "record_origin": "image_sources.json",
+    "source_url": "https://globallocksummary.pages.dev/sources",
+    "license": "未核实",
+    "kind": "工程示意/实测图",
+    "size_bytes": 84600,
+    "status": "已登记"
+  },
+  {
+    "file": "assets/img/indigenous/jp-thumbturn.jpg",
+    "record_origin": "image_sources.json",
+    "source_url": "https://globallocksummary.pages.dev/sources",
+    "license": "未核实",
+    "kind": "工程示意/实测图",
+    "size_bytes": 41028,
+    "status": "已登记"
+  },
+  {
+    "file": "assets/img/indigenous/latam-entrada-40.jpg",
+    "record_origin": "image_sources.json",
+    "source_url": "https://globallocksummary.pages.dev/sources",
+    "license": "未核实",
+    "kind": "工程示意/实测图",
+    "size_bytes": 151591,
+    "status": "已登记"
+  },
+  {
+    "file": "assets/img/indigenous/uk-nightlatch.jpg",
+    "record_origin": "image_sources.json",
+    "source_url": "https://globallocksummary.pages.dev/sources",
+    "license": "未核实",
+    "kind": "工程示意/实测图",
+    "size_bytes": 7809,
+    "status": "已登记"
+  },
+  {
+    "file": "assets/img/patent/august-tailpiece-patent-schematic.jpg",
+    "record_origin": "image_sources.json",
+    "source_url": "https://globallocksummary.pages.dev/sources",
+    "license": "未核实",
+    "kind": "工程示意/实测图",
+    "size_bytes": 42658,
+    "status": "已登记"
+  },
+  {
+    "file": "assets/img/patent/nuki-plate-patent-schematic.webp",
+    "record_origin": "image_sources.json",
+    "source_url": "https://globallocksummary.pages.dev/sources",
+    "license": "未核实",
+    "kind": "工程示意/实测图",
+    "size_bytes": 935896,
+    "status": "已登记"
+  },
+  {
+    "file": "assets/img/patent/patent-clamping-comparison.svg",
+    "record_origin": "internal_svg",
+    "source_url": "本站自研工程矢量图",
+    "license": "CC BY 4.0 (本站自有矢量图)",
+    "kind": "自绘/示意",
+    "size_bytes": 3284,
+    "status": "已登记"
+  },
+  {
+    "file": "assets/img/patent/patent-oldham-coupling-comparison.svg",
+    "record_origin": "internal_svg",
+    "source_url": "本站自研工程矢量图",
+    "license": "CC BY 4.0 (本站自有矢量图)",
+    "kind": "自绘/示意",
+    "size_bytes": 2505,
+    "status": "已登记"
+  },
+  {
+    "file": "assets/img/pitfalls/euro-lockout-clutch.jpg",
+    "record_origin": "image_sources.json",
+    "source_url": "https://globallocksummary.pages.dev/sources",
+    "license": "未核实",
+    "kind": "工程示意/实测图",
+    "size_bytes": 17547,
+    "status": "已登记"
+  },
+  {
+    "file": "assets/img/pitfalls/gcc-thermal-expansion-jam.jpg",
+    "record_origin": "image_sources.json",
+    "source_url": "https://globallocksummary.pages.dev/sources",
+    "license": "未核实",
+    "kind": "工程示意/实测图",
+    "size_bytes": 81320,
+    "status": "已登记"
+  },
+  {
+    "file": "assets/img/pitfalls/latam-hollow-door-crush.jpg",
+    "record_origin": "image_sources.json",
+    "source_url": "https://globallocksummary.pages.dev/sources",
+    "license": "未核实",
+    "kind": "工程示意/实测图",
+    "size_bytes": 7303,
+    "status": "已登记"
+  },
+  {
+    "file": "assets/img/pitfalls/latch-rub-sagging-gap.jpg",
+    "record_origin": "image_sources.json",
+    "source_url": "https://globallocksummary.pages.dev/sources",
+    "license": "未核实",
+    "kind": "工程示意/实测图",
+    "size_bytes": 8427,
+    "status": "已登记"
+  },
+  {
+    "file": "assets/img/pitfalls/mortise-pocket-chisel-fail.jpg",
+    "record_origin": "image_sources.json",
+    "source_url": "https://globallocksummary.pages.dev/sources",
+    "license": "未核实",
+    "kind": "工程示意/实测图",
+    "size_bytes": 69514,
+    "status": "已登记"
+  },
+  {
+    "file": "assets/img/pitfalls/singapore-gate-clash.jpg",
+    "record_origin": "image_sources.json",
+    "source_url": "https://globallocksummary.pages.dev/sources",
+    "license": "未核实",
+    "kind": "工程示意/实测图",
+    "size_bytes": 193116,
+    "status": "已登记"
+  },
+  {
+    "file": "assets/img/pitfalls/strike-plate-offset-binding.jpg",
+    "record_origin": "image_sources.json",
+    "source_url": "https://globallocksummary.pages.dev/sources",
+    "license": "未核实",
+    "kind": "工程示意/实测图",
+    "size_bytes": 171865,
+    "status": "已登记"
+  },
+  {
+    "file": "assets/img/pitfalls/tailpiece-eccentric-skew.jpg",
+    "record_origin": "image_sources.json",
+    "source_url": "https://globallocksummary.pages.dev/sources",
+    "license": "未核实",
+    "kind": "工程示意/实测图",
+    "size_bytes": 42658,
+    "status": "已登记"
+  },
+  {
+    "file": "assets/img/screenshots/euro-overview-desktop.png",
+    "record_origin": "image_sources.json",
+    "source_url": "https://globallocksummary.pages.dev/sources",
+    "license": "未核实",
+    "kind": "工程示意/实测图",
+    "size_bytes": 57649,
+    "status": "已登记"
+  },
+  {
+    "file": "assets/img/screenshots/euro-overview-mobile.png",
+    "record_origin": "image_sources.json",
+    "source_url": "https://globallocksummary.pages.dev/sources",
+    "license": "未核实",
+    "kind": "工程示意/实测图",
+    "size_bytes": 35838,
+    "status": "已登记"
+  },
+  {
+    "file": "assets/img/tier2_product/din-18251-case.jpg",
+    "record_origin": "image_sources.json",
+    "source_url": "https://globallocksummary.pages.dev/sources",
+    "license": "未核实",
+    "kind": "工程示意/实测图",
+    "size_bytes": 16831,
+    "status": "已登记"
+  },
+  {
+    "file": "assets/img/tier2_product/us-deadbolt-latch.jpg",
+    "record_origin": "image_sources.json",
+    "source_url": "https://globallocksummary.pages.dev/sources",
+    "license": "未核实",
+    "kind": "工程示意/实测图",
+    "size_bytes": 40127,
+    "status": "已登记"
+  },
+  {
+    "file": "assets/img/tier3_install/deadbolt-jig-drill.jpg",
+    "record_origin": "image_sources.json",
+    "source_url": "https://globallocksummary.pages.dev/sources",
+    "license": "未核实",
+    "kind": "工程示意/实测图",
+    "size_bytes": 79770,
+    "status": "已登记"
+  },
+  {
+    "file": "assets/img/tier3_install/deadbolt-tailpiece-pullout.jpg",
+    "record_origin": "image_sources.json",
+    "source_url": "https://globallocksummary.pages.dev/sources",
+    "license": "未核实",
+    "kind": "工程示意/实测图",
+    "size_bytes": 42658,
+    "status": "已登记"
+  },
+  {
+    "file": "assets/img/tier3_install/lockwood001-casing-install.jpg",
+    "record_origin": "image_sources.json",
+    "source_url": "https://globallocksummary.pages.dev/sources",
+    "license": "未核实",
+    "kind": "工程示意/实测图",
+    "size_bytes": 60228,
+    "status": "已登记"
+  },
+  {
+    "file": "assets/img/tier3_install/mortise-internal-linkage.jpg",
+    "record_origin": "image_sources.json",
+    "source_url": "https://globallocksummary.pages.dev/sources",
+    "license": "未核实",
+    "kind": "工程示意/实测图",
+    "size_bytes": 37312,
+    "status": "已登记"
+  },
+  {
+    "file": "assets/img/tier3_install/mortise-pocket-chisel.jpg",
+    "record_origin": "image_sources.json",
+    "source_url": "https://globallocksummary.pages.dev/sources",
+    "license": "未核实",
+    "kind": "工程示意/实测图",
+    "size_bytes": 69514,
+    "status": "已登记"
+  },
+  {
+    "file": "assets/img/tools/adapter-7to8mm.png",
+    "record_origin": "image_sources.json",
+    "source_url": "https://globallocksummary.pages.dev/sources",
+    "license": "未核实",
+    "kind": "工程示意/实测图",
+    "size_bytes": 175484,
+    "status": "已登记"
+  },
+  {
+    "file": "assets/img/tools/gap-clearance.jpg",
+    "record_origin": "image_sources.json",
+    "source_url": "https://globallocksummary.pages.dev/sources",
+    "license": "未核实",
+    "kind": "工程示意/实测图",
+    "size_bytes": 46504,
+    "status": "已登记"
+  },
+  {
+    "file": "assets/img/tools/bestseller-deadbolt.jpg",
+    "record_origin": "image_sources.json",
+    "source_url": "https://globallocksummary.pages.dev/sources",
+    "license": "未核实",
+    "kind": "工程示意/实测图",
+    "size_bytes": 95747,
+    "status": "已登记"
+  },
+  {
+    "file": "assets/img/tools/template-miwa-la.jpg",
+    "record_origin": "image_sources.json",
+    "source_url": "https://globallocksummary.pages.dev/sources",
+    "license": "未核实",
+    "kind": "工程示意/实测图",
+    "size_bytes": 312008,
+    "status": "已登记"
+  },
+  {
+    "file": "assets/img/tools/template-schlage-b60.png",
+    "record_origin": "image_sources.json",
+    "source_url": "https://globallocksummary.pages.dev/sources",
+    "license": "未核实",
+    "kind": "工程示意/实测图",
+    "size_bytes": 10706,
+    "status": "已登记"
+  },
+  {
+    "file": "assets/img/ui/no-photo.svg",
+    "record_origin": "image_sources.json",
+    "source_url": "https://www.bunnings.com.au",
+    "license": "未核实",
+    "kind": "实拍",
+    "size_bytes": 823,
+    "status": "已登记"
+  },
+  {
+    "file": "assets/competitors/photos/august-wifi-exploded.svg",
+    "record_origin": "internal_svg",
+    "source_url": "本站自研工程矢量图",
+    "license": "CC BY 4.0 (本站自有矢量图)",
+    "kind": "自绘/示意",
+    "size_bytes": 3023,
+    "status": "已登记"
+  },
+  {
+    "file": "assets/competitors/photos/level-bolt-exploded.svg",
+    "record_origin": "internal_svg",
+    "source_url": "本站自研工程矢量图",
+    "license": "CC BY 4.0 (本站自有矢量图)",
+    "kind": "自绘/示意",
+    "size_bytes": 3025,
+    "status": "已登记"
+  },
+  {
+    "file": "assets/competitors/photos/loqed-touch-exploded.svg",
+    "record_origin": "internal_svg",
+    "source_url": "本站自研工程矢量图",
+    "license": "CC BY 4.0 (本站自有矢量图)",
+    "kind": "自绘/示意",
+    "size_bytes": 3032,
+    "status": "已登记"
+  },
+  {
+    "file": "assets/competitors/photos/nuki-3-exploded.svg",
+    "record_origin": "internal_svg",
+    "source_url": "本站自研工程矢量图",
+    "license": "CC BY 4.0 (本站自有矢量图)",
+    "kind": "自绘/示意",
+    "size_bytes": 3017,
+    "status": "已登记"
+  },
+  {
+    "file": "assets/competitors/photos/switchbot-lock-pro-exploded.svg",
+    "record_origin": "internal_svg",
+    "source_url": "本站自研工程矢量图",
+    "license": "CC BY 4.0 (本站自有矢量图)",
+    "kind": "自绘/示意",
+    "size_bytes": 3030,
+    "status": "已登记"
+  },
+  {
+    "file": "assets/competitors/photos/tedee-pro-exploded.svg",
+    "record_origin": "internal_svg",
+    "source_url": "本站自研工程矢量图",
+    "license": "CC BY 4.0 (本站自有矢量图)",
+    "kind": "自绘/示意",
+    "size_bytes": 3024,
+    "status": "已登记"
+  },
+  {
+    "file": "assets/competitors/photos/nuki-smart-lock-ultra-front.webp",
+    "record_origin": "image_sources.json",
+    "source_url": "https://nuki.io/en/products/smart-lock-ultra",
+    "license": "未核实",
+    "kind": "官方图",
+    "size_bytes": 661622,
+    "status": "已登记"
+  },
+  {
+    "file": "assets/competitors/photos/switchbot-lock-pro-front.jpg",
+    "record_origin": "image_sources.json",
+    "source_url": "https://us.switch-bot.com/products/switchbot-lock-pro",
+    "license": "未核实",
+    "kind": "官方图",
+    "size_bytes": 554061,
+    "status": "已登记"
+  },
+  {
+    "file": "assets/competitors/photos/yale-linus-l2-front.jpg",
+    "record_origin": "image_sources.json",
+    "source_url": "https://www.amazon.co.uk/Yale-Keyless-Installation-Real-time-Compatible/dp/B0DC6SKZ72",
+    "license": "未核实",
+    "kind": "经销商图",
+    "size_bytes": 68430,
+    "status": "已登记"
+  },
+  {
+    "file": "assets/competitors/photos/tedee-pro-front.jpg",
+    "record_origin": "image_sources.json",
+    "source_url": "https://www.orbitadigital.com/en/access-controls/locks/cerraduras-electricas/52330-tedee-tedee-pro-silver-tedee-pro-smart-lock-for-keyless-door-access-silver-colour.html",
+    "license": "未核实",
+    "kind": "经销商图",
+    "size_bytes": 15506,
+    "status": "已登记"
+  },
+  {
+    "file": "assets/competitors/photos/august-wifi-front.webp",
+    "record_origin": "image_sources.json",
+    "source_url": "https://www.newegg.com/august-home-aug-sl05-m01-s01-wifi/p/N82E16881494001",
+    "license": "未核实",
+    "kind": "经销商图",
+    "size_bytes": 16348,
+    "status": "已登记"
+  },
+  {
+    "file": "assets/competitors/photos/tedee-go2-front.png",
+    "record_origin": "image_sources.json",
+    "source_url": "https://tedee.me/products/tedee-go",
+    "license": "未核实",
+    "kind": "官方图",
+    "size_bytes": 75418,
+    "status": "已登记"
+  },
+  {
+    "file": "assets/competitors/photos/danalock-v3-front.jpg",
+    "record_origin": "image_sources.json",
+    "source_url": "https://www.smarthomegadgets.shop/products/danalock-v3-smart-lock-bluetooth",
+    "license": "未核实",
+    "kind": "经销商图",
+    "size_bytes": 13546,
+    "status": "已登记"
+  },
+  {
+    "file": "assets/competitors/photos/level-bolt-front.jpg",
+    "record_origin": "image_sources.json",
+    "source_url": "https://www.amazon.com/Level-Bolt-Smart-Deadbolt-Lock/dp/B086VQ37W4",
+    "license": "未核实",
+    "kind": "经销商图",
+    "size_bytes": 15784,
+    "status": "已登记"
+  },
+  {
+    "file": "assets/competitors/photos/loqed-touch-front.jpg",
+    "record_origin": "image_sources.json",
+    "source_url": "https://loqed.com/en/product/loqed-touch-smart-lock-black-edition/",
+    "license": "未核实",
+    "kind": "官方图",
+    "size_bytes": 44855,
+    "status": "已登记"
+  }
+]
