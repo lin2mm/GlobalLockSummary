@@ -12,7 +12,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "404.html"
+    "relPath": "404.html",
+    "kind": "meta"
   },
   {
     "url": "/adapters",
@@ -27,7 +28,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "adapters.html"
+    "relPath": "adapters.html",
+    "kind": "step_page"
   },
   {
     "url": "/adjacent-products",
@@ -42,7 +44,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "adjacent-products.html"
+    "relPath": "adjacent-products.html",
+    "kind": "step_page"
   },
   {
     "url": "/bestseller-matrix",
@@ -57,7 +60,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "bestseller-matrix.html"
+    "relPath": "bestseller-matrix.html",
+    "kind": "step_page"
   },
   {
     "url": "/categories/af-sa",
@@ -72,7 +76,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "categories/af-sa.html"
+    "relPath": "categories/af-sa.html",
+    "kind": "library"
   },
   {
     "url": "/categories/europe5",
@@ -87,7 +92,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "categories/europe5.html"
+    "relPath": "categories/europe5.html",
+    "kind": "library"
   },
   {
     "url": "/categories/gcc",
@@ -102,7 +108,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "categories/gcc.html"
+    "relPath": "categories/gcc.html",
+    "kind": "library"
   },
   {
     "url": "/categories/jp-kr",
@@ -117,7 +124,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "categories/jp-kr.html"
+    "relPath": "categories/jp-kr.html",
+    "kind": "library"
   },
   {
     "url": "/categories/latam",
@@ -132,7 +140,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "categories/latam.html"
+    "relPath": "categories/latam.html",
+    "kind": "library"
   },
   {
     "url": "/categories/na",
@@ -147,7 +156,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "categories/na.html"
+    "relPath": "categories/na.html",
+    "kind": "library"
   },
   {
     "url": "/categories/sea",
@@ -162,7 +172,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "categories/sea.html"
+    "relPath": "categories/sea.html",
+    "kind": "library"
   },
   {
     "url": "/categories/uk-anz",
@@ -177,7 +188,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "categories/uk-anz.html"
+    "relPath": "categories/uk-anz.html",
+    "kind": "library"
   },
   {
     "url": "/competitor-reviews",
@@ -192,7 +204,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "competitor-reviews.html"
+    "relPath": "competitor-reviews.html",
+    "kind": "step_page"
   },
   {
     "url": "/competitors-august-wifi",
@@ -207,7 +220,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "competitors-august-wifi.html"
+    "relPath": "competitors-august-wifi.html",
+    "kind": "step_page"
   },
   {
     "url": "/competitors-brands",
@@ -222,7 +236,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "competitors-brands.html"
+    "relPath": "competitors-brands.html",
+    "kind": "step_page"
   },
   {
     "url": "/competitors-danalock-v3",
@@ -237,7 +252,8 @@
     "depth": "L2",
     "confidenceWorstTier": "二手参考",
     "pageType": "detail",
-    "relPath": "competitors-danalock-v3.html"
+    "relPath": "competitors-danalock-v3.html",
+    "kind": "step_page"
   },
   {
     "url": "/competitors-level-bolt",
@@ -252,7 +268,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "competitors-level-bolt.html"
+    "relPath": "competitors-level-bolt.html",
+    "kind": "step_page"
   },
   {
     "url": "/competitors-loqed-touch",
@@ -267,7 +284,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "competitors-loqed-touch.html"
+    "relPath": "competitors-loqed-touch.html",
+    "kind": "step_page"
   },
   {
     "url": "/competitors-nuki-3",
@@ -282,7 +300,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "competitors-nuki-3.html"
+    "relPath": "competitors-nuki-3.html",
+    "kind": "step_page"
   },
   {
     "url": "/competitors-nuki-4-pro",
@@ -297,7 +316,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "competitors-nuki-4-pro.html"
+    "relPath": "competitors-nuki-4-pro.html",
+    "kind": "step_page"
   },
   {
     "url": "/competitors-nuki-smart-lock-ultra",
@@ -312,7 +332,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "competitors-nuki-smart-lock-ultra.html"
+    "relPath": "competitors-nuki-smart-lock-ultra.html",
+    "kind": "step_page"
   },
   {
     "url": "/competitors-switchbot-lock-pro",
@@ -327,7 +348,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "competitors-switchbot-lock-pro.html"
+    "relPath": "competitors-switchbot-lock-pro.html",
+    "kind": "step_page"
   },
   {
     "url": "/competitors-tedee-go",
@@ -342,7 +364,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "competitors-tedee-go.html"
+    "relPath": "competitors-tedee-go.html",
+    "kind": "step_page"
   },
   {
     "url": "/competitors-tedee-go2",
@@ -357,7 +380,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "competitors-tedee-go2.html"
+    "relPath": "competitors-tedee-go2.html",
+    "kind": "step_page"
   },
   {
     "url": "/competitors-tedee-pro",
@@ -372,7 +396,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "competitors-tedee-pro.html"
+    "relPath": "competitors-tedee-pro.html",
+    "kind": "step_page"
   },
   {
     "url": "/competitors-timeline",
@@ -387,7 +412,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "competitors-timeline.html"
+    "relPath": "competitors-timeline.html",
+    "kind": "step_page"
   },
   {
     "url": "/competitors-yale-linus-l2",
@@ -402,7 +428,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "competitors-yale-linus-l2.html"
+    "relPath": "competitors-yale-linus-l2.html",
+    "kind": "step_page"
   },
   {
     "url": "/competitors",
@@ -417,7 +444,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "competitors.html"
+    "relPath": "competitors.html",
+    "kind": "step_page"
   },
   {
     "url": "/contribute",
@@ -432,7 +460,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "contribute.html"
+    "relPath": "contribute.html",
+    "kind": "step_page"
   },
   {
     "url": "/copyright-policy",
@@ -447,7 +476,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "copyright-policy.html"
+    "relPath": "copyright-policy.html",
+    "kind": "step_page"
   },
   {
     "url": "/data-hub",
@@ -462,7 +492,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "data-hub.html"
+    "relPath": "data-hub.html",
+    "kind": "meta"
   },
   {
     "url": "/data",
@@ -477,7 +508,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "data.html"
+    "relPath": "data.html",
+    "kind": "meta"
   },
   {
     "url": "/design-guide",
@@ -492,7 +524,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "design-guide.html"
+    "relPath": "design-guide.html",
+    "kind": "step_page"
   },
   {
     "url": "/devices/1control-dory",
@@ -507,7 +540,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "devices/1control-dory.html"
+    "relPath": "devices/1control-dory.html",
+    "kind": "library"
   },
   {
     "url": "/devices/aqara-u200",
@@ -522,7 +556,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "devices/aqara-u200.html"
+    "relPath": "devices/aqara-u200.html",
+    "kind": "library"
   },
   {
     "url": "/devices/asia-pushpull-digital",
@@ -537,7 +572,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "devices/asia-pushpull-digital.html"
+    "relPath": "devices/asia-pushpull-digital.html",
+    "kind": "library"
   },
   {
     "url": "/devices/august-smart-lock",
@@ -552,7 +588,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "devices/august-smart-lock.html"
+    "relPath": "devices/august-smart-lock.html",
+    "kind": "library"
   },
   {
     "url": "/devices/",
@@ -567,7 +604,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "index",
-    "relPath": "devices/index.html"
+    "relPath": "devices/index.html",
+    "kind": "library"
   },
   {
     "url": "/devices/nuki-smart-lock",
@@ -582,7 +620,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "devices/nuki-smart-lock.html"
+    "relPath": "devices/nuki-smart-lock.html",
+    "kind": "library"
   },
   {
     "url": "/devices/switchbot-lock-pro",
@@ -597,7 +636,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "devices/switchbot-lock-pro.html"
+    "relPath": "devices/switchbot-lock-pro.html",
+    "kind": "library"
   },
   {
     "url": "/devices/tedee-smart-lock",
@@ -612,7 +652,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "devices/tedee-smart-lock.html"
+    "relPath": "devices/tedee-smart-lock.html",
+    "kind": "library"
   },
   {
     "url": "/devices/yale-linus-l2",
@@ -627,7 +668,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "devices/yale-linus-l2.html"
+    "relPath": "devices/yale-linus-l2.html",
+    "kind": "library"
   },
   {
     "url": "/dimension-reference",
@@ -642,7 +684,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "dimension-reference.html"
+    "relPath": "dimension-reference.html",
+    "kind": "step_page"
   },
   {
     "url": "/doorframe-sensor-module",
@@ -657,7 +700,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "doorframe-sensor-module.html"
+    "relPath": "doorframe-sensor-module.html",
+    "kind": "step_page"
   },
   {
     "url": "/drilling-templates",
@@ -672,7 +716,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "drilling-templates.html"
+    "relPath": "drilling-templates.html",
+    "kind": "step_page"
   },
   {
     "url": "/drive-protection",
@@ -687,7 +732,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "drive-protection.html"
+    "relPath": "drive-protection.html",
+    "kind": "step_page"
   },
   {
     "url": "/en/adapters",
@@ -702,7 +748,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "en/adapters.html"
+    "relPath": "en/adapters.html",
+    "kind": "step_page"
   },
   {
     "url": "/en/adjacent-products",
@@ -717,7 +764,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "en/adjacent-products.html"
+    "relPath": "en/adjacent-products.html",
+    "kind": "step_page"
   },
   {
     "url": "/en/bestseller-matrix",
@@ -732,7 +780,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "en/bestseller-matrix.html"
+    "relPath": "en/bestseller-matrix.html",
+    "kind": "step_page"
   },
   {
     "url": "/en/categories/af-sa",
@@ -747,7 +796,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "en/categories/af-sa.html"
+    "relPath": "en/categories/af-sa.html",
+    "kind": "library"
   },
   {
     "url": "/en/categories/europe5",
@@ -762,7 +812,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "en/categories/europe5.html"
+    "relPath": "en/categories/europe5.html",
+    "kind": "library"
   },
   {
     "url": "/en/categories/gcc",
@@ -777,7 +828,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "en/categories/gcc.html"
+    "relPath": "en/categories/gcc.html",
+    "kind": "library"
   },
   {
     "url": "/en/categories/jp-kr",
@@ -792,7 +844,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "en/categories/jp-kr.html"
+    "relPath": "en/categories/jp-kr.html",
+    "kind": "library"
   },
   {
     "url": "/en/categories/latam",
@@ -807,7 +860,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "en/categories/latam.html"
+    "relPath": "en/categories/latam.html",
+    "kind": "library"
   },
   {
     "url": "/en/categories/na",
@@ -822,7 +876,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "en/categories/na.html"
+    "relPath": "en/categories/na.html",
+    "kind": "library"
   },
   {
     "url": "/en/categories/sea",
@@ -837,7 +892,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "en/categories/sea.html"
+    "relPath": "en/categories/sea.html",
+    "kind": "library"
   },
   {
     "url": "/en/categories/uk-anz",
@@ -852,7 +908,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "en/categories/uk-anz.html"
+    "relPath": "en/categories/uk-anz.html",
+    "kind": "library"
   },
   {
     "url": "/en/competitor-reviews",
@@ -867,7 +924,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "en/competitor-reviews.html"
+    "relPath": "en/competitor-reviews.html",
+    "kind": "step_page"
   },
   {
     "url": "/en/competitors-august-wifi",
@@ -882,7 +940,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "en/competitors-august-wifi.html"
+    "relPath": "en/competitors-august-wifi.html",
+    "kind": "step_page"
   },
   {
     "url": "/en/competitors-brands",
@@ -897,7 +956,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "en/competitors-brands.html"
+    "relPath": "en/competitors-brands.html",
+    "kind": "step_page"
   },
   {
     "url": "/en/competitors-danalock-v3",
@@ -912,7 +972,8 @@
     "depth": "L2",
     "confidenceWorstTier": "二手参考",
     "pageType": "detail",
-    "relPath": "en/competitors-danalock-v3.html"
+    "relPath": "en/competitors-danalock-v3.html",
+    "kind": "step_page"
   },
   {
     "url": "/en/competitors-level-bolt",
@@ -927,7 +988,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "en/competitors-level-bolt.html"
+    "relPath": "en/competitors-level-bolt.html",
+    "kind": "step_page"
   },
   {
     "url": "/en/competitors-loqed-touch",
@@ -942,7 +1004,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "en/competitors-loqed-touch.html"
+    "relPath": "en/competitors-loqed-touch.html",
+    "kind": "step_page"
   },
   {
     "url": "/en/competitors-nuki-3",
@@ -957,7 +1020,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "en/competitors-nuki-3.html"
+    "relPath": "en/competitors-nuki-3.html",
+    "kind": "step_page"
   },
   {
     "url": "/en/competitors-nuki-4-pro",
@@ -972,7 +1036,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "en/competitors-nuki-4-pro.html"
+    "relPath": "en/competitors-nuki-4-pro.html",
+    "kind": "step_page"
   },
   {
     "url": "/en/competitors-nuki-smart-lock-ultra",
@@ -987,7 +1052,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "en/competitors-nuki-smart-lock-ultra.html"
+    "relPath": "en/competitors-nuki-smart-lock-ultra.html",
+    "kind": "step_page"
   },
   {
     "url": "/en/competitors-switchbot-lock-pro",
@@ -1002,7 +1068,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "en/competitors-switchbot-lock-pro.html"
+    "relPath": "en/competitors-switchbot-lock-pro.html",
+    "kind": "step_page"
   },
   {
     "url": "/en/competitors-tedee-go",
@@ -1017,7 +1084,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "en/competitors-tedee-go.html"
+    "relPath": "en/competitors-tedee-go.html",
+    "kind": "step_page"
   },
   {
     "url": "/en/competitors-tedee-go2",
@@ -1032,7 +1100,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "en/competitors-tedee-go2.html"
+    "relPath": "en/competitors-tedee-go2.html",
+    "kind": "step_page"
   },
   {
     "url": "/en/competitors-tedee-pro",
@@ -1047,7 +1116,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "en/competitors-tedee-pro.html"
+    "relPath": "en/competitors-tedee-pro.html",
+    "kind": "step_page"
   },
   {
     "url": "/en/competitors-timeline",
@@ -1062,7 +1132,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "en/competitors-timeline.html"
+    "relPath": "en/competitors-timeline.html",
+    "kind": "step_page"
   },
   {
     "url": "/en/competitors-yale-linus-l2",
@@ -1077,7 +1148,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "en/competitors-yale-linus-l2.html"
+    "relPath": "en/competitors-yale-linus-l2.html",
+    "kind": "step_page"
   },
   {
     "url": "/en/competitors",
@@ -1092,7 +1164,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "en/competitors.html"
+    "relPath": "en/competitors.html",
+    "kind": "step_page"
   },
   {
     "url": "/en/contribute",
@@ -1107,7 +1180,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "en/contribute.html"
+    "relPath": "en/contribute.html",
+    "kind": "step_page"
   },
   {
     "url": "/en/copyright-policy",
@@ -1122,7 +1196,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "en/copyright-policy.html"
+    "relPath": "en/copyright-policy.html",
+    "kind": "step_page"
   },
   {
     "url": "/en/data-hub",
@@ -1137,7 +1212,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "en/data-hub.html"
+    "relPath": "en/data-hub.html",
+    "kind": "meta"
   },
   {
     "url": "/en/data",
@@ -1152,7 +1228,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "en/data.html"
+    "relPath": "en/data.html",
+    "kind": "meta"
   },
   {
     "url": "/en/design-guide",
@@ -1167,7 +1244,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "en/design-guide.html"
+    "relPath": "en/design-guide.html",
+    "kind": "step_page"
   },
   {
     "url": "/en/devices/1control-dory",
@@ -1182,7 +1260,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "en/devices/1control-dory.html"
+    "relPath": "en/devices/1control-dory.html",
+    "kind": "library"
   },
   {
     "url": "/en/devices/aqara-u200",
@@ -1197,7 +1276,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "en/devices/aqara-u200.html"
+    "relPath": "en/devices/aqara-u200.html",
+    "kind": "library"
   },
   {
     "url": "/en/devices/asia-pushpull-digital",
@@ -1212,7 +1292,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "en/devices/asia-pushpull-digital.html"
+    "relPath": "en/devices/asia-pushpull-digital.html",
+    "kind": "library"
   },
   {
     "url": "/en/devices/august-smart-lock",
@@ -1227,7 +1308,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "en/devices/august-smart-lock.html"
+    "relPath": "en/devices/august-smart-lock.html",
+    "kind": "library"
   },
   {
     "url": "/en/devices/",
@@ -1242,7 +1324,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "index",
-    "relPath": "en/devices/index.html"
+    "relPath": "en/devices/index.html",
+    "kind": "library"
   },
   {
     "url": "/en/devices/nuki-smart-lock",
@@ -1257,7 +1340,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "en/devices/nuki-smart-lock.html"
+    "relPath": "en/devices/nuki-smart-lock.html",
+    "kind": "library"
   },
   {
     "url": "/en/devices/switchbot-lock-pro",
@@ -1272,7 +1356,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "en/devices/switchbot-lock-pro.html"
+    "relPath": "en/devices/switchbot-lock-pro.html",
+    "kind": "library"
   },
   {
     "url": "/en/devices/tedee-smart-lock",
@@ -1287,7 +1372,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "en/devices/tedee-smart-lock.html"
+    "relPath": "en/devices/tedee-smart-lock.html",
+    "kind": "library"
   },
   {
     "url": "/en/devices/yale-linus-l2",
@@ -1302,7 +1388,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "en/devices/yale-linus-l2.html"
+    "relPath": "en/devices/yale-linus-l2.html",
+    "kind": "library"
   },
   {
     "url": "/en/dimension-reference",
@@ -1317,7 +1404,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "en/dimension-reference.html"
+    "relPath": "en/dimension-reference.html",
+    "kind": "step_page"
   },
   {
     "url": "/en/doorframe-sensor-module",
@@ -1332,7 +1420,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "en/doorframe-sensor-module.html"
+    "relPath": "en/doorframe-sensor-module.html",
+    "kind": "step_page"
   },
   {
     "url": "/en/drilling-templates",
@@ -1347,7 +1436,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "en/drilling-templates.html"
+    "relPath": "en/drilling-templates.html",
+    "kind": "step_page"
   },
   {
     "url": "/en/drive-protection",
@@ -1362,7 +1452,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "en/drive-protection.html"
+    "relPath": "en/drive-protection.html",
+    "kind": "step_page"
   },
   {
     "url": "/en/euro-locks-catalog",
@@ -1377,7 +1468,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "en/euro-locks-catalog.html"
+    "relPath": "en/euro-locks-catalog.html",
+    "kind": "step_page"
   },
   {
     "url": "/en/euro-locks-overview",
@@ -1392,7 +1484,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "en/euro-locks-overview.html"
+    "relPath": "en/euro-locks-overview.html",
+    "kind": "step_page"
   },
   {
     "url": "/en/extended-resources",
@@ -1407,7 +1500,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "en/extended-resources.html"
+    "relPath": "en/extended-resources.html",
+    "kind": "step_page"
   },
   {
     "url": "/en/field-issues",
@@ -1422,7 +1516,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "en/field-issues.html"
+    "relPath": "en/field-issues.html",
+    "kind": "step_page"
   },
   {
     "url": "/en/frame-module",
@@ -1437,7 +1532,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "en/frame-module.html"
+    "relPath": "en/frame-module.html",
+    "kind": "step_page"
   },
   {
     "url": "/en/glossary",
@@ -1452,7 +1548,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "en/glossary.html"
+    "relPath": "en/glossary.html",
+    "kind": "step_page"
   },
   {
     "url": "/en/identify",
@@ -1467,7 +1564,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "en/identify.html"
+    "relPath": "en/identify.html",
+    "kind": "step_page"
   },
   {
     "url": "/en/",
@@ -1482,7 +1580,8 @@
     "depth": "L1",
     "confidenceWorstTier": "官方资料",
     "pageType": "index",
-    "relPath": "en/index.html"
+    "relPath": "en/index.html",
+    "kind": "step_page"
   },
   {
     "url": "/en/indigenous-guides",
@@ -1497,7 +1596,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "en/indigenous-guides.html"
+    "relPath": "en/indigenous-guides.html",
+    "kind": "library"
   },
   {
     "url": "/en/install-gallery",
@@ -1512,7 +1612,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "en/install-gallery.html"
+    "relPath": "en/install-gallery.html",
+    "kind": "step_page"
   },
   {
     "url": "/en/japan-engravings",
@@ -1527,7 +1628,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "en/japan-engravings.html"
+    "relPath": "en/japan-engravings.html",
+    "kind": "step_page"
   },
   {
     "url": "/en/locks/au-deadlatch",
@@ -1542,7 +1644,8 @@
     "depth": "L3",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "en/locks/au-deadlatch.html"
+    "relPath": "en/locks/au-deadlatch.html",
+    "kind": "library"
   },
   {
     "url": "/en/locks/euro-cylinder-mortise",
@@ -1557,7 +1660,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "en/locks/euro-cylinder-mortise.html"
+    "relPath": "en/locks/euro-cylinder-mortise.html",
+    "kind": "library"
   },
   {
     "url": "/en/locks/in-mortise-rim",
@@ -1572,7 +1676,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "en/locks/in-mortise-rim.html"
+    "relPath": "en/locks/in-mortise-rim.html",
+    "kind": "library"
   },
   {
     "url": "/en/locks/",
@@ -1587,7 +1692,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "index",
-    "relPath": "en/locks/index.html"
+    "relPath": "en/locks/index.html",
+    "kind": "library"
   },
   {
     "url": "/en/locks/jp-miwa-case",
@@ -1602,7 +1708,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "en/locks/jp-miwa-case.html"
+    "relPath": "en/locks/jp-miwa-case.html",
+    "kind": "library"
   },
   {
     "url": "/en/locks/kr-pushpull-mortise",
@@ -1617,7 +1724,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "en/locks/kr-pushpull-mortise.html"
+    "relPath": "en/locks/kr-pushpull-mortise.html",
+    "kind": "library"
   },
   {
     "url": "/en/locks/multipoint-upvc",
@@ -1632,7 +1740,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "en/locks/multipoint-upvc.html"
+    "relPath": "en/locks/multipoint-upvc.html",
+    "kind": "library"
   },
   {
     "url": "/en/locks/nordic-oval-cylinder",
@@ -1647,7 +1756,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "en/locks/nordic-oval-cylinder.html"
+    "relPath": "en/locks/nordic-oval-cylinder.html",
+    "kind": "library"
   },
   {
     "url": "/en/locks/padlock-hasppad",
@@ -1662,7 +1772,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "en/locks/padlock-hasppad.html"
+    "relPath": "en/locks/padlock-hasppad.html",
+    "kind": "library"
   },
   {
     "url": "/en/locks/rim-nightlatch",
@@ -1677,7 +1788,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "en/locks/rim-nightlatch.html"
+    "relPath": "en/locks/rim-nightlatch.html",
+    "kind": "library"
   },
   {
     "url": "/en/locks/sg-hdb-mortise",
@@ -1692,7 +1804,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "en/locks/sg-hdb-mortise.html"
+    "relPath": "en/locks/sg-hdb-mortise.html",
+    "kind": "library"
   },
   {
     "url": "/en/locks/sg-metal-gate-lock",
@@ -1707,7 +1820,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "en/locks/sg-metal-gate-lock.html"
+    "relPath": "en/locks/sg-metal-gate-lock.html",
+    "kind": "library"
   },
   {
     "url": "/en/locks/swiss-round-cylinder",
@@ -1722,7 +1836,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "en/locks/swiss-round-cylinder.html"
+    "relPath": "en/locks/swiss-round-cylinder.html",
+    "kind": "library"
   },
   {
     "url": "/en/locks/table",
@@ -1737,7 +1852,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "en/locks/table.html"
+    "relPath": "en/locks/table.html",
+    "kind": "library"
   },
   {
     "url": "/en/locks/uk-5-lever-mortice",
@@ -1752,7 +1868,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "en/locks/uk-5-lever-mortice.html"
+    "relPath": "en/locks/uk-5-lever-mortice.html",
+    "kind": "library"
   },
   {
     "url": "/en/locks/uk-oval-cylinder",
@@ -1767,7 +1884,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "en/locks/uk-oval-cylinder.html"
+    "relPath": "en/locks/uk-oval-cylinder.html",
+    "kind": "library"
   },
   {
     "url": "/en/locks/us-bored-lever",
@@ -1782,7 +1900,8 @@
     "depth": "L3",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "en/locks/us-bored-lever.html"
+    "relPath": "en/locks/us-bored-lever.html",
+    "kind": "library"
   },
   {
     "url": "/en/locks/us-deadbolt",
@@ -1797,7 +1916,8 @@
     "depth": "L3",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "en/locks/us-deadbolt.html"
+    "relPath": "en/locks/us-deadbolt.html",
+    "kind": "library"
   },
   {
     "url": "/en/locks/us-mortise",
@@ -1812,7 +1932,8 @@
     "depth": "L3",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "en/locks/us-mortise.html"
+    "relPath": "en/locks/us-mortise.html",
+    "kind": "library"
   },
   {
     "url": "/en/market-signals",
@@ -1827,7 +1948,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "en/market-signals.html"
+    "relPath": "en/market-signals.html",
+    "kind": "step_page"
   },
   {
     "url": "/en/measure",
@@ -1842,7 +1964,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "en/measure.html"
+    "relPath": "en/measure.html",
+    "kind": "step_page"
   },
   {
     "url": "/en/multipoint-locks",
@@ -1857,7 +1980,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "en/multipoint-locks.html"
+    "relPath": "en/multipoint-locks.html",
+    "kind": "step_page"
   },
   {
     "url": "/en/open-items",
@@ -1872,7 +1996,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "en/open-items.html"
+    "relPath": "en/open-items.html",
+    "kind": "step_page"
   },
   {
     "url": "/en/patent-avoidance",
@@ -1887,7 +2012,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "en/patent-avoidance.html"
+    "relPath": "en/patent-avoidance.html",
+    "kind": "step_page"
   },
   {
     "url": "/en/photo",
@@ -1902,7 +2028,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "en/photo.html"
+    "relPath": "en/photo.html",
+    "kind": "step_page"
   },
   {
     "url": "/en/retrofit/full-lock-replacement",
@@ -1917,7 +2044,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "en/retrofit/full-lock-replacement.html"
+    "relPath": "en/retrofit/full-lock-replacement.html",
+    "kind": "step_page"
   },
   {
     "url": "/en/retrofit/gate-actuator",
@@ -1932,7 +2060,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "en/retrofit/gate-actuator.html"
+    "relPath": "en/retrofit/gate-actuator.html",
+    "kind": "step_page"
   },
   {
     "url": "/en/retrofit/",
@@ -1947,7 +2076,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "index",
-    "relPath": "en/retrofit/index.html"
+    "relPath": "en/retrofit/index.html",
+    "kind": "step_page"
   },
   {
     "url": "/en/retrofit/integrated-cylinder",
@@ -1962,7 +2092,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "en/retrofit/integrated-cylinder.html"
+    "relPath": "en/retrofit/integrated-cylinder.html",
+    "kind": "step_page"
   },
   {
     "url": "/en/retrofit/interior-handle-motor",
@@ -1977,7 +2108,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "en/retrofit/interior-handle-motor.html"
+    "relPath": "en/retrofit/interior-handle-motor.html",
+    "kind": "step_page"
   },
   {
     "url": "/en/retrofit/motor-on-thumbturn",
@@ -1992,7 +2124,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "en/retrofit/motor-on-thumbturn.html"
+    "relPath": "en/retrofit/motor-on-thumbturn.html",
+    "kind": "step_page"
   },
   {
     "url": "/en/retrofit/rim-lock-motor",
@@ -2007,7 +2140,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "en/retrofit/rim-lock-motor.html"
+    "relPath": "en/retrofit/rim-lock-motor.html",
+    "kind": "step_page"
   },
   {
     "url": "/en/retrofit/surface-deadbolt-motor",
@@ -2022,7 +2156,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "en/retrofit/surface-deadbolt-motor.html"
+    "relPath": "en/retrofit/surface-deadbolt-motor.html",
+    "kind": "step_page"
   },
   {
     "url": "/en/retrofit-",
@@ -2037,7 +2172,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "en/retrofit-index.html"
+    "relPath": "en/retrofit-index.html",
+    "kind": "step_page"
   },
   {
     "url": "/en/retrofit",
@@ -2052,7 +2188,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "en/retrofit.html"
+    "relPath": "en/retrofit.html",
+    "kind": "step_page"
   },
   {
     "url": "/en/search",
@@ -2067,7 +2204,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "en/search.html"
+    "relPath": "en/search.html",
+    "kind": "step_page"
   },
   {
     "url": "/en/sensor-architecture",
@@ -2082,7 +2220,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "en/sensor-architecture.html"
+    "relPath": "en/sensor-architecture.html",
+    "kind": "step_page"
   },
   {
     "url": "/en/site-map",
@@ -2097,7 +2236,8 @@
     "depth": "L1",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "en/site-map.html"
+    "relPath": "en/site-map.html",
+    "kind": "meta"
   },
   {
     "url": "/en/sources/src-as-4145-2",
@@ -2112,7 +2252,8 @@
     "depth": "L3",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "en/sources/src-as-4145-2.html"
+    "relPath": "en/sources/src-as-4145-2.html",
+    "kind": "library"
   },
   {
     "url": "/en/sources/src-assa-switch-contacts",
@@ -2127,7 +2268,8 @@
     "depth": "L3",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "en/sources/src-assa-switch-contacts.html"
+    "relPath": "en/sources/src-assa-switch-contacts.html",
+    "kind": "library"
   },
   {
     "url": "/en/sources/src-august-spec",
@@ -2142,7 +2284,8 @@
     "depth": "L3",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "en/sources/src-august-spec.html"
+    "relPath": "en/sources/src-august-spec.html",
+    "kind": "library"
   },
   {
     "url": "/en/sources/src-bs-3621",
@@ -2157,7 +2300,8 @@
     "depth": "L3",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "en/sources/src-bs-3621.html"
+    "relPath": "en/sources/src-bs-3621.html",
+    "kind": "library"
   },
   {
     "url": "/en/sources/src-current-estimate-formula",
@@ -2172,7 +2316,8 @@
     "depth": "L3",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "en/sources/src-current-estimate-formula.html"
+    "relPath": "en/sources/src-current-estimate-formula.html",
+    "kind": "library"
   },
   {
     "url": "/en/sources/src-din-18251",
@@ -2187,7 +2332,8 @@
     "depth": "L3",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "en/sources/src-din-18251.html"
+    "relPath": "en/sources/src-din-18251.html",
+    "kind": "library"
   },
   {
     "url": "/en/sources/src-din-18252",
@@ -2202,7 +2348,8 @@
     "depth": "L3",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "en/sources/src-din-18252.html"
+    "relPath": "en/sources/src-din-18252.html",
+    "kind": "library"
   },
   {
     "url": "/en/sources/src-en-12209",
@@ -2217,7 +2364,8 @@
     "depth": "L3",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "en/sources/src-en-12209.html"
+    "relPath": "en/sources/src-en-12209.html",
+    "kind": "library"
   },
   {
     "url": "/en/sources/src-en-1303",
@@ -2232,7 +2380,8 @@
     "depth": "L3",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "en/sources/src-en-1303.html"
+    "relPath": "en/sources/src-en-1303.html",
+    "kind": "library"
   },
   {
     "url": "/en/sources/src-en-179-1125",
@@ -2247,7 +2396,8 @@
     "depth": "L3",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "en/sources/src-en-179-1125.html"
+    "relPath": "en/sources/src-en-179-1125.html",
+    "kind": "library"
   },
   {
     "url": "/en/sources/src-era-catalog",
@@ -2262,7 +2412,8 @@
     "depth": "L3",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "en/sources/src-era-catalog.html"
+    "relPath": "en/sources/src-era-catalog.html",
+    "kind": "library"
   },
   {
     "url": "/en/sources/src-eu-battery-regulation",
@@ -2277,7 +2428,8 @@
     "depth": "L3",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "en/sources/src-eu-battery-regulation.html"
+    "relPath": "en/sources/src-eu-battery-regulation.html",
+    "kind": "library"
   },
   {
     "url": "/en/sources/src-eu-cra-regulation",
@@ -2292,7 +2444,8 @@
     "depth": "L3",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "en/sources/src-eu-cra-regulation.html"
+    "relPath": "en/sources/src-eu-cra-regulation.html",
+    "kind": "library"
   },
   {
     "url": "/en/sources/src-eu-red-cybersecurity",
@@ -2307,7 +2460,8 @@
     "depth": "L3",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "en/sources/src-eu-red-cybersecurity.html"
+    "relPath": "en/sources/src-eu-red-cybersecurity.html",
+    "kind": "library"
   },
   {
     "url": "/en/sources/src-field-measurement",
@@ -2322,7 +2476,8 @@
     "depth": "L3",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "en/sources/src-field-measurement.html"
+    "relPath": "en/sources/src-field-measurement.html",
+    "kind": "library"
   },
   {
     "url": "/en/sources/src-iec-62133-un383",
@@ -2337,7 +2492,8 @@
     "depth": "L3",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "en/sources/src-iec-62133-un383.html"
+    "relPath": "en/sources/src-iec-62133-un383.html",
+    "kind": "library"
   },
   {
     "url": "/en/sources/src-interlink-fsr400",
@@ -2352,7 +2508,8 @@
     "depth": "L3",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "en/sources/src-interlink-fsr400.html"
+    "relPath": "en/sources/src-interlink-fsr400.html",
+    "kind": "library"
   },
   {
     "url": "/en/sources/src-motor-blog-ref",
@@ -2367,7 +2524,8 @@
     "depth": "L3",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "en/sources/src-motor-blog-ref.html"
+    "relPath": "en/sources/src-motor-blog-ref.html",
+    "kind": "library"
   },
   {
     "url": "/en/sources/src-nuki-spec",
@@ -2382,7 +2540,8 @@
     "depth": "L3",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "en/sources/src-nuki-spec.html"
+    "relPath": "en/sources/src-nuki-spec.html",
+    "kind": "library"
   },
   {
     "url": "/en/sources/src-omron-d2hw",
@@ -2397,7 +2556,8 @@
     "depth": "L3",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "en/sources/src-omron-d2hw.html"
+    "relPath": "en/sources/src-omron-d2hw.html",
+    "kind": "library"
   },
   {
     "url": "/en/sources/src-pas-24",
@@ -2412,7 +2572,8 @@
     "depth": "L3",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "en/sources/src-pas-24.html"
+    "relPath": "en/sources/src-pas-24.html",
+    "kind": "library"
   },
   {
     "url": "/en/sources/src-ss-312",
@@ -2427,7 +2588,8 @@
     "depth": "L3",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "en/sources/src-ss-312.html"
+    "relPath": "en/sources/src-ss-312.html",
+    "kind": "library"
   },
   {
     "url": "/en/sources/src-tedee-2022-comparison",
@@ -2442,7 +2604,8 @@
     "depth": "L3",
     "confidenceWorstTier": "二手参考",
     "pageType": "detail",
-    "relPath": "en/sources/src-tedee-2022-comparison.html"
+    "relPath": "en/sources/src-tedee-2022-comparison.html",
+    "kind": "library"
   },
   {
     "url": "/en/sources/src-tedee-2022",
@@ -2457,7 +2620,8 @@
     "depth": "L3",
     "confidenceWorstTier": "二手参考",
     "pageType": "detail",
-    "relPath": "en/sources/src-tedee-2022.html"
+    "relPath": "en/sources/src-tedee-2022.html",
+    "kind": "library"
   },
   {
     "url": "/en/sources/src-tedee-spec",
@@ -2472,7 +2636,8 @@
     "depth": "L3",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "en/sources/src-tedee-spec.html"
+    "relPath": "en/sources/src-tedee-spec.html",
+    "kind": "library"
   },
   {
     "url": "/en/sources/src-ti-drv8213",
@@ -2487,7 +2652,8 @@
     "depth": "L3",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "en/sources/src-ti-drv8213.html"
+    "relPath": "en/sources/src-ti-drv8213.html",
+    "kind": "library"
   },
   {
     "url": "/en/sources/src-ti-ldc0851",
@@ -2502,7 +2668,8 @@
     "depth": "L3",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "en/sources/src-ti-ldc0851.html"
+    "relPath": "en/sources/src-ti-ldc0851.html",
+    "kind": "library"
   },
   {
     "url": "/en/sources/src-ttlock-api",
@@ -2517,7 +2684,8 @@
     "depth": "L3",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "en/sources/src-ttlock-api.html"
+    "relPath": "en/sources/src-ttlock-api.html",
+    "kind": "library"
   },
   {
     "url": "/en/sources-confidence",
@@ -2532,7 +2700,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "en/sources-confidence.html"
+    "relPath": "en/sources-confidence.html",
+    "kind": "step_page"
   },
   {
     "url": "/en/standards/ansi-a156-13",
@@ -2547,7 +2716,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "en/standards/ansi-a156-13.html"
+    "relPath": "en/standards/ansi-a156-13.html",
+    "kind": "library"
   },
   {
     "url": "/en/standards/ansi-a156-2",
@@ -2562,7 +2732,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "en/standards/ansi-a156-2.html"
+    "relPath": "en/standards/ansi-a156-2.html",
+    "kind": "library"
   },
   {
     "url": "/en/standards/ansi-a156-25",
@@ -2577,7 +2748,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "en/standards/ansi-a156-25.html"
+    "relPath": "en/standards/ansi-a156-25.html",
+    "kind": "library"
   },
   {
     "url": "/en/standards/ansi-a156-36",
@@ -2592,7 +2764,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "en/standards/ansi-a156-36.html"
+    "relPath": "en/standards/ansi-a156-36.html",
+    "kind": "library"
   },
   {
     "url": "/en/standards/as-4145-2",
@@ -2607,7 +2780,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "en/standards/as-4145-2.html"
+    "relPath": "en/standards/as-4145-2.html",
+    "kind": "library"
   },
   {
     "url": "/en/standards/bs-10621",
@@ -2622,7 +2796,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "en/standards/bs-10621.html"
+    "relPath": "en/standards/bs-10621.html",
+    "kind": "library"
   },
   {
     "url": "/en/standards/bs-3621",
@@ -2637,7 +2812,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "en/standards/bs-3621.html"
+    "relPath": "en/standards/bs-3621.html",
+    "kind": "library"
   },
   {
     "url": "/en/standards/bs-8621",
@@ -2652,7 +2828,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "en/standards/bs-8621.html"
+    "relPath": "en/standards/bs-8621.html",
+    "kind": "library"
   },
   {
     "url": "/en/standards/din-18251",
@@ -2667,7 +2844,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "en/standards/din-18251.html"
+    "relPath": "en/standards/din-18251.html",
+    "kind": "library"
   },
   {
     "url": "/en/standards/din-18252",
@@ -2682,7 +2860,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "en/standards/din-18252.html"
+    "relPath": "en/standards/din-18252.html",
+    "kind": "library"
   },
   {
     "url": "/en/standards/en-12209",
@@ -2697,7 +2876,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "en/standards/en-12209.html"
+    "relPath": "en/standards/en-12209.html",
+    "kind": "library"
   },
   {
     "url": "/en/standards/en-1303",
@@ -2712,7 +2892,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "en/standards/en-1303.html"
+    "relPath": "en/standards/en-1303.html",
+    "kind": "library"
   },
   {
     "url": "/en/standards/en-1634-1",
@@ -2727,7 +2908,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "en/standards/en-1634-1.html"
+    "relPath": "en/standards/en-1634-1.html",
+    "kind": "library"
   },
   {
     "url": "/en/standards/",
@@ -2742,7 +2924,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "index",
-    "relPath": "en/standards/index.html"
+    "relPath": "en/standards/index.html",
+    "kind": "library"
   },
   {
     "url": "/en/standards/jp-jis-a4702",
@@ -2757,7 +2940,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "en/standards/jp-jis-a4702.html"
+    "relPath": "en/standards/jp-jis-a4702.html",
+    "kind": "library"
   },
   {
     "url": "/en/standards/sg-scdf-coc",
@@ -2772,7 +2956,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "en/standards/sg-scdf-coc.html"
+    "relPath": "en/standards/sg-scdf-coc.html",
+    "kind": "library"
   },
   {
     "url": "/en/standards/ss-312",
@@ -2787,7 +2972,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "en/standards/ss-312.html"
+    "relPath": "en/standards/ss-312.html",
+    "kind": "library"
   },
   {
     "url": "/en/standards/ts-007",
@@ -2802,7 +2988,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "en/standards/ts-007.html"
+    "relPath": "en/standards/ts-007.html",
+    "kind": "library"
   },
   {
     "url": "/en/state-sensing",
@@ -2817,7 +3004,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "en/state-sensing.html"
+    "relPath": "en/state-sensing.html",
+    "kind": "step_page"
   },
   {
     "url": "/en/tedee-2022-smart-locks-compared",
@@ -2832,7 +3020,8 @@
     "depth": "L2",
     "confidenceWorstTier": "二手参考",
     "pageType": "detail",
-    "relPath": "en/tedee-2022-smart-locks-compared.html"
+    "relPath": "en/tedee-2022-smart-locks-compared.html",
+    "kind": "step_page"
   },
   {
     "url": "/en/torque-current-estimate",
@@ -2847,7 +3036,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "en/torque-current-estimate.html"
+    "relPath": "en/torque-current-estimate.html",
+    "kind": "step_page"
   },
   {
     "url": "/en/visitor-overview",
@@ -2862,7 +3052,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "en/visitor-overview.html"
+    "relPath": "en/visitor-overview.html",
+    "kind": "step_page"
   },
   {
     "url": "/euro-locks-catalog",
@@ -2877,7 +3068,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "euro-locks-catalog.html"
+    "relPath": "euro-locks-catalog.html",
+    "kind": "step_page"
   },
   {
     "url": "/euro-locks-overview",
@@ -2892,7 +3084,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "euro-locks-overview.html"
+    "relPath": "euro-locks-overview.html",
+    "kind": "step_page"
   },
   {
     "url": "/extended-resources",
@@ -2907,7 +3100,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "extended-resources.html"
+    "relPath": "extended-resources.html",
+    "kind": "step_page"
   },
   {
     "url": "/field-issues",
@@ -2922,7 +3116,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "field-issues.html"
+    "relPath": "field-issues.html",
+    "kind": "step_page"
   },
   {
     "url": "/frame-module",
@@ -2937,7 +3132,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "frame-module.html"
+    "relPath": "frame-module.html",
+    "kind": "step_page"
   },
   {
     "url": "/glossary",
@@ -2952,7 +3148,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "glossary.html"
+    "relPath": "glossary.html",
+    "kind": "step_page"
   },
   {
     "url": "/identify",
@@ -2967,7 +3164,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "identify.html"
+    "relPath": "identify.html",
+    "kind": "step_page"
   },
   {
     "url": "/",
@@ -2982,7 +3180,8 @@
     "depth": "L1",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "index.html"
+    "relPath": "index.html",
+    "kind": "step_page"
   },
   {
     "url": "/indigenous-guides",
@@ -2997,7 +3196,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "indigenous-guides.html"
+    "relPath": "indigenous-guides.html",
+    "kind": "library"
   },
   {
     "url": "/install-gallery",
@@ -3012,7 +3212,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "install-gallery.html"
+    "relPath": "install-gallery.html",
+    "kind": "step_page"
   },
   {
     "url": "/japan-engravings",
@@ -3027,7 +3228,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "japan-engravings.html"
+    "relPath": "japan-engravings.html",
+    "kind": "step_page"
   },
   {
     "url": "/locks/au-deadlatch",
@@ -3042,7 +3244,8 @@
     "depth": "L3",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "locks/au-deadlatch.html"
+    "relPath": "locks/au-deadlatch.html",
+    "kind": "library"
   },
   {
     "url": "/locks/euro-cylinder-mortise",
@@ -3057,7 +3260,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "locks/euro-cylinder-mortise.html"
+    "relPath": "locks/euro-cylinder-mortise.html",
+    "kind": "library"
   },
   {
     "url": "/locks/in-mortise-rim",
@@ -3072,7 +3276,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "locks/in-mortise-rim.html"
+    "relPath": "locks/in-mortise-rim.html",
+    "kind": "library"
   },
   {
     "url": "/locks/",
@@ -3087,7 +3292,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "index",
-    "relPath": "locks/index.html"
+    "relPath": "locks/index.html",
+    "kind": "library"
   },
   {
     "url": "/locks/jp-miwa-case",
@@ -3102,7 +3308,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "locks/jp-miwa-case.html"
+    "relPath": "locks/jp-miwa-case.html",
+    "kind": "library"
   },
   {
     "url": "/locks/kr-pushpull-mortise",
@@ -3117,7 +3324,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "locks/kr-pushpull-mortise.html"
+    "relPath": "locks/kr-pushpull-mortise.html",
+    "kind": "library"
   },
   {
     "url": "/locks/multipoint-upvc",
@@ -3132,7 +3340,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "locks/multipoint-upvc.html"
+    "relPath": "locks/multipoint-upvc.html",
+    "kind": "library"
   },
   {
     "url": "/locks/nordic-oval-cylinder",
@@ -3147,7 +3356,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "locks/nordic-oval-cylinder.html"
+    "relPath": "locks/nordic-oval-cylinder.html",
+    "kind": "library"
   },
   {
     "url": "/locks/padlock-hasppad",
@@ -3162,7 +3372,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "locks/padlock-hasppad.html"
+    "relPath": "locks/padlock-hasppad.html",
+    "kind": "library"
   },
   {
     "url": "/locks/rim-nightlatch",
@@ -3177,7 +3388,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "locks/rim-nightlatch.html"
+    "relPath": "locks/rim-nightlatch.html",
+    "kind": "library"
   },
   {
     "url": "/locks/sg-hdb-mortise",
@@ -3192,7 +3404,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "locks/sg-hdb-mortise.html"
+    "relPath": "locks/sg-hdb-mortise.html",
+    "kind": "library"
   },
   {
     "url": "/locks/sg-metal-gate-lock",
@@ -3207,7 +3420,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "locks/sg-metal-gate-lock.html"
+    "relPath": "locks/sg-metal-gate-lock.html",
+    "kind": "library"
   },
   {
     "url": "/locks/swiss-round-cylinder",
@@ -3222,7 +3436,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "locks/swiss-round-cylinder.html"
+    "relPath": "locks/swiss-round-cylinder.html",
+    "kind": "library"
   },
   {
     "url": "/locks/table",
@@ -3237,7 +3452,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "locks/table.html"
+    "relPath": "locks/table.html",
+    "kind": "library"
   },
   {
     "url": "/locks/uk-5-lever-mortice",
@@ -3252,7 +3468,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "locks/uk-5-lever-mortice.html"
+    "relPath": "locks/uk-5-lever-mortice.html",
+    "kind": "library"
   },
   {
     "url": "/locks/uk-oval-cylinder",
@@ -3267,7 +3484,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "locks/uk-oval-cylinder.html"
+    "relPath": "locks/uk-oval-cylinder.html",
+    "kind": "library"
   },
   {
     "url": "/locks/us-bored-lever",
@@ -3282,7 +3500,8 @@
     "depth": "L3",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "locks/us-bored-lever.html"
+    "relPath": "locks/us-bored-lever.html",
+    "kind": "library"
   },
   {
     "url": "/locks/us-deadbolt",
@@ -3297,7 +3516,8 @@
     "depth": "L3",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "locks/us-deadbolt.html"
+    "relPath": "locks/us-deadbolt.html",
+    "kind": "library"
   },
   {
     "url": "/locks/us-mortise",
@@ -3312,7 +3532,8 @@
     "depth": "L3",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "locks/us-mortise.html"
+    "relPath": "locks/us-mortise.html",
+    "kind": "library"
   },
   {
     "url": "/market-signals",
@@ -3327,7 +3548,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "market-signals.html"
+    "relPath": "market-signals.html",
+    "kind": "step_page"
   },
   {
     "url": "/measure",
@@ -3342,7 +3564,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "measure.html"
+    "relPath": "measure.html",
+    "kind": "step_page"
   },
   {
     "url": "/multipoint-locks",
@@ -3357,7 +3580,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "multipoint-locks.html"
+    "relPath": "multipoint-locks.html",
+    "kind": "step_page"
   },
   {
     "url": "/open-items",
@@ -3372,7 +3596,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "open-items.html"
+    "relPath": "open-items.html",
+    "kind": "step_page"
   },
   {
     "url": "/patent-avoidance",
@@ -3387,7 +3612,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "patent-avoidance.html"
+    "relPath": "patent-avoidance.html",
+    "kind": "step_page"
   },
   {
     "url": "/photo",
@@ -3402,7 +3628,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "photo.html"
+    "relPath": "photo.html",
+    "kind": "step_page"
   },
   {
     "url": "/retrofit/full-lock-replacement",
@@ -3417,7 +3644,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "retrofit/full-lock-replacement.html"
+    "relPath": "retrofit/full-lock-replacement.html",
+    "kind": "step_page"
   },
   {
     "url": "/retrofit/gate-actuator",
@@ -3432,7 +3660,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "retrofit/gate-actuator.html"
+    "relPath": "retrofit/gate-actuator.html",
+    "kind": "step_page"
   },
   {
     "url": "/retrofit/",
@@ -3447,7 +3676,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "index",
-    "relPath": "retrofit/index.html"
+    "relPath": "retrofit/index.html",
+    "kind": "step_page"
   },
   {
     "url": "/retrofit/integrated-cylinder",
@@ -3462,7 +3692,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "retrofit/integrated-cylinder.html"
+    "relPath": "retrofit/integrated-cylinder.html",
+    "kind": "step_page"
   },
   {
     "url": "/retrofit/interior-handle-motor",
@@ -3477,7 +3708,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "retrofit/interior-handle-motor.html"
+    "relPath": "retrofit/interior-handle-motor.html",
+    "kind": "step_page"
   },
   {
     "url": "/retrofit/motor-on-thumbturn",
@@ -3492,7 +3724,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "retrofit/motor-on-thumbturn.html"
+    "relPath": "retrofit/motor-on-thumbturn.html",
+    "kind": "step_page"
   },
   {
     "url": "/retrofit/rim-lock-motor",
@@ -3507,7 +3740,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "retrofit/rim-lock-motor.html"
+    "relPath": "retrofit/rim-lock-motor.html",
+    "kind": "step_page"
   },
   {
     "url": "/retrofit/surface-deadbolt-motor",
@@ -3522,7 +3756,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "retrofit/surface-deadbolt-motor.html"
+    "relPath": "retrofit/surface-deadbolt-motor.html",
+    "kind": "step_page"
   },
   {
     "url": "/retrofit-",
@@ -3537,7 +3772,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "retrofit-index.html"
+    "relPath": "retrofit-index.html",
+    "kind": "step_page"
   },
   {
     "url": "/retrofit",
@@ -3552,7 +3788,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "retrofit.html"
+    "relPath": "retrofit.html",
+    "kind": "step_page"
   },
   {
     "url": "/search",
@@ -3567,7 +3804,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "search.html"
+    "relPath": "search.html",
+    "kind": "step_page"
   },
   {
     "url": "/sensor-architecture",
@@ -3582,7 +3820,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "sensor-architecture.html"
+    "relPath": "sensor-architecture.html",
+    "kind": "step_page"
   },
   {
     "url": "/site-map",
@@ -3597,7 +3836,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "site-map.html"
+    "relPath": "site-map.html",
+    "kind": "meta"
   },
   {
     "url": "/sources/src-as-4145-2",
@@ -3612,7 +3852,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "sources/src-as-4145-2.html"
+    "relPath": "sources/src-as-4145-2.html",
+    "kind": "library"
   },
   {
     "url": "/sources/src-assa-switch-contacts",
@@ -3627,7 +3868,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "sources/src-assa-switch-contacts.html"
+    "relPath": "sources/src-assa-switch-contacts.html",
+    "kind": "library"
   },
   {
     "url": "/sources/src-august-spec",
@@ -3642,7 +3884,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "sources/src-august-spec.html"
+    "relPath": "sources/src-august-spec.html",
+    "kind": "library"
   },
   {
     "url": "/sources/src-bs-3621",
@@ -3657,7 +3900,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "sources/src-bs-3621.html"
+    "relPath": "sources/src-bs-3621.html",
+    "kind": "library"
   },
   {
     "url": "/sources/src-current-estimate-formula",
@@ -3672,7 +3916,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "sources/src-current-estimate-formula.html"
+    "relPath": "sources/src-current-estimate-formula.html",
+    "kind": "library"
   },
   {
     "url": "/sources/src-din-18251",
@@ -3687,7 +3932,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "sources/src-din-18251.html"
+    "relPath": "sources/src-din-18251.html",
+    "kind": "library"
   },
   {
     "url": "/sources/src-din-18252",
@@ -3702,7 +3948,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "sources/src-din-18252.html"
+    "relPath": "sources/src-din-18252.html",
+    "kind": "library"
   },
   {
     "url": "/sources/src-en-12209",
@@ -3717,7 +3964,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "sources/src-en-12209.html"
+    "relPath": "sources/src-en-12209.html",
+    "kind": "library"
   },
   {
     "url": "/sources/src-en-1303",
@@ -3732,7 +3980,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "sources/src-en-1303.html"
+    "relPath": "sources/src-en-1303.html",
+    "kind": "library"
   },
   {
     "url": "/sources/src-en-179-1125",
@@ -3747,7 +3996,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "sources/src-en-179-1125.html"
+    "relPath": "sources/src-en-179-1125.html",
+    "kind": "library"
   },
   {
     "url": "/sources/src-era-catalog",
@@ -3762,7 +4012,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "sources/src-era-catalog.html"
+    "relPath": "sources/src-era-catalog.html",
+    "kind": "library"
   },
   {
     "url": "/sources/src-eu-battery-regulation",
@@ -3777,7 +4028,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "sources/src-eu-battery-regulation.html"
+    "relPath": "sources/src-eu-battery-regulation.html",
+    "kind": "library"
   },
   {
     "url": "/sources/src-eu-cra-regulation",
@@ -3792,7 +4044,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "sources/src-eu-cra-regulation.html"
+    "relPath": "sources/src-eu-cra-regulation.html",
+    "kind": "library"
   },
   {
     "url": "/sources/src-eu-red-cybersecurity",
@@ -3807,7 +4060,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "sources/src-eu-red-cybersecurity.html"
+    "relPath": "sources/src-eu-red-cybersecurity.html",
+    "kind": "library"
   },
   {
     "url": "/sources/src-field-measurement",
@@ -3822,7 +4076,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "sources/src-field-measurement.html"
+    "relPath": "sources/src-field-measurement.html",
+    "kind": "library"
   },
   {
     "url": "/sources/src-iec-62133-un383",
@@ -3837,7 +4092,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "sources/src-iec-62133-un383.html"
+    "relPath": "sources/src-iec-62133-un383.html",
+    "kind": "library"
   },
   {
     "url": "/sources/src-interlink-fsr400",
@@ -3852,7 +4108,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "sources/src-interlink-fsr400.html"
+    "relPath": "sources/src-interlink-fsr400.html",
+    "kind": "library"
   },
   {
     "url": "/sources/src-motor-blog-ref",
@@ -3867,7 +4124,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "sources/src-motor-blog-ref.html"
+    "relPath": "sources/src-motor-blog-ref.html",
+    "kind": "library"
   },
   {
     "url": "/sources/src-nuki-spec",
@@ -3882,7 +4140,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "sources/src-nuki-spec.html"
+    "relPath": "sources/src-nuki-spec.html",
+    "kind": "library"
   },
   {
     "url": "/sources/src-omron-d2hw",
@@ -3897,7 +4156,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "sources/src-omron-d2hw.html"
+    "relPath": "sources/src-omron-d2hw.html",
+    "kind": "library"
   },
   {
     "url": "/sources/src-pas-24",
@@ -3912,7 +4172,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "sources/src-pas-24.html"
+    "relPath": "sources/src-pas-24.html",
+    "kind": "library"
   },
   {
     "url": "/sources/src-ss-312",
@@ -3927,7 +4188,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "sources/src-ss-312.html"
+    "relPath": "sources/src-ss-312.html",
+    "kind": "library"
   },
   {
     "url": "/sources/src-tedee-2022-comparison",
@@ -3942,7 +4204,8 @@
     "depth": "L2",
     "confidenceWorstTier": "二手参考",
     "pageType": "detail",
-    "relPath": "sources/src-tedee-2022-comparison.html"
+    "relPath": "sources/src-tedee-2022-comparison.html",
+    "kind": "library"
   },
   {
     "url": "/sources/src-tedee-2022",
@@ -3957,7 +4220,8 @@
     "depth": "L2",
     "confidenceWorstTier": "二手参考",
     "pageType": "detail",
-    "relPath": "sources/src-tedee-2022.html"
+    "relPath": "sources/src-tedee-2022.html",
+    "kind": "library"
   },
   {
     "url": "/sources/src-tedee-spec",
@@ -3972,7 +4236,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "sources/src-tedee-spec.html"
+    "relPath": "sources/src-tedee-spec.html",
+    "kind": "library"
   },
   {
     "url": "/sources/src-ti-drv8213",
@@ -3987,7 +4252,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "sources/src-ti-drv8213.html"
+    "relPath": "sources/src-ti-drv8213.html",
+    "kind": "library"
   },
   {
     "url": "/sources/src-ti-ldc0851",
@@ -4002,7 +4268,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "sources/src-ti-ldc0851.html"
+    "relPath": "sources/src-ti-ldc0851.html",
+    "kind": "library"
   },
   {
     "url": "/sources/src-ttlock-api",
@@ -4017,7 +4284,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "sources/src-ttlock-api.html"
+    "relPath": "sources/src-ttlock-api.html",
+    "kind": "library"
   },
   {
     "url": "/sources-confidence",
@@ -4032,7 +4300,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "sources-confidence.html"
+    "relPath": "sources-confidence.html",
+    "kind": "step_page"
   },
   {
     "url": "/standards/ansi-a156-13",
@@ -4047,7 +4316,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "standards/ansi-a156-13.html"
+    "relPath": "standards/ansi-a156-13.html",
+    "kind": "library"
   },
   {
     "url": "/standards/ansi-a156-2",
@@ -4062,7 +4332,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "standards/ansi-a156-2.html"
+    "relPath": "standards/ansi-a156-2.html",
+    "kind": "library"
   },
   {
     "url": "/standards/ansi-a156-25",
@@ -4077,7 +4348,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "standards/ansi-a156-25.html"
+    "relPath": "standards/ansi-a156-25.html",
+    "kind": "library"
   },
   {
     "url": "/standards/ansi-a156-36",
@@ -4092,7 +4364,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "standards/ansi-a156-36.html"
+    "relPath": "standards/ansi-a156-36.html",
+    "kind": "library"
   },
   {
     "url": "/standards/as-4145-2",
@@ -4107,7 +4380,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "standards/as-4145-2.html"
+    "relPath": "standards/as-4145-2.html",
+    "kind": "library"
   },
   {
     "url": "/standards/bs-10621",
@@ -4122,7 +4396,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "standards/bs-10621.html"
+    "relPath": "standards/bs-10621.html",
+    "kind": "library"
   },
   {
     "url": "/standards/bs-3621",
@@ -4137,7 +4412,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "standards/bs-3621.html"
+    "relPath": "standards/bs-3621.html",
+    "kind": "library"
   },
   {
     "url": "/standards/bs-8621",
@@ -4152,7 +4428,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "standards/bs-8621.html"
+    "relPath": "standards/bs-8621.html",
+    "kind": "library"
   },
   {
     "url": "/standards/din-18251",
@@ -4167,7 +4444,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "standards/din-18251.html"
+    "relPath": "standards/din-18251.html",
+    "kind": "library"
   },
   {
     "url": "/standards/din-18252",
@@ -4182,7 +4460,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "standards/din-18252.html"
+    "relPath": "standards/din-18252.html",
+    "kind": "library"
   },
   {
     "url": "/standards/en-12209",
@@ -4197,7 +4476,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "standards/en-12209.html"
+    "relPath": "standards/en-12209.html",
+    "kind": "library"
   },
   {
     "url": "/standards/en-1303",
@@ -4212,7 +4492,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "standards/en-1303.html"
+    "relPath": "standards/en-1303.html",
+    "kind": "library"
   },
   {
     "url": "/standards/en-1634-1",
@@ -4227,7 +4508,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "standards/en-1634-1.html"
+    "relPath": "standards/en-1634-1.html",
+    "kind": "library"
   },
   {
     "url": "/standards/",
@@ -4242,7 +4524,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "index",
-    "relPath": "standards/index.html"
+    "relPath": "standards/index.html",
+    "kind": "library"
   },
   {
     "url": "/standards/jp-jis-a4702",
@@ -4257,7 +4540,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "standards/jp-jis-a4702.html"
+    "relPath": "standards/jp-jis-a4702.html",
+    "kind": "library"
   },
   {
     "url": "/standards/sg-scdf-coc",
@@ -4272,7 +4556,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "standards/sg-scdf-coc.html"
+    "relPath": "standards/sg-scdf-coc.html",
+    "kind": "library"
   },
   {
     "url": "/standards/ss-312",
@@ -4287,7 +4572,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "standards/ss-312.html"
+    "relPath": "standards/ss-312.html",
+    "kind": "library"
   },
   {
     "url": "/standards/ts-007",
@@ -4302,7 +4588,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "standards/ts-007.html"
+    "relPath": "standards/ts-007.html",
+    "kind": "library"
   },
   {
     "url": "/state-sensing",
@@ -4317,7 +4604,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "state-sensing.html"
+    "relPath": "state-sensing.html",
+    "kind": "step_page"
   },
   {
     "url": "/tedee-2022-smart-locks-compared",
@@ -4332,7 +4620,8 @@
     "depth": "L2",
     "confidenceWorstTier": "二手参考",
     "pageType": "detail",
-    "relPath": "tedee-2022-smart-locks-compared.html"
+    "relPath": "tedee-2022-smart-locks-compared.html",
+    "kind": "step_page"
   },
   {
     "url": "/torque-current-estimate",
@@ -4347,7 +4636,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "torque-current-estimate.html"
+    "relPath": "torque-current-estimate.html",
+    "kind": "step_page"
   },
   {
     "url": "/visitor-overview",
@@ -4362,7 +4652,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "visitor-overview.html"
+    "relPath": "visitor-overview.html",
+    "kind": "step_page"
   },
   {
     "url": "/zh/adapters",
@@ -4377,7 +4668,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "zh/adapters.html"
+    "relPath": "zh/adapters.html",
+    "kind": "step_page"
   },
   {
     "url": "/zh/adjacent-products",
@@ -4392,7 +4684,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "zh/adjacent-products.html"
+    "relPath": "zh/adjacent-products.html",
+    "kind": "step_page"
   },
   {
     "url": "/zh/bestseller-matrix",
@@ -4407,7 +4700,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "zh/bestseller-matrix.html"
+    "relPath": "zh/bestseller-matrix.html",
+    "kind": "step_page"
   },
   {
     "url": "/zh/categories/af-sa",
@@ -4422,7 +4716,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "zh/categories/af-sa.html"
+    "relPath": "zh/categories/af-sa.html",
+    "kind": "library"
   },
   {
     "url": "/zh/categories/europe5",
@@ -4437,7 +4732,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "zh/categories/europe5.html"
+    "relPath": "zh/categories/europe5.html",
+    "kind": "library"
   },
   {
     "url": "/zh/categories/gcc",
@@ -4452,7 +4748,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "zh/categories/gcc.html"
+    "relPath": "zh/categories/gcc.html",
+    "kind": "library"
   },
   {
     "url": "/zh/categories/jp-kr",
@@ -4467,7 +4764,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "zh/categories/jp-kr.html"
+    "relPath": "zh/categories/jp-kr.html",
+    "kind": "library"
   },
   {
     "url": "/zh/categories/latam",
@@ -4482,7 +4780,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "zh/categories/latam.html"
+    "relPath": "zh/categories/latam.html",
+    "kind": "library"
   },
   {
     "url": "/zh/categories/na",
@@ -4497,7 +4796,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "zh/categories/na.html"
+    "relPath": "zh/categories/na.html",
+    "kind": "library"
   },
   {
     "url": "/zh/categories/sea",
@@ -4512,7 +4812,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "zh/categories/sea.html"
+    "relPath": "zh/categories/sea.html",
+    "kind": "library"
   },
   {
     "url": "/zh/categories/uk-anz",
@@ -4527,7 +4828,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "zh/categories/uk-anz.html"
+    "relPath": "zh/categories/uk-anz.html",
+    "kind": "library"
   },
   {
     "url": "/zh/competitor-reviews",
@@ -4542,7 +4844,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "zh/competitor-reviews.html"
+    "relPath": "zh/competitor-reviews.html",
+    "kind": "step_page"
   },
   {
     "url": "/zh/competitors-august-wifi",
@@ -4557,7 +4860,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "zh/competitors-august-wifi.html"
+    "relPath": "zh/competitors-august-wifi.html",
+    "kind": "step_page"
   },
   {
     "url": "/zh/competitors-brands",
@@ -4572,7 +4876,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "zh/competitors-brands.html"
+    "relPath": "zh/competitors-brands.html",
+    "kind": "step_page"
   },
   {
     "url": "/zh/competitors-danalock-v3",
@@ -4587,7 +4892,8 @@
     "depth": "L2",
     "confidenceWorstTier": "二手参考",
     "pageType": "detail",
-    "relPath": "zh/competitors-danalock-v3.html"
+    "relPath": "zh/competitors-danalock-v3.html",
+    "kind": "step_page"
   },
   {
     "url": "/zh/competitors-level-bolt",
@@ -4602,7 +4908,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "zh/competitors-level-bolt.html"
+    "relPath": "zh/competitors-level-bolt.html",
+    "kind": "step_page"
   },
   {
     "url": "/zh/competitors-loqed-touch",
@@ -4617,7 +4924,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "zh/competitors-loqed-touch.html"
+    "relPath": "zh/competitors-loqed-touch.html",
+    "kind": "step_page"
   },
   {
     "url": "/zh/competitors-nuki-3",
@@ -4632,7 +4940,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "zh/competitors-nuki-3.html"
+    "relPath": "zh/competitors-nuki-3.html",
+    "kind": "step_page"
   },
   {
     "url": "/zh/competitors-nuki-4-pro",
@@ -4647,7 +4956,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "zh/competitors-nuki-4-pro.html"
+    "relPath": "zh/competitors-nuki-4-pro.html",
+    "kind": "step_page"
   },
   {
     "url": "/zh/competitors-nuki-smart-lock-ultra",
@@ -4662,7 +4972,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "zh/competitors-nuki-smart-lock-ultra.html"
+    "relPath": "zh/competitors-nuki-smart-lock-ultra.html",
+    "kind": "step_page"
   },
   {
     "url": "/zh/competitors-switchbot-lock-pro",
@@ -4677,7 +4988,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "zh/competitors-switchbot-lock-pro.html"
+    "relPath": "zh/competitors-switchbot-lock-pro.html",
+    "kind": "step_page"
   },
   {
     "url": "/zh/competitors-tedee-go",
@@ -4692,7 +5004,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "zh/competitors-tedee-go.html"
+    "relPath": "zh/competitors-tedee-go.html",
+    "kind": "step_page"
   },
   {
     "url": "/zh/competitors-tedee-go2",
@@ -4707,7 +5020,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "zh/competitors-tedee-go2.html"
+    "relPath": "zh/competitors-tedee-go2.html",
+    "kind": "step_page"
   },
   {
     "url": "/zh/competitors-tedee-pro",
@@ -4722,7 +5036,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "zh/competitors-tedee-pro.html"
+    "relPath": "zh/competitors-tedee-pro.html",
+    "kind": "step_page"
   },
   {
     "url": "/zh/competitors-timeline",
@@ -4737,7 +5052,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "zh/competitors-timeline.html"
+    "relPath": "zh/competitors-timeline.html",
+    "kind": "step_page"
   },
   {
     "url": "/zh/competitors-yale-linus-l2",
@@ -4752,7 +5068,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "zh/competitors-yale-linus-l2.html"
+    "relPath": "zh/competitors-yale-linus-l2.html",
+    "kind": "step_page"
   },
   {
     "url": "/zh/competitors",
@@ -4767,7 +5084,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "zh/competitors.html"
+    "relPath": "zh/competitors.html",
+    "kind": "step_page"
   },
   {
     "url": "/zh/contribute",
@@ -4782,7 +5100,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "zh/contribute.html"
+    "relPath": "zh/contribute.html",
+    "kind": "step_page"
   },
   {
     "url": "/zh/copyright-policy",
@@ -4797,7 +5116,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "zh/copyright-policy.html"
+    "relPath": "zh/copyright-policy.html",
+    "kind": "step_page"
   },
   {
     "url": "/zh/data-hub",
@@ -4812,7 +5132,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "zh/data-hub.html"
+    "relPath": "zh/data-hub.html",
+    "kind": "meta"
   },
   {
     "url": "/zh/data",
@@ -4827,7 +5148,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "zh/data.html"
+    "relPath": "zh/data.html",
+    "kind": "meta"
   },
   {
     "url": "/zh/design-guide",
@@ -4842,7 +5164,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "zh/design-guide.html"
+    "relPath": "zh/design-guide.html",
+    "kind": "step_page"
   },
   {
     "url": "/zh/devices/1control-dory",
@@ -4857,7 +5180,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "zh/devices/1control-dory.html"
+    "relPath": "zh/devices/1control-dory.html",
+    "kind": "library"
   },
   {
     "url": "/zh/devices/aqara-u200",
@@ -4872,7 +5196,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "zh/devices/aqara-u200.html"
+    "relPath": "zh/devices/aqara-u200.html",
+    "kind": "library"
   },
   {
     "url": "/zh/devices/asia-pushpull-digital",
@@ -4887,7 +5212,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "zh/devices/asia-pushpull-digital.html"
+    "relPath": "zh/devices/asia-pushpull-digital.html",
+    "kind": "library"
   },
   {
     "url": "/zh/devices/august-smart-lock",
@@ -4902,7 +5228,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "zh/devices/august-smart-lock.html"
+    "relPath": "zh/devices/august-smart-lock.html",
+    "kind": "library"
   },
   {
     "url": "/zh/devices/",
@@ -4917,7 +5244,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "index",
-    "relPath": "zh/devices/index.html"
+    "relPath": "zh/devices/index.html",
+    "kind": "library"
   },
   {
     "url": "/zh/devices/nuki-smart-lock",
@@ -4932,7 +5260,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "zh/devices/nuki-smart-lock.html"
+    "relPath": "zh/devices/nuki-smart-lock.html",
+    "kind": "library"
   },
   {
     "url": "/zh/devices/switchbot-lock-pro",
@@ -4947,7 +5276,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "zh/devices/switchbot-lock-pro.html"
+    "relPath": "zh/devices/switchbot-lock-pro.html",
+    "kind": "library"
   },
   {
     "url": "/zh/devices/tedee-smart-lock",
@@ -4962,7 +5292,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "zh/devices/tedee-smart-lock.html"
+    "relPath": "zh/devices/tedee-smart-lock.html",
+    "kind": "library"
   },
   {
     "url": "/zh/devices/yale-linus-l2",
@@ -4977,7 +5308,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "zh/devices/yale-linus-l2.html"
+    "relPath": "zh/devices/yale-linus-l2.html",
+    "kind": "library"
   },
   {
     "url": "/zh/dimension-reference",
@@ -4992,7 +5324,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "zh/dimension-reference.html"
+    "relPath": "zh/dimension-reference.html",
+    "kind": "step_page"
   },
   {
     "url": "/zh/doorframe-sensor-module",
@@ -5007,7 +5340,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "zh/doorframe-sensor-module.html"
+    "relPath": "zh/doorframe-sensor-module.html",
+    "kind": "step_page"
   },
   {
     "url": "/zh/drilling-templates",
@@ -5022,7 +5356,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "zh/drilling-templates.html"
+    "relPath": "zh/drilling-templates.html",
+    "kind": "step_page"
   },
   {
     "url": "/zh/drive-protection",
@@ -5037,7 +5372,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "zh/drive-protection.html"
+    "relPath": "zh/drive-protection.html",
+    "kind": "step_page"
   },
   {
     "url": "/zh/euro-locks-catalog",
@@ -5052,7 +5388,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "zh/euro-locks-catalog.html"
+    "relPath": "zh/euro-locks-catalog.html",
+    "kind": "step_page"
   },
   {
     "url": "/zh/euro-locks-overview",
@@ -5067,7 +5404,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "zh/euro-locks-overview.html"
+    "relPath": "zh/euro-locks-overview.html",
+    "kind": "step_page"
   },
   {
     "url": "/zh/extended-resources",
@@ -5082,7 +5420,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "zh/extended-resources.html"
+    "relPath": "zh/extended-resources.html",
+    "kind": "step_page"
   },
   {
     "url": "/zh/field-issues",
@@ -5097,7 +5436,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "zh/field-issues.html"
+    "relPath": "zh/field-issues.html",
+    "kind": "step_page"
   },
   {
     "url": "/zh/frame-module",
@@ -5112,7 +5452,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "zh/frame-module.html"
+    "relPath": "zh/frame-module.html",
+    "kind": "step_page"
   },
   {
     "url": "/zh/glossary",
@@ -5127,7 +5468,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "zh/glossary.html"
+    "relPath": "zh/glossary.html",
+    "kind": "step_page"
   },
   {
     "url": "/zh/identify",
@@ -5142,7 +5484,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "zh/identify.html"
+    "relPath": "zh/identify.html",
+    "kind": "step_page"
   },
   {
     "url": "/zh/",
@@ -5157,7 +5500,8 @@
     "depth": "L1",
     "confidenceWorstTier": "官方资料",
     "pageType": "index",
-    "relPath": "zh/index.html"
+    "relPath": "zh/index.html",
+    "kind": "step_page"
   },
   {
     "url": "/zh/indigenous-guides",
@@ -5172,7 +5516,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "zh/indigenous-guides.html"
+    "relPath": "zh/indigenous-guides.html",
+    "kind": "library"
   },
   {
     "url": "/zh/install-gallery",
@@ -5187,7 +5532,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "zh/install-gallery.html"
+    "relPath": "zh/install-gallery.html",
+    "kind": "step_page"
   },
   {
     "url": "/zh/japan-engravings",
@@ -5202,7 +5548,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "zh/japan-engravings.html"
+    "relPath": "zh/japan-engravings.html",
+    "kind": "step_page"
   },
   {
     "url": "/zh/locks/au-deadlatch",
@@ -5217,7 +5564,8 @@
     "depth": "L3",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "zh/locks/au-deadlatch.html"
+    "relPath": "zh/locks/au-deadlatch.html",
+    "kind": "library"
   },
   {
     "url": "/zh/locks/euro-cylinder-mortise",
@@ -5232,7 +5580,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "zh/locks/euro-cylinder-mortise.html"
+    "relPath": "zh/locks/euro-cylinder-mortise.html",
+    "kind": "library"
   },
   {
     "url": "/zh/locks/in-mortise-rim",
@@ -5247,7 +5596,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "zh/locks/in-mortise-rim.html"
+    "relPath": "zh/locks/in-mortise-rim.html",
+    "kind": "library"
   },
   {
     "url": "/zh/locks/",
@@ -5262,7 +5612,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "index",
-    "relPath": "zh/locks/index.html"
+    "relPath": "zh/locks/index.html",
+    "kind": "library"
   },
   {
     "url": "/zh/locks/jp-miwa-case",
@@ -5277,7 +5628,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "zh/locks/jp-miwa-case.html"
+    "relPath": "zh/locks/jp-miwa-case.html",
+    "kind": "library"
   },
   {
     "url": "/zh/locks/kr-pushpull-mortise",
@@ -5292,7 +5644,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "zh/locks/kr-pushpull-mortise.html"
+    "relPath": "zh/locks/kr-pushpull-mortise.html",
+    "kind": "library"
   },
   {
     "url": "/zh/locks/multipoint-upvc",
@@ -5307,7 +5660,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "zh/locks/multipoint-upvc.html"
+    "relPath": "zh/locks/multipoint-upvc.html",
+    "kind": "library"
   },
   {
     "url": "/zh/locks/nordic-oval-cylinder",
@@ -5322,7 +5676,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "zh/locks/nordic-oval-cylinder.html"
+    "relPath": "zh/locks/nordic-oval-cylinder.html",
+    "kind": "library"
   },
   {
     "url": "/zh/locks/padlock-hasppad",
@@ -5337,7 +5692,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "zh/locks/padlock-hasppad.html"
+    "relPath": "zh/locks/padlock-hasppad.html",
+    "kind": "library"
   },
   {
     "url": "/zh/locks/rim-nightlatch",
@@ -5352,7 +5708,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "zh/locks/rim-nightlatch.html"
+    "relPath": "zh/locks/rim-nightlatch.html",
+    "kind": "library"
   },
   {
     "url": "/zh/locks/sg-hdb-mortise",
@@ -5367,7 +5724,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "zh/locks/sg-hdb-mortise.html"
+    "relPath": "zh/locks/sg-hdb-mortise.html",
+    "kind": "library"
   },
   {
     "url": "/zh/locks/sg-metal-gate-lock",
@@ -5382,7 +5740,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "zh/locks/sg-metal-gate-lock.html"
+    "relPath": "zh/locks/sg-metal-gate-lock.html",
+    "kind": "library"
   },
   {
     "url": "/zh/locks/swiss-round-cylinder",
@@ -5397,7 +5756,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "zh/locks/swiss-round-cylinder.html"
+    "relPath": "zh/locks/swiss-round-cylinder.html",
+    "kind": "library"
   },
   {
     "url": "/zh/locks/table",
@@ -5412,7 +5772,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "zh/locks/table.html"
+    "relPath": "zh/locks/table.html",
+    "kind": "library"
   },
   {
     "url": "/zh/locks/uk-5-lever-mortice",
@@ -5427,7 +5788,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "zh/locks/uk-5-lever-mortice.html"
+    "relPath": "zh/locks/uk-5-lever-mortice.html",
+    "kind": "library"
   },
   {
     "url": "/zh/locks/uk-oval-cylinder",
@@ -5442,7 +5804,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "zh/locks/uk-oval-cylinder.html"
+    "relPath": "zh/locks/uk-oval-cylinder.html",
+    "kind": "library"
   },
   {
     "url": "/zh/locks/us-bored-lever",
@@ -5457,7 +5820,8 @@
     "depth": "L3",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "zh/locks/us-bored-lever.html"
+    "relPath": "zh/locks/us-bored-lever.html",
+    "kind": "library"
   },
   {
     "url": "/zh/locks/us-deadbolt",
@@ -5472,7 +5836,8 @@
     "depth": "L3",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "zh/locks/us-deadbolt.html"
+    "relPath": "zh/locks/us-deadbolt.html",
+    "kind": "library"
   },
   {
     "url": "/zh/locks/us-mortise",
@@ -5487,7 +5852,8 @@
     "depth": "L3",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "zh/locks/us-mortise.html"
+    "relPath": "zh/locks/us-mortise.html",
+    "kind": "library"
   },
   {
     "url": "/zh/market-signals",
@@ -5502,7 +5868,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "zh/market-signals.html"
+    "relPath": "zh/market-signals.html",
+    "kind": "step_page"
   },
   {
     "url": "/zh/measure",
@@ -5517,7 +5884,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "zh/measure.html"
+    "relPath": "zh/measure.html",
+    "kind": "step_page"
   },
   {
     "url": "/zh/multipoint-locks",
@@ -5532,7 +5900,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "zh/multipoint-locks.html"
+    "relPath": "zh/multipoint-locks.html",
+    "kind": "step_page"
   },
   {
     "url": "/zh/open-items",
@@ -5547,7 +5916,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "zh/open-items.html"
+    "relPath": "zh/open-items.html",
+    "kind": "step_page"
   },
   {
     "url": "/zh/patent-avoidance",
@@ -5562,7 +5932,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "zh/patent-avoidance.html"
+    "relPath": "zh/patent-avoidance.html",
+    "kind": "step_page"
   },
   {
     "url": "/zh/photo",
@@ -5577,7 +5948,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "zh/photo.html"
+    "relPath": "zh/photo.html",
+    "kind": "step_page"
   },
   {
     "url": "/zh/retrofit/full-lock-replacement",
@@ -5592,7 +5964,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "zh/retrofit/full-lock-replacement.html"
+    "relPath": "zh/retrofit/full-lock-replacement.html",
+    "kind": "step_page"
   },
   {
     "url": "/zh/retrofit/gate-actuator",
@@ -5607,7 +5980,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "zh/retrofit/gate-actuator.html"
+    "relPath": "zh/retrofit/gate-actuator.html",
+    "kind": "step_page"
   },
   {
     "url": "/zh/retrofit/",
@@ -5622,7 +5996,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "index",
-    "relPath": "zh/retrofit/index.html"
+    "relPath": "zh/retrofit/index.html",
+    "kind": "step_page"
   },
   {
     "url": "/zh/retrofit/integrated-cylinder",
@@ -5637,7 +6012,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "zh/retrofit/integrated-cylinder.html"
+    "relPath": "zh/retrofit/integrated-cylinder.html",
+    "kind": "step_page"
   },
   {
     "url": "/zh/retrofit/interior-handle-motor",
@@ -5652,7 +6028,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "zh/retrofit/interior-handle-motor.html"
+    "relPath": "zh/retrofit/interior-handle-motor.html",
+    "kind": "step_page"
   },
   {
     "url": "/zh/retrofit/motor-on-thumbturn",
@@ -5667,7 +6044,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "zh/retrofit/motor-on-thumbturn.html"
+    "relPath": "zh/retrofit/motor-on-thumbturn.html",
+    "kind": "step_page"
   },
   {
     "url": "/zh/retrofit/rim-lock-motor",
@@ -5682,7 +6060,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "zh/retrofit/rim-lock-motor.html"
+    "relPath": "zh/retrofit/rim-lock-motor.html",
+    "kind": "step_page"
   },
   {
     "url": "/zh/retrofit/surface-deadbolt-motor",
@@ -5697,7 +6076,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "zh/retrofit/surface-deadbolt-motor.html"
+    "relPath": "zh/retrofit/surface-deadbolt-motor.html",
+    "kind": "step_page"
   },
   {
     "url": "/zh/retrofit-",
@@ -5712,7 +6092,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "zh/retrofit-index.html"
+    "relPath": "zh/retrofit-index.html",
+    "kind": "step_page"
   },
   {
     "url": "/zh/retrofit",
@@ -5727,7 +6108,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "zh/retrofit.html"
+    "relPath": "zh/retrofit.html",
+    "kind": "step_page"
   },
   {
     "url": "/zh/search",
@@ -5742,7 +6124,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "zh/search.html"
+    "relPath": "zh/search.html",
+    "kind": "step_page"
   },
   {
     "url": "/zh/sensor-architecture",
@@ -5757,7 +6140,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "zh/sensor-architecture.html"
+    "relPath": "zh/sensor-architecture.html",
+    "kind": "step_page"
   },
   {
     "url": "/zh/site-map",
@@ -5772,7 +6156,8 @@
     "depth": "L1",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "zh/site-map.html"
+    "relPath": "zh/site-map.html",
+    "kind": "meta"
   },
   {
     "url": "/zh/sources/src-as-4145-2",
@@ -5787,7 +6172,8 @@
     "depth": "L3",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "zh/sources/src-as-4145-2.html"
+    "relPath": "zh/sources/src-as-4145-2.html",
+    "kind": "library"
   },
   {
     "url": "/zh/sources/src-assa-switch-contacts",
@@ -5802,7 +6188,8 @@
     "depth": "L3",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "zh/sources/src-assa-switch-contacts.html"
+    "relPath": "zh/sources/src-assa-switch-contacts.html",
+    "kind": "library"
   },
   {
     "url": "/zh/sources/src-august-spec",
@@ -5817,7 +6204,8 @@
     "depth": "L3",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "zh/sources/src-august-spec.html"
+    "relPath": "zh/sources/src-august-spec.html",
+    "kind": "library"
   },
   {
     "url": "/zh/sources/src-bs-3621",
@@ -5832,7 +6220,8 @@
     "depth": "L3",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "zh/sources/src-bs-3621.html"
+    "relPath": "zh/sources/src-bs-3621.html",
+    "kind": "library"
   },
   {
     "url": "/zh/sources/src-current-estimate-formula",
@@ -5847,7 +6236,8 @@
     "depth": "L3",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "zh/sources/src-current-estimate-formula.html"
+    "relPath": "zh/sources/src-current-estimate-formula.html",
+    "kind": "library"
   },
   {
     "url": "/zh/sources/src-din-18251",
@@ -5862,7 +6252,8 @@
     "depth": "L3",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "zh/sources/src-din-18251.html"
+    "relPath": "zh/sources/src-din-18251.html",
+    "kind": "library"
   },
   {
     "url": "/zh/sources/src-din-18252",
@@ -5877,7 +6268,8 @@
     "depth": "L3",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "zh/sources/src-din-18252.html"
+    "relPath": "zh/sources/src-din-18252.html",
+    "kind": "library"
   },
   {
     "url": "/zh/sources/src-en-12209",
@@ -5892,7 +6284,8 @@
     "depth": "L3",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "zh/sources/src-en-12209.html"
+    "relPath": "zh/sources/src-en-12209.html",
+    "kind": "library"
   },
   {
     "url": "/zh/sources/src-en-1303",
@@ -5907,7 +6300,8 @@
     "depth": "L3",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "zh/sources/src-en-1303.html"
+    "relPath": "zh/sources/src-en-1303.html",
+    "kind": "library"
   },
   {
     "url": "/zh/sources/src-en-179-1125",
@@ -5922,7 +6316,8 @@
     "depth": "L3",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "zh/sources/src-en-179-1125.html"
+    "relPath": "zh/sources/src-en-179-1125.html",
+    "kind": "library"
   },
   {
     "url": "/zh/sources/src-era-catalog",
@@ -5937,7 +6332,8 @@
     "depth": "L3",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "zh/sources/src-era-catalog.html"
+    "relPath": "zh/sources/src-era-catalog.html",
+    "kind": "library"
   },
   {
     "url": "/zh/sources/src-eu-battery-regulation",
@@ -5952,7 +6348,8 @@
     "depth": "L3",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "zh/sources/src-eu-battery-regulation.html"
+    "relPath": "zh/sources/src-eu-battery-regulation.html",
+    "kind": "library"
   },
   {
     "url": "/zh/sources/src-eu-cra-regulation",
@@ -5967,7 +6364,8 @@
     "depth": "L3",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "zh/sources/src-eu-cra-regulation.html"
+    "relPath": "zh/sources/src-eu-cra-regulation.html",
+    "kind": "library"
   },
   {
     "url": "/zh/sources/src-eu-red-cybersecurity",
@@ -5982,7 +6380,8 @@
     "depth": "L3",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "zh/sources/src-eu-red-cybersecurity.html"
+    "relPath": "zh/sources/src-eu-red-cybersecurity.html",
+    "kind": "library"
   },
   {
     "url": "/zh/sources/src-field-measurement",
@@ -5997,7 +6396,8 @@
     "depth": "L3",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "zh/sources/src-field-measurement.html"
+    "relPath": "zh/sources/src-field-measurement.html",
+    "kind": "library"
   },
   {
     "url": "/zh/sources/src-iec-62133-un383",
@@ -6012,7 +6412,8 @@
     "depth": "L3",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "zh/sources/src-iec-62133-un383.html"
+    "relPath": "zh/sources/src-iec-62133-un383.html",
+    "kind": "library"
   },
   {
     "url": "/zh/sources/src-interlink-fsr400",
@@ -6027,7 +6428,8 @@
     "depth": "L3",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "zh/sources/src-interlink-fsr400.html"
+    "relPath": "zh/sources/src-interlink-fsr400.html",
+    "kind": "library"
   },
   {
     "url": "/zh/sources/src-motor-blog-ref",
@@ -6042,7 +6444,8 @@
     "depth": "L3",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "zh/sources/src-motor-blog-ref.html"
+    "relPath": "zh/sources/src-motor-blog-ref.html",
+    "kind": "library"
   },
   {
     "url": "/zh/sources/src-nuki-spec",
@@ -6057,7 +6460,8 @@
     "depth": "L3",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "zh/sources/src-nuki-spec.html"
+    "relPath": "zh/sources/src-nuki-spec.html",
+    "kind": "library"
   },
   {
     "url": "/zh/sources/src-omron-d2hw",
@@ -6072,7 +6476,8 @@
     "depth": "L3",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "zh/sources/src-omron-d2hw.html"
+    "relPath": "zh/sources/src-omron-d2hw.html",
+    "kind": "library"
   },
   {
     "url": "/zh/sources/src-pas-24",
@@ -6087,7 +6492,8 @@
     "depth": "L3",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "zh/sources/src-pas-24.html"
+    "relPath": "zh/sources/src-pas-24.html",
+    "kind": "library"
   },
   {
     "url": "/zh/sources/src-ss-312",
@@ -6102,7 +6508,8 @@
     "depth": "L3",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "zh/sources/src-ss-312.html"
+    "relPath": "zh/sources/src-ss-312.html",
+    "kind": "library"
   },
   {
     "url": "/zh/sources/src-tedee-2022-comparison",
@@ -6117,7 +6524,8 @@
     "depth": "L3",
     "confidenceWorstTier": "二手参考",
     "pageType": "detail",
-    "relPath": "zh/sources/src-tedee-2022-comparison.html"
+    "relPath": "zh/sources/src-tedee-2022-comparison.html",
+    "kind": "library"
   },
   {
     "url": "/zh/sources/src-tedee-2022",
@@ -6132,7 +6540,8 @@
     "depth": "L3",
     "confidenceWorstTier": "二手参考",
     "pageType": "detail",
-    "relPath": "zh/sources/src-tedee-2022.html"
+    "relPath": "zh/sources/src-tedee-2022.html",
+    "kind": "library"
   },
   {
     "url": "/zh/sources/src-tedee-spec",
@@ -6147,7 +6556,8 @@
     "depth": "L3",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "zh/sources/src-tedee-spec.html"
+    "relPath": "zh/sources/src-tedee-spec.html",
+    "kind": "library"
   },
   {
     "url": "/zh/sources/src-ti-drv8213",
@@ -6162,7 +6572,8 @@
     "depth": "L3",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "zh/sources/src-ti-drv8213.html"
+    "relPath": "zh/sources/src-ti-drv8213.html",
+    "kind": "library"
   },
   {
     "url": "/zh/sources/src-ti-ldc0851",
@@ -6177,7 +6588,8 @@
     "depth": "L3",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "zh/sources/src-ti-ldc0851.html"
+    "relPath": "zh/sources/src-ti-ldc0851.html",
+    "kind": "library"
   },
   {
     "url": "/zh/sources/src-ttlock-api",
@@ -6192,7 +6604,8 @@
     "depth": "L3",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "zh/sources/src-ttlock-api.html"
+    "relPath": "zh/sources/src-ttlock-api.html",
+    "kind": "library"
   },
   {
     "url": "/zh/sources-confidence",
@@ -6207,7 +6620,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "zh/sources-confidence.html"
+    "relPath": "zh/sources-confidence.html",
+    "kind": "step_page"
   },
   {
     "url": "/zh/standards/ansi-a156-13",
@@ -6222,7 +6636,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "zh/standards/ansi-a156-13.html"
+    "relPath": "zh/standards/ansi-a156-13.html",
+    "kind": "library"
   },
   {
     "url": "/zh/standards/ansi-a156-2",
@@ -6237,7 +6652,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "zh/standards/ansi-a156-2.html"
+    "relPath": "zh/standards/ansi-a156-2.html",
+    "kind": "library"
   },
   {
     "url": "/zh/standards/ansi-a156-25",
@@ -6252,7 +6668,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "zh/standards/ansi-a156-25.html"
+    "relPath": "zh/standards/ansi-a156-25.html",
+    "kind": "library"
   },
   {
     "url": "/zh/standards/ansi-a156-36",
@@ -6267,7 +6684,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "zh/standards/ansi-a156-36.html"
+    "relPath": "zh/standards/ansi-a156-36.html",
+    "kind": "library"
   },
   {
     "url": "/zh/standards/as-4145-2",
@@ -6282,7 +6700,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "zh/standards/as-4145-2.html"
+    "relPath": "zh/standards/as-4145-2.html",
+    "kind": "library"
   },
   {
     "url": "/zh/standards/bs-10621",
@@ -6297,7 +6716,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "zh/standards/bs-10621.html"
+    "relPath": "zh/standards/bs-10621.html",
+    "kind": "library"
   },
   {
     "url": "/zh/standards/bs-3621",
@@ -6312,7 +6732,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "zh/standards/bs-3621.html"
+    "relPath": "zh/standards/bs-3621.html",
+    "kind": "library"
   },
   {
     "url": "/zh/standards/bs-8621",
@@ -6327,7 +6748,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "zh/standards/bs-8621.html"
+    "relPath": "zh/standards/bs-8621.html",
+    "kind": "library"
   },
   {
     "url": "/zh/standards/din-18251",
@@ -6342,7 +6764,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "zh/standards/din-18251.html"
+    "relPath": "zh/standards/din-18251.html",
+    "kind": "library"
   },
   {
     "url": "/zh/standards/din-18252",
@@ -6357,7 +6780,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "zh/standards/din-18252.html"
+    "relPath": "zh/standards/din-18252.html",
+    "kind": "library"
   },
   {
     "url": "/zh/standards/en-12209",
@@ -6372,7 +6796,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "zh/standards/en-12209.html"
+    "relPath": "zh/standards/en-12209.html",
+    "kind": "library"
   },
   {
     "url": "/zh/standards/en-1303",
@@ -6387,7 +6812,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "zh/standards/en-1303.html"
+    "relPath": "zh/standards/en-1303.html",
+    "kind": "library"
   },
   {
     "url": "/zh/standards/en-1634-1",
@@ -6402,7 +6828,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "zh/standards/en-1634-1.html"
+    "relPath": "zh/standards/en-1634-1.html",
+    "kind": "library"
   },
   {
     "url": "/zh/standards/",
@@ -6417,7 +6844,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "index",
-    "relPath": "zh/standards/index.html"
+    "relPath": "zh/standards/index.html",
+    "kind": "library"
   },
   {
     "url": "/zh/standards/jp-jis-a4702",
@@ -6432,7 +6860,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "zh/standards/jp-jis-a4702.html"
+    "relPath": "zh/standards/jp-jis-a4702.html",
+    "kind": "library"
   },
   {
     "url": "/zh/standards/sg-scdf-coc",
@@ -6447,7 +6876,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "zh/standards/sg-scdf-coc.html"
+    "relPath": "zh/standards/sg-scdf-coc.html",
+    "kind": "library"
   },
   {
     "url": "/zh/standards/ss-312",
@@ -6462,7 +6892,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "zh/standards/ss-312.html"
+    "relPath": "zh/standards/ss-312.html",
+    "kind": "library"
   },
   {
     "url": "/zh/standards/ts-007",
@@ -6477,7 +6908,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "zh/standards/ts-007.html"
+    "relPath": "zh/standards/ts-007.html",
+    "kind": "library"
   },
   {
     "url": "/zh/state-sensing",
@@ -6492,7 +6924,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "zh/state-sensing.html"
+    "relPath": "zh/state-sensing.html",
+    "kind": "step_page"
   },
   {
     "url": "/zh/tedee-2022-smart-locks-compared",
@@ -6507,7 +6940,8 @@
     "depth": "L2",
     "confidenceWorstTier": "二手参考",
     "pageType": "detail",
-    "relPath": "zh/tedee-2022-smart-locks-compared.html"
+    "relPath": "zh/tedee-2022-smart-locks-compared.html",
+    "kind": "step_page"
   },
   {
     "url": "/zh/torque-current-estimate",
@@ -6522,7 +6956,8 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "zh/torque-current-estimate.html"
+    "relPath": "zh/torque-current-estimate.html",
+    "kind": "step_page"
   },
   {
     "url": "/zh/visitor-overview",
@@ -6537,6 +6972,7 @@
     "depth": "L2",
     "confidenceWorstTier": "官方资料",
     "pageType": "detail",
-    "relPath": "zh/visitor-overview.html"
+    "relPath": "zh/visitor-overview.html",
+    "kind": "step_page"
   }
 ]
