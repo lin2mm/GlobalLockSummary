@@ -1,6 +1,6 @@
 {
   "pages_checked": 436,
-  "checks_performed": 16,
+  "checks_performed": 17,
   "p0_failures": 0,
   "p1_failures": 0,
   "p2_warnings": 0,
@@ -52,6 +52,9 @@
       "status": "PASS"
     },
     "layer_9_clean_internal_urls": {
+      "status": "PASS"
+    },
+    "layer_10_archive_tags_integrity": {
       "status": "PASS"
     }
   }
