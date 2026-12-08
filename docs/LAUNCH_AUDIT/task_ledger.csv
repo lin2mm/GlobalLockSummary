@@ -1,13 +1,24 @@
-task_id,status,commit_sha,verifier
-P0-1b,已证实,c67f303,"Automated Suite & Antigravity"
-P0-2b,已证实,4e27fdb,"Automated Suite & Antigravity"
-P0-3b,已证实,4f126dc,"Automated Suite & Antigravity"
-P0-4b,已证实,faa2d73,"Automated Suite & Antigravity"
-P0-5b,已证实,75339a5,"Automated Suite & Antigravity"
-P0-6b,已证实,0406dd9,"Automated Suite & Antigravity"
-P0-7b,已证实,4a1948a,"Automated Suite & Antigravity"
-P1-1,已证实,1f6918a,"Automated Suite & Antigravity"
-F1,已证实,0fb68fc,"Automated Suite & Antigravity"
-F2,已证实,2fc6d00,"Automated Suite & Antigravity"
-F4-F5,已证实,de7ad3d,"Automated Suite & Antigravity"
-F8,已证实,6bf083f,"Automated Suite & Antigravity"
+task_id,status,commit_sha,self_reported,independent_verifier,independent_date
+P0-1b,Arena自报,c67f303,Arena自报,待核,待核
+P0-2b,Arena自报,4e27fdb,Arena自报,待核,待核
+P0-3b,Arena自报,4f126dc,Arena自报,待核,待核
+P0-4b,Arena自报,faa2d73,Arena自报,待核,待核
+P0-5b,Arena自报,75339a5,Arena自报,待核,待核
+P0-6b,Arena自报,0406dd9,Arena自报,待核,待核
+P0-7b,Arena自报,4a1948a,Arena自报,待核,待核
+P1-1,Arena自报,1f6918a,Arena自报,待核,待核
+F1,Arena自报,0fb68fc,Arena自报,待核,待核
+F2,Arena自报,2fc6d00,Arena自报,待核,待核
+F3,未做,,未做,待核,待核
+F4-F5,Arena自报,de7ad3d,Arena自报,待核,待核
+F6,部分,,部分,待核,待核
+F7,部分,,部分,待核,待核
+F8,Arena自报,6bf083f,Arena自报,待核,待核
+P1-A,部分,,部分,待核,待核
+P1-B,未做,,未做,待核,待核
+P1-E,部分,ae0183a,部分,待核,待核
+P1-F,未做,,未做,待核,待核
+WP0,未做,,未做,待核,待核
+V1,未做,,未做,待核,待核
+V2,未做,,未做,待核,待核
+V3,部分,ae0183a,部分,待核,待核
