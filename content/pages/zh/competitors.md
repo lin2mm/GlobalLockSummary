@@ -90,13 +90,13 @@ lang: "zh"
             </div>
           </div>
         </td>
-        <td style="padding: 10px 12px; border: 1px solid #e2e8f0; font-family: ui-monospace, monospace; font-size: 0.80rem;">95 × 60 × 54 mm</td>
-        <td style="padding: 10px 12px; border: 1px solid #e2e8f0; font-size: 0.82rem;">专用内嵌微型欧标锁芯替换 (需换芯)</td>
+        <td style="padding: 10px 12px; border: 1px solid #e2e8f0; font-family: ui-monospace, monospace; font-size: 0.80rem;">⌀57 × 58 mm (机身重量 250 g，配 Universal Cylinder 模组化锁芯)</td>
+        <td style="padding: 10px 12px; border: 1px solid #e2e8f0; font-size: 0.82rem;">Universal Cylinder 模组化锁芯替换 (需换芯)</td>
         <td style="padding: 10px 12px; border: 1px solid #e2e8f0; font-size: 0.82rem;">仅限欧标锁芯体系 (配专用短锁芯)</td>
         <td style="padding: 10px 12px; border: 1px solid #e2e8f0; font-size: 0.82rem; font-weight: 600; color: #0f172a;">≥ 1.8 N·m (标称工作扭矩)</td>
         <td style="padding: 10px 12px; border: 1px solid #e2e8f0; font-size: 0.82rem;">内置一体化锂离子可充电电池 (磁吸充电)</td>
         <td style="padding: 10px 12px; border: 1px solid #e2e8f0; font-size: 0.80rem;">Thread, Matter, BLE 5.0, Wi-Fi 2.4GHz</td>
-        <td style="padding: 10px 12px; border: 1px solid #e2e8f0; font-size: 0.80rem; color: #475569;">追求极度小巧体积，放弃原钥匙插装，必须更换专用截断欧标锁芯</td>
+        <td style="padding: 10px 12px; border: 1px solid #e2e8f0; font-size: 0.80rem; color: #475569;">追求极度小巧体积，放弃原钥匙插装，必须更换Universal Cylinder 模组化通用锁芯</td>
         <td style="padding: 10px 12px; border: 1px solid #e2e8f0; font-size: 0.78rem;">
           <a href="https://nuki.io/en/smart-lock-ultra/" target="_blank" rel="noopener noreferrer" style="color: #2563eb; text-decoration: underline;">Nuki Ultra Official Technical Specifications ↗</a>
         </td>
@@ -132,7 +132,7 @@ lang: "zh"
             </div>
           </div>
         </td>
-        <td style="padding: 10px 12px; border: 1px solid #e2e8f0; font-family: ui-monospace, monospace; font-size: 0.80rem;">59 × 59 × 65 mm</td>
+        <td style="padding: 10px 12px; border: 1px solid #e2e8f0; font-family: ui-monospace, monospace; font-size: 0.80rem;">59 × 59 × 68 mm (官方产品规格，外凸深度 68mm)</td>
         <td style="padding: 10px 12px; border: 1px solid #e2e8f0; font-size: 0.82rem;">通用冲压金属背板紧固至锁芯贯穿螺栓孔</td>
         <td style="padding: 10px 12px; border: 1px solid #e2e8f0; font-size: 0.82rem;">欧标锁芯、美标 Deadbolt 扁条、北欧双螺栓椭圆</td>
         <td style="padding: 10px 12px; border: 1px solid #e2e8f0; font-size: 0.82rem; font-weight: 600; color: #0f172a;">≥ 1.5 N·m</td>
@@ -153,7 +153,7 @@ lang: "zh"
             </div>
           </div>
         </td>
-        <td style="padding: 10px 12px; border: 1px solid #e2e8f0; font-family: ui-monospace, monospace; font-size: 0.80rem;">146 × 52 × 58 mm</td>
+        <td style="padding: 10px 12px; border: 1px solid #e2e8f0; font-family: ui-monospace, monospace; font-size: 0.80rem;">51.7 × 146.2 × 45.75 mm (不含旋钮，官方数据手册)</td>
         <td style="padding: 10px 12px; border: 1px solid #e2e8f0; font-size: 0.82rem;">免打孔双翼快拆夹持或双面泡棉贴装底盘</td>
         <td style="padding: 10px 12px; border: 1px solid #e2e8f0; font-size: 0.82rem;">欧标圆柱锁芯、英国椭圆锁芯、北欧锁芯</td>
         <td style="padding: 10px 12px; border: 1px solid #e2e8f0; font-size: 0.82rem; font-weight: 600; color: #0f172a;">≥ 1.6 N·m</td>

@@ -294,7 +294,7 @@
       <td style="padding: 8px; border: 1px solid #e2e8f0;"><b>Yale Linus Smart Lock L2</b></td>
       <td style="padding: 8px; border: 1px solid #e2e8f0;"><span style="background: #e0f2fe; color: #0369a1; padding: 2px 6px; border-radius: 4px; font-weight: 600;">2024-03</span></td>
       <td style="padding: 8px; border: 1px solid #e2e8f0;">保留原锁芯 (双翼快拆金属夹具)</td>
-      <td style="padding: 8px; border: 1px solid #e2e8f0;">146 × 52 × 58 mm</td>
+      <td style="padding: 8px; border: 1px solid #e2e8f0;">51.7 × 146.2 × 45.75 mm</td>
       <td style="padding: 8px; border: 1px solid #e2e8f0;">≥ 1.6 N·m (专有可插拔锂电池包)</td>
       <td style="padding: 8px; border: 1px solid #e2e8f0;">可插拔专属充电锂电池包 (USB-C)<br><span style="color: #64748b;">内置 Wi-Fi, BLE 5.3, Matter over Thread</span></td>
       <td style="padding: 8px; border: 1px solid #e2e8f0;">机身宽度缩窄至 52mm，内置直连 Wi-Fi，换装专属插拔式锂电，增加 NFC 开锁</td>
@@ -324,7 +324,7 @@
   <div style="font-size: 0.82rem; color: #475569; margin-bottom: 8px;"><b>官方来源: </b>Yale Home Official Launch (Mar 2024) [注: 北美部分渠道上市报道为 2024 年末]</div>
   <ul style="margin: 0; padding-left: 20px; font-size: 0.85rem; color: #334155; line-height: 1.6;">
     <li><b>后装类型: </b>保留原锁芯 (双翼快拆金属夹具)</li>
-    <li><b>尺寸规格: </b>146 × 52 × 58 mm</li>
+    <li><b>尺寸规格: </b>51.7 × 146.2 × 45.75 mm</li>
     <li><b>供电: </b>可插拔专属充电锂电池包 (USB-C) &middot; <b>Radio: </b>内置 Wi-Fi, BLE 5.3, Matter over Thread</li>
     <li><b>演进亮点: </b>机身宽度缩窄至 52mm，内置直连 Wi-Fi，换装专属插拔式锂电，增加 NFC 开锁</li>
   </ul>
@@ -358,7 +358,7 @@
       <td style="padding: 8px; border: 1px solid #e2e8f0;"><b>Danalock V3</b><br><a href="/zh/competitors-danalock-v3" target="_blank" rel="noopener noreferrer" style="font-size: 0.76rem; color: #2563eb; text-decoration: underline;">[查看独立子页 ↗]</a></td>
       <td style="padding: 8px; border: 1px solid #e2e8f0;"><span style="background: #e0f2fe; color: #0369a1; padding: 2px 6px; border-radius: 4px; font-weight: 600;">2017-09</span></td>
       <td style="padding: 8px; border: 1px solid #e2e8f0;">通用金属转接盘固定至锁芯</td>
-      <td style="padding: 8px; border: 1px solid #e2e8f0;">59 × 59 × 65 mm</td>
+      <td style="padding: 8px; border: 1px solid #e2e8f0;">59 × 59 × 68 mm</td>
       <td style="padding: 8px; border: 1px solid #e2e8f0;">≥ 1.5 N·m (4 节 CR123A 锂原电池)</td>
       <td style="padding: 8px; border: 1px solid #e2e8f0;">4 节 CR123A 3V 锂电池<br><span style="color: #64748b;">BLE, Z-Wave Plus, Zigbee 3.0, Apple HomeKit</span></td>
       <td style="padding: 8px; border: 1px solid #e2e8f0;">体积显著缩小，采用全金属齿轮箱与硬件加密芯片 (HSM)</td>
@@ -388,7 +388,7 @@
   <div style="font-size: 0.82rem; color: #475569; margin-bottom: 8px;"><b>官方来源: </b>Poly-Control Danalock V3 Official IFA Release (Sep 2017)</div>
   <ul style="margin: 0; padding-left: 20px; font-size: 0.85rem; color: #334155; line-height: 1.6;">
     <li><b>后装类型: </b>通用金属转接盘固定至锁芯</li>
-    <li><b>尺寸规格: </b>59 × 59 × 65 mm</li>
+    <li><b>尺寸规格: </b>59 × 59 × 68 mm</li>
     <li><b>供电: </b>4 节 CR123A 3V 锂电池 &middot; <b>Radio: </b>BLE, Z-Wave Plus, Zigbee 3.0, Apple HomeKit</li>
     <li><b>演进亮点: </b>体积显著缩小，采用全金属齿轮箱与硬件加密芯片 (HSM)</li>
   </ul>

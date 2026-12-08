@@ -444,8 +444,8 @@
           "en": "Clamps onto existing key with dual-wing lock"
         },
         "dimensionsMm": {
-          "zh": "146 × 52 × 58 mm",
-          "en": "146 × 52 × 58 mm"
+          "zh": "51.7 × 146.2 × 45.75 mm",
+          "en": "51.7 × 146.2 × 45.75 mm"
         },
         "dimensionSource": "Yale Linus L2 Official Engineering Manual",
         "torque": {
@@ -532,8 +532,8 @@
           "en": "Universal backplate mounted to cylinder bolts"
         },
         "dimensionsMm": {
-          "zh": "59 × 59 × 65 mm",
-          "en": "59 × 59 × 65 mm"
+          "zh": "59 × 59 × 68 mm",
+          "en": "59 × 59 × 68 mm"
         },
         "dimensionSource": "Danalock V3 Technical Sheet",
         "torque": {

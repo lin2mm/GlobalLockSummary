@@ -90,7 +90,7 @@ lang: "en"
             </div>
           </div>
         </td>
-        <td style="padding: 10px 12px; border: 1px solid #e2e8f0; font-family: ui-monospace, monospace; font-size: 0.80rem;">95 × 60 × 54 mm</td>
+        <td style="padding: 10px 12px; border: 1px solid #e2e8f0; font-family: ui-monospace, monospace; font-size: 0.80rem;">⌀57 × 58 mm (weight 250 g, with Universal Cylinder)</td>
         <td style="padding: 10px 12px; border: 1px solid #e2e8f0; font-size: 0.82rem;">Dedicated mini-Euro cylinder replacement</td>
         <td style="padding: 10px 12px; border: 1px solid #e2e8f0; font-size: 0.82rem;">Euro profile cylinder systems only</td>
         <td style="padding: 10px 12px; border: 1px solid #e2e8f0; font-size: 0.82rem; font-weight: 600; color: #0f172a;">≥ 1.8 N·m (Nominal working torque)</td>
@@ -132,7 +132,7 @@ lang: "en"
             </div>
           </div>
         </td>
-        <td style="padding: 10px 12px; border: 1px solid #e2e8f0; font-family: ui-monospace, monospace; font-size: 0.80rem;">59 × 59 × 65 mm</td>
+        <td style="padding: 10px 12px; border: 1px solid #e2e8f0; font-family: ui-monospace, monospace; font-size: 0.80rem;">59 × 59 × 68 mm (official specs, depth 68mm)</td>
         <td style="padding: 10px 12px; border: 1px solid #e2e8f0; font-size: 0.82rem;">Stamped steel baseplate secured via cylinder through-bolts</td>
         <td style="padding: 10px 12px; border: 1px solid #e2e8f0; font-size: 0.82rem;">Euro profile, US deadbolt tailpiece, Scandinavian oval</td>
         <td style="padding: 10px 12px; border: 1px solid #e2e8f0; font-size: 0.82rem; font-weight: 600; color: #0f172a;">≥ 1.5 N·m</td>
@@ -153,7 +153,7 @@ lang: "en"
             </div>
           </div>
         </td>
-        <td style="padding: 10px 12px; border: 1px solid #e2e8f0; font-family: ui-monospace, monospace; font-size: 0.80rem;">146 × 52 × 58 mm</td>
+        <td style="padding: 10px 12px; border: 1px solid #e2e8f0; font-family: ui-monospace, monospace; font-size: 0.80rem;">51.7 × 146.2 × 45.75 mm (without thumb turn, official datasheet)</td>
         <td style="padding: 10px 12px; border: 1px solid #e2e8f0; font-size: 0.82rem;">Dual-wing quick clamp or high-strength adhesive plate</td>
         <td style="padding: 10px 12px; border: 1px solid #e2e8f0; font-size: 0.82rem;">Euro profile, UK oval, Scandinavian profile</td>
         <td style="padding: 10px 12px; border: 1px solid #e2e8f0; font-size: 0.82rem; font-weight: 600; color: #0f172a;">≥ 1.6 N·m</td>

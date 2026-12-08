@@ -294,7 +294,7 @@
       <td style="padding: 8px; border: 1px solid #e2e8f0;"><b>Yale Linus Smart Lock L2</b></td>
       <td style="padding: 8px; border: 1px solid #e2e8f0;"><span style="background: #e0f2fe; color: #0369a1; padding: 2px 6px; border-radius: 4px; font-weight: 600;">2024-03</span></td>
       <td style="padding: 8px; border: 1px solid #e2e8f0;">Clamps onto existing key with dual-wing lock</td>
-      <td style="padding: 8px; border: 1px solid #e2e8f0;">146 × 52 × 58 mm</td>
+      <td style="padding: 8px; border: 1px solid #e2e8f0;">51.7 × 146.2 × 45.75 mm</td>
       <td style="padding: 8px; border: 1px solid #e2e8f0;">≥ 1.6 N·m (Removable rechargeable Li-ion pack)</td>
       <td style="padding: 8px; border: 1px solid #e2e8f0;">Detachable dedicated rechargeable Li-ion pack (USB-C)<br><span style="color: #64748b;">Built-in Wi-Fi, BLE 5.3, Matter over Thread</span></td>
       <td style="padding: 8px; border: 1px solid #e2e8f0;">Width slimmed to 52mm, native Wi-Fi, removable rechargeable pack, NFC</td>
@@ -324,7 +324,7 @@
   <div style="font-size: 0.82rem; color: #475569; margin-bottom: 8px;"><b>Source: </b>Yale Home Official Launch (Mar 2024) [Note: North American channels reported availability in late 2024]</div>
   <ul style="margin: 0; padding-left: 20px; font-size: 0.85rem; color: #334155; line-height: 1.6;">
     <li><b>Mounting: </b>Clamps onto existing key with dual-wing lock</li>
-    <li><b>Dimensions: </b>146 × 52 × 58 mm</li>
+    <li><b>Dimensions: </b>51.7 × 146.2 × 45.75 mm</li>
     <li><b>Power: </b>Detachable dedicated rechargeable Li-ion pack (USB-C) &middot; <b>Radio: </b>Built-in Wi-Fi, BLE 5.3, Matter over Thread</li>
     <li><b>Key Evolution: </b>Width slimmed to 52mm, native Wi-Fi, removable rechargeable pack, NFC</li>
   </ul>
@@ -358,7 +358,7 @@
       <td style="padding: 8px; border: 1px solid #e2e8f0;"><b>Danalock V3</b><br><a href="/en/competitors-danalock-v3" target="_blank" rel="noopener noreferrer" style="font-size: 0.76rem; color: #2563eb; text-decoration: underline;">[View Sub-page &nearr;]</a></td>
       <td style="padding: 8px; border: 1px solid #e2e8f0;"><span style="background: #e0f2fe; color: #0369a1; padding: 2px 6px; border-radius: 4px; font-weight: 600;">2017-09</span></td>
       <td style="padding: 8px; border: 1px solid #e2e8f0;">Universal backplate mounted to cylinder bolts</td>
-      <td style="padding: 8px; border: 1px solid #e2e8f0;">59 × 59 × 65 mm</td>
+      <td style="padding: 8px; border: 1px solid #e2e8f0;">59 × 59 × 68 mm</td>
       <td style="padding: 8px; border: 1px solid #e2e8f0;">≥ 1.5 N·m (4x CR123A primary cells)</td>
       <td style="padding: 8px; border: 1px solid #e2e8f0;">4x CR123A 3V lithium batteries<br><span style="color: #64748b;">BLE, Z-Wave Plus, Zigbee 3.0, Apple HomeKit</span></td>
       <td style="padding: 8px; border: 1px solid #e2e8f0;">Smaller diameter 59mm, all-metal gearbox, HSM crypto chip</td>
@@ -388,7 +388,7 @@
   <div style="font-size: 0.82rem; color: #475569; margin-bottom: 8px;"><b>Source: </b>Poly-Control Danalock V3 Official IFA Release (Sep 2017)</div>
   <ul style="margin: 0; padding-left: 20px; font-size: 0.85rem; color: #334155; line-height: 1.6;">
     <li><b>Mounting: </b>Universal backplate mounted to cylinder bolts</li>
-    <li><b>Dimensions: </b>59 × 59 × 65 mm</li>
+    <li><b>Dimensions: </b>59 × 59 × 68 mm</li>
     <li><b>Power: </b>4x CR123A 3V lithium batteries &middot; <b>Radio: </b>BLE, Z-Wave Plus, Zigbee 3.0, Apple HomeKit</li>
     <li><b>Key Evolution: </b>Smaller diameter 59mm, all-metal gearbox, HSM crypto chip</li>
   </ul>
