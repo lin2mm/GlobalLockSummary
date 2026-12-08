@@ -1,5 +1,5 @@
 ---
-title: "Danalock Danalock V3 Teardown & Retrofit Engineering Analysis"
+title: "Danalock V3 Teardown & Retrofit Engineering Analysis"
 description: "Engineering teardown of Danalock Danalock V3: physical dimensions, mounting mechanics, powertrain torque conditions, and version iteration log."
 slug: "competitors-danalock-v3.html"
 lang: "en"
@@ -19,7 +19,7 @@ lang: "en"
       Danalock &middot; 3rd Gen (Universal Backplate)
     </span>
   </div>
-  <h1 style="margin: 0 0 10px; font-size: 1.75rem; font-weight: 800; letter-spacing: -0.02em; color: #ffffff;">Danalock Danalock V3</h1>
+  <h1 style="margin: 0 0 10px; font-size: 1.75rem; font-weight: 800; letter-spacing: -0.02em; color: #ffffff;">Danalock V3</h1>
   <p style="margin: 0; font-size: 0.94rem; color: #cbd5e1; line-height: 1.5; max-width: 820px;">
     Core Design Philosophy: <b>Rigid universal backplate, but 65mm axial projection increases door frame collision risk</b>
   </p>

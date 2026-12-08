@@ -1,5 +1,5 @@
 ---
-title: "Tedee Tedee PRO Teardown & Retrofit Engineering Analysis"
+title: "Tedee PRO Teardown & Retrofit Engineering Analysis"
 description: "Engineering teardown of Tedee Tedee PRO: physical dimensions, mounting mechanics, powertrain torque conditions, and version iteration log."
 slug: "competitors-tedee-pro.html"
 lang: "en"
@@ -19,7 +19,7 @@ lang: "en"
       Tedee &middot; Flagship (Metal Planetary)
     </span>
   </div>
-  <h1 style="margin: 0 0 10px; font-size: 1.75rem; font-weight: 800; letter-spacing: -0.02em; color: #ffffff;">Tedee Tedee PRO</h1>
+  <h1 style="margin: 0 0 10px; font-size: 1.75rem; font-weight: 800; letter-spacing: -0.02em; color: #ffffff;">Tedee PRO</h1>
   <p style="margin: 0; font-size: 0.94rem; color: #cbd5e1; line-height: 1.5; max-width: 820px;">
     Core Design Philosophy: <b>Ultra-small Dia 45mm form factor prevents user-replaceable standard batteries</b>
   </p>

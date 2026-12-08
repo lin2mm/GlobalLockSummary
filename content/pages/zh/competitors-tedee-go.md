@@ -1,5 +1,5 @@
 ---
-title: "Tedee Tedee GO 架构拆解与后装工程分析"
+title: "Tedee GO 架构拆解与后装工程分析"
 description: "深度拆解 Tedee Tedee GO 的物理外形尺寸、安装方式透视、动力总成扭矩测试条件与版本迭代历史。"
 slug: "competitors-tedee-go.html"
 lang: "zh"
@@ -19,7 +19,7 @@ lang: "zh"
       Tedee · 普及型干电池外挂款 (Cost-Effective Retrofit)
     </span>
   </div>
-  <h1 style="margin: 0 0 10px; font-size: 1.75rem; font-weight: 800; letter-spacing: -0.02em; color: #ffffff;">Tedee Tedee GO</h1>
+  <h1 style="margin: 0 0 10px; font-size: 1.75rem; font-weight: 800; letter-spacing: -0.02em; color: #ffffff;">Tedee GO</h1>
   <p style="margin: 0; font-size: 0.94rem; color: #cbd5e1; line-height: 1.5; max-width: 820px;">
     设计思路：<b>告别换锁芯门槛，转向 3 节 CR123A 干电池外装夹钥匙方案，改用工程塑料外壳降低普及门槛</b>
   </p>

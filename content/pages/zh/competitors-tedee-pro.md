@@ -1,5 +1,5 @@
 ---
-title: "Tedee Tedee PRO 架构拆解与后装工程分析"
+title: "Tedee PRO 架构拆解与后装工程分析"
 description: "深度拆解 Tedee Tedee PRO 的物理外形尺寸、安装方式透视、动力总成扭矩测试条件与版本迭代历史。"
 slug: "competitors-tedee-pro.html"
 lang: "zh"
@@ -19,7 +19,7 @@ lang: "zh"
       Tedee &middot; Flagship (Metal Planetary)
     </span>
   </div>
-  <h1 style="margin: 0 0 10px; font-size: 1.75rem; font-weight: 800; letter-spacing: -0.02em; color: #ffffff;">Tedee Tedee PRO</h1>
+  <h1 style="margin: 0 0 10px; font-size: 1.75rem; font-weight: 800; letter-spacing: -0.02em; color: #ffffff;">Tedee PRO</h1>
   <p style="margin: 0; font-size: 0.94rem; color: #cbd5e1; line-height: 1.5; max-width: 820px;">
     设计思路：<b>极致 Ø45mm 圆柱体积，内部空间无法容纳干电池</b>
   </p>

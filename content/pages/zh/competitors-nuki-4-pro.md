@@ -1,5 +1,5 @@
 ---
-title: "Nuki Nuki Smart Lock 4.0 Pro 架构拆解与后装工程分析"
+title: "Nuki Smart Lock 4.0 Pro 架构拆解与后装工程分析"
 description: "深度拆解 Nuki Nuki Smart Lock 4.0 Pro 的物理外形尺寸、安装方式透视、动力总成扭矩测试条件与版本迭代历史。"
 slug: "competitors-nuki-4-pro.html"
 lang: "zh"
@@ -19,7 +19,7 @@ lang: "zh"
       Nuki · Matter-over-Thread 生态互联标杆
     </span>
   </div>
-  <h1 style="margin: 0 0 10px; font-size: 1.75rem; font-weight: 800; letter-spacing: -0.02em; color: #ffffff;">Nuki Nuki Smart Lock 4.0 Pro</h1>
+  <h1 style="margin: 0 0 10px; font-size: 1.75rem; font-weight: 800; letter-spacing: -0.02em; color: #ffffff;">Nuki Smart Lock 4.0 Pro</h1>
   <p style="margin: 0; font-size: 0.94rem; color: #cbd5e1; line-height: 1.5; max-width: 820px;">
     设计思路：<b>全面拥抱 Thread 网状网络协议，在保留经典插钥匙免拆锁外观的同时将待机功耗降低 30% 以上</b>
   </p>

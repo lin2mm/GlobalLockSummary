@@ -2045,12 +2045,12 @@ function build() {
     });
 emitPage({
       lang, slug: 'locks/index.html',
-      title: lang === 'zh' ? '锁型库' : 'Lock families',
+      title: lang === 'zh' ? '锁型图库' : 'Lock Catalog',
       description: lang === 'zh'
         ? '全球机械门锁锁族目录：结构、必测参数与公差、相关标准与可用改造架构。'
         : 'Catalog of the world\'s mechanical door lock families: anatomy, required measurements with tolerances, standards and retrofit architectures.',
-      bodyHtml: `<h1>${lang === 'zh' ? '锁型库' : 'Lock families'}</h1>\n${li.html}`,
-      breadcrumbs: [...homeCrumb, { label: lang === 'zh' ? '锁型库' : 'Lock families' }],
+      bodyHtml: `<h1>${lang === 'zh' ? '锁型图库' : 'Lock Catalog'}</h1>\n${li.html}`,
+      breadcrumbs: [...homeCrumb, { label: lang === 'zh' ? '锁型图库' : 'Lock Catalog' }],
       headings: li.headings,
       jsonLd: [{ '@context': 'https://schema.org', '@type': 'ItemList', name: 'Lock families', numberOfItems: families.length, itemListElement: families.map((f, i) => ({ '@type': 'ListItem', position: i + 1, name: f.title[lang] || f.title.en, url: `${BASE_URL}/${urlFor(lang, 'locks/' + f.id + '.html')}` })) }],
     });

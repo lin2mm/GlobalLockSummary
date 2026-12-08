@@ -1,5 +1,5 @@
 ---
-title: "LOQED LOQED Touch Smart Lock 架构拆解与后装工程分析"
+title: "LOQED Touch Smart Lock 架构拆解与后装工程分析"
 description: "深度拆解 LOQED LOQED Touch Smart Lock 的物理外形尺寸、安装方式透视、动力总成扭矩测试条件与版本迭代历史。"
 slug: "competitors-loqed-touch.html"
 lang: "zh"
@@ -19,7 +19,7 @@ lang: "zh"
       LOQED · 欧标换芯重载多点联动后装锁
     </span>
   </div>
-  <h1 style="margin: 0 0 10px; font-size: 1.75rem; font-weight: 800; letter-spacing: -0.02em; color: #ffffff;">LOQED LOQED Touch Smart Lock</h1>
+  <h1 style="margin: 0 0 10px; font-size: 1.75rem; font-weight: 800; letter-spacing: -0.02em; color: #ffffff;">LOQED Touch Smart Lock</h1>
   <p style="margin: 0; font-size: 0.94rem; color: #cbd5e1; line-height: 1.5; max-width: 820px;">
     设计思路：<b>专为欧洲重载多点联动门锁打造，彻底淘汰物理钥匙孔，通过 SKG 3 星最高安全等级认证</b>
   </p>

@@ -46,7 +46,8 @@ tests = [
     ("tools/check_images.mjs", "layer_8_image_integrity_and_alt"),
     ("tests/p0-image-fixture-fail.test.mjs", "layer_8_image_fixture_guard"),
     ("tests/p0-no-html-internal-links.test.mjs", "layer_9_clean_internal_urls"),
-    ("tests/p0-archive-tags.test.mjs", "layer_10_archive_tags_integrity")
+    ("tests/p0-archive-tags.test.mjs", "layer_10_archive_tags_integrity"),
+    ("tests/f2-no-duplicate-words-h1.test.mjs", "layer_11_no_duplicate_words_h1")
 ]
 
 for script, layer in tests:

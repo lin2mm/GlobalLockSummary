@@ -1,5 +1,5 @@
 ---
-title: "Tedee Tedee GO2 架构拆解与后装工程分析"
+title: "Tedee GO2 架构拆解与后装工程分析"
 description: "深度拆解 Tedee Tedee GO2 的物理外形尺寸、安装方式透视、动力总成扭矩测试条件与版本迭代历史。"
 slug: "competitors-tedee-go2.html"
 lang: "zh"
@@ -19,7 +19,7 @@ lang: "zh"
       Tedee · Matter-over-Thread 原生外挂款
     </span>
   </div>
-  <h1 style="margin: 0 0 10px; font-size: 1.75rem; font-weight: 800; letter-spacing: -0.02em; color: #ffffff;">Tedee Tedee GO2</h1>
+  <h1 style="margin: 0 0 10px; font-size: 1.75rem; font-weight: 800; letter-spacing: -0.02em; color: #ffffff;">Tedee GO2</h1>
   <p style="margin: 0; font-size: 0.94rem; color: #cbd5e1; line-height: 1.5; max-width: 820px;">
     设计思路：<b>沿用 GO 紧凑型干电池外壳架构，升级原生 Matter over Thread 协处理器，告别专有无线网桥</b>
   </p>

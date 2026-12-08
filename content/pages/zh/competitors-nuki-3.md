@@ -1,5 +1,5 @@
 ---
-title: "Nuki Nuki Smart Lock 3.0 / 3.0 Pro 架构拆解与后装工程分析"
+title: "Nuki Smart Lock 3.0 / 3.0 Pro 架构拆解与后装工程分析"
 description: "深度拆解 Nuki Nuki Smart Lock 3.0 / 3.0 Pro 的物理外形尺寸、安装方式透视、动力总成扭矩测试条件与版本迭代历史。"
 slug: "competitors-nuki-3.html"
 lang: "zh"
@@ -19,7 +19,7 @@ lang: "zh"
       Nuki · 内置 Wi-Fi 与标配锂电模组代
     </span>
   </div>
-  <h1 style="margin: 0 0 10px; font-size: 1.75rem; font-weight: 800; letter-spacing: -0.02em; color: #ffffff;">Nuki Nuki Smart Lock 3.0 / 3.0 Pro</h1>
+  <h1 style="margin: 0 0 10px; font-size: 1.75rem; font-weight: 800; letter-spacing: -0.02em; color: #ffffff;">Nuki Smart Lock 3.0 / 3.0 Pro</h1>
   <p style="margin: 0; font-size: 0.94rem; color: #cbd5e1; line-height: 1.5; max-width: 820px;">
     设计思路：<b>将 Wi-Fi 芯片集成进机身并标配 Power Pack 充电电池，彻底摆脱外置插座桥接器</b>
   </p>

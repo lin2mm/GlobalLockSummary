@@ -1,5 +1,5 @@
 ---
-title: "Tedee Tedee GO Architecture Teardown & Retrofit Analysis"
+title: "Tedee GO Architecture Teardown & Retrofit Analysis"
 description: "In-depth engineering teardown of Tedee Tedee GO, covering physical dimensions, mounting mechanics, torque benchmark conditions, and generational evolution."
 slug: "competitors-tedee-go.html"
 lang: "en"
@@ -19,7 +19,7 @@ lang: "en"
       Tedee · Cost-Effective Key-Turn Retrofit
     </span>
   </div>
-  <h1 style="margin: 0 0 10px; font-size: 1.75rem; font-weight: 800; letter-spacing: -0.02em; color: #ffffff;">Tedee Tedee GO</h1>
+  <h1 style="margin: 0 0 10px; font-size: 1.75rem; font-weight: 800; letter-spacing: -0.02em; color: #ffffff;">Tedee GO</h1>
   <p style="margin: 0; font-size: 0.94rem; color: #cbd5e1; line-height: 1.5; max-width: 820px;">
     Design Philosophy: <b>Eliminates cylinder replacement barrier by adopting 3x CR123A key-turn retrofit in high-grade polymer chassis</b>
   </p>

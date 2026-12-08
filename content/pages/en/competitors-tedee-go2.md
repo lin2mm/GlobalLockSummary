@@ -1,5 +1,5 @@
 ---
-title: "Tedee Tedee GO2 Architecture Teardown & Retrofit Analysis"
+title: "Tedee GO2 Architecture Teardown & Retrofit Analysis"
 description: "In-depth engineering teardown of Tedee Tedee GO2, covering physical dimensions, mounting mechanics, torque benchmark conditions, and generational evolution."
 slug: "competitors-tedee-go2.html"
 lang: "en"
@@ -19,7 +19,7 @@ lang: "en"
       Tedee · Native Matter-over-Thread Key-Turn Retrofit
     </span>
   </div>
-  <h1 style="margin: 0 0 10px; font-size: 1.75rem; font-weight: 800; letter-spacing: -0.02em; color: #ffffff;">Tedee Tedee GO2</h1>
+  <h1 style="margin: 0 0 10px; font-size: 1.75rem; font-weight: 800; letter-spacing: -0.02em; color: #ffffff;">Tedee GO2</h1>
   <p style="margin: 0; font-size: 0.94rem; color: #cbd5e1; line-height: 1.5; max-width: 820px;">
     Design Philosophy: <b>Preserves GO compact polymer architecture while integrating native Matter over Thread without proprietary bridge</b>
   </p>

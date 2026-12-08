@@ -1,5 +1,5 @@
 ---
-title: "SwitchBot SwitchBot Lock Pro Architecture Teardown & Retrofit Analysis"
+title: "SwitchBot Lock Pro Architecture Teardown & Retrofit Analysis"
 description: "In-depth engineering teardown of SwitchBot SwitchBot Lock Pro, covering physical dimensions, mounting mechanics, torque benchmark conditions, and generational evolution."
 slug: "competitors-switchbot-lock-pro.html"
 lang: "en"
@@ -19,7 +19,7 @@ lang: "en"
       SwitchBot · Aluminum Quick-Mount Dual-Power Flagship
     </span>
   </div>
-  <h1 style="margin: 0 0 10px; font-size: 1.75rem; font-weight: 800; letter-spacing: -0.02em; color: #ffffff;">SwitchBot SwitchBot Lock Pro</h1>
+  <h1 style="margin: 0 0 10px; font-size: 1.75rem; font-weight: 800; letter-spacing: -0.02em; color: #ffffff;">SwitchBot Lock Pro</h1>
   <p style="margin: 0; font-size: 0.94rem; color: #cbd5e1; line-height: 1.5; max-width: 820px;">
     Design Philosophy: <b>Overcomes polymer and adhesive limits by adopting aluminum quick-mount clamping and Dual Power Pack support</b>
   </p>

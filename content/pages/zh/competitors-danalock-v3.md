@@ -1,5 +1,5 @@
 ---
-title: "Danalock Danalock V3 架构拆解与后装工程分析"
+title: "Danalock V3 架构拆解与后装工程分析"
 description: "深度拆解 Danalock Danalock V3 的物理外形尺寸、安装方式透视、动力总成扭矩测试条件与版本迭代历史。"
 slug: "competitors-danalock-v3.html"
 lang: "zh"
@@ -19,7 +19,7 @@ lang: "zh"
       Danalock &middot; 3rd Gen (Universal Backplate)
     </span>
   </div>
-  <h1 style="margin: 0 0 10px; font-size: 1.75rem; font-weight: 800; letter-spacing: -0.02em; color: #ffffff;">Danalock Danalock V3</h1>
+  <h1 style="margin: 0 0 10px; font-size: 1.75rem; font-weight: 800; letter-spacing: -0.02em; color: #ffffff;">Danalock V3</h1>
   <p style="margin: 0; font-size: 0.94rem; color: #cbd5e1; line-height: 1.5; max-width: 820px;">
     设计思路：<b>金属背板刚性极高且兼容全球多孔位，但机身轴向凸出达 65mm，较易碰擦门框</b>
   </p>

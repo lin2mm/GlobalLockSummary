@@ -1,5 +1,5 @@
 ---
-title: "Nuki Nuki Smart Lock 3.0 / 3.0 Pro Architecture Teardown & Retrofit Analysis"
+title: "Nuki Smart Lock 3.0 / 3.0 Pro Architecture Teardown & Retrofit Analysis"
 description: "In-depth engineering teardown of Nuki Nuki Smart Lock 3.0 / 3.0 Pro, covering physical dimensions, mounting mechanics, torque benchmark conditions, and generational evolution."
 slug: "competitors-nuki-3.html"
 lang: "en"
@@ -19,7 +19,7 @@ lang: "en"
       Nuki · Built-in Wi-Fi & Integrated Li-ion Generation
     </span>
   </div>
-  <h1 style="margin: 0 0 10px; font-size: 1.75rem; font-weight: 800; letter-spacing: -0.02em; color: #ffffff;">Nuki Nuki Smart Lock 3.0 / 3.0 Pro</h1>
+  <h1 style="margin: 0 0 10px; font-size: 1.75rem; font-weight: 800; letter-spacing: -0.02em; color: #ffffff;">Nuki Smart Lock 3.0 / 3.0 Pro</h1>
   <p style="margin: 0; font-size: 0.94rem; color: #cbd5e1; line-height: 1.5; max-width: 820px;">
     Design Philosophy: <b>Integrated Wi-Fi module and bundled Power Pack rechargeable battery, eliminating wall socket bridges</b>
   </p>

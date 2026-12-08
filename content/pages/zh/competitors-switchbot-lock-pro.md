@@ -1,5 +1,5 @@
 ---
-title: "SwitchBot SwitchBot Lock Pro 架构拆解与后装工程分析"
+title: "SwitchBot Lock Pro 架构拆解与后装工程分析"
 description: "深度拆解 SwitchBot SwitchBot Lock Pro 的物理外形尺寸、安装方式透视、动力总成扭矩测试条件与版本迭代历史。"
 slug: "competitors-switchbot-lock-pro.html"
 lang: "zh"
@@ -19,7 +19,7 @@ lang: "zh"
       SwitchBot · 金属快装与双供电后装标杆
     </span>
   </div>
-  <h1 style="margin: 0 0 10px; font-size: 1.75rem; font-weight: 800; letter-spacing: -0.02em; color: #ffffff;">SwitchBot SwitchBot Lock Pro</h1>
+  <h1 style="margin: 0 0 10px; font-size: 1.75rem; font-weight: 800; letter-spacing: -0.02em; color: #ffffff;">SwitchBot Lock Pro</h1>
   <p style="margin: 0; font-size: 0.94rem; color: #cbd5e1; line-height: 1.5; max-width: 820px;">
     设计思路：<b>突破初代全塑料与单依靠背胶局限，引入全铝合金底板与螺栓锁紧机构，支持双电池回路不间断供电</b>
   </p>
