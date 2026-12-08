@@ -287,6 +287,120 @@ lang: "en"
 
 ## All Documented Competitors
 
+
+## 12 款主流竞品实物图鉴与直达 (Product Packshots Gallery)
+
+<div class="competitor-grid-cards" style="display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: 16px; margin: 20px 0;">
+  <div style="background: #ffffff; border: 1px solid #e2e8f0; border-radius: 8px; padding: 12px; text-align: center; box-shadow: 0 1px 3px rgba(0,0,0,0.05);">
+    <a href="/en/competitors-august-wifi" style="text-decoration: none; color: inherit; display: block;">
+      <div style="width: 100%; height: 110px; background: #f8fafc; border-radius: 6px; display: flex; align-items: center; justify-content: center; margin-bottom: 8px;">
+        <img src="/assets/competitors/photos/august-wifi-front.webp" alt="August Wi-Fi" style="max-height: 96px; max-width: 96px; object-fit: contain;" />
+      </div>
+      <div style="font-weight: 700; font-size: 0.88rem; color: #0f172a; margin-bottom: 4px;">August Wi-Fi</div>
+      <div style="font-size: 0.72rem; color: #64748b;">Authentic Photo · Unverified</div>
+    </a>
+  </div>
+  <div style="background: #ffffff; border: 1px solid #e2e8f0; border-radius: 8px; padding: 12px; text-align: center; box-shadow: 0 1px 3px rgba(0,0,0,0.05);">
+    <a href="/en/competitors-danalock-v3" style="text-decoration: none; color: inherit; display: block;">
+      <div style="width: 100%; height: 110px; background: #f8fafc; border-radius: 6px; display: flex; align-items: center; justify-content: center; margin-bottom: 8px;">
+        <img src="/assets/competitors/photos/danalock-v3-front.jpg" alt="Danalock V3" style="max-height: 96px; max-width: 96px; object-fit: contain;" />
+      </div>
+      <div style="font-weight: 700; font-size: 0.88rem; color: #0f172a; margin-bottom: 4px;">Danalock V3</div>
+      <div style="font-size: 0.72rem; color: #64748b;">Authentic Photo · Unverified</div>
+    </a>
+  </div>
+  <div style="background: #ffffff; border: 1px solid #e2e8f0; border-radius: 8px; padding: 12px; text-align: center; box-shadow: 0 1px 3px rgba(0,0,0,0.05);">
+    <a href="/en/competitors-level-bolt" style="text-decoration: none; color: inherit; display: block;">
+      <div style="width: 100%; height: 110px; background: #f8fafc; border-radius: 6px; display: flex; align-items: center; justify-content: center; margin-bottom: 8px;">
+        <img src="/assets/competitors/photos/level-bolt-front.jpg" alt="Level Bolt" style="max-height: 96px; max-width: 96px; object-fit: contain;" />
+      </div>
+      <div style="font-weight: 700; font-size: 0.88rem; color: #0f172a; margin-bottom: 4px;">Level Bolt</div>
+      <div style="font-size: 0.72rem; color: #64748b;">Authentic Photo · Unverified</div>
+    </a>
+  </div>
+  <div style="background: #ffffff; border: 1px solid #e2e8f0; border-radius: 8px; padding: 12px; text-align: center; box-shadow: 0 1px 3px rgba(0,0,0,0.05);">
+    <a href="/en/competitors-loqed-touch" style="text-decoration: none; color: inherit; display: block;">
+      <div style="width: 100%; height: 110px; background: #f8fafc; border-radius: 6px; display: flex; align-items: center; justify-content: center; margin-bottom: 8px;">
+        <img src="/assets/competitors/photos/loqed-touch-front.jpg" alt="LOQED Touch" style="max-height: 96px; max-width: 96px; object-fit: contain;" />
+      </div>
+      <div style="font-weight: 700; font-size: 0.88rem; color: #0f172a; margin-bottom: 4px;">LOQED Touch</div>
+      <div style="font-size: 0.72rem; color: #64748b;">Authentic Photo · Unverified</div>
+    </a>
+  </div>
+  <div style="background: #ffffff; border: 1px solid #e2e8f0; border-radius: 8px; padding: 12px; text-align: center; box-shadow: 0 1px 3px rgba(0,0,0,0.05);">
+    <a href="/en/competitors-nuki-3" style="text-decoration: none; color: inherit; display: block;">
+      <div style="width: 100%; height: 110px; background: #f8fafc; border-radius: 6px; display: flex; align-items: center; justify-content: center; margin-bottom: 8px;">
+        <img src="/assets/competitors/photos/nuki-3-front.jpg" alt="Nuki 3.0" style="max-height: 96px; max-width: 96px; object-fit: contain;" />
+      </div>
+      <div style="font-weight: 700; font-size: 0.88rem; color: #0f172a; margin-bottom: 4px;">Nuki 3.0</div>
+      <div style="font-size: 0.72rem; color: #64748b;">Authentic Photo · Unverified</div>
+    </a>
+  </div>
+  <div style="background: #ffffff; border: 1px solid #e2e8f0; border-radius: 8px; padding: 12px; text-align: center; box-shadow: 0 1px 3px rgba(0,0,0,0.05);">
+    <a href="/en/competitors-nuki-4-pro" style="text-decoration: none; color: inherit; display: block;">
+      <div style="width: 100%; height: 110px; background: #f8fafc; border-radius: 6px; display: flex; align-items: center; justify-content: center; margin-bottom: 8px;">
+        <img src="/assets/competitors/photos/nuki-4-pro-front.jpg" alt="Nuki 4.0 Pro" style="max-height: 96px; max-width: 96px; object-fit: contain;" />
+      </div>
+      <div style="font-weight: 700; font-size: 0.88rem; color: #0f172a; margin-bottom: 4px;">Nuki 4.0 Pro</div>
+      <div style="font-size: 0.72rem; color: #64748b;">Authentic Photo · Unverified</div>
+    </a>
+  </div>
+  <div style="background: #ffffff; border: 1px solid #e2e8f0; border-radius: 8px; padding: 12px; text-align: center; box-shadow: 0 1px 3px rgba(0,0,0,0.05);">
+    <a href="/en/competitors-nuki-smart-lock-ultra" style="text-decoration: none; color: inherit; display: block;">
+      <div style="width: 100%; height: 110px; background: #f8fafc; border-radius: 6px; display: flex; align-items: center; justify-content: center; margin-bottom: 8px;">
+        <img src="/assets/competitors/photos/nuki-smart-lock-ultra-front.webp" alt="Nuki Ultra" style="max-height: 96px; max-width: 96px; object-fit: contain;" />
+      </div>
+      <div style="font-weight: 700; font-size: 0.88rem; color: #0f172a; margin-bottom: 4px;">Nuki Ultra</div>
+      <div style="font-size: 0.72rem; color: #64748b;">Authentic Photo · Unverified</div>
+    </a>
+  </div>
+  <div style="background: #ffffff; border: 1px solid #e2e8f0; border-radius: 8px; padding: 12px; text-align: center; box-shadow: 0 1px 3px rgba(0,0,0,0.05);">
+    <a href="/en/competitors-switchbot-lock-pro" style="text-decoration: none; color: inherit; display: block;">
+      <div style="width: 100%; height: 110px; background: #f8fafc; border-radius: 6px; display: flex; align-items: center; justify-content: center; margin-bottom: 8px;">
+        <img src="/assets/competitors/photos/switchbot-lock-pro-front.jpg" alt="SwitchBot Pro" style="max-height: 96px; max-width: 96px; object-fit: contain;" />
+      </div>
+      <div style="font-weight: 700; font-size: 0.88rem; color: #0f172a; margin-bottom: 4px;">SwitchBot Pro</div>
+      <div style="font-size: 0.72rem; color: #64748b;">Authentic Photo · Unverified</div>
+    </a>
+  </div>
+  <div style="background: #ffffff; border: 1px solid #e2e8f0; border-radius: 8px; padding: 12px; text-align: center; box-shadow: 0 1px 3px rgba(0,0,0,0.05);">
+    <a href="/en/competitors-tedee-go" style="text-decoration: none; color: inherit; display: block;">
+      <div style="width: 100%; height: 110px; background: #f8fafc; border-radius: 6px; display: flex; align-items: center; justify-content: center; margin-bottom: 8px;">
+        <img src="/assets/competitors/photos/tedee-go-front.jpg" alt="Tedee GO" style="max-height: 96px; max-width: 96px; object-fit: contain;" />
+      </div>
+      <div style="font-weight: 700; font-size: 0.88rem; color: #0f172a; margin-bottom: 4px;">Tedee GO</div>
+      <div style="font-size: 0.72rem; color: #64748b;">Authentic Photo · Unverified</div>
+    </a>
+  </div>
+  <div style="background: #ffffff; border: 1px solid #e2e8f0; border-radius: 8px; padding: 12px; text-align: center; box-shadow: 0 1px 3px rgba(0,0,0,0.05);">
+    <a href="/en/competitors-tedee-go2" style="text-decoration: none; color: inherit; display: block;">
+      <div style="width: 100%; height: 110px; background: #f8fafc; border-radius: 6px; display: flex; align-items: center; justify-content: center; margin-bottom: 8px;">
+        <img src="/assets/competitors/photos/tedee-go2-front.png" alt="Tedee GO2" style="max-height: 96px; max-width: 96px; object-fit: contain;" />
+      </div>
+      <div style="font-weight: 700; font-size: 0.88rem; color: #0f172a; margin-bottom: 4px;">Tedee GO2</div>
+      <div style="font-size: 0.72rem; color: #64748b;">Authentic Photo · Unverified</div>
+    </a>
+  </div>
+  <div style="background: #ffffff; border: 1px solid #e2e8f0; border-radius: 8px; padding: 12px; text-align: center; box-shadow: 0 1px 3px rgba(0,0,0,0.05);">
+    <a href="/en/competitors-tedee-pro" style="text-decoration: none; color: inherit; display: block;">
+      <div style="width: 100%; height: 110px; background: #f8fafc; border-radius: 6px; display: flex; align-items: center; justify-content: center; margin-bottom: 8px;">
+        <img src="/assets/competitors/photos/tedee-pro-front.jpg" alt="Tedee PRO" style="max-height: 96px; max-width: 96px; object-fit: contain;" />
+      </div>
+      <div style="font-weight: 700; font-size: 0.88rem; color: #0f172a; margin-bottom: 4px;">Tedee PRO</div>
+      <div style="font-size: 0.72rem; color: #64748b;">Authentic Photo · Unverified</div>
+    </a>
+  </div>
+  <div style="background: #ffffff; border: 1px solid #e2e8f0; border-radius: 8px; padding: 12px; text-align: center; box-shadow: 0 1px 3px rgba(0,0,0,0.05);">
+    <a href="/en/competitors-yale-linus-l2" style="text-decoration: none; color: inherit; display: block;">
+      <div style="width: 100%; height: 110px; background: #f8fafc; border-radius: 6px; display: flex; align-items: center; justify-content: center; margin-bottom: 8px;">
+        <img src="/assets/competitors/photos/yale-linus-l2-front.jpg" alt="Yale Linus L2" style="max-height: 96px; max-width: 96px; object-fit: contain;" />
+      </div>
+      <div style="font-weight: 700; font-size: 0.88rem; color: #0f172a; margin-bottom: 4px;">Yale Linus L2</div>
+      <div style="font-size: 0.72rem; color: #64748b;">Authentic Photo · Unverified</div>
+    </a>
+  </div>
+</div>
+
 <div style="overflow-x: auto; margin-bottom: 24px;">
 <table style="width: 100%; border-collapse: collapse; font-size: 0.86rem; text-align: left;">
   <thead>

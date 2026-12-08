@@ -12,6 +12,14 @@ lang: "en"
   <span style="font-size: 0.82rem; color: #64748b; font-family: ui-monospace, monospace;">TEARDOWN &middot; CC BY 4.0</span>
 </div>
 
+
+<div class="competitor-photo-card" style="margin: 1.5rem 0; text-align: center; background: #ffffff; padding: 1rem; border: 1px solid #e2e8f0; border-radius: 8px;">
+  <img src="/assets/competitors/photos/tedee-go-front.jpg" alt="Tedee GO Photo" style="max-height: 280px; width: auto; object-fit: contain; border-radius: 4px;" />
+  <div style="font-size: 0.8rem; color: #64748b; margin-top: 8px;">Photo: Tedee GO (Source: Amazon IT Distributor, License unverified)</div>
+</div>
+
+
+
 <div class="overview-header" style="background: #0f172a; color: #ffffff; padding: 24px; border-radius: 8px; margin-bottom: 24px;">
   <div style="display: flex; align-items: center; gap: 12px; margin-bottom: 12px;">
     <img src="/assets/img/brands/tedee.svg" alt="Tedee icon" width="36" height="36"/>

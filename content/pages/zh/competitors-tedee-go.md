@@ -12,6 +12,14 @@ lang: "zh"
   <span style="font-size: 0.82rem; color: #64748b; font-family: ui-monospace, monospace;">TEARDOWN &middot; CC BY 4.0</span>
 </div>
 
+
+<div class="competitor-photo-card" style="margin: 1.5rem 0; text-align: center; background: #ffffff; padding: 1rem; border: 1px solid #e2e8f0; border-radius: 8px;">
+  <img src="/assets/competitors/photos/tedee-go-front.jpg" alt="Tedee GO 官方经销商产品图" style="max-height: 280px; width: auto; object-fit: contain; border-radius: 4px;" />
+  <div style="font-size: 0.8rem; color: #64748b; margin-top: 8px;">实物图：Tedee GO (来源: Amazon IT 经销商图, 许可未核实)</div>
+</div>
+
+
+
 <div class="overview-header" style="background: #0f172a; color: #ffffff; padding: 24px; border-radius: 8px; margin-bottom: 24px;">
   <div style="display: flex; align-items: center; gap: 12px; margin-bottom: 12px;">
     <img src="/assets/img/brands/tedee.svg" alt="Tedee icon" width="36" height="36"/>
