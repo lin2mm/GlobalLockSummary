@@ -89,3 +89,60 @@
    - 放弃原因：仅展示同一种欧标锁芯的多个角度，属于单一锁体，未展现跨区域跨形态门锁集合。
 7. **行业入口候选 2** (`image-search/different-types-of-door-locks-mortise-ri-1.jpg`)：
    - 放弃原因：分辨率仅 500 × 500 px，仅有 Mortise 与 Rim 两款锁芯对比，品类过于单一。
+
+---
+
+## 四、S11-R1b-IMG 高清图片升级记录 (v2 雏形素材)
+
+针对内部工程师评审需求，对首页三张入口卡图片进行了高清横向实拍素材升级（旧图保留在原路径，新图采用 `-v2` 后缀）：
+
+### 1. 图片 IMG-ENTRY-FIELD-V2 (现场入口卡升级)
+- **本地文件名**：`entry-field-v2.webp` (带 `entry-field-v2.jpg` 回退)
+- **使用位置**：首页三个任务入口之“现场 · 我眼前的这把锁”入口卡上方
+- **检索工具**：Brave Image Search (via image_search tool)
+- **原始页面 URL**：`https://www.theverge.com/23393163/best-smart-door-lock`
+- **图片直链**：`https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/23241990/dseifert_220211_5018_0009.jpg`
+- **作者**：Dan Seifert / The Verge
+- **保存路径**：`assets/images/temp-unlicensed/entry-field-v2.webp` (及 `.jpg`)
+- **原始分辨率**：2040 × 1360 px (展示版生成为 800 × 533 px)
+- **文件体积**：WebP 72,182 字节 (~70 KB) / JPG 93,671 字节
+- **SHA256 (WebP)**：`4d1f22a616b0289bdbcfa4f9bda9411f42b5da8d51a0e5b546fc9e77997fc889`
+- **SHA256 (JPG)**：`688ec98fd03fc10f7533f8eaa6d4725c187225536f61828396d0c0dcba656ba7`
+- **获取路径**：image search 检索（`taking photo of door lock with phone`），经解析下载与尺寸校验。
+- **画面客观展示**：操作者右手平握一部智能手机紧贴门锁正面取景，手机与手在画面右侧清晰可见，门锁安装于木质门板为主体焦点；真实单反高清实拍，无生成式 AI 痕迹，无图库水印，非未成年人特写。
+- **授权状态**：待处理 (未核查)
+- **授权风险与边界**：**仅内部评审占位，不得公开发布**。
+
+### 2. 图片 IMG-ENTRY-PRODUCT-V2 (产品入口卡升级)
+- **本地文件名**：`entry-product-v2.webp` (带 `entry-product-v2.jpg` 回退)
+- **使用位置**：首页三个任务入口之“产品 · 我要研发一款智能锁”入口卡上方
+- **检索工具**：Brave Image Search (via image_search tool)
+- **原始页面 URL**：`https://reddit.com/r/ElectronicsRepair/comments/1lkjhu0/connector_pulled_off_circuit_board_of_smart_lock`
+- **图片直链**：`https://preview.redd.it/connector-pulled-off-circuit-board-of-smart-lock-can-it-be-v0-vv2btebzt59f1.jpeg`
+- **作者**：缺失 (Reddit 用户上传)
+- **保存路径**：`assets/images/temp-unlicensed/entry-product-v2.webp` (及 `.jpg`)
+- **原始分辨率**：3024 × 4032 px (裁切中间横向机电结构并缩放为 800 × 533 px)
+- **文件体积**：WebP 43,242 字节 (~42 KB) / JPG 59,567 字节
+- **SHA256 (WebP)**：`d8889335e6563246cf48d6ecb0bb5ee037569ff30f45f1e60cf18f7ac5902f20`
+- **SHA256 (JPG)**：`1af975ba8c6538f4928ab4d497a89f1d9e4e12e79c2513fb4b752b9e04050a7f`
+- **获取路径**：image search 检索（`electronic smart door lock disassembled parts exploded`），经下载与裁剪缩放。
+- **画面客观展示**：桌面平铺真实智能锁机电核心组件：控制电路板（PCB）、集成微型直流减速电机、精密传动齿轮系、接插件与机械锁壳；真正反映机电一体化工程研发本质，无任何电商广告与品牌大 Logo。
+- **授权状态**：待处理 (未核查)
+- **授权风险与边界**：**仅内部评审占位，不得公开发布**。
+
+### 3. 图片 IMG-ENTRY-MARKET-V2 (行业入口卡升级)
+- **本地文件名**：`entry-market-v2.webp` (带 `entry-market-v2.jpg` 回退)
+- **使用位置**：首页三个任务入口之“行业 · 我要研究全球锁具市场”入口卡上方
+- **检索工具**：Brave Image Search (via image_search tool)
+- **原始页面 URL**：`https://primadecorativehardware.com/pages/trade-show`
+- **图片直链**：`https://www.primadecorativehardware.com/cdn/shop/files/2_92e4697d-9bf5-4343-a72f-101399ab219f.jpg`
+- **作者**：Prima Decorative Hardware
+- **保存路径**：`assets/images/temp-unlicensed/entry-market-v2.webp` (及 `.jpg`)
+- **原始分辨率**：1707 × 960 px (展示版生成为 800 × 450 px)
+- **文件体积**：WebP 72,832 字节 (~71 KB) / JPG 81,737 字节
+- **SHA256 (WebP)**：`8e65a2ac55f7b7a40933985930c98f8c3c7a27ad668486dcaee7656e9e8f8d82`
+- **SHA256 (JPG)**：`a1f8fd3d4c6573d780d870635fe38f2f7ad3768ead5313edc60a13956637d941`
+- **获取路径**：image search 检索（`door handles and locks display board exhibition hardware`），经下载与缩放。
+- **画面客观展示**：国际五金贸易展厅实景，展板与展台上系统性陈列多款机械门锁、锁体、不同面板与把手组合，背景展现行业博览会专业交流空间；高度契合全球锁具行业市场、调研与全景格局，无单一商品特写，无人物正面特写。
+- **授权状态**：待处理 (未核查)
+- **授权风险与边界**：**仅内部评审占位，不得公开发布**。

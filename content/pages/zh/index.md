@@ -28,8 +28,8 @@ description: 面向智能门锁硬件工程师、产品决策者与专业安装�
     <a href="/zh/identify.html" class="ui-card task-card" style="display: flex; flex-direction: column; overflow: hidden; border: 1px solid #cbd5e1; border-radius: 8px; background: #ffffff; text-decoration: none; color: inherit;">
       <div class="task-card-media" style="width: 100%; height: 220px; overflow: hidden; background: #f1f5f9;">
         <picture>
-          <source srcset="/assets/images/temp-unlicensed/entry-field.webp" type="image/webp">
-          <img src="/assets/images/temp-unlicensed/entry-field.jpg" alt="现场门锁拍摄与特征识别" loading="lazy" style="width: 100%; height: 100%; object-fit: cover; display: block;" width="800" height="549">
+          <source srcset="/assets/images/temp-unlicensed/entry-field-v2.webp" type="image/webp">
+          <img src="/assets/images/temp-unlicensed/entry-field-v2.jpg" alt="用户手持智能手机近距离拍摄机械门锁进行识别" loading="lazy" style="width: 100%; height: 100%; object-fit: cover; display: block;" width="800" height="549">
         </picture>
       </div>
       <div style="padding: 1.25rem; display: flex; flex-direction: column; flex: 1;">
@@ -49,8 +49,8 @@ description: 面向智能门锁硬件工程师、产品决策者与专业安装�
     <a href="/zh/design-guide.html" class="ui-card task-card" style="display: flex; flex-direction: column; overflow: hidden; border: 1px solid #cbd5e1; border-radius: 8px; background: #ffffff; text-decoration: none; color: inherit;">
       <div class="task-card-media" style="width: 100%; height: 220px; overflow: hidden; background: #f1f5f9;">
         <picture>
-          <source srcset="/assets/images/temp-unlicensed/entry-product.webp" type="image/webp">
-          <img src="/assets/images/temp-unlicensed/entry-product.jpg" alt="欧标锁芯与机械装配工程拆解" loading="lazy" style="width: 100%; height: 100%; object-fit: cover; display: block;" width="800" height="566">
+          <source srcset="/assets/images/temp-unlicensed/entry-product-v2.webp" type="image/webp">
+          <img src="/assets/images/temp-unlicensed/entry-product-v2.jpg" alt="智能门锁内部电路板电机与减速齿轮机电结构拆解" loading="lazy" style="width: 100%; height: 100%; object-fit: cover; display: block;" width="800" height="566">
         </picture>
       </div>
       <div style="padding: 1.25rem; display: flex; flex-direction: column; flex: 1;">
@@ -66,8 +66,8 @@ description: 面向智能门锁硬件工程师、产品决策者与专业安装�
     <a href="/zh/locks/index.html" class="ui-card task-card" style="display: flex; flex-direction: column; overflow: hidden; border: 1px solid #cbd5e1; border-radius: 8px; background: #ffffff; text-decoration: none; color: inherit;">
       <div class="task-card-media" style="width: 100%; height: 220px; overflow: hidden; background: #f1f5f9;">
         <picture>
-          <source srcset="/assets/images/temp-unlicensed/entry-industry.webp" type="image/webp">
-          <img src="/assets/images/temp-unlicensed/entry-industry.jpg" alt="全球多种机械门锁形态集合" loading="lazy" style="width: 100%; height: 100%; object-fit: cover; display: block;" width="800" height="533">
+          <source srcset="/assets/images/temp-unlicensed/entry-market-v2.webp" type="image/webp">
+          <img src="/assets/images/temp-unlicensed/entry-market-v2.jpg" alt="五金博览会门锁展板多款锁具把手陈列全景" loading="lazy" style="width: 100%; height: 100%; object-fit: cover; display: block;" width="800" height="533">
         </picture>
       </div>
       <div style="padding: 1.25rem; display: flex; flex-direction: column; flex: 1;">
