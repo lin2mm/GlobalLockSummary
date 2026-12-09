@@ -4202,3 +4202,49 @@ h3 .bilingual-title__en {
   outline-offset: 2px;
   border-radius: 2px;
 }
+
+/* ==========================================================================
+   R20: Engineering Hypothesis Visual Specification (独立前缀规范类)
+   ========================================================================== */
+
+.trust-hypothesis {
+  background: #f0f4f8;
+  border: 1.5px dashed #64748b;
+  border-radius: 6px;
+  padding: 1rem 1.25rem;
+  box-sizing: border-box;
+}
+
+.trust-hypothesis__header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 0.35rem;
+}
+
+.trust-hypothesis__status {
+  display: inline-block;
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: #1e3a8a;
+  background: #e2e8f0;
+  border: 1px solid #64748b;
+  border-radius: 4px;
+  padding: 2px 6px;
+  line-height: 1.2;
+}
+
+.trust-hypothesis__title {
+  font-size: 1rem;
+  font-weight: 700;
+  color: #0f2347;
+  margin: 0;
+  line-height: 1.35;
+}
+
+.trust-hypothesis__desc {
+  font-size: 0.88rem;
+  color: #334155;
+  margin: 0;
+  line-height: 1.5;
+}
