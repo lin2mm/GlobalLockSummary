@@ -502,6 +502,13 @@
         "index.html"
       ],
       "expectedOccurrencesPerPage": 1
+    },
+    {
+      "id": "feedback-placeholder",
+      "text": "写下你发现的问题、补充的锁具资料或建议……",
+      "scope": "all_zh_pages",
+      "expectedOccurrencesPerPage": 1,
+      "checkInRaw": true
     }
   ],
   "forbiddenScopes": [
