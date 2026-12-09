@@ -4098,43 +4098,82 @@ h3 .bilingual-title__en {
 }
 
 /* ==========================================================================
-   R17: Homepage CTA & Search De-emphasis
+   R19-3: Homepage CTAs and Search Restyling (Scoped Selectors)
    ========================================================================== */
 
-/* Chinese Homepage Search Button De-emphasis */
-.page-home-zh .search-form .search-btn {
-  background: #f1f5f9;
-  color: #1e293b !important;
-  border: 1px solid #cbd5e1;
-  font-weight: 600;
+/* Scoped Search Input & Button in Homepage */
+.home-search-bar .search-input {
+  background: #ffffff;
+  border: 1.5px solid #94a3b8;
+  color: #0f172a;
 }
 
-.page-home-zh .search-form .search-btn:hover {
-  background: #e2e8f0;
-  border-color: #94a3b8;
-  color: #0f172a !important;
+.home-search-bar .search-input::placeholder {
+  color: #475569;
 }
 
-/* Chinese Homepage Three Major Task Entry CTAs (Calm Industrial Navy) */
-.page-home-zh .task-card-cta {
+.home-search-bar .search-input:focus-visible {
+  outline: 2px solid #1e40af;
+  outline-offset: 1px;
+}
+
+.home-search-bar .search-btn {
   background: #0B1D47;
-  color: #ffffff !important;
+  color: #ffffff;
   border: 1px solid #0B1D47;
-  display: inline-block;
-  width: 100%;
-  text-align: center;
-  text-decoration: none;
   font-weight: 600;
-  padding: 0.65rem 1rem;
+  min-height: 44px;
+  padding: 0.65rem 1.25rem;
   border-radius: var(--radius-btn, 6px);
-  transition: all 0.2s ease;
-  box-sizing: border-box;
+  cursor: pointer;
+  transition: background-color 0.2s ease, border-color 0.2s ease;
 }
 
-.page-home-zh .task-card-cta:hover {
+.home-search-bar .search-btn:hover {
   background: #1e3a8a;
   border-color: #1e3a8a;
-  color: #ffffff !important;
+  color: #ffffff;
+}
+
+.home-search-bar .search-btn:focus-visible {
+  outline: 2px solid #1e40af;
+  outline-offset: 2px;
+}
+
+/* Three Major Task Entry CTAs: Text link style without solid background */
+.home-task-cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: flex-start;
+  width: 100%;
+  min-height: 44px;
+  padding: 0.65rem 0.5rem;
+  background: transparent;
+  color: #1e40af;
+  border: none;
+  font-size: 1rem;
+  font-weight: 700;
+  text-decoration: none;
+  box-sizing: border-box;
+  transition: color 0.15s ease-in-out;
+}
+
+.home-task-cta:hover {
+  color: #1d4ed8;
+  text-decoration: underline;
+}
+
+.home-task-cta:focus-visible {
+  outline: 2px solid #1e40af;
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .home-search-bar .search-btn,
+  .home-task-cta {
+    transition: none;
+  }
 }
 
 /* R19-1: Homepage Standards Index Entry Link */
