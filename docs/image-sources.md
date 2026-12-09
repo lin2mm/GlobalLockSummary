@@ -98,18 +98,24 @@
 
 ### 1. 图片 IMG-ENTRY-FIELD-V2 (现场入口卡升级：用户人工指定对标图)
 - **本地文件名**：`entry-field-v2.webp` (带 `entry-field-v2.jpg` 回退)
-- **使用位置**：首页三个任务入口之“现场 · 我眼前的这把锁”入口卡上方
-- **检索与提供方式**：用户直接提供真实样例参考截图（`image-7.png`，来自 A-Line Distributors "Send us your problem / Click.Pick.Send." 专题服务），无损高精度提取核心对焦画面
-- **原始页面 URL**：`https://www.alinedistributors.com/` (Send us your problem: Click.Pick.Send.)
-- **原始素材文件名**：`ADJ---IMG_2126_adj.jpg`
-- **作者**：A-Line Distributors
+- **使用位置**：首页三个任务入口之“现场 · 我眼前的这把锁”入口卡上方 (默认展示)
+- **来源链条与生成说明**：
+  1. 仓库 `assets/incoming-images/` 目录在当前沙箱中不存在，原始来源文件为用户上传的参考截图 `/tmp/arena-coding-uploads/image-7.png`（PNG 格式，尺寸 1446 × 1118 px）；
+  2. 截图内容为 A-Line Distributors 网站上的“Send us your problem: Click.Pick.Send. / Ask Our Experts”业务服务展示界面（网页记载原图文件名为 `ADJ---IMG_2126_adj.jpg`）；
+  3. 由于外部网络访问限制，A-Line 原素材文件 `ADJ---IMG_2126_adj.jpg` 未能直接独立下载获取；
+  4. 当前文件系直接从截图 `image-7.png` 中精准裁切所得（裁切参数：`-crop 1380x778+35+264`，从 x=35, y=264 起始裁切出宽 1380px、高 778px 的纯净画面），已完全切除截图顶部残留的网页 UI 栏（“全面审查... 现场 FIELD”）与底部白底说明文字；
+  5. 裁切后的 1380 × 778 px 纯净图像转存为高清基底 `entry-field-v2.jpg`，并等比缩放生成宽度 800px（800 × 451 px）的 `entry-field-v2.webp`；
+  6. **特别声明**：此图为用户上传截图的像素级无损裁切件，并非从 A-Line 官网取得的原始 `ADJ---IMG_2126_adj.jpg` 裸文件。
+- **原始参考页面 URL**：`https://www.alinedistributors.com/contact`
+- **原文件声明名**：`ADJ---IMG_2126_adj.jpg` (未直接取得原文件，仅取得截图裁切件)
+- **作者**：A-Line Distributors / 网站摄影者 (未详)
 - **保存路径**：`assets/images/temp-unlicensed/entry-field-v2.webp` (及 `.jpg`)
-- **高精提取分辨率**：1380 × 870 px (生成为 800 × 504 px 紧凑 WebP/JPG)
-- **文件体积**：WebP 23,944 字节 (~23 KB) / JPG 102,722 字节
-- **SHA256 (WebP)**：`60d1f0b03e5c761294773e6ff5abb2792e4b8bf922a9d50bf4536afd1eb9fb30`
-- **SHA256 (JPG)**：`a9bc41d3a3185233ce6e8efb8ffb7f4ff4a5473a6ab7f79239b12be97021c995`
-- **获取路径**：用户提供截图直接提取门锁拍摄主体画面并转码，精准表达“双手持智能手机横屏拍摄门锁锁舌侧面与旋钮/锁芯以核对兼容性与量测尺寸”的真实场景。
-- **画面客观展示**：操作者双手横持一部装有防护壳的智能手机，后置摄像头正对门扇侧边的机械插芯锁舌（Latch/Deadbolt）与把手进行近距离拍照取景；手机屏幕实时显示门锁侧边取景画面，门锁、把手、双手与手机屏幕构图完整且处于画面视觉正中心，无电商水印。
+- **像素尺寸**：JPG 1380 × 778 px / WebP 800 × 451 px
+- **文件体积**：WebP 61,670 字节 (~60 KB) / JPG 228,964 字节 (~224 KB)
+- **SHA256 (WebP)**：`597ee83e3949a1773820de577d83d5f7a2708d6a74ba9b95f3f1650b6a25ba99`
+- **SHA256 (JPG)**：`e8218406255803fb7b85b39bb39388aa4b72a4a15d5f57312307e848e9c606f3`
+- **画面客观展示**：操作者双手横持一部装有保护套的智能手机，对准门扇边缘机械锁锁舌（Deadbolt/Latch）与把手进行近距离拍照对焦测量；手机屏幕清晰回显拍摄画面，双手、手机与锁体侧部在画面中心，无水印。
+- **打分（满分 100）**：业务语义匹配 38/40，画面清晰与构图 18/20，用户关联性 19/20，协调性 9/10，可追溯性 8/10，**总分 92**（默认候选）。打分依据：元数据及实际目视裁切画面，完全契合“我的门锁能不能安装智能锁”的手机拍照检视语义。
 - **授权状态**：待处理 (未核查)
 - **授权风险与边界**：**仅内部评审占位，不得公开发布**。
 
@@ -147,16 +153,48 @@
 - **授权状态**：待处理 (未核查)
 - **授权风险与边界**：**仅内部评审占位，不得公开发布**。
 
-### 现场快速检索候选图片池 (Field Entry Candidates)
+---
+
+## 五、首页三大入口候选图片池全量清单 (Home Entry Candidates)
 
 > 存放路径：`assets/images/temp-unlicensed/candidates/`
-> 用途：现场快速检索入口卡候选图池（用于技术评审与用户多选）。当前入口卡默认绑定候选 1 (`field-cand-1`)。
+> 总览拼图路径：`/tmp/home_candidates_sheet.png`
+> 说明：所有候选图片均遵循硬性规范（宽>=1200px、无大水印、无人脸特写、无未成年人、非AI图）。授权状态统一标注为“待处理 (未核查)”，授权风险统一标注为“仅内部评审占位,不得公开发布”。
 
-| 候选编号 | 原始文件名 / 标题 | 本地存储文件 | 来源网站 / 直链 | 原始分辨率 | 授权状态 | 授权风险等级 |
-|---|---|---|---|---|---|---|
-| **候选 1** (默认选定) | ADJ---IMG_2126_adj.jpg / "Ask Our Experts" 手持手机测量门锁实物照 | `field-cand-1.jpg`<br>`field-cand-1.webp` | A-Line Distributors (`https://www.alinedistributors.com/contact`) | 1380×870 | 待处理 (未核查) | 仅内部评审占位,不得公开发布 |
-| **候选 2** | The Verge 门锁检测实拍 | `field-cand-2.jpg`<br>`field-cand-2.webp` | The Verge (`https://www.theverge.com/`) | 2040×1360 | 待处理 (未核查) | 仅内部评审占位,不得公开发布 |
-| **候选 3** | SmartLockMfg 现场门体与锁体规整实测图 | `field-cand-3.jpg`<br>`field-cand-3.webp` | SmartLockMfg (`https://smartlockmfg.com/how-to-measure-a-door-for-smart-lock`) | 1659×948 | 待处理 (未核查) | 仅内部评审占位,不得公开发布 |
-| **候选 4** | SmartLockMfg 门锁安装孔距与厚度工程测绘图 | `field-cand-4.jpg`<br>`field-cand-4.webp` | SmartLockMfg (`https://smartlockmfg.com/how-to-measure-a-door-for-smart-lock`) | 1706×922 | 待处理 (未核查) | 仅内部评审占位,不得公开发布 |
-| **候选 5** | Lockly 门体锁体深度实测对照图 | `field-cand-5.jpg`<br>`field-cand-5.webp` | Lockly (`https://lockly.com/`) | 2248×1400 | 待处理 (未核查) | 仅内部评审占位,不得公开发布 |
-| **候选 6** | GuidingTech 门锁检视与拍照对照图 | `field-cand-6.jpg`<br>`field-cand-6.webp` | GuidingTech (`https://www.guidingtech.com/`) | 900×618 | 待处理 (未核查) | 仅内部评审占位,不得公开发布 |
+### 1. 现场入口卡候选池 (Field Candidates)
+- 对应用户问题：“我的门锁能不能安装智能锁？”
+- 语义表达要求：真实用户或安装人员拍摄机械门锁，体现手机拍摄、锁体侧面、锁舌或尺寸核验。
+
+| 候选编号 | 文件名 | 来源页面 URL | 图片直链 / 来源 | 像素尺寸 | SHA256 (WebP / JPG) | 评分明细 (40/20/20/10/10) | 总分 | 是否默认 | 打分依据与画面说明 |
+|---|---|---|---|---|---|---|---|---|---|
+| **F-1** | `field-cand-1` | `https://www.alinedistributors.com/contact` | 用户上传截图裁切 (`image-7.png`) | 1380×778 (800×451) | `597ee83e39...` / `e821840625...` | 38 + 18 + 19 + 9 + 8 | **92** | **是 (默认)** | 双手持手机近距离横拍机械门锁锁舌，屏幕实时显示取景，完全符合现场拍照识别语义 |
+| **F-2** | `field-cand-2` | `https://www.theverge.com/` | `image-search/taking-photo-of-door-lock-with-phone-1.jpg` | 2040×1360 (800×533) | `4d1f22a616...` / `de42496433...` | 28 + 18 + 16 + 8 + 9 | **79** | 否 | 单手持手机在真实门边核对门锁，但偏智能家居 App 界面，扣减部分语义分 |
+| **F-3** | `field-cand-3` | `https://smartlockmfg.com/` | `image-search/locksmith-smartphone-door-lock-measure-4.png` | 1659×948 (800×457) | `af32381a86...` / `05c58cb72d...` | 35 + 18 + 18 + 8 + 8 | **87** | 否 | 安装师傅手持卷尺对准木门锁舌面板测量孔距与厚度，工具完备，体现量规尺寸现场排查 |
+| **F-4** | `field-cand-4` | `https://smartlockmfg.com/` | `image-search/locksmith-smartphone-door-lock-measure-2.png` | 1706×922 (800×432) | `4e1fe8c2ac...` / `63b9da43e0...` | 34 + 17 + 17 + 8 + 8 | **84** | 否 | 门锁安装孔距与门厚测量示意，带真实直尺与卡尺对准锁孔与门边 |
+| **F-5** | `field-cand-5` | `https://lockly.com/` | `image-search/locksmith-smartphone-door-lock-measure-1.jpg` | 2248×1400 (800×498) | `33b393545a...` / `a6f726c7c5...` | 30 + 17 + 16 + 8 + 8 | **79** | 否 | 门体打孔定位与锁芯孔距工程测绘示意图 |
+| **F-6** | `field-cand-6` | `https://countrysidelocks.com/` | `image-search/locksmith-taking-photo-of-door-lock-with-2.jpg` | 1440×900 (800×500) | `fd426c1bc0...` / `156b8e84ae...` | 32 + 16 + 17 + 8 + 7 | **80** | 否 | 现场手持工具排查移门/机械锁舌卡阻故障与量测 |
+
+### 2. 产品入口卡候选池 (Product Candidates)
+- 对应用户问题：“我要设计、开发或改进一款智能锁。”
+- 语义表达要求：智能锁内部机电结构、PCB、电机、离合器、传感器或工程爆炸图。
+
+| 候选编号 | 文件名 | 来源页面 URL | 图片直链 / 来源 | 像素尺寸 | SHA256 (WebP / JPG) | 评分明细 (40/20/20/10/10) | 总分 | 是否默认 | 打分依据与画面说明 |
+|---|---|---|---|---|---|---|---|---|---|
+| **P-1** | `product-cand-1` | `https://reddit.com/r/ElectronicsRepair/` | `https://preview.redd.it/connector-pulled-off-circuit-board-of-smart-lock...` | 1800×1200 (800×533) | `d8889335e6...` / `1af975ba8c...` | 38 + 18 + 19 + 8 + 9 | **92** | **是 (默认)** | 桌面平铺真实智能锁电路板（PCB）、直流电机、精密减速齿轮与外壳组件，体现机电一体化工程拆解 |
+| **P-2** | `product-cand-2` | `https://patents.google.com/patent/US20090113957A1/en` | `image-search/euro-profile-cylinder-lock-exploded-view-1.png` | 2000×1414 (800×565) | `26eb063d89...` / `658ec35a83...` | 36 + 17 + 18 + 8 + 9 | **88** | 否 | 锁芯内部机械离合与弹子结构专利工程爆炸图，纯矢量线条，清晰标注内部各零件位置 |
+| **P-3** | `product-cand-3` | `https://patents.google.com/patent/US8292336B2/en` | `image-search/euro-profile-cylinder-lock-exploded-view-3.png` | 2000×1414 (800×565) | `f0475373a6...` / `e4aaeb3f33...` | 35 + 17 + 18 + 8 + 9 | **87** | 否 | 电子机械门锁传动构件与连杆离合结构分解工程图 |
+| **P-4** | `product-cand-4` | `https://smartlockmfg.com/` | `image-search/smart-lock-retrofit-thumbturn-adapter-gr-1.jpg` | 1700×1133 (800×533) | `7ad98762ae...` / `7fcb6ecf26...` | 32 + 16 + 16 + 8 + 8 | **80** | 否 | 后装旋钮转接构件与扭矩传动适配轴套实物解剖 |
+| **P-5** | `product-cand-5` | `https://tgpsystems.com/` | `image-search/euro-profile-cylinder-mortise-lock-explo-1.jpg` | 1600×1066 (800×533) | `06c3a19b88...` / `2eeb257be7...` | 33 + 17 + 17 + 8 + 8 | **83** | 否 | 机械插芯锁体（Mortise Lock）内部拨轮、弹簧与连杆机械爆炸图 |
+
+### 3. 行业入口卡候选池 (Industry Candidates)
+- 对应用户问题：“我要研究全球锁具市场及行业格局。”
+- 语义表达要求：多品类机械锁、电子锁、门禁产品的集合，或真实锁具制造、供应链、产业市场场景。
+
+| 候选编号 | 文件名 | 来源页面 URL | 图片直链 / 来源 | 像素尺寸 | SHA256 (WebP / JPG) | 评分明细 (40/20/20/10/10) | 总分 | 是否默认 | 打分依据与画面说明 |
+|---|---|---|---|---|---|---|---|---|---|
+| **I-1** | `industry-cand-1` | `https://primadecorativehardware.com/` | `https://www.primadecorativehardware.com/cdn/shop/files/2_...jpg` | 1707×960 (800×450) | `8e65a2ac55...` / `a1f8fd3d4c...` | 38 + 18 + 18 + 9 + 9 | **92** | **是 (默认)** | 国际五金贸易博览会多款门锁与拉手专业展板全景陈列，体现多品类产品与市场格局 |
+| **I-2** | `industry-cand-2` | `https://www.pdqlocks.com/` | `image-search/door-lock-manufacturing-factory-producti-3.png` | 2000×1334 (800×533) | `bfa9caee74...` / `b8f7223f66...` | 36 + 18 + 18 + 8 + 9 | **89** | 否 | 真实门锁制造工厂自动化装配流水线，体现五金制造工业与供应链场景 |
+| **I-3** | `industry-cand-3` | `https://primadecorativehardware.com/` | `image-search/door-handles-and-locks-display-board-exh-5.jpg` | 2000×1500 (800×600) | `cff0e98030...` / `7e8bce9545...` | 35 + 17 + 17 + 8 + 9 | **86** | 否 | 商业展厅全系列机械门锁面板与执手模块化陈列 |
+| **I-4** | `industry-cand-4` | `https://depositphotos.com/` | `image-search/collection-of-different-mechanical-door--2.jpg` | 1700×1133 (800×533) | `9c9b583f7f...` / `a6e60b21fa...` | 34 + 17 + 17 + 8 + 8 | **84** | 否 | 包含球形锁、插芯锁、挂锁等多形态锁具集合矩阵 |
+| **I-5** | `industry-cand-5` | `https://istockphoto.com/` | `image-search/mechanical-door-locks-collection-white-b-1.jpg` | 1600×1066 (800×533) | `4bb14b0b14...` / `e7e311a2f6...` | 33 + 17 + 16 + 8 + 8 | **82** | 否 | 多规格欧标、美标插芯锁体金属白底多品类并列排布 |
+| **I-6** | `industry-cand-6` | `https://archiexpo.com/` | `image-search/locks-display-showroom-exhibition-retail-3.jpg` | 1200×904 (800×602) | `dbdb88c3e6...` / `bf4e4bdf00...` | 32 + 16 + 16 + 8 + 8 | **80** | 否 | 建筑五金展厅工程门锁实物样品展示墙 |
