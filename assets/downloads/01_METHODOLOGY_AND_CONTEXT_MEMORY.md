@@ -44,7 +44,7 @@ GlobalLockSummary/
 │   ├── catalog/                         # 机器可读核心数据库
 │   │   ├── gallery.json                 # 32 类实物图墙与工程对齐主清单
 │   │   ├── field-issues.json            # 全球真实改装故障与差评抓取数据库
-│   │   ├── smart-lock-benchmarks.json   # Nuki/August/SwitchBot 等竞品实测对标表
+│   │   ├── smart-lock-benchmarks.json   # Nuki/August/SwitchBot 等后装锁实测对标表
 │   │   └── lock-families/*.json         # 各锁族详细参数与尺寸定义
 │   └── pages/{zh,en}/*.md               # 双语内容页面源文件
 ├── assets/
@@ -86,7 +86,7 @@ GlobalLockSummary/
 
 #### 1. 核心指令与纠偏触发
 - **触发 1（认知彻底纠偏）**：严禁向国内一线工程师索取海外锁具信息。网站的目标是为“不了解海外锁的国内工程师”服务，国内工程师是数据的**使用者与受益者**，不是海外数据的供给者。
-- **触发 2（数据供给唯一渠道）**：所有海外锁的参数、安装难点、竞品吐槽与真实故障，必须由我自主从**海外原生生态**（海外原厂手册、Reddit 锁匠与改装社区、海外工单差评）通过工具链自动化爬取并逆向清洗。
+- **触发 2（数据供给唯一渠道）**：所有海外锁的参数、安装难点、后装锁吐槽与真实故障，必须由我自主从**海外原生生态**（海外原厂手册、Reddit 锁匠与改装社区、海外工单差评）通过工具链自动化爬取并逆向清洗。
 - **触发 3（长效记忆与工程规范）**：所有用户发送的信息与指导，必须持续触发总结并沉淀至本记忆文件（`docs/METHODOLOGY_AND_CONTEXT_MEMORY.md`）及工程规划 Excel（`docs/PROJECT_PLAN_AND_CONVENTIONS.xlsx`）。
 - **触发 4（五大工业板块与三大核心大主图落地）**：
   - 确立 ASSA ABLOY 事业部 + 五金标准的 5 大板块；
