@@ -16,7 +16,7 @@ description: 全球门锁行业知识底座：全球机械门锁识别、后装�
 </header>
 
 <!-- 前置全站搜索框 -->
-<div class="home-search-bar" role="search" style="margin-top: 0.75rem; margin-bottom: 2rem;">
+<div class="home-search-bar home-search-bar--zh" role="search" style="margin-top: 0.75rem; margin-bottom: 2rem;">
   <form action="/zh/search.html" method="get" class="search-form">
     <!-- FROZEN_COPY: user-mandated text, do not change in later rounds -->
     <input type="search" name="q" class="search-input" placeholder="搜索锁型、品牌、型号、标准或地区……" aria-label="搜索锁型、品牌、型号、标准或地区" />

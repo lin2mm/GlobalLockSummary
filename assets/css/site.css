@@ -4070,7 +4070,7 @@ h3 .bilingual-title__en {
 }
 
 /* Responsive Media Query <= 1000px */
-@media (max-width: 1000px) {
+@media (max-width: 1045px) {
   .r18-tree-container {
     flex-direction: column;
     align-items: stretch;
@@ -4102,22 +4102,22 @@ h3 .bilingual-title__en {
    ========================================================================== */
 
 /* Scoped Search Input & Button in Homepage */
-.home-search-bar .search-input {
+.home-search-bar--zh .search-input {
   background: #ffffff;
   border: 1.5px solid #64748b;
   color: #0f172a;
 }
 
-.home-search-bar .search-input::placeholder {
+.home-search-bar--zh .search-input::placeholder {
   color: #475569;
 }
 
-.home-search-bar .search-input:focus-visible {
+.home-search-bar--zh .search-input:focus-visible {
   outline: 2px solid #1e40af;
   outline-offset: 1px;
 }
 
-.home-search-bar .search-btn {
+.home-search-bar--zh .search-btn {
   background: #0B1D47;
   color: #ffffff;
   border: 1px solid #0B1D47;
@@ -4129,13 +4129,13 @@ h3 .bilingual-title__en {
   transition: background-color 0.2s ease, border-color 0.2s ease;
 }
 
-.home-search-bar .search-btn:hover {
+.home-search-bar--zh .search-btn:hover {
   background: #1e3a8a;
   border-color: #1e3a8a;
   color: #ffffff;
 }
 
-.home-search-bar .search-btn:focus-visible {
+.home-search-bar--zh .search-btn:focus-visible {
   outline: 2px solid #1e40af;
   outline-offset: 2px;
 }
@@ -4170,7 +4170,7 @@ h3 .bilingual-title__en {
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .home-search-bar .search-btn,
+  .home-search-bar--zh .search-btn,
   .home-task-cta {
     transition: none;
   }
