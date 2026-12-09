@@ -21,12 +21,12 @@ description: 面向智能门锁硬件工程师、产品决策者与专业安装�
   <p class="search-bar-disclaimer">说明：无脚本时表单通过 GET 提交跳转至搜索页，页面检索与结果展现由搜索页脚本执行。</p>
 </div>
 
-<!-- 2. 三大任务入口卡 -->
+<!-- 2. 三大任务入口卡 (图片为主，整卡可点击) -->
 <section class="home-section" id="portals" aria-label="三类角色工程入口">
   <div class="task-card-grid">
     <!-- Card 1: 现场 · 我眼前的这把锁 -->
-    <div class="ui-card task-card" style="display: flex; flex-direction: column; overflow: hidden; border: 1px solid #cbd5e1; border-radius: 8px; background: #ffffff;">
-      <div class="task-card-media" style="width: 100%; height: 180px; overflow: hidden; background: #f1f5f9;">
+    <a href="/zh/identify.html" class="ui-card task-card" style="display: flex; flex-direction: column; overflow: hidden; border: 1px solid #cbd5e1; border-radius: 8px; background: #ffffff; text-decoration: none; color: inherit;">
+      <div class="task-card-media" style="width: 100%; height: 220px; overflow: hidden; background: #f1f5f9;">
         <picture>
           <source srcset="/assets/images/temp-unlicensed/entry-field.webp" type="image/webp">
           <img src="/assets/images/temp-unlicensed/entry-field.jpg" alt="现场门锁拍摄与特征识别" loading="lazy" style="width: 100%; height: 100%; object-fit: cover; display: block;" width="800" height="549">
@@ -37,24 +37,17 @@ description: 面向智能门锁硬件工程师、产品决策者与专业安装�
           <span class="task-card-tag" style="display: block; font-size: 0.75rem; font-weight: 700; color: #475569; margin-bottom: 0.35rem;">门锁识别与安装人员</span>
           <h2 class="task-card-title" style="font-size: 1.15rem; font-weight: 800; color: #0B1D47; margin: 0 0 0.5rem; line-height: 1.35;">现场 · 我眼前的这把锁</h2>
         </div>
-        <div style="margin-bottom: 0.75rem;">
+        <p style="font-size: 0.88rem; color: #334155; margin: 0 0 0.5rem; line-height: 1.5;">通过机械特征交互过滤锁定锁型，排查安装卡阻与实测量规尺寸。</p>
+        <div style="margin-top: auto;">
           <span class="badge-planned" style="display: inline-block; font-size: 0.75rem; font-weight: 600; padding: 2px 6px; border-radius: 4px; background: #f1f5f9; color: #475569; border: 1px solid #cbd5e1;">规划中·未实现</span>
-          <span style="font-size: 0.8rem; color: #64748b; margin-left: 4px;">拍照识别规划中，当前提供五问特征排查向导</span>
-        </div>
-        <ul class="task-card-features" style="margin: 0 0 1.25rem; padding-left: 1.2rem; font-size: 0.88rem; color: #334155; line-height: 1.6; flex: 1;">
-          <li>交互向导：通过机械结构特征缩小锁型范围</li>
-          <li>排雷排查：门框下垂、倒角阻尼与偏心卡死</li>
-          <li>量测基准：背距、中心距、方轴与门厚实测</li>
-        </ul>
-        <div class="task-card-footer" style="margin-top: auto; padding-top: 1rem; border-top: 1px solid #e2e8f0;">
-          <a class="btn btn-primary" href="/zh/identify.html" style="display: block; text-align: center; text-decoration: none;">开始识别我的门锁 →</a>
+          <span style="font-size: 0.78rem; color: #64748b; margin-left: 4px;">拍照识别规划中，当前提供五问特征排查向导</span>
         </div>
       </div>
-    </div>
+    </a>
 
     <!-- Card 2: 产品 · 我要研发一款智能锁 -->
-    <div class="ui-card task-card" style="display: flex; flex-direction: column; overflow: hidden; border: 1px solid #cbd5e1; border-radius: 8px; background: #ffffff;">
-      <div class="task-card-media" style="width: 100%; height: 180px; overflow: hidden; background: #f1f5f9;">
+    <a href="/zh/design-guide.html" class="ui-card task-card" style="display: flex; flex-direction: column; overflow: hidden; border: 1px solid #cbd5e1; border-radius: 8px; background: #ffffff; text-decoration: none; color: inherit;">
+      <div class="task-card-media" style="width: 100%; height: 220px; overflow: hidden; background: #f1f5f9;">
         <picture>
           <source srcset="/assets/images/temp-unlicensed/entry-product.webp" type="image/webp">
           <img src="/assets/images/temp-unlicensed/entry-product.jpg" alt="欧标锁芯与机械装配工程拆解" loading="lazy" style="width: 100%; height: 100%; object-fit: cover; display: block;" width="800" height="566">
@@ -65,21 +58,13 @@ description: 面向智能门锁硬件工程师、产品决策者与专业安装�
           <span class="task-card-tag" style="display: block; font-size: 0.75rem; font-weight: 700; color: #475569; margin-bottom: 0.35rem;">智能锁产品与机械工程师</span>
           <h2 class="task-card-title" style="font-size: 1.15rem; font-weight: 800; color: #0B1D47; margin: 0 0 0.5rem; line-height: 1.35;">产品 · 我要研发一款智能锁</h2>
         </div>
-        <p style="font-size: 0.82rem; color: #64748b; margin: 0 0 0.75rem;">完整 7 步工程研发闭环与动力学选型参考</p>
-        <ul class="task-card-features" style="margin: 0 0 1.25rem; padding-left: 1.2rem; font-size: 0.88rem; color: #334155; line-height: 1.6; flex: 1;">
-          <li>七步工程流程：从 0 看后装锁到 6 做验证闭环</li>
-          <li>动力学推导：传动力矩、齿轮箱与电机选型</li>
-          <li>硬件合规保护：H 桥堵转锁存与手动优先离合</li>
-        </ul>
-        <div class="task-card-footer" style="margin-top: auto; padding-top: 1rem; border-top: 1px solid #e2e8f0;">
-          <a class="btn btn-primary" href="/zh/design-guide.html" style="display: block; text-align: center; text-decoration: none;">研发一款智能锁 →</a>
-        </div>
+        <p style="font-size: 0.88rem; color: #334155; margin: 0; line-height: 1.5;">贯穿看后装锁、公差矩阵、动力学推导到驱动保护的 7 步工程研发闭环流程。</p>
       </div>
-    </div>
+    </a>
 
     <!-- Card 3: 行业 · 我要研究全球锁具市场 -->
-    <div class="ui-card task-card" style="display: flex; flex-direction: column; overflow: hidden; border: 1px solid #cbd5e1; border-radius: 8px; background: #ffffff;">
-      <div class="task-card-media" style="width: 100%; height: 180px; overflow: hidden; background: #f1f5f9;">
+    <a href="/zh/locks/index.html" class="ui-card task-card" style="display: flex; flex-direction: column; overflow: hidden; border: 1px solid #cbd5e1; border-radius: 8px; background: #ffffff; text-decoration: none; color: inherit;">
+      <div class="task-card-media" style="width: 100%; height: 220px; overflow: hidden; background: #f1f5f9;">
         <picture>
           <source srcset="/assets/images/temp-unlicensed/entry-industry.webp" type="image/webp">
           <img src="/assets/images/temp-unlicensed/entry-industry.jpg" alt="全球多种机械门锁形态集合" loading="lazy" style="width: 100%; height: 100%; object-fit: cover; display: block;" width="800" height="533">
@@ -90,17 +75,9 @@ description: 面向智能门锁硬件工程师、产品决策者与专业安装�
           <span class="task-card-tag" style="display: block; font-size: 0.75rem; font-weight: 700; color: #475569; margin-bottom: 0.35rem;">技术研究与产品决策人员</span>
           <h2 class="task-card-title" style="font-size: 1.15rem; font-weight: 800; color: #0B1D47; margin: 0 0 0.5rem; line-height: 1.35;">行业 · 我要研究全球锁具市场</h2>
         </div>
-        <p style="font-size: 0.82rem; color: #64748b; margin: 0 0 0.75rem;">覆盖 8 大工业板块与 17 个标准化锁族规范</p>
-        <ul class="task-card-features" style="margin: 0 0 1.25rem; padding-left: 1.2rem; font-size: 0.88rem; color: #334155; line-height: 1.6; flex: 1;">
-          <li>宏观总览：8 地理板块主流分布与基准锁型</li>
-          <li>图谱与矩阵：75 款门锁实拍门态与参数速查</li>
-          <li>国际标准：DIN、EN、ANSI、JIS 规范条目</li>
-        </ul>
-        <div class="task-card-footer" style="margin-top: auto; padding-top: 1rem; border-top: 1px solid #e2e8f0;">
-          <a class="btn btn-primary" href="/zh/locks/index.html" style="display: block; text-align: center; text-decoration: none;">探索全球锁具数据库 →</a>
-        </div>
+        <p style="font-size: 0.88rem; color: #334155; margin: 0; line-height: 1.5;">收录 8 大地理板块主流锁型图谱、17 个标准化锁族规范与 DIN/EN/ANSI 体系。</p>
       </div>
-    </div>
+    </a>
   </div>
 </section>
 
@@ -108,8 +85,9 @@ description: 面向智能门锁硬件工程师、产品决策者与专业安装�
 <section class="home-section" id="catalog" aria-label="全球机械锁数据库总览" style="margin-top: 3rem;">
   <div style="display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 1rem; margin-bottom: 1rem;">
     <div>
+      <div style="font-size: 0.75rem; font-weight: 700; color: #475569; margin-bottom: 0.25rem; text-transform: uppercase;">全行业任何人</div>
       <h2 class="home-section-title" style="margin-bottom: 0.25rem;">全球机械锁数据库总览</h2>
-      <p class="home-section-desc" style="margin: 0;">开放工程数据中心，全站三大入口共享同一套底层锁具资料：</p>
+      <p class="home-section-desc" style="margin: 0;">收录全球锁型、品牌与结构资料，任何人都可以查询和探索。</p>
     </div>
     <a class="btn btn-secondary" href="/zh/locks/index.html" style="text-decoration: none;">进入全球数据库 →</a>
   </div>
@@ -170,7 +148,32 @@ description: 面向智能门锁硬件工程师、产品决策者与专业安装�
   </div>
 </section>
 
-<!-- 4. 少量工程资源入口 -->
+<!-- 4. 紧凑导航地图条 (第二屏之后) -->
+<section class="home-section" aria-label="全站工程导航地图条" style="margin-top: 2.5rem;">
+  <div style="background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 8px; padding: 1rem 1.25rem;">
+    <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 0.75rem; margin-bottom: 0.75rem;">
+      <span style="font-size: 0.85rem; font-weight: 800; color: #0B1D47;">🗺️ 研发工程流程路径：</span>
+      <a href="/zh/site-map.html" style="font-size: 0.82rem; font-weight: 700; color: #1d4ed8; text-decoration: none;">查看全站地图 →</a>
+    </div>
+    <div style="display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center;">
+      <a href="/zh/competitors.html" style="padding: 4px 8px; background: #ffffff; border: 1px solid #cbd5e1; border-radius: 4px; font-size: 0.8rem; font-weight: 600; color: #0f172a; text-decoration: none;">0 看后装锁</a>
+      <span style="color: #94a3b8; font-size: 0.8rem;">→</span>
+      <a href="/zh/design-guide.html" style="padding: 4px 8px; background: #ffffff; border: 1px solid #cbd5e1; border-radius: 4px; font-size: 0.8rem; font-weight: 600; color: #0f172a; text-decoration: none;">1 认锁</a>
+      <span style="color: #94a3b8; font-size: 0.8rem;">→</span>
+      <a href="/zh/dimension-reference.html" style="padding: 4px 8px; background: #ffffff; border: 1px solid #cbd5e1; border-radius: 4px; font-size: 0.8rem; font-weight: 600; color: #0f172a; text-decoration: none;">2 查尺寸</a>
+      <span style="color: #94a3b8; font-size: 0.8rem;">→</span>
+      <a href="/zh/torque-current-estimate.html" style="padding: 4px 8px; background: #ffffff; border: 1px solid #cbd5e1; border-radius: 4px; font-size: 0.8rem; font-weight: 600; color: #0f172a; text-decoration: none;">3 算扭矩与电流</a>
+      <span style="color: #94a3b8; font-size: 0.8rem;">→</span>
+      <a href="/zh/state-sensing.html" style="padding: 4px 8px; background: #ffffff; border: 1px solid #cbd5e1; border-radius: 4px; font-size: 0.8rem; font-weight: 600; color: #0f172a; text-decoration: none;">4 配传感与门框</a>
+      <span style="color: #94a3b8; font-size: 0.8rem;">→</span>
+      <a href="/zh/drive-protection.html" style="padding: 4px 8px; background: #ffffff; border: 1px solid #cbd5e1; border-radius: 4px; font-size: 0.8rem; font-weight: 600; color: #0f172a; text-decoration: none;">5 保安全与合规</a>
+      <span style="color: #94a3b8; font-size: 0.8rem;">→</span>
+      <a href="/zh/open-items.html" style="padding: 4px 8px; background: #ffffff; border: 1px solid #cbd5e1; border-radius: 4px; font-size: 0.8rem; font-weight: 600; color: #0f172a; text-decoration: none;">6 做验证与测试</a>
+    </div>
+  </div>
+</section>
+
+<!-- 5. 少量工程资源入口 -->
 <section class="home-section" id="resources" aria-label="工程支撑资源" style="margin-top: 2.5rem;">
   <h2 class="home-section-title" style="margin-bottom: 0.25rem;">工程支撑资源</h2>
   <p class="home-section-desc" style="margin: 0 0 1rem;">现场测量、动力选型与五金配合的常用辅助页面：</p>
@@ -195,7 +198,7 @@ description: 面向智能门锁硬件工程师、产品决策者与专业安装�
   </div>
 </section>
 
-<!-- 5. 数据可信度与反馈入口 -->
+<!-- 6. 数据可信度与反馈入口 -->
 <section class="home-section" id="confidence" aria-label="数据置信度四档规范" style="margin-top: 2.5rem; margin-bottom: 2rem;">
   <div style="display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 1rem; margin-bottom: 0.75rem;">
     <div>

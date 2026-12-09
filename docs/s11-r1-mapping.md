@@ -39,3 +39,20 @@
 | **Data & Sources** | 英文 | `/en/sources-confidence.html` | 全局顶部主导航 | `/en/sources-confidence.html` | 存在 (`_site/en/sources-confidence.html`) | 英文镜像对应项，保持完全同步。 |
 | **Adapters** | 英文 | `/en/adapters.html` | 全局顶部主导航 | `/en/adapters.html` | 存在 (`_site/en/adapters.html`) | 英文镜像对应项，保持完全同步。 |
 | **搜索** | 中英通用 | 顶部右上角 search 按钮 | 全局顶部功能区 + 首页首屏输入框 | `/zh/search.html` | 存在 (`_site/zh/search.html`) | 全局导航保留搜索入口，首页首屏亦提供实体检索框。 |
+
+---
+
+## 表三：S11-R1b 首页微调补充映射表
+
+| 调整项 | 对应元素/位置 | 调整前状态 | 调整后状态 (S11-R1b) | 真实路由目标 | 路由存在性核验 |
+| :--- | :--- | :--- | :--- | :--- | :---: |
+| **数据库入口用户标签** | 第二屏全球数据库总览顶部 | 无明确人群视角标签 | 新增小标签：`全行业任何人`；说明文案统一为“收录全球锁型、品牌与结构资料，任何人都可以查询和探索。” | `/zh/locks/index.html` | 存在 (`_site/zh/locks/index.html`) |
+| **任务入口卡交互与结构** | 首屏三张任务入口卡 | 底部独立按钮跳转，文字列表占比高 | 调整为“以图片为主”，整卡作为 `<a>` 链接包裹可点击，文字收敛为小标签、标题与一句话摘要；保留“规划中·未实现”标签与 alt 属性 | 现场 → `/zh/identify.html`<br>产品 → `/zh/design-guide.html`<br>行业 → `/zh/locks/index.html` | 全部存在 |
+| **导航地图条：步骤 0** | 紧凑导航地图条节点 0 | 首页未直接展示流程条 | `0 看后装锁` (指向后装锁横评页) | `/zh/competitors.html` | 存在 (`_site/zh/competitors.html`) |
+| **导航地图条：步骤 1** | 紧凑导航地图条节点 1 | 首页未直接展示流程条 | `1 认锁` (指向研发指南认锁章节) | `/zh/design-guide.html` | 存在 (`_site/zh/design-guide.html`) |
+| **导航地图条：步骤 2** | 紧凑导航地图条节点 2 | 首页未直接展示流程条 | `2 查尺寸` (指向尺寸与公差基准页) | `/zh/dimension-reference.html` | 存在 (`_site/zh/dimension-reference.html`) |
+| **导航地图条：步骤 3** | 紧凑导航地图条节点 3 | 首页未直接展示流程条 | `3 算扭矩与电流` (指向动力总成模型页) | `/zh/torque-current-estimate.html` | 存在 (`_site/zh/torque-current-estimate.html`) |
+| **导航地图条：步骤 4** | 紧凑导航地图条节点 4 | 首页未直接展示流程条 | `4 配传感与门框` (指向状态感知与门框页) | `/zh/state-sensing.html` | 存在 (`_site/zh/state-sensing.html`) |
+| **导航地图条：步骤 5** | 紧凑导航地图条节点 5 | 首页未直接展示流程条 | `5 保安全与合规` (指向驱动保护与合规页) | `/zh/drive-protection.html` | 存在 (`_site/zh/drive-protection.html`) |
+| **导航地图条：步骤 6** | 紧凑导航地图条节点 6 | 首页未直接展示流程条 | `6 做验证与测试` (指向待核与测试清单页) | `/zh/open-items.html` | 存在 (`_site/zh/open-items.html`) |
+| **导航地图条：全站地图** | 紧凑导航地图条末尾直达 | 首页未直接展示全站地图直达链接 | `查看全站地图 →` | `/zh/site-map.html` | 存在 (`_site/zh/site-map.html`) |
