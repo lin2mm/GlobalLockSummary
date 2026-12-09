@@ -1,0 +1,1164 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex,nofollow">
+  <title>智能锁后装研发流程 · 4 种横向树形发散图设计预览</title>
+  <style>
+    :root {
+      --p-navy: #0B1D47;
+      --p-blue: #1d4ed8;
+      --p-blue-light: #2563eb;
+      --p-cyan: #0891b2;
+      --p-text-main: #0f172a;
+      --p-text-muted: #64748b;
+      --p-bg-subtle: #f8fafc;
+      --p-border: #cbd5e1;
+      --p-border-light: #e2e8f0;
+      --p-line: #94a3b8;
+      
+      --p-mech-color: #0B1D47;
+      --p-mech-bg: #f8fafc;
+      --p-elec-color: #1d4ed8;
+      --p-elec-bg: #eff6ff;
+      --p-soft-color: #0891b2;
+      --p-soft-bg: #f0fdfa;
+
+      --p-font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+    }
+
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: var(--p-font-family);
+      color: var(--p-text-main);
+      background-color: #f1f5f9;
+      line-height: 1.5;
+    }
+
+    /* Top banner */
+    .p-top-header {
+      background: #0B1D47;
+      color: #ffffff;
+      padding: 1.5rem 2rem;
+      border-bottom: 3px solid #2563eb;
+    }
+    .p-badge-notice {
+      display: inline-block;
+      padding: 3px 8px;
+      font-size: 0.75rem;
+      font-weight: 700;
+      background: #f59e0b;
+      color: #000;
+      border-radius: 4px;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      margin-bottom: 0.5rem;
+    }
+    .p-top-title {
+      font-size: 1.6rem;
+      font-weight: 800;
+      margin: 0 0 0.5rem;
+    }
+    .p-top-desc {
+      font-size: 0.92rem;
+      color: #cbd5e1;
+      max-width: 900px;
+      margin: 0 0 1rem;
+    }
+
+    /* Anchor Nav */
+    .p-anchor-nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      background: rgba(255, 255, 255, 0.1);
+      padding: 0.75rem 1rem;
+      border-radius: 6px;
+    }
+    .p-anchor-link {
+      color: #ffffff;
+      text-decoration: none;
+      font-size: 0.85rem;
+      font-weight: 600;
+      padding: 4px 10px;
+      border-radius: 4px;
+      background: rgba(255, 255, 255, 0.15);
+      transition: background 0.15s;
+    }
+    .p-anchor-link:hover {
+      background: #2563eb;
+    }
+
+    /* Main Container */
+    .p-main {
+      max-width: 1240px;
+      margin: 2rem auto;
+      padding: 0 1rem;
+    }
+
+    /* Variant Section */
+    .p-variant-section {
+      background: #ffffff;
+      border: 1px solid var(--p-border);
+      border-radius: 8px;
+      padding: 1.5rem 1.75rem;
+      margin-bottom: 3rem;
+      box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+    }
+    .p-variant-header {
+      border-bottom: 2px solid var(--p-border-light);
+      padding-bottom: 1rem;
+      margin-bottom: 1.5rem;
+    }
+    .p-variant-badge {
+      display: inline-block;
+      font-size: 0.75rem;
+      font-weight: 800;
+      color: var(--p-navy);
+      background: #e2e8f0;
+      padding: 2px 8px;
+      border-radius: 4px;
+      margin-bottom: 0.35rem;
+    }
+    .p-variant-name {
+      font-size: 1.35rem;
+      font-weight: 800;
+      color: var(--p-navy);
+      margin: 0 0 0.35rem;
+    }
+    .p-variant-desc {
+      font-size: 0.9rem;
+      color: var(--p-text-muted);
+      margin: 0;
+    }
+
+    /* Viewport Frame wrapper */
+    .p-frame-title {
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: var(--p-text-muted);
+      margin: 1.5rem 0 0.5rem;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+    .p-frame-tag {
+      background: #f1f5f9;
+      border: 1px solid #cbd5e1;
+      padding: 1px 6px;
+      border-radius: 3px;
+      font-size: 0.72rem;
+    }
+
+    /* Desktop standard container: 1144px exact content width */
+    .p-desktop-container {
+      width: 1144px;
+      max-width: 100%;
+      margin: 0 auto;
+      border: 1px solid var(--p-border-light);
+      border-radius: 6px;
+      background: #ffffff;
+      padding: 1.25rem;
+      box-sizing: border-box;
+      overflow-x: auto;
+    }
+
+    /* Mobile standard container: 390px exact simulated phone */
+    .p-mobile-container {
+      width: 390px;
+      margin: 0 auto;
+      border: 2px solid #0B1D47;
+      border-radius: 12px;
+      background: #ffffff;
+      padding: 1rem;
+      box-sizing: border-box;
+      box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+      overflow-x: hidden;
+    }
+
+    /* Icons */
+    .p-icon {
+      width: 15px;
+      height: 15px;
+      display: inline-block;
+      vertical-align: middle;
+      flex-shrink: 0;
+    }
+
+    /* Standard Fair Node Typography */
+    .p-node-a {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--p-navy);
+      text-decoration: none;
+      box-sizing: border-box;
+      transition: all 0.15s ease-in-out;
+    }
+    .p-node-a:hover {
+      color: var(--p-blue-light);
+    }
+    .p-sub-text {
+      font-size: 12px;
+      color: var(--p-text-muted);
+      line-height: 1.4;
+      margin: 0;
+    }
+
+    /* -------------------------------------------------------------
+       VARIANT A: Orthogonal Tree Diagram (经典正交树形图)
+       ------------------------------------------------------------- */
+    .v-a-wrap {
+      display: flex;
+      flex-direction: row;
+      align-items: center;
+      gap: 0;
+      width: 100%;
+      min-width: 1100px;
+    }
+    .v-a-col-early {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      width: 220px;
+      flex-shrink: 0;
+    }
+    .v-a-node-box {
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-left: 4px solid #0B1D47;
+      border-radius: 4px;
+      padding: 8px 10px;
+    }
+    .v-a-node-box:hover {
+      border-color: #94a3b8;
+      background: #f1f5f9;
+    }
+    /* Orthogonal trunk to fork */
+    .v-a-ortho-trunk {
+      width: 50px;
+      flex-shrink: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .v-a-col-fork {
+      width: 210px;
+      flex-shrink: 0;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+    .v-a-fork-box {
+      background: #eff6ff;
+      border: 1px solid #93c5fd;
+      border-left: 4px solid #1d4ed8;
+      border-radius: 4px;
+      padding: 10px 12px;
+    }
+    /* 90-degree bifurcation SVG connector */
+    .v-a-ortho-bifurcate {
+      width: 60px;
+      height: 240px;
+      flex-shrink: 0;
+    }
+    .v-a-col-tracks {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      width: 240px;
+      flex-shrink: 0;
+    }
+    .v-a-track-card {
+      border-radius: 4px;
+      padding: 8px 12px;
+      box-sizing: border-box;
+    }
+    .v-a-track-card--mech {
+      background: var(--p-mech-bg);
+      border: 1px solid #cbd5e1;
+      border-left: 4px solid var(--p-mech-color);
+    }
+    .v-a-track-card--elec {
+      background: var(--p-elec-bg);
+      border: 1px solid #bfdbfe;
+      border-left: 4px solid var(--p-elec-color);
+    }
+    .v-a-track-card--soft {
+      background: var(--p-soft-bg);
+      border: 1px solid #99f6e4;
+      border-left: 4px solid var(--p-soft-color);
+    }
+    .v-a-track-title {
+      font-size: 14px;
+      font-weight: 700;
+      margin: 0 0 4px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    /* Converge SVG connector */
+    .v-a-ortho-converge {
+      width: 60px;
+      height: 240px;
+      flex-shrink: 0;
+    }
+    .v-a-col-end {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      width: 240px;
+      flex-shrink: 0;
+    }
+    .v-a-integ-box {
+      background: #f8fafc;
+      border: 1px dashed #94a3b8;
+      border-radius: 4px;
+      padding: 8px 10px;
+    }
+    .v-a-integ-title {
+      font-size: 13px;
+      font-weight: 700;
+      color: #0B1D47;
+      margin-bottom: 2px;
+      display: flex;
+      align-items: center;
+      gap: 5px;
+    }
+
+    /* -------------------------------------------------------------
+       VARIANT B: Curved Smooth Tree (柔性曲线树形图)
+       ------------------------------------------------------------- */
+    .v-b-wrap {
+      display: flex;
+      flex-direction: row;
+      align-items: center;
+      width: 100%;
+      min-width: 1100px;
+    }
+    .v-b-node-round {
+      background: #ffffff;
+      border: 1.5px solid #cbd5e1;
+      border-radius: 20px;
+      padding: 7px 14px;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.04);
+    }
+    .v-b-node-round:hover {
+      border-color: #2563eb;
+      background: #f8fafc;
+    }
+    .v-b-track-round {
+      background: #ffffff;
+      border: 1.5px solid #cbd5e1;
+      border-radius: 12px;
+      padding: 10px 14px;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.03);
+    }
+
+    /* -------------------------------------------------------------
+       VARIANT C: Engineering Blueprint Tree (工程蓝图式树形图)
+       ------------------------------------------------------------- */
+    .v-c-wrap {
+      display: flex;
+      flex-direction: row;
+      align-items: center;
+      width: 100%;
+      min-width: 1100px;
+      background-image: 
+        linear-gradient(to right, #f1f5f9 1px, transparent 1px),
+        linear-gradient(to bottom, #f1f5f9 1px, transparent 1px);
+      background-size: 16px 16px;
+      border: 1px solid #cbd5e1;
+      border-radius: 6px;
+      padding: 1rem 0.5rem;
+    }
+    .v-c-cad-node {
+      background: #ffffff;
+      border: 1px solid #475569;
+      border-radius: 2px;
+      padding: 6px 10px;
+      position: relative;
+    }
+    .v-c-cad-node::before {
+      content: "";
+      position: absolute;
+      top: -3px; left: -3px;
+      width: 5px; height: 5px;
+      background: #0B1D47;
+    }
+    .v-c-cad-node::after {
+      content: "";
+      position: absolute;
+      bottom: -3px; right: -3px;
+      width: 5px; height: 5px;
+      background: #0B1D47;
+    }
+
+    /* -------------------------------------------------------------
+       VARIANT D: Horizontal Trunk & 3 Tracks (横向主干与三轨道)
+       ------------------------------------------------------------- */
+    .v-d-wrap {
+      display: flex;
+      flex-direction: row;
+      align-items: stretch;
+      width: 100%;
+      min-width: 1100px;
+      gap: 12px;
+    }
+    .v-d-trunk-col {
+      width: 250px;
+      flex-shrink: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      justify-content: center;
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-radius: 6px;
+      padding: 10px;
+    }
+    .v-d-track-lanes {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      justify-content: center;
+    }
+    .v-d-lane {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 10px 14px;
+      border-radius: 6px;
+      border: 1px solid #cbd5e1;
+    }
+    .v-d-lane--mech {
+      background: #f8fafc;
+      border-left: 5px solid var(--p-mech-color);
+    }
+    .v-d-lane--elec {
+      background: #eff6ff;
+      border-left: 5px solid var(--p-elec-color);
+    }
+    .v-d-lane--soft {
+      background: #f0fdfa;
+      border-left: 5px solid var(--p-soft-color);
+    }
+    .v-d-lane-title {
+      width: 90px;
+      font-size: 14px;
+      font-weight: 700;
+      flex-shrink: 0;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .v-d-lane-body {
+      flex: 1;
+    }
+    .v-d-end-col {
+      width: 250px;
+      flex-shrink: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      justify-content: center;
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-radius: 6px;
+      padding: 10px;
+    }
+
+    /* -------------------------------------------------------------
+       Mobile Responsive Simulation (390px Stack)
+       ------------------------------------------------------------- */
+    .m-stack-flow {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      width: 100%;
+    }
+    .m-stage-card {
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-radius: 6px;
+      padding: 10px;
+    }
+    .m-stage-label {
+      font-size: 11px;
+      font-weight: 800;
+      color: #64748b;
+      text-transform: uppercase;
+      margin-bottom: 6px;
+      display: flex;
+      align-items: center;
+      gap: 4px;
+    }
+    .m-nodes-group {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+    .m-step-item {
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-radius: 4px;
+      padding: 8px 10px;
+    }
+    .m-sep-arrow {
+      text-align: center;
+      color: #94a3b8;
+      font-size: 14px;
+      margin: -4px 0;
+      line-height: 1;
+    }
+    .m-tracks-group {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+    .m-track-item {
+      border-radius: 4px;
+      padding: 8px 10px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top Banner -->
+  <header class="p-top-header">
+    <span class="p-badge-notice">设计预览 · 非正式页面 (Design Preview Only)</span>
+    <h1 class="p-top-title">智能锁后装研发流程 —— 4 种横向树形发散图设计预览</h1>
+    <p class="p-top-desc">
+      本页面为研发流程横向树形发散图方案比对预览，<strong>不替换首页现有流程图</strong>。四种方案使用完全一致的 7 个现有冻结节点、层级关系、文字与链接，遵循严格公平的 1144px 桌面宽及 390px 移动端对比基准。
+    </p>
+    <nav class="p-anchor-nav" aria-label="方案快速跳转">
+      <a href="#variant-a" class="p-anchor-link">方案 A：经典正交树形图 (Orthogonal)</a>
+      <a href="#variant-b" class="p-anchor-link">方案 B：柔性曲线树形图 (Curved Smooth)</a>
+      <a href="#variant-c" class="p-anchor-link">方案 C：工程蓝图式树形图 (Blueprint)</a>
+      <a href="#variant-d" class="p-anchor-link">方案 D：横向主干与三轨道 (Trunk &amp; 3-Track)</a>
+    </nav>
+  </header>
+
+  <main class="p-main">
+
+    <!-- ========================================================
+         VARIANT A: 经典正交树形图
+         ======================================================== -->
+    <section class="p-variant-section" id="variant-a">
+      <div class="p-variant-header">
+        <span class="p-variant-badge">方案 A</span>
+        <h2 class="p-variant-name">经典正交树形图 (Orthogonal Tree Diagram)</h2>
+        <p class="p-variant-desc">
+          采用 90 度经典折线分叉连接，规整矩形节点卡片。主干经前期 4 节点汇入分叉中枢，直角发散至上中下三条研发轨道，再直角汇合入集成闭环。技术架构图式严谨风格。
+        </p>
+      </div>
+
+      <!-- Desktop View (1144px) -->
+      <div class="p-frame-title">
+        <span>🖥️ 桌面端渲染</span>
+        <span class="p-frame-tag">标准内容宽: 1144px</span>
+      </div>
+      <div class="p-desktop-container">
+        <div class="v-a-wrap">
+          <!-- Col 1: 前期分析 4 节点 -->
+          <div class="v-a-col-early">
+            <div class="v-a-node-box">
+              <a href="/zh/competitors.html" class="p-node-a"><svg class="p-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg> 0 调研后装产品</a>
+            </div>
+            <div class="v-a-node-box">
+              <a href="/zh/identify.html" class="p-node-a"><svg class="p-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"></path><line x1="7" y1="7" x2="7.01" y2="7"></line></svg> 1 识别锁型</a>
+            </div>
+            <div class="v-a-node-box">
+              <a href="/zh/dimension-reference.html" class="p-node-a"><svg class="p-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21.3 8.7 8.7 21.3c-1 1-2.5 1-3.4 0l-2.6-2.6c-1-1-1-2.5 0-3.4L15.3 2.7c1-1 2.5-1 3.4 0l2.6 2.6c1 1 1 2.5 0 3.4Z"></path><path d="m14.5 3.5 2 2"></path><path d="m11.5 6.5 2 2"></path><path d="m8.5 9.5 2 2"></path><path d="m5.5 12.5 2 2"></path></svg> 2 核对结构与尺寸</a>
+            </div>
+            <div class="v-a-node-box">
+              <a href="/zh/torque-current-estimate.html" class="p-node-a"><svg class="p-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="2" width="16" height="20" rx="2"></rect><line x1="8" y1="6" x2="16" y2="6"></line><line x1="16" y1="14" x2="16" y2="14.01"></line><line x1="12" y1="14" x2="12" y2="14.01"></line><line x1="8" y1="14" x2="8" y2="14.01"></line><line x1="12" y1="18" x2="12" y2="18.01"></line><line x1="8" y1="18" x2="8" y2="18.01"></line></svg> 3 计算驱动参数</a>
+            </div>
+          </div>
+
+          <!-- Trunk Arrow -->
+          <div class="v-a-ortho-trunk">
+            <svg width="40" height="24" viewBox="0 0 40 24" fill="none">
+              <line x1="0" y1="12" x2="32" y2="12" stroke="#94a3b8" stroke-width="2"></line>
+              <polygon points="32,8 39,12 32,16" fill="#94a3b8"></polygon>
+            </svg>
+          </div>
+
+          <!-- Col 2: 分叉中枢 -->
+          <div class="v-a-col-fork">
+            <div class="v-a-fork-box">
+              <a href="/zh/state-sensing.html" class="p-node-a"><svg class="p-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="18" r="3"></circle><circle cx="6" cy="6" r="3"></circle><path d="M13 6h3a2 2 0 0 1 2 2v7"></path><line x1="6" y1="9" x2="6" y2="21"></line></svg> 4 设计传感与安装适配</a>
+            </div>
+          </div>
+
+          <!-- 90-degree Fork SVG -->
+          <svg class="v-a-ortho-bifurcate" viewBox="0 0 60 240" fill="none">
+            <line x1="0" y1="120" x2="60" y2="120" stroke="#0B1D47" stroke-width="2"></line>
+            <line x1="20" y1="36" x2="20" y2="204" stroke="#0B1D47" stroke-width="2"></line>
+            <line x1="20" y1="36" x2="52" y2="36" stroke="#0B1D47" stroke-width="2"></line>
+            <polygon points="52,32 59,36 52,40" fill="#0B1D47"></polygon>
+            <line x1="20" y1="204" x2="52" y2="204" stroke="#0B1D47" stroke-width="2"></line>
+            <polygon points="52,200 59,204 52,208" fill="#0B1D47"></polygon>
+            <polygon points="52,116 59,120 52,124" fill="#0B1D47"></polygon>
+          </svg>
+
+          <!-- Col 3: 三个并行研发方向 -->
+          <div class="v-a-col-tracks">
+            <div class="v-a-track-card v-a-track-card--mech">
+              <div class="v-a-track-title" style="color: var(--p-mech-color);"><svg class="p-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"></circle><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"></path></svg> 机械研发</div>
+              <p class="p-sub-text">结构设计、驱动与传动、材料与公差</p>
+            </div>
+            <div class="v-a-track-card v-a-track-card--elec">
+              <div class="v-a-track-title" style="color: var(--p-elec-color);"><svg class="p-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2"></rect><rect x="9" y="9" width="6" height="6"></rect><line x1="9" y1="1" x2="9" y2="4"></line><line x1="15" y1="1" x2="15" y2="4"></line><line x1="9" y1="20" x2="9" y2="23"></line><line x1="15" y1="20" x2="15" y2="23"></line><line x1="20" y1="9" x2="23" y2="9"></line><line x1="20" y1="14" x2="23" y2="14"></line><line x1="1" y1="9" x2="4" y2="9"></line><line x1="1" y1="14" x2="4" y2="14"></line></svg> 电子研发</div>
+              <p class="p-sub-text">电路设计、电源管理、电机与传感器</p>
+            </div>
+            <div class="v-a-track-card v-a-track-card--soft">
+              <div class="v-a-track-title" style="color: var(--p-soft-color);"><svg class="p-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg> 软件研发</div>
+              <p class="p-sub-text">控制系统、通信、逻辑与算法</p>
+            </div>
+          </div>
+
+          <!-- 90-degree Converge SVG -->
+          <svg class="v-a-ortho-converge" viewBox="0 0 60 240" fill="none">
+            <line x1="0" y1="36" x2="40" y2="36" stroke="#0B1D47" stroke-width="2"></line>
+            <line x1="0" y1="120" x2="60" y2="120" stroke="#0B1D47" stroke-width="2"></line>
+            <line x1="0" y1="204" x2="40" y2="204" stroke="#0B1D47" stroke-width="2"></line>
+            <line x1="40" y1="36" x2="40" y2="204" stroke="#0B1D47" stroke-width="2"></line>
+            <polygon points="52,116 59,120 52,124" fill="#0B1D47"></polygon>
+          </svg>
+
+          <!-- Col 4: 终点闭环 -->
+          <div class="v-a-col-end">
+            <div class="v-a-integ-box">
+              <div class="v-a-integ-title"><svg class="p-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 2 7 12 12 22 7 12 2"></polygon><polyline points="2 17 12 22 22 17"></polyline><polyline points="2 12 12 17 22 12"></polyline></svg> 系统集成与样机验证</div>
+              <p class="p-sub-text">机械、电子、软件协同集成 → 样机测试 → 问题修正 → 迭代优化</p>
+            </div>
+            <div class="v-a-node-box" style="border-left-color: #2563eb;">
+              <a href="/zh/drive-protection.html" class="p-node-a"><svg class="p-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg> 5 核查安全与合规</a>
+            </div>
+            <div class="v-a-node-box" style="border-left-color: #16a34a;">
+              <a href="/zh/open-items.html" class="p-node-a"><svg class="p-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg> 6 实测验证</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Mobile View (390px) -->
+      <div class="p-frame-title">
+        <span>📱 移动端自适应渲染</span>
+        <span class="p-frame-tag">强制容器宽: 390px</span>
+      </div>
+      <div class="p-mobile-container">
+        <div class="m-stack-flow">
+          <div class="m-stage-card">
+            <div class="m-stage-label">前期分析与设计 (主干)</div>
+            <div class="m-nodes-group">
+              <div class="m-step-item"><a href="/zh/competitors.html" class="p-node-a"><svg class="p-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg> 0 调研后装产品</a></div>
+              <div class="m-step-item"><a href="/zh/identify.html" class="p-node-a"><svg class="p-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"></path><line x1="7" y1="7" x2="7.01" y2="7"></line></svg> 1 识别锁型</a></div>
+              <div class="m-step-item"><a href="/zh/dimension-reference.html" class="p-node-a"><svg class="p-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21.3 8.7 8.7 21.3c-1 1-2.5 1-3.4 0l-2.6-2.6c-1-1-1-2.5 0-3.4L15.3 2.7c1-1 2.5-1 3.4 0l2.6 2.6c1 1 1 2.5 0 3.4Z"></path><path d="m14.5 3.5 2 2"></path><path d="m11.5 6.5 2 2"></path><path d="m8.5 9.5 2 2"></path><path d="m5.5 12.5 2 2"></path></svg> 2 核对结构与尺寸</a></div>
+              <div class="m-step-item"><a href="/zh/torque-current-estimate.html" class="p-node-a"><svg class="p-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="2" width="16" height="20" rx="2"></rect><line x1="8" y1="6" x2="16" y2="6"></line><line x1="16" y1="14" x2="16" y2="14.01"></line><line x1="12" y1="14" x2="12" y2="14.01"></line><line x1="8" y1="14" x2="8" y2="14.01"></line><line x1="12" y1="18" x2="12" y2="18.01"></line><line x1="8" y1="18" x2="8" y2="18.01"></line></svg> 3 计算驱动参数</a></div>
+            </div>
+          </div>
+          <div class="m-sep-arrow">↓</div>
+          <div class="m-stage-card" style="border-color: #93c5fd; background: #eff6ff;">
+            <div class="m-stage-label" style="color: #1d4ed8;">分叉中枢 · 共同参考</div>
+            <div class="m-step-item" style="border-color: #93c5fd;">
+              <a href="/zh/state-sensing.html" class="p-node-a"><svg class="p-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="18" r="3"></circle><circle cx="6" cy="6" r="3"></circle><path d="M13 6h3a2 2 0 0 1 2 2v7"></path><line x1="6" y1="9" x2="6" y2="21"></line></svg> 4 设计传感与安装适配</a>
+            </div>
+          </div>
+          <div class="m-sep-arrow">↓ 明确同步并行</div>
+          <div class="m-stage-card">
+            <div class="m-stage-label">三个并行研发方向 (同一层级)</div>
+            <div class="m-tracks-group">
+              <div class="m-track-item v-a-track-card--mech">
+                <div class="v-a-track-title"><svg class="p-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"></circle><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"></path></svg> 机械研发</div>
+                <p class="p-sub-text">结构设计、驱动与传动、材料与公差</p>
+              </div>
+              <div class="m-track-item v-a-track-card--elec">
+                <div class="v-a-track-title"><svg class="p-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2"></rect><rect x="9" y="9" width="6" height="6"></rect><line x1="9" y1="1" x2="9" y2="4"></line><line x1="15" y1="1" x2="15" y2="4"></line><line x1="9" y1="20" x2="9" y2="23"></line><line x1="15" y1="20" x2="15" y2="23"></line><line x1="20" y1="9" x2="23" y2="9"></line><line x1="20" y1="14" x2="23" y2="14"></line><line x1="1" y1="9" x2="4" y2="9"></line><line x1="1" y1="14" x2="4" y2="14"></line></svg> 电子研发</div>
+                <p class="p-sub-text">电路设计、电源管理、电机与传感器</p>
+              </div>
+              <div class="m-track-item v-a-track-card--soft">
+                <div class="v-a-track-title"><svg class="p-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg> 软件研发</div>
+                <p class="p-sub-text">控制系统、通信、逻辑与算法</p>
+              </div>
+            </div>
+          </div>
+          <div class="m-sep-arrow">↓ 汇入系统集成</div>
+          <div class="m-stage-card">
+            <div class="m-stage-label">系统集成与样机验证</div>
+            <div class="v-a-integ-box" style="margin-bottom: 6px;">
+              <div class="v-a-integ-title"><svg class="p-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 2 7 12 12 22 7 12 2"></polygon><polyline points="2 17 12 22 22 17"></polyline><polyline points="2 12 12 17 22 12"></polyline></svg> 系统集成与样机验证</div>
+              <p class="p-sub-text">机械、电子、软件协同集成 → 样机测试 → 问题修正 → 迭代优化</p>
+            </div>
+            <div class="m-nodes-group">
+              <div class="m-step-item"><a href="/zh/drive-protection.html" class="p-node-a"><svg class="p-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg> 5 核查安全与合规</a></div>
+              <div class="m-step-item"><a href="/zh/open-items.html" class="p-node-a"><svg class="p-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg> 6 实测验证</a></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================
+         VARIANT B: 柔性曲线树形图
+         ======================================================== -->
+    <section class="p-variant-section" id="variant-b">
+      <div class="p-variant-header">
+        <span class="p-variant-badge">方案 B</span>
+        <h2 class="p-variant-name">柔性曲线树形图 (Curved Smooth Tree)</h2>
+        <p class="p-variant-desc">
+          采用平滑自然的三次贝塞尔曲线（Bézier Splines）作为主干与分支连线，连接线成为画面的视觉流动主体。圆角胶囊节点，线条柔和连贯，现代流畅。
+        </p>
+      </div>
+
+      <!-- Desktop View (1144px) -->
+      <div class="p-frame-title">
+        <span>🖥️ 桌面端渲染</span>
+        <span class="p-frame-tag">标准内容宽: 1144px</span>
+      </div>
+      <div class="p-desktop-container">
+        <div class="v-b-wrap">
+          <!-- Col 1 -->
+          <div class="v-a-col-early">
+            <div class="v-b-node-round">
+              <a href="/zh/competitors.html" class="p-node-a"><svg class="p-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg> 0 调研后装产品</a>
+            </div>
+            <div class="v-b-node-round">
+              <a href="/zh/identify.html" class="p-node-a"><svg class="p-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"></path><line x1="7" y1="7" x2="7.01" y2="7"></line></svg> 1 识别锁型</a>
+            </div>
+            <div class="v-b-node-round">
+              <a href="/zh/dimension-reference.html" class="p-node-a"><svg class="p-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21.3 8.7 8.7 21.3c-1 1-2.5 1-3.4 0l-2.6-2.6c-1-1-1-2.5 0-3.4L15.3 2.7c1-1 2.5-1 3.4 0l2.6 2.6c1 1 1 2.5 0 3.4Z"></path><path d="m14.5 3.5 2 2"></path><path d="m11.5 6.5 2 2"></path><path d="m8.5 9.5 2 2"></path><path d="m5.5 12.5 2 2"></path></svg> 2 核对结构与尺寸</a>
+            </div>
+            <div class="v-b-node-round">
+              <a href="/zh/torque-current-estimate.html" class="p-node-a"><svg class="p-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="2" width="16" height="20" rx="2"></rect><line x1="8" y1="6" x2="16" y2="6"></line><line x1="16" y1="14" x2="16" y2="14.01"></line><line x1="12" y1="14" x2="12" y2="14.01"></line><line x1="8" y1="14" x2="8" y2="14.01"></line><line x1="12" y1="18" x2="12" y2="18.01"></line><line x1="8" y1="18" x2="8" y2="18.01"></line></svg> 3 计算驱动参数</a>
+            </div>
+          </div>
+
+          <!-- Smooth Link to Fork -->
+          <svg width="45" height="240" viewBox="0 0 45 240" fill="none" style="flex-shrink:0;">
+            <path d="M 0 120 C 20 120, 25 120, 40 120" stroke="#2563eb" stroke-width="2.5"></path>
+            <polygon points="38,116 44,120 38,124" fill="#2563eb"></polygon>
+          </svg>
+
+          <!-- Col 2: Fork -->
+          <div class="v-a-col-fork">
+            <div class="v-b-node-round" style="border-color: #3b82f6; background: #eff6ff;">
+              <a href="/zh/state-sensing.html" class="p-node-a"><svg class="p-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="18" r="3"></circle><circle cx="6" cy="6" r="3"></circle><path d="M13 6h3a2 2 0 0 1 2 2v7"></path><line x1="6" y1="9" x2="6" y2="21"></line></svg> 4 设计传感与安装适配</a>
+            </div>
+          </div>
+
+          <!-- Curved Spline Diverge SVG -->
+          <svg width="70" height="240" viewBox="0 0 70 240" fill="none" style="flex-shrink:0;">
+            <path d="M 0 120 C 35 120, 35 36, 65 36" stroke="#0B1D47" stroke-width="2" fill="none"></path>
+            <polygon points="62,32 68,36 62,40" fill="#0B1D47"></polygon>
+            <path d="M 0 120 L 65 120" stroke="#1d4ed8" stroke-width="2" fill="none"></path>
+            <polygon points="62,116 68,120 62,124" fill="#1d4ed8"></polygon>
+            <path d="M 0 120 C 35 120, 35 204, 65 204" stroke="#0891b2" stroke-width="2" fill="none"></path>
+            <polygon points="62,200 68,204 62,208" fill="#0891b2"></polygon>
+          </svg>
+
+          <!-- Col 3: Tracks -->
+          <div class="v-a-col-tracks">
+            <div class="v-b-track-round" style="border-top: 3px solid var(--p-mech-color);">
+              <div class="v-a-track-title" style="color: var(--p-mech-color);"><svg class="p-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"></circle><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"></path></svg> 机械研发</div>
+              <p class="p-sub-text">结构设计、驱动与传动、材料与公差</p>
+            </div>
+            <div class="v-b-track-round" style="border-top: 3px solid var(--p-elec-color);">
+              <div class="v-a-track-title" style="color: var(--p-elec-color);"><svg class="p-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2"></rect><rect x="9" y="9" width="6" height="6"></rect><line x1="9" y1="1" x2="9" y2="4"></line><line x1="15" y1="1" x2="15" y2="4"></line><line x1="9" y1="20" x2="9" y2="23"></line><line x1="15" y1="20" x2="15" y2="23"></line><line x1="20" y1="9" x2="23" y2="9"></line><line x1="20" y1="14" x2="23" y2="14"></line><line x1="1" y1="9" x2="4" y2="9"></line><line x1="1" y1="14" x2="4" y2="14"></line></svg> 电子研发</div>
+              <p class="p-sub-text">电路设计、电源管理、电机与传感器</p>
+            </div>
+            <div class="v-b-track-round" style="border-top: 3px solid var(--p-soft-color);">
+              <div class="v-a-track-title" style="color: var(--p-soft-color);"><svg class="p-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg> 软件研发</div>
+              <p class="p-sub-text">控制系统、通信、逻辑与算法</p>
+            </div>
+          </div>
+
+          <!-- Curved Spline Converge SVG -->
+          <svg width="70" height="240" viewBox="0 0 70 240" fill="none" style="flex-shrink:0;">
+            <path d="M 0 36 C 35 36, 35 120, 65 120" stroke="#0B1D47" stroke-width="2" fill="none"></path>
+            <path d="M 0 120 L 65 120" stroke="#1d4ed8" stroke-width="2" fill="none"></path>
+            <path d="M 0 204 C 35 204, 35 120, 65 120" stroke="#0891b2" stroke-width="2" fill="none"></path>
+            <polygon points="62,116 68,120 62,124" fill="#0B1D47"></polygon>
+          </svg>
+
+          <!-- Col 4 -->
+          <div class="v-a-col-end">
+            <div class="v-b-node-round" style="border-style: dashed; border-color: #64748b;">
+              <div class="v-a-integ-title"><svg class="p-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 2 7 12 12 22 7 12 2"></polygon><polyline points="2 17 12 22 22 17"></polyline><polyline points="2 12 12 17 22 12"></polyline></svg> 系统集成与样机验证</div>
+              <p class="p-sub-text">机械、电子、软件协同集成 → 样机测试 → 问题修正 → 迭代优化</p>
+            </div>
+            <div class="v-b-node-round" style="border-color: #2563eb;">
+              <a href="/zh/drive-protection.html" class="p-node-a"><svg class="p-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg> 5 核查安全与合规</a>
+            </div>
+            <div class="v-b-node-round" style="border-color: #16a34a;">
+              <a href="/zh/open-items.html" class="p-node-a"><svg class="p-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg> 6 实测验证</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Mobile View (390px) -->
+      <div class="p-frame-title">
+        <span>📱 移动端自适应渲染</span>
+        <span class="p-frame-tag">强制容器宽: 390px</span>
+      </div>
+      <div class="p-mobile-container">
+        <div class="m-stack-flow">
+          <div class="m-stage-card" style="border-radius: 12px;">
+            <div class="m-stage-label">前期分析与设计 (主干)</div>
+            <div class="m-nodes-group">
+              <div class="m-step-item" style="border-radius: 20px;"><a href="/zh/competitors.html" class="p-node-a"><svg class="p-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg> 0 调研后装产品</a></div>
+              <div class="m-step-item" style="border-radius: 20px;"><a href="/zh/identify.html" class="p-node-a"><svg class="p-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"></path><line x1="7" y1="7" x2="7.01" y2="7"></line></svg> 1 识别锁型</a></div>
+              <div class="m-step-item" style="border-radius: 20px;"><a href="/zh/dimension-reference.html" class="p-node-a"><svg class="p-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21.3 8.7 8.7 21.3c-1 1-2.5 1-3.4 0l-2.6-2.6c-1-1-1-2.5 0-3.4L15.3 2.7c1-1 2.5-1 3.4 0l2.6 2.6c1 1 1 2.5 0 3.4Z"></path><path d="m14.5 3.5 2 2"></path><path d="m11.5 6.5 2 2"></path><path d="m8.5 9.5 2 2"></path><path d="m5.5 12.5 2 2"></path></svg> 2 核对结构与尺寸</a></div>
+              <div class="m-step-item" style="border-radius: 20px;"><a href="/zh/torque-current-estimate.html" class="p-node-a"><svg class="p-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="2" width="16" height="20" rx="2"></rect><line x1="8" y1="6" x2="16" y2="6"></line><line x1="16" y1="14" x2="16" y2="14.01"></line><line x1="12" y1="14" x2="12" y2="14.01"></line><line x1="8" y1="14" x2="8" y2="14.01"></line><line x1="12" y1="18" x2="12" y2="18.01"></line><line x1="8" y1="18" x2="8" y2="18.01"></line></svg> 3 计算驱动参数</a></div>
+            </div>
+          </div>
+          <div class="m-sep-arrow">↓</div>
+          <div class="m-stage-card" style="border-radius: 12px; border-color: #93c5fd; background: #eff6ff;">
+            <div class="m-stage-label" style="color: #1d4ed8;">分叉中枢 · 共同参考</div>
+            <div class="m-step-item" style="border-radius: 20px; border-color: #93c5fd;">
+              <a href="/zh/state-sensing.html" class="p-node-a"><svg class="p-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="18" r="3"></circle><circle cx="6" cy="6" r="3"></circle><path d="M13 6h3a2 2 0 0 1 2 2v7"></path><line x1="6" y1="9" x2="6" y2="21"></line></svg> 4 设计传感与安装适配</a>
+            </div>
+          </div>
+          <div class="m-sep-arrow">↓ 柔性发散推进</div>
+          <div class="m-stage-card" style="border-radius: 12px;">
+            <div class="m-stage-label">三个并行研发方向 (同一层级)</div>
+            <div class="m-tracks-group">
+              <div class="m-track-item v-b-track-round" style="border-top: 3px solid var(--p-mech-color);">
+                <div class="v-a-track-title"><svg class="p-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"></circle><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"></path></svg> 机械研发</div>
+                <p class="p-sub-text">结构设计、驱动与传动、材料与公差</p>
+              </div>
+              <div class="m-track-item v-b-track-round" style="border-top: 3px solid var(--p-elec-color);">
+                <div class="v-a-track-title"><svg class="p-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2"></rect><rect x="9" y="9" width="6" height="6"></rect><line x1="9" y1="1" x2="9" y2="4"></line><line x1="15" y1="1" x2="15" y2="4"></line><line x1="9" y1="20" x2="9" y2="23"></line><line x1="15" y1="20" x2="15" y2="23"></line><line x1="20" y1="9" x2="23" y2="9"></line><line x1="20" y1="14" x2="23" y2="14"></line><line x1="1" y1="9" x2="4" y2="9"></line><line x1="1" y1="14" x2="4" y2="14"></line></svg> 电子研发</div>
+                <p class="p-sub-text">电路设计、电源管理、电机与传感器</p>
+              </div>
+              <div class="m-track-item v-b-track-round" style="border-top: 3px solid var(--p-soft-color);">
+                <div class="v-a-track-title"><svg class="p-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg> 软件研发</div>
+                <p class="p-sub-text">控制系统、通信、逻辑与算法</p>
+              </div>
+            </div>
+          </div>
+          <div class="m-sep-arrow">↓ 弧线汇聚验证</div>
+          <div class="m-stage-card" style="border-radius: 12px;">
+            <div class="m-stage-label">系统集成与样机验证</div>
+            <div class="v-b-node-round" style="border-style: dashed; margin-bottom: 6px;">
+              <div class="v-a-integ-title"><svg class="p-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 2 7 12 12 22 7 12 2"></polygon><polyline points="2 17 12 22 22 17"></polyline><polyline points="2 12 12 17 22 12"></polyline></svg> 系统集成与样机验证</div>
+              <p class="p-sub-text">机械、电子、软件协同集成 → 样机测试 → 问题修正 → 迭代优化</p>
+            </div>
+            <div class="m-nodes-group">
+              <div class="m-step-item" style="border-radius: 20px;"><a href="/zh/drive-protection.html" class="p-node-a"><svg class="p-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg> 5 核查安全与合规</a></div>
+              <div class="m-step-item" style="border-radius: 20px;"><a href="/zh/open-items.html" class="p-node-a"><svg class="p-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg> 6 实测验证</a></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================
+         VARIANT C: 工程蓝图式树形图
+         ======================================================== -->
+    <section class="p-variant-section" id="variant-c">
+      <div class="p-variant-header">
+        <span class="p-variant-badge">方案 C</span>
+        <h2 class="p-variant-name">工程蓝图式树形图 (Engineering Blueprint Tree)</h2>
+        <p class="p-variant-desc">
+          采用 CAD 制图网格与精密线框设计语言。细致定位基准点、十字对齐标线与工程图标，突出三个专业方向的工业硬核技术属性。
+        </p>
+      </div>
+
+      <!-- Desktop View (1144px) -->
+      <div class="p-frame-title">
+        <span>🖥️ 桌面端渲染</span>
+        <span class="p-frame-tag">标准内容宽: 1144px</span>
+      </div>
+      <div class="p-desktop-container">
+        <div class="v-c-wrap">
+          <!-- Col 1 -->
+          <div class="v-a-col-early">
+            <div class="v-c-cad-node">
+              <a href="/zh/competitors.html" class="p-node-a"><svg class="p-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg> 0 调研后装产品</a>
+            </div>
+            <div class="v-c-cad-node">
+              <a href="/zh/identify.html" class="p-node-a"><svg class="p-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"></path><line x1="7" y1="7" x2="7.01" y2="7"></line></svg> 1 识别锁型</a>
+            </div>
+            <div class="v-c-cad-node">
+              <a href="/zh/dimension-reference.html" class="p-node-a"><svg class="p-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21.3 8.7 8.7 21.3c-1 1-2.5 1-3.4 0l-2.6-2.6c-1-1-1-2.5 0-3.4L15.3 2.7c1-1 2.5-1 3.4 0l2.6 2.6c1 1 1 2.5 0 3.4Z"></path><path d="m14.5 3.5 2 2"></path><path d="m11.5 6.5 2 2"></path><path d="m8.5 9.5 2 2"></path><path d="m5.5 12.5 2 2"></path></svg> 2 核对结构与尺寸</a>
+            </div>
+            <div class="v-c-cad-node">
+              <a href="/zh/torque-current-estimate.html" class="p-node-a"><svg class="p-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="2" width="16" height="20" rx="2"></rect><line x1="8" y1="6" x2="16" y2="6"></line><line x1="16" y1="14" x2="16" y2="14.01"></line><line x1="12" y1="14" x2="12" y2="14.01"></line><line x1="8" y1="14" x2="8" y2="14.01"></line><line x1="12" y1="18" x2="12" y2="18.01"></line><line x1="8" y1="18" x2="8" y2="18.01"></line></svg> 3 计算驱动参数</a>
+            </div>
+          </div>
+
+          <!-- Blueprint dashed bus -->
+          <div class="v-a-ortho-trunk">
+            <svg width="40" height="24" viewBox="0 0 40 24" fill="none">
+              <line x1="0" y1="12" x2="30" y2="12" stroke="#475569" stroke-width="1.5" stroke-dasharray="3 3"></line>
+              <circle cx="34" cy="12" r="2.5" fill="#0B1D47"></circle>
+            </svg>
+          </div>
+
+          <!-- Col 2: Fork -->
+          <div class="v-a-col-fork">
+            <div class="v-c-cad-node" style="border: 1.5px solid #1d4ed8; background: #f0f7ff;">
+              <a href="/zh/state-sensing.html" class="p-node-a"><svg class="p-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="18" r="3"></circle><circle cx="6" cy="6" r="3"></circle><path d="M13 6h3a2 2 0 0 1 2 2v7"></path><line x1="6" y1="9" x2="6" y2="21"></line></svg> 4 设计传感与安装适配</a>
+            </div>
+          </div>
+
+          <!-- Blueprint Diverge Bus -->
+          <svg class="v-a-ortho-bifurcate" viewBox="0 0 60 240" fill="none">
+            <path d="M 0 120 L 25 120 L 25 36 L 55 36" stroke="#475569" stroke-width="1.5" stroke-dasharray="4 2"></path>
+            <circle cx="55" cy="36" r="2.5" fill="#0B1D47"></circle>
+            <path d="M 25 120 L 55 120" stroke="#475569" stroke-width="1.5" stroke-dasharray="4 2"></path>
+            <circle cx="55" cy="120" r="2.5" fill="#1d4ed8"></circle>
+            <path d="M 25 120 L 25 204 L 55 204" stroke="#475569" stroke-width="1.5" stroke-dasharray="4 2"></path>
+            <circle cx="55" cy="204" r="2.5" fill="#0891b2"></circle>
+            <circle cx="25" cy="120" r="3" fill="#0B1D47"></circle>
+          </svg>
+
+          <!-- Col 3: Tracks -->
+          <div class="v-a-col-tracks">
+            <div class="v-c-cad-node" style="border-left: 3px solid var(--p-mech-color);">
+              <div class="v-a-track-title" style="color: var(--p-mech-color);"><svg class="p-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"></circle><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"></path></svg> 机械研发</div>
+              <p class="p-sub-text">结构设计、驱动与传动、材料与公差</p>
+            </div>
+            <div class="v-c-cad-node" style="border-left: 3px solid var(--p-elec-color);">
+              <div class="v-a-track-title" style="color: var(--p-elec-color);"><svg class="p-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2"></rect><rect x="9" y="9" width="6" height="6"></rect><line x1="9" y1="1" x2="9" y2="4"></line><line x1="15" y1="1" x2="15" y2="4"></line><line x1="9" y1="20" x2="9" y2="23"></line><line x1="15" y1="20" x2="15" y2="23"></line><line x1="20" y1="9" x2="23" y2="9"></line><line x1="20" y1="14" x2="23" y2="14"></line><line x1="1" y1="9" x2="4" y2="9"></line><line x1="1" y1="14" x2="4" y2="14"></line></svg> 电子研发</div>
+              <p class="p-sub-text">电路设计、电源管理、电机与传感器</p>
+            </div>
+            <div class="v-c-cad-node" style="border-left: 3px solid var(--p-soft-color);">
+              <div class="v-a-track-title" style="color: var(--p-soft-color);"><svg class="p-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg> 软件研发</div>
+              <p class="p-sub-text">控制系统、通信、逻辑与算法</p>
+            </div>
+          </div>
+
+          <!-- Blueprint Converge Bus -->
+          <svg class="v-a-ortho-converge" viewBox="0 0 60 240" fill="none">
+            <path d="M 5 36 L 35 36 L 35 120 L 55 120" stroke="#475569" stroke-width="1.5" stroke-dasharray="4 2"></path>
+            <path d="M 5 120 L 55 120" stroke="#475569" stroke-width="1.5" stroke-dasharray="4 2"></path>
+            <path d="M 5 204 L 35 204 L 35 120" stroke="#475569" stroke-width="1.5" stroke-dasharray="4 2"></path>
+            <circle cx="5" cy="36" r="2.5" fill="#0B1D47"></circle>
+            <circle cx="5" cy="120" r="2.5" fill="#1d4ed8"></circle>
+            <circle cx="5" cy="204" r="2.5" fill="#0891b2"></circle>
+            <circle cx="35" cy="120" r="3" fill="#0B1D47"></circle>
+            <polygon points="52,116 58,120 52,124" fill="#0B1D47"></polygon>
+          </svg>
+
+          <!-- Col 4 -->
+          <div class="v-a-col-end">
+            <div class="v-c-cad-node" style="border: 1px dashed #475569;">
+              <div class="v-a-integ-title"><svg class="p-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 2 7 12 12 22 7 12 2"></polygon><polyline points="2 17 12 22 22 17"></polyline><polyline points="2 12 12 17 22 12"></polyline></svg> 系统集成与样机验证</div>
+              <p class="p-sub-text">机械、电子、软件协同集成 → 样机测试 → 问题修正 → 迭代优化</p>
+            </div>
+            <div class="v-c-cad-node" style="border-left: 3px solid #2563eb;">
+              <a href="/zh/drive-protection.html" class="p-node-a"><svg class="p-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg> 5 核查安全与合规</a>
+            </div>
+            <div class="v-c-cad-node" style="border-left: 3px solid #16a34a;">
+              <a href="/zh/open-items.html" class="p-node-a"><svg class="p-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg> 6 实测验证</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Mobile View (390px) -->
+      <div class="p-frame-title">
+        <span>📱 移动端自适应渲染</span>
+        <span class="p-frame-tag">强制容器宽: 390px</span>
+      </div>
+      <div class="p-mobile-container" style="background-image: linear-gradient(to right, #f8fafc 1px, transparent 1px), linear-gradient(to bottom, #f8fafc 1px, transparent 1px); background-size: 16px 16px;">
+        <div class="m-stack-flow">
+          <div class="m-stage-card">
+            <div class="m-stage-label">前期分析与设计 (主干)</div>
+            <div class="m-nodes-group">
+              <div class="m-step-item"><a href="/zh/competitors.html" class="p-node-a"><svg class="p-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg> 0 调研后装产品</a></div>
+              <div class="m-step-item"><a href="/zh/identify.html" class="p-node-a"><svg class="p-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"></path><line x1="7" y1="7" x2="7.01" y2="7"></line></svg> 1 识别锁型</a></div>
+              <div class="m-step-item"><a href="/zh/dimension-reference.html" class="p-node-a"><svg class="p-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21.3 8.7 8.7 21.3c-1 1-2.5 1-3.4 0l-2.6-2.6c-1-1-1-2.5 0-3.4L15.3 2.7c1-1 2.5-1 3.4 0l2.6 2.6c1 1 1 2.5 0 3.4Z"></path><path d="m14.5 3.5 2 2"></path><path d="m11.5 6.5 2 2"></path><path d="m8.5 9.5 2 2"></path><path d="m5.5 12.5 2 2"></path></svg> 2 核对结构与尺寸</a></div>
+              <div class="m-step-item"><a href="/zh/torque-current-estimate.html" class="p-node-a"><svg class="p-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="2" width="16" height="20" rx="2"></rect><line x1="8" y1="6" x2="16" y2="6"></line><line x1="16" y1="14" x2="16" y2="14.01"></line><line x1="12" y1="14" x2="12" y2="14.01"></line><line x1="8" y1="14" x2="8" y2="14.01"></line><line x1="12" y1="18" x2="12" y2="18.01"></line><line x1="8" y1="18" x2="8" y2="18.01"></line></svg> 3 计算驱动参数</a></div>
+            </div>
+          </div>
+          <div class="m-sep-arrow">↓</div>
+          <div class="m-stage-card" style="border: 1px solid #1d4ed8; background: #eff6ff;">
+            <div class="m-stage-label" style="color: #1d4ed8;">分叉中枢 · 共同参考</div>
+            <div class="m-step-item">
+              <a href="/zh/state-sensing.html" class="p-node-a"><svg class="p-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="18" r="3"></circle><circle cx="6" cy="6" r="3"></circle><path d="M13 6h3a2 2 0 0 1 2 2v7"></path><line x1="6" y1="9" x2="6" y2="21"></line></svg> 4 设计传感与安装适配</a>
+            </div>
+          </div>
+          <div class="m-sep-arrow">↓ CAD 三路总线并行</div>
+          <div class="m-stage-card">
+            <div class="m-stage-label">三个并行研发方向 (同一层级)</div>
+            <div class="m-tracks-group">
+              <div class="m-track-item" style="border: 1px solid #475569; border-left: 4px solid var(--p-mech-color); background: #ffffff;">
+                <div class="v-a-track-title"><svg class="p-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"></circle><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"></path></svg> 机械研发</div>
+                <p class="p-sub-text">结构设计、驱动与传动、材料与公差</p>
+              </div>
+              <div class="m-track-item" style="border: 1px solid #475569; border-left: 4px solid var(--p-elec-color); background: #ffffff;">
+                <div class="v-a-track-title"><svg class="p-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2"></rect><rect x="9" y="9" width="6" height="6"></rect><line x1="9" y1="1" x2="9" y2="4"></line><line x1="15" y1="1" x2="15" y2="4"></line><line x1="9" y1="20" x2="9" y2="23"></line><line x1="15" y1="20" x2="15" y2="23"></line><line x1="20" y1="9" x2="23" y2="9"></line><line x1="20" y1="14" x2="23" y2="14"></line><line x1="1" y1="9" x2="4" y2="9"></line><line x1="1" y1="14" x2="4" y2="14"></line></svg> 电子研发</div>
+                <p class="p-sub-text">电路设计、电源管理、电机与传感器</p>
+              </div>
+              <div class="m-track-item" style="border: 1px solid #475569; border-left: 4px solid var(--p-soft-color); background: #ffffff;">
+                <div class="v-a-track-title"><svg class="p-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg> 软件研发</div>
+                <p class="p-sub-text">控制系统、通信、逻辑与算法</p>
+              </div>
+            </div>
+          </div>
+          <div class="m-sep-arrow">↓ 总线汇聚校验</div>
+          <div class="m-stage-card">
+            <div class="m-stage-label">系统集成与样机验证</div>
+            <div class="v-c-cad-node" style="border-style: dashed; margin-bottom: 6px;">
+              <div class="v-a-integ-title"><svg class="p-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 2 7 12 12 22 7 12 2"></polygon><polyline points="2 17 12 22 22 17"></polyline><polyline points="2 12 12 17 22 12"></polyline></svg> 系统集成与样机验证</div>
+              <p class="p-sub-text">机械、电子、软件协同集成 → 样机测试 → 问题修正 → 迭代优化</p>
+            </div>
+            <div class="m-nodes-group">
+              <div class="m-step-item"><a href="/zh/drive-protection.html" class="p-node-a"><svg class="p-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg> 5 核查安全与合规</a></div>
+              <div class="m-step-item"><a href="/zh/open-items.html" class="p-node-a"><svg class="p-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg> 6 实测验证</a></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================
+         VARIANT D: 横向主干与三轨道
+         ======================================================== -->
+    <section class="p-variant-section" id="variant-d">
+      <div class="p-variant-header">
+        <span class="p-variant-badge">方案 D</span>
+        <h2 class="p-variant-name">横向主干与三轨道 (Horizontal Trunk &amp; 3 Tracks)</h2>
+        <p class="p-variant-desc">
+          强调横向极限紧凑延展，将三方向直接塑造成横向平行泳道（Swimlanes）。有效高度最低，大屏横向利用率最高，视觉穿透力强。
+        </p>
+      </div>
+
+      <!-- Desktop View (1144px) -->
+      <div class="p-frame-title">
+        <span>🖥️ 桌面端渲染</span>
+        <span class="p-frame-tag">标准内容宽: 1144px</span>
+      </div>
+      <div class="p-desktop-container">
+        <div class="v-d-wrap">
+          <!-- Left Trunk -->
+          <div class="v-d-trunk-col">
+            <div class="v-a-node-box" style="padding: 6px 8px;">
+              <a href="/zh/competitors.html" class="p-node-a"><svg class="p-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg> 0 调研后装产品</a>
+            </div>
+            <div class="v-a-node-box" style="padding: 6px 8px;">
+              <a href="/zh/identify.html" class="p-node-a"><svg class="p-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"></path><line x1="7" y1="7" x2="7.01" y2="7"></line></svg> 1 识别锁型</a>
+            </div>
+            <div class="v-a-node-box" style="padding: 6px 8px;">
+              <a href="/zh/dimension-reference.html" class="p-node-a"><svg class="p-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21.3 8.7 8.7 21.3c-1 1-2.5 1-3.4 0l-2.6-2.6c-1-1-1-2.5 0-3.4L15.3 2.7c1-1 2.5-1 3.4 0l2.6 2.6c1 1 1 2.5 0 3.4Z"></path><path d="m14.5 3.5 2 2"></path><path d="m11.5 6.5 2 2"></path><path d="m8.5 9.5 2 2"></path><path d="m5.5 12.5 2 2"></path></svg> 2 核对结构与尺寸</a>
+            </div>
+            <div class="v-a-node-box" style="padding: 6px 8px;">
+              <a href="/zh/torque-current-estimate.html" class="p-node-a"><svg class="p-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="2" width="16" height="20" rx="2"></rect><line x1="8" y1="6" x2="16" y2="6"></line><line x1="16" y1="14" x2="16" y2="14.01"></line><line x1="12" y1="14" x2="12" y2="14.01"></line><line x1="8" y1="14" x2="8" y2="14.01"></line><line x1="12" y1="18" x2="12" y2="18.01"></line><line x1="8" y1="18" x2="8" y2="18.01"></line></svg> 3 计算驱动参数</a>
+            </div>
+            <div class="v-a-fork-box" style="padding: 6px 8px; margin-top: 2px;">
+              <a href="/zh/state-sensing.html" class="p-node-a"><svg class="p-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="18" r="3"></circle><circle cx="6" cy="6" r="3"></circle><path d="M13 6h3a2 2 0 0 1 2 2v7"></path><line x1="6" y1="9" x2="6" y2="21"></line></svg> 4 设计传感与安装适配</a>
+            </div>
+          </div>
+
+          <!-- Mid 3 Parallel Lanes -->
+          <div class="v-d-track-lanes">
+            <div class="v-d-lane v-d-lane--mech">
+              <div class="v-d-lane-title" style="color: var(--p-mech-color);"><svg class="p-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"></circle><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"></path></svg> 机械研发</div>
+              <div class="v-d-lane-body">
+                <p class="p-sub-text" style="color: #334155;">结构设计、驱动与传动、材料与公差</p>
+              </div>
+              <span style="color: var(--p-mech-color); font-weight: 700;">→</span>
+            </div>
+            <div class="v-d-lane v-d-lane--elec">
+              <div class="v-d-lane-title" style="color: var(--p-elec-color);"><svg class="p-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2"></rect><rect x="9" y="9" width="6" height="6"></rect><line x1="9" y1="1" x2="9" y2="4"></line><line x1="15" y1="1" x2="15" y2="4"></line><line x1="9" y1="20" x2="9" y2="23"></line><line x1="15" y1="20" x2="15" y2="23"></line><line x1="20" y1="9" x2="23" y2="9"></line><line x1="20" y1="14" x2="23" y2="14"></line><line x1="1" y1="9" x2="4" y2="9"></line><line x1="1" y1="14" x2="4" y2="14"></line></svg> 电子研发</div>
+              <div class="v-d-lane-body">
+                <p class="p-sub-text" style="color: #334155;">电路设计、电源管理、电机与传感器</p>
+              </div>
+              <span style="color: var(--p-elec-color); font-weight: 700;">→</span>
+            </div>
+            <div class="v-d-lane v-d-lane--soft">
+              <div class="v-d-lane-title" style="color: var(--p-soft-color);"><svg class="p-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg> 软件研发</div>
+              <div class="v-d-lane-body">
+                <p class="p-sub-text" style="color: #334155;">控制系统、通信、逻辑与算法</p>
+              </div>
+              <span style="color: var(--p-soft-color); font-weight: 700;">→</span>
+            </div>
+          </div>
+
+          <!-- Right End Col -->
+          <div class="v-d-end-col">
+            <div class="v-a-integ-box">
+              <div class="v-a-integ-title"><svg class="p-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 2 7 12 12 22 7 12 2"></polygon><polyline points="2 17 12 22 22 17"></polyline><polyline points="2 12 12 17 22 12"></polyline></svg> 系统集成与样机验证</div>
+              <p class="p-sub-text">机械、电子、软件协同集成 → 样机测试 → 问题修正 → 迭代优化</p>
+            </div>
+            <div class="v-a-node-box" style="padding: 6px 8px; border-left-color: #2563eb;">
+              <a href="/zh/drive-protection.html" class="p-node-a"><svg class="p-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg> 5 核查安全与合规</a>
+            </div>
+            <div class="v-a-node-box" style="padding: 6px 8px; border-left-color: #16a34a;">
+              <a href="/zh/open-items.html" class="p-node-a"><svg class="p-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg> 6 实测验证</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Mobile View (390px) -->
+      <div class="p-frame-title">
+        <span>📱 移动端自适应渲染</span>
+        <span class="p-frame-tag">强制容器宽: 390px</span>
+      </div>
+      <div class="p-mobile-container">
+        <div class="m-stack-flow">
+          <div class="m-stage-card">
+            <div class="m-stage-label">前期分析与设计 (主干)</div>
+            <div class="m-nodes-group">
+              <div class="m-step-item"><a href="/zh/competitors.html" class="p-node-a"><svg class="p-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg> 0 调研后装产品</a></div>
+              <div class="m-step-item"><a href="/zh/identify.html" class="p-node-a"><svg class="p-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"></path><line x1="7" y1="7" x2="7.01" y2="7"></line></svg> 1 识别锁型</a></div>
+              <div class="m-step-item"><a href="/zh/dimension-reference.html" class="p-node-a"><svg class="p-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21.3 8.7 8.7 21.3c-1 1-2.5 1-3.4 0l-2.6-2.6c-1-1-1-2.5 0-3.4L15.3 2.7c1-1 2.5-1 3.4 0l2.6 2.6c1 1 1 2.5 0 3.4Z"></path><path d="m14.5 3.5 2 2"></path><path d="m11.5 6.5 2 2"></path><path d="m8.5 9.5 2 2"></path><path d="m5.5 12.5 2 2"></path></svg> 2 核对结构与尺寸</a></div>
+              <div class="m-step-item"><a href="/zh/torque-current-estimate.html" class="p-node-a"><svg class="p-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="2" width="16" height="20" rx="2"></rect><line x1="8" y1="6" x2="16" y2="6"></line><line x1="16" y1="14" x2="16" y2="14.01"></line><line x1="12" y1="14" x2="12" y2="14.01"></line><line x1="8" y1="14" x2="8" y2="14.01"></line><line x1="12" y1="18" x2="12" y2="18.01"></line><line x1="8" y1="18" x2="8" y2="18.01"></line></svg> 3 计算驱动参数</a></div>
+            </div>
+          </div>
+          <div class="m-sep-arrow">↓</div>
+          <div class="m-stage-card" style="border-color: #93c5fd; background: #eff6ff;">
+            <div class="m-stage-label" style="color: #1d4ed8;">分叉中枢 · 共同参考</div>
+            <div class="m-step-item" style="border-color: #93c5fd;">
+              <a href="/zh/state-sensing.html" class="p-node-a"><svg class="p-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="18" r="3"></circle><circle cx="6" cy="6" r="3"></circle><path d="M13 6h3a2 2 0 0 1 2 2v7"></path><line x1="6" y1="9" x2="6" y2="21"></line></svg> 4 设计传感与安装适配</a>
+            </div>
+          </div>
+          <div class="m-sep-arrow">↓ 三轨道同步展开</div>
+          <div class="m-stage-card">
+            <div class="m-stage-label">三个并行研发方向 (同一层级)</div>
+            <div class="m-tracks-group">
+              <div class="m-track-item v-d-lane--mech">
+                <div class="v-a-track-title"><svg class="p-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"></circle><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"></path></svg> 机械研发</div>
+                <p class="p-sub-text">结构设计、驱动与传动、材料与公差</p>
+              </div>
+              <div class="m-track-item v-d-lane--elec">
+                <div class="v-a-track-title"><svg class="p-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2"></rect><rect x="9" y="9" width="6" height="6"></rect><line x1="9" y1="1" x2="9" y2="4"></line><line x1="15" y1="1" x2="15" y2="4"></line><line x1="9" y1="20" x2="9" y2="23"></line><line x1="15" y1="20" x2="15" y2="23"></line><line x1="20" y1="9" x2="23" y2="9"></line><line x1="20" y1="14" x2="23" y2="14"></line><line x1="1" y1="9" x2="4" y2="9"></line><line x1="1" y1="14" x2="4" y2="14"></line></svg> 电子研发</div>
+                <p class="p-sub-text">电路设计、电源管理、电机与传感器</p>
+              </div>
+              <div class="m-track-item v-d-lane--soft">
+                <div class="v-a-track-title"><svg class="p-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg> 软件研发</div>
+                <p class="p-sub-text">控制系统、通信、逻辑与算法</p>
+              </div>
+            </div>
+          </div>
+          <div class="m-sep-arrow">↓ 汇聚系统集成</div>
+          <div class="m-stage-card">
+            <div class="m-stage-label">系统集成与样机验证</div>
+            <div class="v-a-integ-box" style="margin-bottom: 6px;">
+              <div class="v-a-integ-title"><svg class="p-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 2 7 12 12 22 7 12 2"></polygon><polyline points="2 17 12 22 22 17"></polyline><polyline points="2 12 12 17 22 12"></polyline></svg> 系统集成与样机验证</div>
+              <p class="p-sub-text">机械、电子、软件协同集成 → 样机测试 → 问题修正 → 迭代优化</p>
+            </div>
+            <div class="m-nodes-group">
+              <div class="m-step-item"><a href="/zh/drive-protection.html" class="p-node-a"><svg class="p-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg> 5 核查安全与合规</a></div>
+              <div class="m-step-item"><a href="/zh/open-items.html" class="p-node-a"><svg class="p-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg> 6 实测验证</a></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+</body>
+</html>
