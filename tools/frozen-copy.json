@@ -115,7 +115,7 @@
       "expectedOccurrencesPerPage": 1
     },
     {
-      "id": "section-title-02",
+      "id": "section-title-02-eyebrow",
       "text": "智能锁研发与工程资源",
       "allowedPages": [
         "zh/index.html",
@@ -313,7 +313,7 @@
         "zh/index.html",
         "index.html"
       ],
-      "expectedOccurrencesPerPage": 5
+      "expectedOccurrencesPerPage": 1
     },
     {
       "id": "step-status-planned",
@@ -492,6 +492,15 @@
       "id": "footer-section-5",
       "text": "参与贡献",
       "scope": "all_zh_pages",
+      "expectedOccurrencesPerPage": 1
+    },
+    {
+      "id": "core-capabilities-h2",
+      "text": "我家的门锁，适合安装哪款智能锁？",
+      "allowedPages": [
+        "zh/index.html",
+        "index.html"
+      ],
       "expectedOccurrencesPerPage": 1
     }
   ],

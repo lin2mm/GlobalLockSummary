@@ -95,7 +95,7 @@ description: 全球门锁行业知识底座：全球机械门锁识别、后装�
 </section>
 
 <!-- ==========================================
-     02 核心工程能力板块：智能锁研发与工程资源 (五步流程图合并版)
+     02 核心工程能力板块：我家的门锁, 适合安装哪款智能锁? (五步流程图合并版)
      ========================================== -->
 <section class="home-section" id="core-capabilities" aria-label="核心工程能力流程">
   <div class="home-eng-start-card" style="background: #ffffff;">
@@ -103,101 +103,85 @@ description: 全球门锁行业知识底座：全球机械门锁识别、后装�
       <!-- FROZEN_COPY: user-mandated text, do not change in later rounds -->
       <span class="home-eng-start-badge" style="font-size: 0.75rem; font-weight: 700; color: #475569; background: #f1f5f9; padding: 2px 8px; border-radius: 4px; display: inline-block; margin-bottom: 0.35rem;">核心工程能力</span>
       <!-- FROZEN_COPY: user-mandated text, do not change in later rounds -->
-      <h2 class="home-eng-start-title" style="font-size: 1.35rem; font-weight: 800; color: #0B1D47; margin: 0 0 0.35rem; line-height: 1.35;">智能锁研发与工程资源</h2>
+      <h2 class="home-eng-start-title" style="font-size: 1.35rem; font-weight: 800; color: #0B1D47; margin: 0 0 0.35rem; line-height: 1.35;">我家的门锁，适合安装哪款智能锁？</h2>
       <!-- FROZEN_COPY: user-mandated text, do not change in later rounds -->
       <p style="font-size: 0.92rem; color: #334155; margin: 0 0 0.35rem; line-height: 1.55;">从认识现有门锁开始，了解机械结构、测量关键尺寸，判断后装智能锁的适配条件。</p>
       <!-- FROZEN_COPY: user-mandated text, do not change in later rounds -->
       <p style="font-size: 0.8rem; color: #64748b; margin: 0 0 1rem; line-height: 1.45;">本站按锁型、尺寸与公差条件判断适配类别，不推荐具体品牌型号。</p>
     </div>
 
-    <!-- 合并后的五步流程图：横向卡片链（360px 下自动折行纵向） -->
-    <div class="flow-steps-grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 0.85rem; align-items: stretch;">
+    <!-- 合并后的五步流程图：横向卡片链（带连接箭头，小屏下自动切换为纵向与向下箭头） -->
+    <div class="retro-flow-container">
       <!-- Step 01 -->
-      <div style="display: flex; flex-direction: column; padding: 1rem; border: 1px solid #cbd5e1; border-radius: 8px; background: #f8fafc; position: relative;">
-        <div style="display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 0.35rem;">
-          <!-- FROZEN_COPY: user-mandated text, do not change in later rounds -->
-          <span style="font-size: 0.72rem; font-weight: 800; color: #2563eb; text-transform: uppercase;">01 识别锁型</span>
-          <span style="font-size: 0.68rem; font-weight: 700; color: #15803d; background: #dcfce7; padding: 1px 5px; border-radius: 3px;">已有: 五问特征排查、测量工具、公差工具</span>
-        </div>
+      <div class="retro-flow-step">
         <!-- FROZEN_COPY: user-mandated text, do not change in later rounds -->
-        <div style="font-weight: 800; font-size: 0.92rem; color: #0B1D47; margin-bottom: 0.35rem; line-height: 1.35;">我家的门锁是什么类型？</div>
+        <span class="retro-step-num">01 识别锁型</span>
         <!-- FROZEN_COPY: user-mandated text, do not change in later rounds -->
-        <p style="font-size: 0.78rem; color: #475569; margin: 0 0 0.5rem; line-height: 1.45; flex: 1;">五问机械特征排查，定位锁型与锁族。</p>
-        <div style="margin-bottom: 0.75rem;">
-          <span style="display: inline-block; font-size: 0.70rem; color: #15803d; background: #dcfce7; padding: 1px 4px; border-radius: 2px; font-weight: 600; margin-bottom: 2px;">已有: 五问特征排查向导</span>
-          <!-- FROZEN_COPY: user-mandated text, do not change in later rounds -->
-          <span style="display: inline-block; font-size: 0.70rem; color: #854d0e; background: #fef9c3; border: 1px solid #fef08a; padding: 1px 4px; border-radius: 2px; font-weight: 600;">规划中·未实现: 手机拍照自动识别锁型</span>
-        </div>
-        <a href="/zh/identify.html" style="font-size: 0.8rem; font-weight: 700; color: #1d4ed8; text-decoration: underline; margin-top: auto;">进入五问特征排查 →</a>
+        <div class="retro-step-question">我家的门锁是什么类型？</div>
+        <!-- FROZEN_COPY: user-mandated text, do not change in later rounds -->
+        <p class="retro-step-desc">五问机械特征排查，定位锁型与锁族。</p>
+        <a href="/zh/identify.html" class="retro-step-link">进入五问特征排查 →</a>
       </div>
+
+      <div class="retro-flow-arrow" aria-hidden="true"></div>
 
       <!-- Step 02 -->
-      <div style="display: flex; flex-direction: column; padding: 1rem; border: 1px solid #cbd5e1; border-radius: 8px; background: #f8fafc; position: relative;">
-        <div style="display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 0.35rem;">
-          <!-- FROZEN_COPY: user-mandated text, do not change in later rounds -->
-          <span style="font-size: 0.72rem; font-weight: 800; color: #2563eb; text-transform: uppercase;">02 定位构型</span>
-          <span style="font-size: 0.68rem; font-weight: 700; color: #15803d; background: #dcfce7; padding: 1px 5px; border-radius: 3px;">已有: 五问特征排查、测量工具、公差工具</span>
-        </div>
+      <div class="retro-flow-step">
         <!-- FROZEN_COPY: user-mandated text, do not change in later rounds -->
-        <div style="font-weight: 800; font-size: 0.92rem; color: #0B1D47; margin-bottom: 0.35rem; line-height: 1.35;">它属于哪种机械结构？</div>
+        <span class="retro-step-num">02 定位构型</span>
         <!-- FROZEN_COPY: user-mandated text, do not change in later rounds -->
-        <p style="font-size: 0.78rem; color: #475569; margin: 0 0 0.5rem; line-height: 1.45; flex: 1;">锁芯、锁体、锁舌、方轴和传动方式。</p>
-        <div style="margin-bottom: 0.75rem;">
-          <span style="display: inline-block; font-size: 0.70rem; color: #15803d; background: #dcfce7; padding: 1px 4px; border-radius: 2px; font-weight: 600;">已有: 17 锁族机械结构库</span>
-        </div>
-        <a href="/zh/locks/index.html" style="font-size: 0.8rem; font-weight: 700; color: #1d4ed8; text-decoration: underline; margin-top: auto;">查阅结构分类图谱 →</a>
+        <div class="retro-step-question">它属于哪种机械结构？</div>
+        <!-- FROZEN_COPY: user-mandated text, do not change in later rounds -->
+        <p class="retro-step-desc">锁芯、锁体、锁舌、方轴和传动方式。</p>
+        <a href="/zh/locks/index.html" class="retro-step-link">查阅结构分类图谱 →</a>
       </div>
+
+      <div class="retro-flow-arrow" aria-hidden="true"></div>
 
       <!-- Step 03 -->
-      <div style="display: flex; flex-direction: column; padding: 1rem; border: 1px solid #cbd5e1; border-radius: 8px; background: #f8fafc; position: relative;">
-        <div style="display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 0.35rem;">
-          <!-- FROZEN_COPY: user-mandated text, do not change in later rounds -->
-          <span style="font-size: 0.72rem; font-weight: 800; color: #2563eb; text-transform: uppercase;">03 测量尺寸</span>
-          <span style="font-size: 0.68rem; font-weight: 700; color: #15803d; background: #dcfce7; padding: 1px 5px; border-radius: 3px;">已有: 五问特征排查、测量工具、公差工具</span>
-        </div>
+      <div class="retro-flow-step">
         <!-- FROZEN_COPY: user-mandated text, do not change in later rounds -->
-        <div style="font-weight: 800; font-size: 0.92rem; color: #0B1D47; margin-bottom: 0.35rem; line-height: 1.35;">需要测量哪些关键尺寸？</div>
+        <span class="retro-step-num">03 测量尺寸</span>
         <!-- FROZEN_COPY: user-mandated text, do not change in later rounds -->
-        <p style="font-size: 0.78rem; color: #475569; margin: 0 0 0.5rem; line-height: 1.45; flex: 1;">背距、中心距、门厚、锁芯尺寸及安装空间。</p>
-        <div style="margin-bottom: 0.75rem;">
-          <span style="display: inline-block; font-size: 0.70rem; color: #15803d; background: #dcfce7; padding: 1px 4px; border-radius: 2px; font-weight: 600;">已有: 卡尺测量指南与量具</span>
-        </div>
-        <a href="/zh/measure.html" style="font-size: 0.8rem; font-weight: 700; color: #1d4ed8; text-decoration: underline; margin-top: auto;">查看测量工具指南 →</a>
+        <div class="retro-step-question">需要测量哪些关键尺寸？</div>
+        <!-- FROZEN_COPY: user-mandated text, do not change in later rounds -->
+        <p class="retro-step-desc">背距、中心距、门厚、锁芯尺寸及安装空间。</p>
+        <a href="/zh/measure.html" class="retro-step-link">查看测量工具指南 →</a>
       </div>
+
+      <div class="retro-flow-arrow" aria-hidden="true"></div>
 
       <!-- Step 04 -->
-      <div style="display: flex; flex-direction: column; padding: 1rem; border: 1px solid #cbd5e1; border-radius: 8px; background: #f8fafc; position: relative;">
-        <div style="display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 0.35rem;">
-          <!-- FROZEN_COPY: user-mandated text, do not change in later rounds -->
-          <span style="font-size: 0.72rem; font-weight: 800; color: #2563eb; text-transform: uppercase;">04 核查公差与风险</span>
-          <span style="font-size: 0.68rem; font-weight: 700; color: #15803d; background: #dcfce7; padding: 1px 5px; border-radius: 3px;">已有: 五问特征排查、测量工具、公差工具</span>
-        </div>
+      <div class="retro-flow-step">
         <!-- FROZEN_COPY: user-mandated text, do not change in later rounds -->
-        <div style="font-weight: 800; font-size: 0.92rem; color: #0B1D47; margin-bottom: 0.35rem; line-height: 1.35;">哪里可能卡阻？</div>
+        <span class="retro-step-num">04 核查公差与风险</span>
         <!-- FROZEN_COPY: user-mandated text, do not change in later rounds -->
-        <p style="font-size: 0.78rem; color: #475569; margin: 0 0 0.5rem; line-height: 1.45; flex: 1;">配合间隙、门扇偏差、卡阻与传动阻力。</p>
-        <div style="margin-bottom: 0.75rem;">
-          <span style="display: inline-block; font-size: 0.70rem; color: #15803d; background: #dcfce7; padding: 1px 4px; border-radius: 2px; font-weight: 600;">已有: 公差排查与现场避坑实录</span>
-        </div>
-        <a href="/zh/field-issues.html" style="font-size: 0.8rem; font-weight: 700; color: #1d4ed8; text-decoration: underline; margin-top: auto;">进入现场避坑实录 →</a>
+        <div class="retro-step-question">哪里可能卡阻？</div>
+        <!-- FROZEN_COPY: user-mandated text, do not change in later rounds -->
+        <p class="retro-step-desc">配合间隙、门扇偏差、卡阻与传动阻力。</p>
+        <a href="/zh/field-issues.html" class="retro-step-link">进入现场避坑实录 →</a>
       </div>
 
+      <div class="retro-flow-arrow" aria-hidden="true"></div>
+
       <!-- Step 05 -->
-      <div style="display: flex; flex-direction: column; padding: 1rem; border: 1px solid #cbd5e1; border-radius: 8px; background: #f8fafc; position: relative;">
-        <div style="display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 0.35rem;">
-          <!-- FROZEN_COPY: user-mandated text, do not change in later rounds -->
-          <span style="font-size: 0.72rem; font-weight: 800; color: #2563eb; text-transform: uppercase;">05 判断兼容性</span>
-          <span style="font-size: 0.68rem; font-weight: 700; color: #15803d; background: #dcfce7; padding: 1px 5px; border-radius: 3px;">已有: 五问特征排查、测量工具、公差工具</span>
-        </div>
+      <div class="retro-flow-step">
         <!-- FROZEN_COPY: user-mandated text, do not change in later rounds -->
-        <div style="font-weight: 800; font-size: 0.92rem; color: #0B1D47; margin-bottom: 0.35rem; line-height: 1.35;">能否安装后装智能锁？</div>
+        <span class="retro-step-num">05 判断兼容性</span>
         <!-- FROZEN_COPY: user-mandated text, do not change in later rounds -->
-        <p style="font-size: 0.78rem; color: #475569; margin: 0 0 0.5rem; line-height: 1.45; flex: 1;">根据机械结构、尺寸和实际测量评估适配条件，须实测确认，不保证安装结果。</p>
-        <div style="margin-bottom: 0.75rem;">
-          <span style="display: inline-block; font-size: 0.70rem; color: #15803d; background: #dcfce7; padding: 1px 4px; border-radius: 2px; font-weight: 600;">已有: 7 大后装方案兼容性对比</span>
-        </div>
-        <a href="/zh/retrofit/index.html" style="font-size: 0.8rem; font-weight: 700; color: #1d4ed8; text-decoration: underline; margin-top: auto;">评估后装适配条件 →</a>
+        <div class="retro-step-question">能否安装后装智能锁？</div>
+        <!-- FROZEN_COPY: user-mandated text, do not change in later rounds -->
+        <p class="retro-step-desc">根据机械结构、尺寸和实际测量评估适配条件，须实测确认，不保证安装结果。</p>
+        <a href="/zh/retrofit/index.html" class="retro-step-link">评估后装适配条件 →</a>
       </div>
+    </div>
+
+    <!-- 流程图整体状态标签（整体层面各出现一次，不在卡内重复） -->
+    <div class="retro-flow-status-banner">
+      <!-- FROZEN_COPY: user-mandated text, do not change in later rounds -->
+      <span class="retro-status-existing">已有: 五问特征排查、测量工具、公差工具</span>
+      <!-- FROZEN_COPY: user-mandated text, do not change in later rounds -->
+      <span class="retro-status-planned">规划中·未实现: 手机拍照自动识别锁型</span>
     </div>
   </div>
 </section>
@@ -208,6 +192,8 @@ description: 全球门锁行业知识底座：全球机械门锁识别、后装�
 <section class="home-section" id="engineering-start" aria-label="智能锁后装研发流程">
   <div class="home-eng-start-card">
     <div class="home-eng-start-header">
+      <!-- FROZEN_COPY: user-mandated text, do not change in later rounds -->
+      <span class="home-eng-start-badge" style="font-size: 0.75rem; font-weight: 700; color: #475569; background: #f1f5f9; padding: 2px 8px; border-radius: 4px; display: inline-block; margin-bottom: 0.35rem;">智能锁研发与工程资源</span>
       <!-- FROZEN_COPY: user-mandated text, do not change in later rounds -->
       <h2 class="home-eng-start-title">智能锁后装研发流程</h2>
       <p style="font-size: 0.88rem; color: #475569; margin: 0.25rem 0 0;">全站研发路径唯一完整展示：覆盖从市售竞品调研、标准核实、动力计算到现场实测验证闭环：</p>

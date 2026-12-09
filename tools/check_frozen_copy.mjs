@@ -224,6 +224,7 @@ for (const scopeCfg of config.forbiddenScopes) {
     }
   } else if (scopeName === 'inner-legacy') {
     // Scan inner pages (excluding home zh/index.html & index.html) body only
+    // Use word boundary filtering to exclude false-positive substrings like "确认锁"
     for (const f of zhHtmlFiles) {
       const rel = path.relative(SITE_DIR, f).replace(/\\/g, '/');
       if (rel === 'index.html' || rel === 'zh/index.html') continue;
@@ -232,13 +233,22 @@ for (const scopeCfg of config.forbiddenScopes) {
       const normBody = decodeAndNormalize(stripTags(bodyOnly));
       for (const term of scopeCfg.terms) {
         const normTerm = decodeAndNormalize(term);
-        let c = 0, p = 0;
+        let p = 0;
         while ((p = normBody.indexOf(normTerm, p)) !== -1) {
-          c++;
+          // Boundary check for "认锁": exclude if preceded by "确", "辨", "默", "否"
+          let isFalsePositive = false;
+          if (term === '认锁' && p > 0) {
+            const charBefore = normBody[p - 1];
+            if (['确', '辨', '默', '否'].includes(charBefore)) {
+              isFalsePositive = true;
+            }
+          }
+          if (!isFalsePositive) {
+            const before10 = normBody.slice(Math.max(0, p - 10), p);
+            const after10 = normBody.slice(p + normTerm.length, Math.min(normBody.length, p + normTerm.length + 10));
+            legacyInnerHits.push({ page: rel, term, before: before10, after: after10 });
+          }
           p += normTerm.length;
-        }
-        if (c > 0) {
-          legacyInnerHits.push({ page: rel, term, count: c });
         }
       }
     }
@@ -251,13 +261,13 @@ console.log(`首页违规命中: ${homeHits}`);
 console.log(`导航违规命中: ${navHits}`);
 console.log(`页脚违规命中: ${footerHits}`);
 
-console.log(`\n--- 遗留内页清单 (scope=inner-legacy, 共 ${legacyInnerHits.length} 条项) ---`);
+console.log(`\n--- 遗留内页清单 (scope=inner-legacy, 词边界匹配, 共 ${legacyInnerHits.length} 处命中) ---`);
 if (legacyInnerHits.length === 0) {
   console.log('  (无遗留内页命中)');
 } else {
   legacyInnerHits.sort((a, b) => a.page.localeCompare(b.page) || a.term.localeCompare(b.term));
   for (const h of legacyInnerHits) {
-    console.log(`  [LEGACY] ${h.page}: 命中「${h.term}」共 ${h.count} 次`);
+    console.log(`  [LEGACY] ${h.page} 命中「${h.term}」: ...${h.before}[${h.term}]${h.after}...`);
   }
 }
 
