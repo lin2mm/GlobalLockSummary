@@ -96,20 +96,20 @@
 
 针对内部工程师评审需求，对首页三张入口卡图片进行了高清横向实拍素材升级（旧图保留在原路径，新图采用 `-v2` 后缀）：
 
-### 1. 图片 IMG-ENTRY-FIELD-V2 (现场入口卡升级)
+### 1. 图片 IMG-ENTRY-FIELD-V2 (现场入口卡升级：用户人工指定对标图)
 - **本地文件名**：`entry-field-v2.webp` (带 `entry-field-v2.jpg` 回退)
 - **使用位置**：首页三个任务入口之“现场 · 我眼前的这把锁”入口卡上方
-- **检索工具**：Brave Image Search (via image_search tool)
-- **原始页面 URL**：`https://www.theverge.com/23393163/best-smart-door-lock`
-- **图片直链**：`https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/23241990/dseifert_220211_5018_0009.jpg`
-- **作者**：Dan Seifert / The Verge
+- **检索与提供方式**：用户直接提供真实样例参考截图（`image-7.png`，来自 A-Line Distributors "Send us your problem / Click.Pick.Send." 专题服务），无损高精度提取核心对焦画面
+- **原始页面 URL**：`https://www.alinedistributors.com/` (Send us your problem: Click.Pick.Send.)
+- **原始素材文件名**：`ADJ---IMG_2126_adj.jpg`
+- **作者**：A-Line Distributors
 - **保存路径**：`assets/images/temp-unlicensed/entry-field-v2.webp` (及 `.jpg`)
-- **原始分辨率**：2040 × 1360 px (展示版生成为 800 × 533 px)
-- **文件体积**：WebP 72,182 字节 (~70 KB) / JPG 93,671 字节
-- **SHA256 (WebP)**：`4d1f22a616b0289bdbcfa4f9bda9411f42b5da8d51a0e5b546fc9e77997fc889`
-- **SHA256 (JPG)**：`688ec98fd03fc10f7533f8eaa6d4725c187225536f61828396d0c0dcba656ba7`
-- **获取路径**：image search 检索（`taking photo of door lock with phone`），经解析下载与尺寸校验。
-- **画面客观展示**：操作者右手平握一部智能手机紧贴门锁正面取景，手机与手在画面右侧清晰可见，门锁安装于木质门板为主体焦点；真实单反高清实拍，无生成式 AI 痕迹，无图库水印，非未成年人特写。
+- **高精提取分辨率**：1380 × 870 px (生成为 800 × 504 px 紧凑 WebP/JPG)
+- **文件体积**：WebP 23,944 字节 (~23 KB) / JPG 102,722 字节
+- **SHA256 (WebP)**：`60d1f0b03e5c761294773e6ff5abb2792e4b8bf922a9d50bf4536afd1eb9fb30`
+- **SHA256 (JPG)**：`a9bc41d3a3185233ce6e8efb8ffb7f4ff4a5473a6ab7f79239b12be97021c995`
+- **获取路径**：用户提供截图直接提取门锁拍摄主体画面并转码，精准表达“双手持智能手机横屏拍摄门锁锁舌侧面与旋钮/锁芯以核对兼容性与量测尺寸”的真实场景。
+- **画面客观展示**：操作者双手横持一部装有防护壳的智能手机，后置摄像头正对门扇侧边的机械插芯锁舌（Latch/Deadbolt）与把手进行近距离拍照取景；手机屏幕实时显示门锁侧边取景画面，门锁、把手、双手与手机屏幕构图完整且处于画面视觉正中心，无电商水印。
 - **授权状态**：待处理 (未核查)
 - **授权风险与边界**：**仅内部评审占位，不得公开发布**。
 

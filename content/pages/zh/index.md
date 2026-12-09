@@ -29,7 +29,7 @@ description: 面向智能门锁硬件工程师、产品决策者与专业安装�
       <div class="task-card-media" style="width: 100%; height: 220px; overflow: hidden; background: #f1f5f9;">
         <picture>
           <source srcset="/assets/images/temp-unlicensed/entry-field-v2.webp" type="image/webp">
-          <img src="/assets/images/temp-unlicensed/entry-field-v2.jpg" alt="用户手持智能手机近距离拍摄机械门锁进行识别" loading="lazy" style="width: 100%; height: 100%; object-fit: cover; display: block;" width="800" height="549">
+          <img src="/assets/images/temp-unlicensed/entry-field-v2.jpg" alt="操作者双手持手机横屏近距离拍摄门锁锁舌侧面核验兼容性与尺寸" loading="lazy" style="width: 100%; height: 100%; object-fit: cover; display: block;" width="800" height="549">
         </picture>
       </div>
       <div style="padding: 1.25rem; display: flex; flex-direction: column; flex: 1;">
