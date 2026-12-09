@@ -1,5 +1,5 @@
 ---
-title: "August Wi-Fi Smart Lock 竞品工程解析"
+title: "August Wi-Fi Smart Lock 后装锁工程解析"
 description: "深度拆解北美 Deadbolt 市场标杆 August Wi-Fi Smart Lock (4th Gen) 的机械结构、驱动机构、免打孔安装与射频功耗设计。"
 slug: "competitors-august-wifi.html"
 lang: "zh"
@@ -7,7 +7,7 @@ lang: "zh"
 
 <div class="category-top-nav" style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px; padding-bottom: 12px; border-bottom: 1px solid #e2e8f0;">
   <a class="category-top-nav__back" href="/zh/competitors" style="text-decoration: none; font-size: 0.88rem; font-weight: 600; color: #0f172a;">
-    ← 返回竞品工程横评
+    ← 返回后装锁工程横评
   </a>
   <span style="font-size: 0.82rem; color: #64748b; font-family: ui-monospace, monospace;">COMPETITORS &middot; AUGUST</span>
 </div>
@@ -16,7 +16,7 @@ lang: "zh"
   <div style="display: inline-block; padding: 3px 8px; background: #1e293b; border: 1px solid #334155; border-radius: 4px; font-size: 0.72rem; font-weight: 700; color: #38bdf8; text-transform: uppercase; margin-bottom: 10px;">
     North America Deadbolt Benchmark
   </div>
-  <h1 style="margin: 0 0 10px; font-size: 1.75rem; font-weight: 800; letter-spacing: -0.02em; color: #ffffff;">August Wi-Fi Smart Lock (4th Gen) 竞品工程解析</h1>
+  <h1 style="margin: 0 0 10px; font-size: 1.75rem; font-weight: 800; letter-spacing: -0.02em; color: #ffffff;">August Wi-Fi Smart Lock (4th Gen) 后装锁工程解析</h1>
   <p style="margin: 0; font-size: 0.94rem; color: #cbd5e1; line-height: 1.5; max-width: 820px;">
     August 是北美单插销锁（ANSI Deadbolt）免换锁芯后装方案的行业开创者。第四代机身较前代大幅缩减 45% 体积，并首次在圆柱旋钮内部集成了 2.4GHz Wi-Fi 直连射频。
   </p>

@@ -18,7 +18,7 @@ lang: "zh"
   </div>
   <h1 style="margin: 0 0 10px; font-size: 1.75rem; font-weight: 800; letter-spacing: -0.02em; color: #ffffff;">三大统一工程矩阵 (Engineering Matrices: M1, M2, M3)</h1>
   <p style="margin: 0; font-size: 0.94rem; color: #cbd5e1; line-height: 1.5; max-width: 820px;">
-    <strong>术语对应关系明确：</strong>本页 M1/M2/M3 为底层跨实体关系模型。与扭矩测算页旧表 A（锁族阻力需求）、表 B（竞品标称扭矩）、表 C（动力总成余量比值）形成严格分层与数据映射。
+    <strong>术语对应关系明确：</strong>本页 M1/M2/M3 为底层跨实体关系模型。与扭矩测算页旧表 A（锁族阻力需求）、表 B（后装锁标称扭矩）、表 C（动力总成余量比值）形成严格分层与数据映射。
   </p>
 </div>
 

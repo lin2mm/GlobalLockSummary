@@ -1,5 +1,5 @@
 ---
-title: "主流后装智能锁竞品工程对比总览 (Competitors)"
+title: "主流后装智能锁工程对比总览 (Competitors)"
 description: "深度对比全球 8 大主流品牌共 12 款标杆后装智能锁的机械外形尺寸、安装结构、动力扭矩、供电方案与代际工程取舍。"
 slug: "competitors.html"
 lang: "zh"
@@ -22,9 +22,9 @@ lang: "zh"
 </div>
 <div class="overview-header" style="background: #0f172a; color: #ffffff; padding: 24px; border-radius: 8px; margin-bottom: 24px;">
   <div style="display: inline-block; padding: 3px 8px; background: #1e293b; border: 1px solid #334155; border-radius: 4px; font-size: 0.72rem; font-weight: 700; color: #38bdf8; text-transform: uppercase; margin-bottom: 10px;">
-    Hardware Teardown &middot; 竞品方案横评
+    Hardware Teardown &middot; 后装锁方案横评
   </div>
-  <h1 style="margin: 0 0 10px; font-size: 1.75rem; font-weight: 800; letter-spacing: -0.02em; color: #ffffff;">主流后装智能锁竞品工程对比总览</h1>
+  <h1 style="margin: 0 0 10px; font-size: 1.75rem; font-weight: 800; letter-spacing: -0.02em; color: #ffffff;">主流后装智能锁工程对比总览</h1>
   <p style="margin: 0; font-size: 0.94rem; color: #cbd5e1; line-height: 1.5; max-width: 820px;">
     研发后装智能锁前，必须先看成熟先驱如何解决空间、动力与锁体兼容性矛盾。本页提炼欧美四大核心品牌在物理公差、固定夹持与动力学上的关键取舍。
   </p>
@@ -285,10 +285,10 @@ lang: "zh"
   </a>
 
 
-## 全部竞品工程清单 (All Documented Competitors)
+## 全部后装锁工程清单 (All Documented Competitors)
 
 
-## 12 款主流竞品实物图鉴与直达 (Product Packshots Gallery)
+## 12 款主流后装锁实物图鉴与直达 (Product Packshots Gallery)
 
 <div class="competitor-grid-cards" style="display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: 16px; margin: 20px 0;">
   <div style="background: #ffffff; border: 1px solid #e2e8f0; border-radius: 8px; padding: 12px; text-align: center; box-shadow: 0 1px 3px rgba(0,0,0,0.05);">

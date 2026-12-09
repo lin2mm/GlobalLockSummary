@@ -1,5 +1,5 @@
 ---
-title: "Level Bolt 隐形智能锁竞品工程解析"
+title: "Level Bolt 隐形智能锁后装锁工程解析"
 description: "深度拆解北美首款完全隐形智能锁 Level Bolt 的内嵌式电机、齿轮减速轴系与 ANSI 54mm 锁孔兼容设计。"
 slug: "competitors-level-bolt.html"
 lang: "zh"
@@ -7,7 +7,7 @@ lang: "zh"
 
 <div class="category-top-nav" style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px; padding-bottom: 12px; border-bottom: 1px solid #e2e8f0;">
   <a class="category-top-nav__back" href="/zh/competitors" style="text-decoration: none; font-size: 0.88rem; font-weight: 600; color: #0f172a;">
-    ← 返回竞品工程横评
+    ← 返回后装锁工程横评
   </a>
   <span style="font-size: 0.82rem; color: #64748b; font-family: ui-monospace, monospace;">COMPETITORS &middot; LEVEL</span>
 </div>
@@ -16,7 +16,7 @@ lang: "zh"
   <div style="display: inline-block; padding: 3px 8px; background: #1e293b; border: 1px solid #334155; border-radius: 4px; font-size: 0.72rem; font-weight: 700; color: #38bdf8; text-transform: uppercase; margin-bottom: 10px;">
     Invisible In-Bore Architecture
   </div>
-  <h1 style="margin: 0 0 10px; font-size: 1.75rem; font-weight: 800; letter-spacing: -0.02em; color: #ffffff;">Level Bolt 隐形智能锁竞品工程解析</h1>
+  <h1 style="margin: 0 0 10px; font-size: 1.75rem; font-weight: 800; letter-spacing: -0.02em; color: #ffffff;">Level Bolt 隐形智能锁后装锁工程解析</h1>
   <p style="margin: 0; font-size: 0.94rem; color: #cbd5e1; line-height: 1.5; max-width: 820px;">
     Level Bolt 是全球最具辨识度的隐形后装锁。不同于在门内侧悬挂大体积旋钮电机的常规路线，Level 将微型无刷/空心杯电机、多级行星齿轮和供电电池全部塞入死锁锁舌与 ANSI 54mm 门孔内部。
   </p>

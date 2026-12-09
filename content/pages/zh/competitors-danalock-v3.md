@@ -15,7 +15,7 @@ lang: "zh"
 
 <div class="category-top-nav" style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px; padding-bottom: 12px; border-bottom: 1px solid #e2e8f0;">
   <a class="category-top-nav__back" href="/zh/competitors" style="text-decoration: none; font-size: 0.88rem; font-weight: 600; color: #0f172a;">
-    ← 返回竞品对比总览
+    ← 返回后装锁对比总览
   </a>
   <span style="font-size: 0.82rem; color: #64748b; font-family: ui-monospace, monospace;">TEARDOWN &middot; CC BY 4.0</span>
 </div>
@@ -36,7 +36,7 @@ lang: "zh"
 <div style="background: #eff6ff; border: 1px solid #bfdbfe; border-radius: 6px; padding: 10px 14px; margin-bottom: 20px; font-size: 0.84rem;">
   📊 查阅 2022 年横向对比历史数据（含尺寸对比图、锁芯兼容矩阵与续航条形图）：
   <a href="/zh/competitors#tedee-2022-snapshot" style="color: #2563eb; text-decoration: underline; font-weight: 600; margin-left: 6px;">
-    查看 2022 竞品横向对比快照 →
+    查看 2022 后装锁横向对比快照 →
   </a>
 </div>
 

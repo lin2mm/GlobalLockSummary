@@ -115,7 +115,7 @@ function toggleAllBranches(open) {
   <details open style="margin-bottom: 12px;">
     <summary style="font-weight: 700; font-size: 0.95rem; color: #0f172a; cursor: pointer; padding: 6px 0;">
       <span style="display: inline-block; width: 22px; height: 22px; line-height: 22px; text-align: center; background: #eff6ff; color: #1d4ed8; border-radius: 4px; margin-right: 8px; font-size: 0.8rem;">04</span>
-      <strong>04. 竞品方案工程对标 (COMPETITOR ENGINEERING)</strong> <span style="font-size: 0.72rem; color: #15803d; background: #dcfce7; padding: 2px 6px; border-radius: 4px; font-weight: 600;">[Stage 1 当前核心]</span>
+      <strong>04. 后装锁方案工程对标 (COMPETITOR ENGINEERING)</strong> <span style="font-size: 0.72rem; color: #15803d; background: #dcfce7; padding: 2px 6px; border-radius: 4px; font-weight: 600;">[Stage 1 当前核心]</span>
     </summary>
     <div style="padding-left: 32px; font-size: 0.88rem; color: #334155; line-height: 1.8; margin-top: 6px;">
       &bull; <strong>收录标杆产品：</strong><a href="/zh/competitors" style="color: #0284c7; font-weight: 600;">8 大主流品牌共 12 款标杆详细拆解清单 →</a><br>
@@ -129,7 +129,7 @@ function toggleAllBranches(open) {
       <strong>05. 电机动力与扭矩核算 (MOTOR &amp; POWERTRAIN)</strong> <span style="font-size: 0.72rem; color: #15803d; background: #dcfce7; padding: 2px 6px; border-radius: 4px; font-weight: 600;">[Stage 1 当前核心]</span>
     </summary>
     <div style="padding-left: 32px; font-size: 0.88rem; color: #334155; line-height: 1.8; margin-top: 6px;">
-      &bull; <strong>动力全景三表：</strong><a href="/zh/torque-current-estimate" style="color: #0284c7; font-weight: 600;">表 A 门锁需求、表 B 竞品标称、表 C 余量匹配对照 →</a><br>
+      &bull; <strong>动力全景三表：</strong><a href="/zh/torque-current-estimate" style="color: #0284c7; font-weight: 600;">表 A 门锁需求、表 B 后装锁标称、表 C 余量匹配对照 →</a><br>
       &bull; <strong>工况与电机选型：</strong>额定工作扭矩、峰值堵转扭矩、减速比与供电峰值电流推算
     </div>
   </details>
@@ -225,7 +225,7 @@ function toggleAllBranches(open) {
 
     <!-- Pipeline 4 -->
     <div style="background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #8b5cf6; padding: 12px 16px; border-radius: 6px;">
-      <div style="font-size: 0.78rem; font-weight: 700; color: #7c3aed; text-transform: uppercase;">核心设计链路 4 · 竞品对标与架构借鉴</div>
+      <div style="font-size: 0.78rem; font-weight: 700; color: #7c3aed; text-transform: uppercase;">核心设计链路 4 · 后装锁对标与架构借鉴</div>
       <div style="font-size: 0.92rem; font-weight: 700; color: #0f172a; margin: 4px 0;">
         COMPETITOR BRAND (品牌) &rarr; PRODUCT (产品型号) &rarr; GENERATION (代际) &rarr; ARCHITECTURE (机械结构) &rarr; SPECIFICATIONS (标称参数)
       </div>

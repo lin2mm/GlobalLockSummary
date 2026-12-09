@@ -67,7 +67,7 @@ description: 面向智能门锁硬件工程师、产品决策者与专业安装�
         </div>
         <p style="font-size: 0.82rem; color: #64748b; margin: 0 0 0.75rem;">完整 7 步工程研发闭环与动力学选型参考</p>
         <ul class="task-card-features" style="margin: 0 0 1.25rem; padding-left: 1.2rem; font-size: 0.88rem; color: #334155; line-height: 1.6; flex: 1;">
-          <li>七步工程流程：从 0 看竞品到 6 做验证闭环</li>
+          <li>七步工程流程：从 0 看后装锁到 6 做验证闭环</li>
           <li>动力学推导：传动力矩、齿轮箱与电机选型</li>
           <li>硬件合规保护：H 桥堵转锁存与手动优先离合</li>
         </ul>

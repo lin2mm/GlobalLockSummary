@@ -53,7 +53,7 @@ lang: "zh"
       <div class="spec-box-risk">
         <div class="spec-box__label">⚡ 侵权红线特征 (Claims)</div>
         <div class="spec-box__text">
-          <b>竞品基准 (Nuki Plate A):</b> 背板开欧标水滴孔，套入外露 ≥3mm 锁芯，侧面或底面设 3 颗平端紧定内六角顶丝，向锁芯黄铜壳体施加径向点接触顶紧力。
+          <b>后装锁基准 (Nuki Plate A):</b> 背板开欧标水滴孔，套入外露 ≥3mm 锁芯，侧面或底面设 3 颗平端紧定内六角顶丝，向锁芯黄铜壳体施加径向点接触顶紧力。
         </div>
       </div>
       <div class="spec-box-solution">
@@ -84,7 +84,7 @@ lang: "zh"
       <div class="spec-box-risk">
         <div class="spec-box__label">⚡ 侵权红线特征 (Claims)</div>
         <div class="spec-box__text">
-          <b>竞品基准:</b> 驱动轴腔内嵌自适应硅胶套或弹片，对插入的机械钥匙柄强制施加弹性夹紧力，同时提供微量轴向自定心补偿。
+          <b>后装锁基准:</b> 驱动轴腔内嵌自适应硅胶套或弹片，对插入的机械钥匙柄强制施加弹性夹紧力，同时提供微量轴向自定心补偿。
         </div>
       </div>
       <div class="spec-box-solution">
@@ -115,7 +115,7 @@ lang: "zh"
       <div class="spec-box-risk">
         <div class="spec-box__label">⚡ 侵权红线特征 (Claims)</div>
         <div class="spec-box__text">
-          <b>竞品基准:</b> 减速齿轮箱内置微型舵机或电磁推杆，电动转动前强行将离合齿轮轴向推入啮合，待机时弹簧推回脱开，确保手动手感轻盈。
+          <b>后装锁基准:</b> 减速齿轮箱内置微型舵机或电磁推杆，电动转动前强行将离合齿轮轴向推入啮合，待机时弹簧推回脱开，确保手动手感轻盈。
         </div>
       </div>
       <div class="spec-box-solution">
@@ -142,7 +142,7 @@ lang: "zh"
       <div class="spec-box-risk">
         <div class="spec-box__label">⚡ 侵权红线特征 (Claims)</div>
         <div class="spec-box__text">
-          <b>竞品基准 (August):</b> 底座背板安装于死锁后，主机机身两侧设有向外摆动的翻折翼片，合拢后卡爪紧咬背板凸耳固定机身。
+          <b>后装锁基准 (August):</b> 底座背板安装于死锁后，主机机身两侧设有向外摆动的翻折翼片，合拢后卡爪紧咬背板凸耳固定机身。
         </div>
       </div>
       <div class="spec-box-solution">

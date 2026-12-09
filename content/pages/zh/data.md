@@ -5,7 +5,7 @@
   <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem;">
     <a href="/zh/knowledge-map" style="display: block; padding: 0.75rem 1rem; background: #ffffff; border: 1px solid #cbd5e1; border-radius: 6px; text-decoration: none; color: #1e3a8a; font-weight: 600;">🗺️ 工程知识图谱 (Knowledge Map)</a>
     <a href="/zh/engineering-matrices" style="display: block; padding: 0.75rem 1rem; background: #ffffff; border: 1px solid #cbd5e1; border-radius: 6px; text-decoration: none; color: #1e3a8a; font-weight: 600;">📊 工程矩阵 M1/M2/M3 (Matrices)</a>
-    <a href="/zh/competitors-timeline" style="display: block; padding: 0.75rem 1rem; background: #ffffff; border: 1px solid #cbd5e1; border-radius: 6px; text-decoration: none; color: #1e3a8a; font-weight: 600;">⏳ 竞品总览与时间线 (Timeline)</a>
+    <a href="/zh/competitors-timeline" style="display: block; padding: 0.75rem 1rem; background: #ffffff; border: 1px solid #cbd5e1; border-radius: 6px; text-decoration: none; color: #1e3a8a; font-weight: 600;">⏳ 后装锁总览与时间线 (Timeline)</a>
     <a href="/zh/data" style="display: block; padding: 0.75rem 1rem; background: #ffffff; border: 1px solid #cbd5e1; border-radius: 6px; text-decoration: none; color: #1e3a8a; font-weight: 600;">🏛️ 数据中心与质量审计 (Data Hub)</a>
   </div>
 </section>

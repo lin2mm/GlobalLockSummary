@@ -40,7 +40,7 @@ lang: "zh"
   <!-- 分支 1：先认锁 -->
   <section class="guide-branch" id="branch-1" style="margin-bottom: 32px; border-bottom: 1px solid #e2e8f0; padding-bottom: 24px;">
     <h2 style="font-size: 1.1rem; color: #0f172a; border-left: 4px solid #2563eb; padding-left: 10px; margin-bottom: 12px;">
-      <div style="margin-bottom:12px;"><a href="/zh/competitors" style="color:#2563eb; text-decoration:underline; font-weight:700;">⚡ 研发前置：看成熟竞品 (Nuki/Tedee/Danalock/Yale) 如何适配与取舍 →</a></div>
+      <div style="margin-bottom:12px;"><a href="/zh/competitors" style="color:#2563eb; text-decoration:underline; font-weight:700;">⚡ 研发前置：看成熟后装锁 (Nuki/Tedee/Danalock/Yale) 如何适配与取舍 →</a></div>
 1. 先认锁：3 大主流门锁类别 + 1 行专项排除
     </h2>
     <p style="font-size: 0.88rem; color: #475569; margin-bottom: 14px;">

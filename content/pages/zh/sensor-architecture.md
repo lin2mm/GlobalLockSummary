@@ -7,7 +7,7 @@ lang: "zh"
 
 <div class="category-top-nav" style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px; padding-bottom: 12px; border-bottom: 1px solid #e2e8f0;">
   <a class="category-top-nav__back" href="/zh/competitors-brands.html" style="text-decoration: none; font-size: 0.88rem; font-weight: 600; color: #0f172a;">
-    ← 返回竞品与工程体系
+    ← 返回后装锁与工程体系
   </a>
   <span style="font-size: 0.82rem; color: #64748b; font-family: ui-monospace, monospace;">SENSOR-ARCHITECTURE &middot; CC BY 4.0</span>
 </div>
@@ -113,9 +113,9 @@ lang: "zh"
   </table>
 </div>
 
-<h2 id="industrial-implementation">3. 标杆竞品传感技术路径比对</h2>
+<h2 id="industrial-implementation">3. 标杆后装锁传感技术路径比对</h2>
 
-<p>欧美代表性竞品在处理解耦传感时的取舍各有不同：</p>
+<p>欧美代表性后装锁在处理解耦传感时的取舍各有不同：</p>
 
 <ul>
   <li><b>Nuki (Smart Lock 3.0 / 4.0 / Ultra)：</b>

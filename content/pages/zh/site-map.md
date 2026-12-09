@@ -23,7 +23,7 @@ lang: "zh"
   <div style="font-weight: 700; color: #1e40af; margin-bottom: 8px;">🚀 智能门锁后装研发 7 步标准闭环路径：</div>
   <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 10px; font-size: 0.88rem;">
     <a href="/zh/competitors" style="padding: 10px; background: #ffffff; border: 1px solid #bfdbfe; border-radius: 6px; text-decoration: none; color: #1e3a8a; font-weight: 600;">
-      0. 看竞品 (8大品牌代际演进) →
+      0. 看后装锁 (8大品牌代际演进) →
     </a>
     <a href="/zh/design-guide" style="padding: 10px; background: #ffffff; border: 1px solid #bfdbfe; border-radius: 6px; text-decoration: none; color: #1e3a8a; font-weight: 600;">
       1. 认锁体 (3类锁型与排他红线) →
@@ -52,7 +52,7 @@ lang: "zh"
 
 <h2 id="l2-details">L2 专业技术详情与图谱归档</h2>
 <ul style="font-size: 0.9rem; color: #334155; line-height: 1.8;">
-  <li><b>竞品独立拆解子页：</b>
+  <li><b>后装锁独立拆解子页：</b>
     <a href="/zh/competitors-nuki-smart-lock-ultra">Nuki Ultra</a> ·
     <a href="/zh/competitors-tedee-pro">Tedee PRO</a> ·
     <a href="/zh/competitors-tedee-go">Tedee GO</a> ·
@@ -88,6 +88,6 @@ lang: "zh"
 - 模块与技术专题：[门框独立传感微瓦级低功耗方案](/zh/frame-module) · [门框门位与锁舌检测传感器模块](/zh/doorframe-sensor-module)
 - 项目与版权政策：[数据与开放下载汇总](/zh/data-hub) · [数据贡献与测试提报指引](/zh/contribute) · [知识共享许可与版权声明](/zh/copyright-policy)
 
-- 五金与竞品扩展：[相邻五金加装调研](/zh/adjacent-products) · [海外电商防盗锁统计](/zh/bestseller-matrix) · [锁型识别指南](/zh/identify) · [专利规避分析](/zh/patent-avoidance) · [实物测绘照片库](/zh/photo)
+- 后装锁与五金扩展：[相邻五金加装调研](/zh/adjacent-products) · [海外电商防盗锁统计](/zh/bestseller-matrix) · [锁型识别指南](/zh/identify) · [专利规避分析](/zh/patent-avoidance) · [实物测绘照片库](/zh/photo)
 
 - 核心参考与技术导引：[8大标杆品牌拆解](/zh/competitors-brands) · [加装设备方案速查](/zh/devices) · [Retrofit 改装方案库](/zh/retrofit) · [全球标准与测试规范](/zh/standards)

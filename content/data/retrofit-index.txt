@@ -1,7 +1,7 @@
 # Retrofit Master Index Architecture Tree (9 Branches)
 
 ├── 0 范围与边界 / 0 Scope & Boundaries [官方资料 / Official Standard]
-│   ├── 竞品调研与代际取舍 (Nuki/Tedee/Danalock/Yale) (Competitors Benchmark & Trade-offs) [官方资料 / OEM Verified] -> /zh/competitors
+│   ├── 后装锁调研与代际取舍 (Nuki/Tedee/Danalock/Yale) (Competitors Benchmark & Trade-offs) [官方资料 / OEM Verified] -> /zh/competitors
 │   ├── 支持与不支持范围 (Supported vs Unsupported Scope) [官方资料 / Official Standard] -> /zh/design-guide#branch-1
 │   ├── 逃生门与防火门 (暂不支持需单独评估) (Panic & Fire Doors (Unsupported, Review Needed)) [官方资料 / Official Standard] -> /zh/design-guide#branch-1
 │   └── 全球锁具多样性与无损约束 (Global Diversity & Reversibility) [官方资料 / OEM Verified] -> /zh/patent-avoidance
