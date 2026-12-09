@@ -2978,3 +2978,226 @@ h3 .bilingual-title__en {
     text-align: center;
   }
 }
+
+/* ==========================================================================
+   S11-R5 Homepage Enhancements (Deep Blue System)
+   ========================================================================== */
+
+.home-audience-bar {
+  margin: 1.25rem 0 2rem;
+  padding: 0.65rem 0.85rem;
+  font-size: 0.86rem;
+  font-weight: 500;
+  color: var(--color-brand-navy, #0B1D47);
+  line-height: 1.5;
+  text-align: center;
+}
+
+.home-eng-start-card {
+  background: var(--bg-subtle, #f8fafc);
+  border: 1px solid var(--border-default, #cbd5e1);
+  border-radius: var(--radius-card, 8px);
+  padding: 1.25rem 1.5rem;
+}
+
+.home-eng-start-header {
+  margin-bottom: 1rem;
+}
+
+.home-eng-start-badge {
+  display: inline-block;
+  font-size: 0.72rem;
+  font-weight: 800;
+  color: #475569;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  margin-bottom: 0.25rem;
+}
+
+.home-eng-start-title {
+  font-size: 1.15rem;
+  font-weight: 800;
+  color: var(--color-brand-navy, #0B1D47);
+  margin: 0;
+}
+
+.home-nav-strip-wrap {
+  background: #ffffff;
+  border: 1px solid var(--border-default, #e2e8f0);
+  border-radius: 6px;
+  padding: 0.85rem 1rem;
+  margin-bottom: 1.25rem;
+}
+
+.home-nav-strip-label-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 0.65rem;
+}
+
+.home-nav-strip-label {
+  font-size: 0.85rem;
+  font-weight: 800;
+  color: var(--color-brand-navy, #0B1D47);
+}
+
+.home-nav-strip-maplink {
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--color-brand-blue, #1d4ed8);
+  text-decoration: none;
+}
+
+.home-nav-strip-steps {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  align-items: center;
+}
+
+.home-step-btn {
+  padding: 4px 8px;
+  background: #ffffff;
+  border: 1px solid var(--border-default, #cbd5e1);
+  border-radius: 4px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #0f172a;
+  text-decoration: none;
+  display: inline-block;
+}
+
+.home-step-btn:hover {
+  background: #f1f5f9;
+  border-color: #94a3b8;
+}
+
+.home-step-arrow {
+  color: #94a3b8;
+  font-size: 0.8rem;
+}
+
+.home-resources-subblock {
+  border-top: 1px dashed var(--border-default, #cbd5e1);
+  padding-top: 1rem;
+}
+
+.home-resources-subtitle {
+  font-size: 0.88rem;
+  font-weight: 800;
+  color: var(--color-brand-navy, #0B1D47);
+  margin: 0 0 0.75rem;
+}
+
+.home-resources-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 1rem;
+}
+
+.home-resource-item {
+  padding: 0.85rem 1rem;
+  border: 1px solid var(--border-default, #cbd5e1);
+  border-radius: 6px;
+  background: #ffffff;
+}
+
+.home-resource-item-title {
+  font-size: 0.92rem;
+  font-weight: 700;
+  margin: 0 0 0.35rem;
+}
+
+.home-resource-item-title a {
+  color: var(--color-brand-navy, #0B1D47);
+  text-decoration: none;
+}
+
+.home-resource-item-title a:hover {
+  text-decoration: underline;
+}
+
+.home-resource-item-desc {
+  font-size: 0.8rem;
+  color: #475569;
+  margin: 0;
+  line-height: 1.45;
+}
+
+.home-contribute-card {
+  background: var(--bg-subtle, #f8fafc);
+  border: 1px solid var(--border-default, #cbd5e1);
+  border-radius: var(--radius-card, 8px);
+  padding: 1.25rem 1.5rem;
+}
+
+.home-contribute-header {
+  margin-bottom: 0.5rem;
+}
+
+.home-contribute-title {
+  font-size: 1.2rem;
+  font-weight: 800;
+  color: var(--color-brand-navy, #0B1D47);
+  margin: 0 0 0.25rem;
+}
+
+.home-contribute-subtitle {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #475569;
+  margin: 0;
+}
+
+.home-contribute-intro {
+  font-size: 0.88rem;
+  color: #334155;
+  line-height: 1.55;
+  margin: 0 0 0.85rem;
+}
+
+.home-contribute-scope {
+  background: #ffffff;
+  border: 1px solid var(--border-default, #e2e8f0);
+  border-radius: 6px;
+  padding: 0.85rem 1rem;
+  margin-bottom: 1rem;
+}
+
+.home-contribute-scope-title {
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--color-brand-navy, #0B1D47);
+  margin-bottom: 0.35rem;
+}
+
+.home-contribute-list {
+  font-size: 0.82rem;
+  color: #475569;
+  margin: 0;
+  padding-left: 1.2rem;
+  line-height: 1.55;
+}
+
+.home-contribute-actions {
+  display: flex;
+  gap: 0.75rem;
+  align-items: center;
+}
+
+@media (max-width: 600px) {
+  .home-eng-start-card,
+  .home-contribute-card {
+    padding: 1rem;
+  }
+  .home-resources-grid {
+    grid-template-columns: 1fr;
+  }
+  .home-audience-bar {
+    text-align: left;
+    font-size: 0.82rem;
+  }
+}
