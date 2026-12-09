@@ -8,14 +8,13 @@
 
 - **工程假设 · 待核实 (Engineering Hypothesis · Pending Verification)**：
   - **核心语义**：有工程依据的推测，但尚未经过充分测量、计算或实测验证，不应当作已确认参数或兼容性结论。
-  - **红线约束**：绝不能当作已确认的五金模具参数或后装兼容性结论；必须引导工程师在开模投产前进行实测核对。
 - **与全站可信度类别的边界（仅限颜色类别）**：
-  1. **官方资料**：绿色（真实类名 `.badge--verified`，`#1e7e34` 边框，`#f4faf6` 底色，`#1e7e34` 文字），代表官方规范、标准图纸、一手厂商手册；
-  2. **二手参考**：黄色（真实类名 `.badge--pending`，`#d97706` 边框，`#fffbeb` 底色，`#92400e` 文字），代表公开评测、拆解视频、行业研报；
-  3. **工程假设**：灰蓝色虚线（真实类名 `.badge--hypo` 与 `.trust-hypothesis`），代表有工程推测依据但未经验证；
-  4. **未获取信息**：灰色空心（真实类名 `.badge--unacquired`，`#94a3b8` 边框，`#f8fafc` 底色，`#475569` 文字），代表数据完全缺失；
-  5. **操作与交互类链接 (CTAs)**：独立使用深蓝色（`#0B1D47` / `#1e40af`），不使用工程假设的灰蓝色块，避免混淆操作入口与置信度状态。
-- **不可仅凭颜色区分**：虚线边框与状态文字必须同时出现，禁止单纯靠颜色传递可信度状态。
+  1. **官方资料**：绿色（真实类名 `.badge--verified`，`background: var(--status-verified-bg); color: var(--status-verified-text); border: 1px solid #bbf7d0;`；或顶层基线 `background: var(--ok-bg); color: var(--ok);`）；
+  2. **二手参考**：黄色（真实类名 `.badge--pending`，`background: var(--status-pending-bg); color: var(--status-pending-text); border: 1px solid #fef08a;`）；
+  3. **工程假设**：真实类名 `.badge--hypo`（`background: #eff6ff; color: #1e40af; border: 1px solid #bfdbfe;`）与规范卡片 `.trust-hypothesis`（`background: #f0f4f8; border: 1.5px dashed #64748b;`）；
+  4. **未获取信息**：灰色（真实类名 `.badge--unacquired`，`background: var(--status-unacquired-bg); color: var(--status-unacquired-text); border: 1px solid var(--color-border);`）；
+  5. **操作与交互类链接 (CTAs)**：独立使用深蓝色，不混淆操作入口与置信度状态。
+- **不可仅凭颜色区分**：边框与状态文字必须同时出现，禁止单纯靠颜色传递可信度状态。
 
 ---
 
@@ -41,7 +40,7 @@
   - `color: #1e3a8a;`
   - `background: #e2e8f0;`
   - `border: 1px solid #64748b;`
-  - `font-size: 0.75rem;`
+  - `font-size: 0.75rem;`（当前声明为 0.75rem；根字号 16px 时相当于 12px，实际像素值待核实；是否上调至 14px 待人工预览后确认）
   - `font-weight: 700;`
 - `.trust-hypothesis__title`（`assets/css/site.css`）：
   - `color: #0f2347;`
@@ -56,11 +55,11 @@
 - **标题文字 (`#0f2347` 对背景 `#f0f4f8`)**：**14.06:1**（满足正文 ≥ 4.5:1 要求）。
 - **说明文字 (`#334155` 对背景 `#f0f4f8`)**：**9.37:1**（满足正文 ≥ 4.5:1 要求）。
 - **虚线边框 (`#64748b` 对背景 `#f0f4f8`)**：**4.31:1**（满足 UI 边界 ≥ 3.0:1 要求）。
-- **状态文字 (`#1e3a8a` 对自身底色 `#e2e8f0`)**：**8.47:1**（满足正文 ≥ 4.5:1 要求）。
+- **状态文字 (`#1e3a8a` 对自身底色 `#e2e8f0`)**：**8.40:1**（满足正文 ≥ 4.5:1 要求）。
 
 ---
 
 ## 4. 全站落地现状
 
-- **中文首页现状**：当前中文首页聚焦于宏观行业入口与通用研发流程，无独立局部的“工程假设”参数提示块，因此首页保持原有结构，不生造内容。
-- **全站置信度徽章现状**：全站现有置信度体系使用 `.badge--verified`、`.badge--pending`、`.badge--hypo` 及 `.badge--unacquired`。`.trust-hypothesis` 作为复合卡片组件规则存在于 CSS 中，供需要完整虚线卡片与状态说明的区域调用。
+- **中文首页现状**：当前中文首页经 grep 验证，没有“工程假设”参数提示块，首页保持原有结构，不生造内容。
+- **全站置信度徽章现状**：全站现有置信度体系使用 `.badge--verified`、`.badge--pending`、`.badge--hypo` 及 `.badge--unacquired`。当前 `.badge--hypo` 在构建产物中用于 `en/index.html`（第 500 行）与 `llms-full.txt`（第 7074 行）。`.trust-hypothesis` 作为复合卡片组件规则存在于 CSS 中，供需要完整虚线卡片与状态说明的区域调用。
