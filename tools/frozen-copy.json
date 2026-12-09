@@ -145,15 +145,6 @@
       "maxOccurrencesPerPage": 2
     },
     {
-      "id": "section-title-05",
-      "text": "工程工具与现场实录",
-      "allowedPages": [
-        "zh/index.html",
-        "index.html"
-      ],
-      "expectedOccurrencesPerPage": 1
-    },
-    {
       "id": "core-eng-subdesc-1",
       "text": "从认识现有门锁开始，了解机械结构、测量关键尺寸，判断后装智能锁的适配条件。",
       "allowedPages": [

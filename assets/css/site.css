@@ -3398,3 +3398,347 @@ h3 .bilingual-title__en {
   object-fit: cover;
   object-position: center center;
 }
+
+/* r15: Chinese footer confidence tags (standalone text badges) */
+.footer-status-tag {
+  display: inline-block;
+  padding: 1px 6px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  line-height: 1.4;
+  border-radius: 4px;
+  vertical-align: baseline;
+  white-space: nowrap;
+}
+
+.footer-status-tag--verified {
+  background-color: #dcfce7;
+  color: #15803d;
+  border: 1px solid #86efac;
+}
+
+.footer-status-tag--secondary {
+  background-color: #fef9c3;
+  color: #854d0e;
+  border: 1px solid #fde047;
+}
+
+.footer-status-tag--hypothesis {
+  background-color: #dbeafe;
+  color: #1d4ed8;
+  border: 1px solid #93c5fd;
+}
+
+.footer-status-tag--unacquired {
+  background-color: #f8fafc;
+  color: #475569;
+  border: 1px solid #cbd5e1;
+}
+
+/* r15: Engineering Roadmap Flow Chart Styles (HTML/CSS) */
+.r15-flow-card {
+  background: var(--bg-subtle, #f8fafc);
+  border: 1px solid var(--border-default, #cbd5e1);
+  border-radius: var(--radius-card, 8px);
+  padding: 1.25rem 1.5rem;
+}
+
+.r15-flow-header {
+  margin-bottom: 1.25rem;
+}
+
+.r15-flow-eyebrow {
+  display: inline-block;
+  font-size: 0.72rem;
+  font-weight: 800;
+  color: #475569;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  margin-bottom: 0.25rem;
+}
+
+.r15-flow-title {
+  font-size: 1.25rem;
+  font-weight: 800;
+  color: var(--color-brand-navy, #0B1D47);
+  margin: 0 0 0.35rem;
+}
+
+.r15-flow-desc {
+  font-size: 0.88rem;
+  color: #475569;
+  margin: 0;
+  line-height: 1.5;
+}
+
+.r15-flow-container {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  margin-top: 1rem;
+}
+
+/* Stage Row Box */
+.r15-flow-stage {
+  background: #ffffff;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  padding: 1rem 1.15rem;
+  box-shadow: 0 1px 2px rgba(11, 29, 71, 0.04);
+}
+
+.r15-stage-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 0.65rem;
+  border-bottom: 1px solid #f1f5f9;
+  padding-bottom: 0.4rem;
+}
+
+.r15-stage-title-wrap {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.r15-stage-tag {
+  display: inline-block;
+  padding: 2px 7px;
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: #ffffff;
+  background: var(--color-brand-navy, #0B1D47);
+  border-radius: 3px;
+  letter-spacing: 0.02em;
+}
+
+.r15-stage-title {
+  font-size: 0.98rem;
+  font-weight: 700;
+  color: var(--color-brand-navy, #0B1D47);
+  margin: 0;
+}
+
+.r15-stage-subtitle {
+  font-size: 0.8rem;
+  color: #64748b;
+  font-weight: 500;
+}
+
+/* Node List */
+.r15-node-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  align-items: stretch;
+}
+
+.r15-node-btn {
+  display: inline-flex;
+  align-items: center;
+  padding: 6px 12px;
+  background: #f8fafc;
+  border: 1px solid #cbd5e1;
+  border-radius: 4px;
+  font-size: 0.84rem;
+  font-weight: 600;
+  color: #0f172a;
+  text-decoration: none;
+  transition: all 0.15s ease-in-out;
+}
+
+.r15-node-btn:hover {
+  background: #e2e8f0;
+  border-color: #94a3b8;
+  color: var(--color-brand-blue, #1d4ed8);
+}
+
+.r15-node-btn--aux {
+  background: #f1f5f9;
+  border-color: #e2e8f0;
+  color: #334155;
+  font-size: 0.8rem;
+}
+
+.r15-node-btn--aux:hover {
+  background: #e2e8f0;
+  color: #0f172a;
+}
+
+/* Inter-stage Connector Arrow */
+.r15-stage-connector {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #94a3b8;
+  font-size: 1.1rem;
+  line-height: 1;
+  margin: -0.25rem 0;
+  user-select: none;
+}
+
+/* Parallel Tracks Section */
+.r15-parallel-wrap {
+  background: #f1f5f9;
+  border: 1px dashed #94a3b8;
+  border-radius: 6px;
+  padding: 0.9rem 1rem;
+}
+
+.r15-parallel-header {
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: #475569;
+  margin-bottom: 0.65rem;
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.r15-parallel-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.75rem;
+}
+
+.r15-track-card {
+  background: #ffffff;
+  border-radius: 5px;
+  padding: 0.75rem 0.85rem;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.03);
+}
+
+.r15-track-card--mech {
+  border: 1px solid #cbd5e1;
+  border-top: 3px solid #0B1D47;
+}
+
+.r15-track-card--elec {
+  border: 1px solid #cbd5e1;
+  border-top: 3px solid #2563eb;
+}
+
+.r15-track-card--soft {
+  border: 1px solid #cbd5e1;
+  border-top: 3px solid #0891b2;
+}
+
+.r15-track-title {
+  font-size: 0.88rem;
+  font-weight: 700;
+  margin: 0 0 0.35rem;
+  color: var(--color-brand-navy, #0B1D47);
+}
+
+.r15-track-desc {
+  font-size: 0.78rem;
+  color: #64748b;
+  margin: 0;
+  line-height: 1.45;
+}
+
+/* System Integration Box */
+.r15-integ-box {
+  background: #ffffff;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  padding: 0.85rem 1.15rem;
+}
+
+.r15-integ-title {
+  font-size: 0.88rem;
+  font-weight: 700;
+  color: var(--color-brand-navy, #0B1D47);
+  margin-bottom: 0.5rem;
+}
+
+.r15-integ-steps {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  align-items: center;
+}
+
+.r15-integ-pill {
+  display: inline-block;
+  padding: 4px 10px;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 4px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #334155;
+}
+
+.r15-integ-sep {
+  color: #94a3b8;
+  font-size: 0.75rem;
+}
+
+/* Iteration Loop Feedback Box */
+.r15-iteration-note {
+  margin-top: 0.75rem;
+  padding: 0.55rem 0.85rem;
+  background: #f8fafc;
+  border: 1px dashed #cbd5e1;
+  border-radius: 4px;
+  font-size: 0.78rem;
+  color: #475569;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.r15-iteration-highlight {
+  font-weight: 600;
+  color: var(--color-brand-navy, #0B1D47);
+}
+
+.r15-iteration-arrow {
+  color: #2563eb;
+  font-weight: 700;
+}
+
+/* Footer & Notice row */
+.r15-flow-footer {
+  margin-top: 1rem;
+  padding-top: 0.85rem;
+  border-top: 1px solid #e2e8f0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.r15-flow-notice {
+  font-size: 0.76rem;
+  color: #64748b;
+  margin: 0;
+  line-height: 1.45;
+  flex: 1;
+  min-width: 260px;
+}
+
+.r15-flow-maplink {
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--color-brand-blue, #1d4ed8);
+  text-decoration: underline;
+  white-space: nowrap;
+}
+
+/* Responsive query for tablet & mobile */
+@media (max-width: 768px) {
+  .r15-parallel-grid {
+    grid-template-columns: 1fr;
+  }
+  .r15-stage-head {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}

@@ -195,42 +195,122 @@ description: 全球门锁行业知识底座：全球机械门锁识别、后装�
      03 智能锁研发流程：智能锁后装研发流程
      ========================================== -->
 <section class="home-section" id="engineering-start" aria-label="智能锁后装研发流程">
-  <div class="home-eng-start-card">
-    <div class="home-eng-start-header">
+  <div class="r15-flow-card">
+    <div class="r15-flow-header">
       <!-- FROZEN_COPY: user-mandated text, do not change in later rounds -->
-      <span class="home-eng-start-badge home-eng-start-badge--eyebrow">智能锁研发与工程资源</span>
+      <span class="r15-flow-eyebrow home-eng-start-badge--eyebrow">智能锁研发与工程资源</span>
       <!-- FROZEN_COPY: user-mandated text, do not change in later rounds -->
-      <h2 class="home-eng-start-title">智能锁后装研发流程</h2>
-      <p style="font-size: 0.88rem; color: #475569; margin: 0.25rem 0 0;">全站研发路径唯一完整展示：覆盖从市售竞品调研、标准核实、动力计算到现场实测验证闭环：</p>
+      <h2 class="r15-flow-title">智能锁后装研发流程</h2>
+      <p class="r15-flow-desc">系统化后装工程研发链路：覆盖前期研究、方案设计、并行研发、集成装配到测试验证迭代：</p>
     </div>
 
-    <div class="home-nav-strip-wrap" style="margin-top: 1rem;">
-      <div class="home-nav-strip-label-row">
-        <span class="home-nav-strip-label">🗺️ 研发路径完整节点：</span>
-        <a href="/zh/site-map.html" target="_self" class="home-nav-strip-maplink">查看全站地图 →</a>
+    <div class="r15-flow-container">
+      <!-- 阶段 1: 前期研究 -->
+      <div class="r15-flow-stage">
+        <div class="r15-stage-head">
+          <div class="r15-stage-title-wrap">
+            <span class="r15-stage-tag">阶段一</span>
+            <span class="r15-stage-title">前期研究</span>
+          </div>
+          <span class="r15-stage-subtitle">市售竞品调研 · 机械锁型分类 · 尺寸与公差基准</span>
+        </div>
+        <div class="r15-node-list">
+          <!-- FROZEN_COPY: user-mandated text, do not change in later rounds -->
+          <a href="/zh/competitors.html" target="_self" class="r15-node-btn">0 调研后装产品</a>
+          <!-- FROZEN_COPY: user-mandated text, do not change in later rounds -->
+          <a href="/zh/identify.html" target="_self" class="r15-node-btn" title="从市场上的机械门锁中定位对应锁型、结构类别与标准锁族。">1 识别锁型</a>
+          <!-- FROZEN_COPY: user-mandated text, do not change in later rounds -->
+          <a href="/zh/dimension-reference.html" target="_self" class="r15-node-btn">2 核对结构与尺寸</a>
+        </div>
       </div>
-      <div class="home-nav-strip-steps">
-        <!-- FROZEN_COPY: user-mandated text, do not change in later rounds -->
-        <a href="/zh/competitors.html" target="_self" class="home-step-btn">0 调研后装产品</a>
-        <span class="home-step-arrow">→</span>
-        <!-- FROZEN_COPY: user-mandated text, do not change in later rounds -->
-        <a href="/zh/identify.html" target="_self" class="home-step-btn" title="从市场上的机械门锁中定位对应锁型、结构类别与标准锁族。">1 识别锁型</a>
-        <span class="home-step-arrow">→</span>
-        <!-- FROZEN_COPY: user-mandated text, do not change in later rounds -->
-        <a href="/zh/dimension-reference.html" target="_self" class="home-step-btn">2 核对结构与尺寸</a>
-        <span class="home-step-arrow">→</span>
-        <!-- FROZEN_COPY: user-mandated text, do not change in later rounds -->
-        <a href="/zh/torque-current-estimate.html" target="_self" class="home-step-btn">3 计算驱动参数</a>
-        <span class="home-step-arrow">→</span>
-        <!-- FROZEN_COPY: user-mandated text, do not change in later rounds -->
-        <a href="/zh/state-sensing.html" target="_self" class="home-step-btn">4 设计传感与安装适配</a>
-        <span class="home-step-arrow">→</span>
-        <!-- FROZEN_COPY: user-mandated text, do not change in later rounds -->
-        <a href="/zh/drive-protection.html" target="_self" class="home-step-btn">5 核查安全与合规</a>
-        <span class="home-step-arrow">→</span>
-        <!-- FROZEN_COPY: user-mandated text, do not change in later rounds -->
-        <a href="/zh/open-items.html" target="_self" class="home-step-btn" title="通过现场测量、样机测试、标准核对和厂商资料确认，验证设计假设，记录未解决问题。">6 实测验证</a>
+
+      <div class="r15-stage-connector" aria-hidden="true">↓</div>
+
+      <!-- 阶段 2: 工程方案设计 -->
+      <div class="r15-flow-stage">
+        <div class="r15-stage-head">
+          <div class="r15-stage-title-wrap">
+            <span class="r15-stage-tag">阶段二</span>
+            <span class="r15-stage-title">工程方案设计</span>
+          </div>
+          <span class="r15-stage-subtitle">传动方案 · 驱动参数 · 安装适配</span>
+        </div>
+        <div class="r15-node-list">
+          <!-- FROZEN_COPY: user-mandated text, do not change in later rounds -->
+          <a href="/zh/torque-current-estimate.html" target="_self" class="r15-node-btn">3 计算驱动参数</a>
+          <!-- FROZEN_COPY: user-mandated text, do not change in later rounds -->
+          <a href="/zh/state-sensing.html" target="_self" class="r15-node-btn">4 设计传感与安装适配</a>
+          <a href="/zh/retrofit/index.html" target="_self" class="r15-node-btn r15-node-btn--aux">后装改造架构对照 →</a>
+        </div>
       </div>
+
+      <div class="r15-stage-connector" aria-hidden="true">↓</div>
+
+      <!-- 阶段 3: 三个并行研发方向 -->
+      <div class="r15-parallel-wrap">
+        <div class="r15-parallel-header">
+          <span>⚡ 方案设计后的并行研发推进（三方向协同）</span>
+        </div>
+        <div class="r15-parallel-grid">
+          <div class="r15-track-card r15-track-card--mech">
+            <div class="r15-track-title">机械研发</div>
+            <p class="r15-track-desc">驱动机构、减速传动、结构壳体、转接适配件与离合机构设计</p>
+          </div>
+          <div class="r15-track-card r15-track-card--elec">
+            <div class="r15-track-title">电子研发</div>
+            <p class="r15-track-desc">主控电路、H 桥电机驱动、电源与电池管理、门位锁舌传感拓扑</p>
+          </div>
+          <div class="r15-track-card r15-track-card--soft">
+            <div class="r15-track-title">软件研发</div>
+            <p class="r15-track-desc">电机运动控制、堵转保护、低功耗无线通信、状态同步与交互逻辑</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="r15-stage-connector" aria-hidden="true">↓</div>
+
+      <!-- 阶段 4: 系统集成与样机 -->
+      <div class="r15-integ-box">
+        <div class="r15-integ-title">🧩 系统集成与样机</div>
+        <div class="r15-integ-steps">
+          <span class="r15-integ-pill">机械结构集成</span>
+          <span class="r15-integ-sep">+</span>
+          <span class="r15-integ-pill">电子系统集成</span>
+          <span class="r15-integ-sep">+</span>
+          <span class="r15-integ-pill">控制软件联调</span>
+          <span class="r15-integ-sep">→</span>
+          <span class="r15-integ-pill" style="border-color: #0B1D47; background: #e2e8f0; font-weight: 700; color: #0B1D47;">样机装配</span>
+        </div>
+      </div>
+
+      <div class="r15-stage-connector" aria-hidden="true">↓</div>
+
+      <!-- 阶段 5: 测试验证与迭代 -->
+      <div class="r15-flow-stage">
+        <div class="r15-stage-head">
+          <div class="r15-stage-title-wrap">
+            <span class="r15-stage-tag">阶段三</span>
+            <span class="r15-stage-title">测试验证与迭代</span>
+          </div>
+          <span class="r15-stage-subtitle">安全准入关卡 · 实测台架闭环 · 设计迭代</span>
+        </div>
+        <div class="r15-node-list">
+          <!-- FROZEN_COPY: user-mandated text, do not change in later rounds -->
+          <a href="/zh/drive-protection.html" target="_self" class="r15-node-btn">5 核查安全与合规</a>
+          <!-- FROZEN_COPY: user-mandated text, do not change in later rounds -->
+          <a href="/zh/open-items.html" target="_self" class="r15-node-btn" title="通过现场测量、样机测试、标准核对和厂商资料确认，验证设计假设，记录未解决问题。">6 实测验证</a>
+        </div>
+        <div class="r15-iteration-note">
+          <span class="r15-iteration-highlight">台架测试 · 现场实测 · 问题记录 · 设计修正与迭代</span>
+          <span class="r15-iteration-arrow">⤾ 返回对应研发方向</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- 底部说明与完整地图入口 -->
+    <div class="r15-flow-footer">
+      <p class="r15-flow-notice">示意流程:三个研发方向并行推进,最后汇入系统集成和验证,不是完全线性的开发过程。此为流程说明,不代表本站已提供全部测试或工具。</p>
+      <a href="/zh/site-map.html" target="_self" class="r15-flow-maplink">查看完整研发地图 →</a>
     </div>
   </div>
 </section>
@@ -301,37 +381,5 @@ description: 全球门锁行业知识底座：全球机械门锁识别、后装�
       <div style="font-weight: 700; color: #0B1D47; margin-bottom: 0.25rem;">🇮🇳🇿🇦 非洲与南亚板块 <span style="font-size: 0.72rem; background: #fef3c7; color: #92400e; padding: 1px 5px; border-radius: 3px;">资料待补</span></div>
       <div style="font-size: 0.8rem; color: #64748b;">收录 2 款 · 基准: 印度 Godrej 三插销外装防撬死锁</div>
     </a>
-  </div>
-</section>
-
-<!-- ==========================================
-     05 工程资源板块：精选辅助资源与实录
-     ========================================== -->
-<section class="home-section" id="engineering-resources" aria-label="核心辅助工程资源">
-  <div class="home-eng-start-card" style="background: #f8fafc;">
-    <div class="home-eng-start-header">
-      <!-- FROZEN_COPY: user-mandated text, do not change in later rounds -->
-      <h2 class="home-eng-start-title" style="font-size: 1.25rem;">工程工具与现场实录</h2>
-      <p style="font-size: 0.88rem; color: #475569; margin: 0.25rem 0 0;">精选对后装智能锁研发与安装最具指导价值的实测基准与实录：</p>
-    </div>
-
-    <div class="home-resources-grid" style="margin-top: 1rem;">
-      <div class="home-resource-item">
-        <h3 class="home-resource-item-title"><a href="/zh/measure.html" target="_self">精准量测指南 →</a></h3>
-        <p class="home-resource-item-desc">卡尺实测锁芯内外半长、方轴、背距与扣盒避空深度公差。</p>
-      </div>
-      <div class="home-resource-item">
-        <h3 class="home-resource-item-title"><a href="/zh/field-issues.html" target="_self">避坑实录与现场问题 →</a></h3>
-        <p class="home-resource-item-desc">门框下垂卡阻、偏心咬死、天地杆阻力与扩孔防裂排查实录。</p>
-      </div>
-      <div class="home-resource-item">
-        <h3 class="home-resource-item-title"><a href="/zh/adapters.html" target="_self">转接件与结构配件 →</a></h3>
-        <p class="home-resource-item-desc">拨片、转接轴套、垫片与安装固定结构 BOM 清单参考。</p>
-      </div>
-      <div class="home-resource-item">
-        <h3 class="home-resource-item-title"><a href="/zh/standards/" target="_self">锁具标准索引总览 →</a></h3>
-        <p class="home-resource-item-desc">DIN 18251/18252、EN 12209/1303 与 ANSI/BHMA 标准索引对照。</p>
-      </div>
-    </div>
   </div>
 </section>
