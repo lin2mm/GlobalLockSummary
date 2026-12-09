@@ -28,12 +28,11 @@ lang: "zh"
 
 | 品牌 / 产品 | 门状态检测 | 锁体校准 | 核心技术区别 |
 |---|---|---|---|
-| August Smart Lock + DoorSense | 配套 **DoorSense** 门磁组件；官方建议联合校准并实际开关门验证 | **联合校准**；读数异常时重走 Door State Calibration，支持移近外壳重试 | 仅官方 **Connected by August / Yale Access** 说明提及周围**磁场**变化可能影响读数；内部原理**未公开**，不检测锁舌伸出量（见[案例细节](#august-smart-lock--doorsense)） |
-| Tedee Door Sensor + GO / PRO | 独立 **Door Sensor**（兼容 **PRO、GO、GO2**）；在 App 中标定关闭与微开位置 | 锁体**旋转范围校准**（含拉簧校准）；独立记录上锁/解锁行程 | **门状态校准与锁体旋转校准必须区分**：门磁仅标定门开闭位置，锁体仅记录旋转范围；内部编码器与传感器方案**未公开**（见[案例细节](#tedee-door-sensor--go--pro-锁体校准)） |
-| SwitchBot Lock | 磁体感应区位于**电池安装区域**；按开闭相对位置识别门状态 | 首次安装与换电池需**校准上锁/解锁位置**；可在设置中重校准 | **安装要求限定**：水平**不超过 30 mm**、垂直**不超过 95 mm**，磁体须以**白色标记面或其反面**朝向锁体；状态不一致排查仅限 **App 8.4+、固件 6.8+**；内部方案**未公开**，条件不扩展到 Lock Pro（见[案例细节](#switchbot-lock--lock-pro)） |
-| SwitchBot Lock Pro | 磁体感应区位于**旋钮下方左侧**；支持 App 门状态查看 | 手动校准记录上锁/解锁位置；含门虚掩**约 10 cm** 时的测试流程 | **独立适用条件**：磁体可装在任一侧且水平**应为 20–40 mm**（未限定磁体朝向）；不套用 Lock 的故障排查与安装限制；内部传感器型号**未公开**（见[案例细节](#switchbot-lock--lock-pro)） |
-| Nuki Smart Lock + Door Sensor | 外置 **Door Sensor**（传感器+磁体）；在关闭、虚掩、打开下测量**磁场强度** | 锁体排障页未定义位置校准；官方校准要求在步骤间缓慢移动门 | **配件代际与排障边界**：外置 Door Sensor 仅适用 **Smart Lock 3.0 及更新型号**，与 **Smart Lock 2.0 内置传感器（beta）**严格区分；**Motor blocked** 为锁体异常提示（未区分型号），无阻力时重校准，内部原理**未公开**（见[案例细节](#nuki-smart-lock--nuki-door-sensor)） |
-
+| August Smart Lock + DoorSense | 配套 DoorSense 门磁组件;与锁联合校准,并通过实际开关门验证 | Door State Calibration;读数异常时可重新校准 | 磁场影响读数的说明仅见于 Connected by August / Yale Access 排障资料;内部检测原理未公开,不检测锁舌伸出量。详见[August 技术案例](#august-smart-lock--doorsense)。 |
+| Tedee Door Sensor + GO / PRO | 独立 Door Sensor;在 App 中标定门关闭与微开位置,兼容 PRO、GO、GO2 | 锁体旋转范围校准,包括拉簧校准;与门状态校准独立 | 门状态校准记录门开闭位置,锁体校准记录上锁/解锁旋转范围;内部编码器与传感器方案未公开。详见[Tedee 技术案例](#tedee-door-sensor--go--pro-锁体校准)。 |
+| SwitchBot Lock | 磁性感应区位于电池安装区域;检测门打开与关闭 | 首次安装及更换电池后校准上锁/解锁位置;支持重新校准 | 磁体安装距离、朝向及状态不一致排查条件均有明确限制;不得套用到 Lock Pro。内部角度检测方案未公开。详见[SwitchBot 技术案例](#switchbot-lock--lock-pro)。 |
+| SwitchBot Lock Pro | 磁性感应区位于旋钮下方左侧;支持 App 门状态查看 | 手动校准上锁/解锁位置,包含门虚掩约 10 cm 时的测试 | 磁体可安装在旋钮主体任一侧,水平距离 20–40 mm;官方安装资料未提及磁体朝向。不得套用 Lock 的安装与故障排查条件。详见[SwitchBot 技术案例](#switchbot-lock--lock-pro)。 |
+| Nuki Smart Lock + Door Sensor | 外置 Door Sensor(传感器+磁体);通过不同门状态下的磁场强度变化识别门状态 | Door Sensor 校准要求在步骤间缓慢移动门;Motor blocked 排障资料未定义锁体位置校准 | 外置 Door Sensor 适用于 Smart Lock 3.0 及更新型号;与 **Smart Lock 2.0 内置传感器(beta)**区分。Motor blocked 是锁体异常提示,相关排障资料未限定型号;内部检测原理未公开。详见[Nuki 技术案例](#nuki-smart-lock--nuki-door-sensor)。 |
 ## 02｜安装位置与结构参数矩阵
 
 | 产品 / 组件 | 传感器位置 | 磁体位置 | 安装距离 | 方向与校准要求 | 官方资料链接 |
