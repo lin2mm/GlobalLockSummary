@@ -326,6 +326,7 @@ description: 全球门锁行业知识底座：全球机械门锁识别、后装�
       <p class="home-section-desc" style="margin: 0;">收录全球主流工业板块标准锁族数据，详情直接进入对应板块查阅：</p>
     </div>
     <a class="btn btn-secondary" href="/zh/locks/" style="text-decoration: none;" target="_self">进入全球数据库总表 →</a>
+    <a href="/zh/standards/" style="text-decoration: none; font-size: 0.88rem; font-weight: 600; color: #1d4ed8; align-self: center; margin-left: 0.5rem;" target="_self">锁具标准索引 →</a>
   </div>
 
   <!-- 三项宏观指标 (依据站内已有口径) -->
