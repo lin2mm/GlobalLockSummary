@@ -34,7 +34,7 @@ description: 全球门锁行业知识底座：全球机械门锁识别、后装�
       <div class="task-card-media task-card-media-field">
         <picture>
           <source srcset="/assets/images/entry/entry-field-v3.webp" type="image/webp">
-          <img src="/assets/images/entry/entry-field-v3.jpg" alt="双手横握手机拍摄半开木门上的黑色分体式执手和旋钮，手机屏幕里显示的是同一扇门的取景画面" loading="lazy" width="800" height="480">
+          <img src="/assets/images/entry/entry-field-v3.jpg" alt="双手横握手机拍摄半开木门上的黑色分体式执手和旋钮，手机屏幕里显示的是同一扇门的取景画面" loading="lazy" width="1200" height="720">
         </picture>
       </div>
       <div style="padding: 1.25rem; display: flex; flex-direction: column; flex: 1;">
@@ -59,8 +59,8 @@ description: 全球门锁行业知识底座：全球机械门锁识别、后装�
     <div class="ui-card task-card" style="display: flex; flex-direction: column; overflow: hidden; border: 1px solid #cbd5e1; border-radius: 8px; background: #ffffff;">
       <div class="task-card-media task-card-media-product">
         <picture>
-          <source srcset="/assets/images/entry/entry-product-v2.webp" type="image/webp">
-          <img src="/assets/images/entry/entry-product-v2.jpg" alt="多点联动锁体结构立体示意图，中央主锁盒与向两侧延伸的联动杆和锁钩" loading="lazy" width="1200" height="609">
+          <source srcset="/assets/images/entry/entry-product-v3.webp" type="image/webp">
+          <img src="/assets/images/entry/entry-product-v3.jpg" alt="智能门锁机电零部件三维爆炸装配图，展示内外把手面板、锁体骨架、电机减速箱与传动结构" loading="lazy" width="1200" height="720">
         </picture>
       </div>
       <div style="padding: 1.25rem; display: flex; flex-direction: column; flex: 1;">
@@ -81,7 +81,7 @@ description: 全球门锁行业知识底座：全球机械门锁识别、后装�
       <div class="task-card-media task-card-media-industry">
         <picture>
           <source srcset="/assets/images/entry/entry-industry-v2.webp" type="image/webp">
-          <img src="/assets/images/entry/entry-industry-v2.jpg" alt="锁匠工作台上陈列的多种锁体、锁芯和钥匙，背景是挂满钥匙坯的货架" loading="lazy" width="800" height="480">
+          <img src="/assets/images/entry/entry-industry-v2.jpg" alt="锁匠工作台上陈列的多种锁体、锁芯和钥匙，背景是挂满钥匙坯的货架" loading="lazy" width="1200" height="720">
         </picture>
       </div>
       <div style="padding: 1.25rem; display: flex; flex-direction: column; flex: 1;">
