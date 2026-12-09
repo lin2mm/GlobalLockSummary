@@ -146,3 +146,17 @@
 - **画面客观展示**：国际五金贸易展厅实景，展板与展台上系统性陈列多款机械门锁、锁体、不同面板与把手组合，背景展现行业博览会专业交流空间；高度契合全球锁具行业市场、调研与全景格局，无单一商品特写，无人物正面特写。
 - **授权状态**：待处理 (未核查)
 - **授权风险与边界**：**仅内部评审占位，不得公开发布**。
+
+### 现场快速检索候选图片池 (Field Entry Candidates)
+
+> 存放路径：`assets/images/temp-unlicensed/candidates/`
+> 用途：现场快速检索入口卡候选图池（用于技术评审与用户多选）。当前入口卡默认绑定候选 1 (`field-cand-1`)。
+
+| 候选编号 | 原始文件名 / 标题 | 本地存储文件 | 来源网站 / 直链 | 原始分辨率 | 授权状态 | 授权风险等级 |
+|---|---|---|---|---|---|---|
+| **候选 1** (默认选定) | ADJ---IMG_2126_adj.jpg / "Ask Our Experts" 手持手机测量门锁实物照 | `field-cand-1.jpg`<br>`field-cand-1.webp` | A-Line Distributors (`https://www.alinedistributors.com/contact`) | 1380×870 | 待处理 (未核查) | 仅内部评审占位,不得公开发布 |
+| **候选 2** | The Verge 门锁检测实拍 | `field-cand-2.jpg`<br>`field-cand-2.webp` | The Verge (`https://www.theverge.com/`) | 2040×1360 | 待处理 (未核查) | 仅内部评审占位,不得公开发布 |
+| **候选 3** | SmartLockMfg 现场门体与锁体规整实测图 | `field-cand-3.jpg`<br>`field-cand-3.webp` | SmartLockMfg (`https://smartlockmfg.com/how-to-measure-a-door-for-smart-lock`) | 1659×948 | 待处理 (未核查) | 仅内部评审占位,不得公开发布 |
+| **候选 4** | SmartLockMfg 门锁安装孔距与厚度工程测绘图 | `field-cand-4.jpg`<br>`field-cand-4.webp` | SmartLockMfg (`https://smartlockmfg.com/how-to-measure-a-door-for-smart-lock`) | 1706×922 | 待处理 (未核查) | 仅内部评审占位,不得公开发布 |
+| **候选 5** | Lockly 门体锁体深度实测对照图 | `field-cand-5.jpg`<br>`field-cand-5.webp` | Lockly (`https://lockly.com/`) | 2248×1400 | 待处理 (未核查) | 仅内部评审占位,不得公开发布 |
+| **候选 6** | GuidingTech 门锁检视与拍照对照图 | `field-cand-6.jpg`<br>`field-cand-6.webp` | GuidingTech (`https://www.guidingtech.com/`) | 900×618 | 待处理 (未核查) | 仅内部评审占位,不得公开发布 |
