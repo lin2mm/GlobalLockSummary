@@ -18,9 +18,9 @@ lang: "zh"
     <div style="background: #ffffff; border: 1px solid #e2e8f0; border-radius: 6px; padding: 0.85rem 1rem;">
       <div style="font-size: 0.85rem; font-weight: 700; color: #0B1D47; margin-bottom: 0.35rem;">📋 工程师使用数据时需准备与核对的资料</div>
       <ul style="font-size: 0.82rem; color: #475569; margin: 0; padding-left: 1.2rem; line-height: 1.5;">
-        <li><strong>官方资料 (Verified)</strong>：对应国家/行业标准代号与版本年份（如 DIN 18251-1:2002）</li>
-        <li><strong>工程假设 (Hypo)</strong>：传动效率取值（60%~75%）与电池在极限低温（-20℃）工况衰减率</li>
-        <li><strong>待核实测 (Unacquired)</strong>：非欧标特殊异形锁芯公差、极端安装门缝必须执行样件自测</li>
+        <li><strong>官方资料</strong>：对应国家/行业标准代号与版本年份（如 DIN 18251-1:2002）</li>
+        <li><strong>工程假设</strong>：传动效率取值（60%~75%）与电池在极限低温（-20℃）工况衰减率</li>
+        <li><strong>未获取</strong>：非欧标特殊异形锁芯公差、极端安装门缝必须执行样件自测</li>
       </ul>
     </div>
     <div style="background: #ffffff; border: 1px solid #e2e8f0; border-radius: 6px; padding: 0.85rem 1rem;">

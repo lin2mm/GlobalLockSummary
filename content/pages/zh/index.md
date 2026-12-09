@@ -156,19 +156,19 @@ description: 面向智能门锁硬件工程师、产品决策者与专业安装�
       <a href="/zh/site-map.html" style="font-size: 0.82rem; font-weight: 700; color: #1d4ed8; text-decoration: none;">查看全站地图 →</a>
     </div>
     <div style="display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center;">
-      <a href="/zh/competitors.html" style="padding: 4px 8px; background: #ffffff; border: 1px solid #cbd5e1; border-radius: 4px; font-size: 0.8rem; font-weight: 600; color: #0f172a; text-decoration: none;">0 看后装锁</a>
+      <a href="/zh/competitors.html" target="_self" style="padding: 4px 8px; background: #ffffff; border: 1px solid #cbd5e1; border-radius: 4px; font-size: 0.8rem; font-weight: 600; color: #0f172a; text-decoration: none;">0 看后装锁</a>
       <span style="color: #94a3b8; font-size: 0.8rem;">→</span>
-      <a href="/zh/design-guide.html" style="padding: 4px 8px; background: #ffffff; border: 1px solid #cbd5e1; border-radius: 4px; font-size: 0.8rem; font-weight: 600; color: #0f172a; text-decoration: none;">1 认锁</a>
+      <a href="/zh/identify.html" target="_self" style="padding: 4px 8px; background: #ffffff; border: 1px solid #cbd5e1; border-radius: 4px; font-size: 0.8rem; font-weight: 600; color: #0f172a; text-decoration: none;">1 认锁</a>
       <span style="color: #94a3b8; font-size: 0.8rem;">→</span>
-      <a href="/zh/dimension-reference.html" style="padding: 4px 8px; background: #ffffff; border: 1px solid #cbd5e1; border-radius: 4px; font-size: 0.8rem; font-weight: 600; color: #0f172a; text-decoration: none;">2 查尺寸</a>
+      <a href="/zh/dimension-reference.html" target="_self" style="padding: 4px 8px; background: #ffffff; border: 1px solid #cbd5e1; border-radius: 4px; font-size: 0.8rem; font-weight: 600; color: #0f172a; text-decoration: none;">2 查尺寸</a>
       <span style="color: #94a3b8; font-size: 0.8rem;">→</span>
-      <a href="/zh/torque-current-estimate.html" style="padding: 4px 8px; background: #ffffff; border: 1px solid #cbd5e1; border-radius: 4px; font-size: 0.8rem; font-weight: 600; color: #0f172a; text-decoration: none;">3 算扭矩与电流</a>
+      <a href="/zh/torque-current-estimate.html" target="_self" style="padding: 4px 8px; background: #ffffff; border: 1px solid #cbd5e1; border-radius: 4px; font-size: 0.8rem; font-weight: 600; color: #0f172a; text-decoration: none;">3 算扭矩与电流</a>
       <span style="color: #94a3b8; font-size: 0.8rem;">→</span>
-      <a href="/zh/state-sensing.html" style="padding: 4px 8px; background: #ffffff; border: 1px solid #cbd5e1; border-radius: 4px; font-size: 0.8rem; font-weight: 600; color: #0f172a; text-decoration: none;">4 配传感与门框</a>
+      <a href="/zh/state-sensing.html" target="_self" style="padding: 4px 8px; background: #ffffff; border: 1px solid #cbd5e1; border-radius: 4px; font-size: 0.8rem; font-weight: 600; color: #0f172a; text-decoration: none;">4 配传感与门框</a>
       <span style="color: #94a3b8; font-size: 0.8rem;">→</span>
-      <a href="/zh/drive-protection.html" style="padding: 4px 8px; background: #ffffff; border: 1px solid #cbd5e1; border-radius: 4px; font-size: 0.8rem; font-weight: 600; color: #0f172a; text-decoration: none;">5 保安全与合规</a>
+      <a href="/zh/drive-protection.html" target="_self" style="padding: 4px 8px; background: #ffffff; border: 1px solid #cbd5e1; border-radius: 4px; font-size: 0.8rem; font-weight: 600; color: #0f172a; text-decoration: none;">5 保安全与合规</a>
       <span style="color: #94a3b8; font-size: 0.8rem;">→</span>
-      <a href="/zh/open-items.html" style="padding: 4px 8px; background: #ffffff; border: 1px solid #cbd5e1; border-radius: 4px; font-size: 0.8rem; font-weight: 600; color: #0f172a; text-decoration: none;">6 做验证与测试</a>
+      <a href="/zh/open-items.html" target="_self" style="padding: 4px 8px; background: #ffffff; border: 1px solid #cbd5e1; border-radius: 4px; font-size: 0.8rem; font-weight: 600; color: #0f172a; text-decoration: none;">6 做验证与测试</a>
     </div>
   </div>
 </section>

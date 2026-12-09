@@ -24,9 +24,9 @@ description: 如何正确测量门锁——背距、中心距、锁芯两段长�
     <div style="background: #ffffff; border: 1px solid #e2e8f0; border-radius: 6px; padding: 0.85rem 1rem;">
       <div style="font-size: 0.85rem; font-weight: 700; color: #0B1D47; margin-bottom: 0.35rem;">⚖️ 数据置信度与下一步衔接</div>
       <ul style="font-size: 0.82rem; color: #475569; margin: 0; padding-left: 1.2rem; line-height: 1.5;">
-        <li><strong>数据支持</strong>：本页公差带严格对照 DIN 18251 与 ANSI/BHMA 现行标准；</li>
-        <li><strong>已获数据</strong>：标准背距（55/60/64/70mm）、标准中心距（72/85/92mm）；</li>
-        <li><strong>未获数据</strong>：部分冷门多点锁上下副锁偏心量，需遵循本文现场取样。</li>
+        <li><strong>官方资料</strong>：本页公差带对照 DIN 18251 与 ANSI/BHMA 现行标准规范；</li>
+        <li><strong>二手参考与工程假设</strong>：部分实测建议值与估算模型均有标注；</li>
+        <li><strong>未获取</strong>：部分冷门多点锁副锁偏心量与非标门缝，需遵循本文现场测量。</li>
       </ul>
     </div>
   </div>
