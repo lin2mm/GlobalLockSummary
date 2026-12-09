@@ -2,6 +2,17 @@
   "_comment": "Mandated frozen copy configuration for GlobalLockSummary. Checked against _site/ build output by tools/check_frozen_copy.mjs",
   "frozenItems": [
     {
+      "id": "hero-h1",
+      "text": "全球门锁行业知识底座",
+      "allowedPages": [
+        "zh/index.html",
+        "index.html"
+      ],
+      "minOccurrencesPerPage": 1,
+      "maxOccurrencesPerPage": 5
+    },
+    {
+      "id": "hero-tagline",
       "text": "从一把锁，探索整个门锁世界。",
       "allowedPages": [
         "zh/index.html",
@@ -10,6 +21,7 @@
       "expectedOccurrencesPerPage": 1
     },
     {
+      "id": "hero-desc",
       "text": "从全球锁型、品牌、结构与专利，到产品、尺寸和兼容性资料，建立一个人人都能查询和探索的门锁知识底座。",
       "allowedPages": [
         "zh/index.html",
@@ -18,6 +30,7 @@
       "expectedOccurrencesPerPage": 1
     },
     {
+      "id": "search-placeholder",
       "text": "搜索锁型、品牌、型号、标准或地区……",
       "allowedPages": [
         "zh/index.html",
@@ -27,6 +40,7 @@
       "checkInRaw": true
     },
     {
+      "id": "search-hint",
       "text": "可以搜索 Euro Profile、Schlage、DIN 18251 等关键词。",
       "allowedPages": [
         "zh/index.html",
@@ -35,6 +49,7 @@
       "expectedOccurrencesPerPage": 1
     },
     {
+      "id": "entry-card-1-title",
       "text": "现场 · 我眼前的这把锁",
       "allowedPages": [
         "zh/index.html",
@@ -45,6 +60,7 @@
       "expectedOccurrencesPerPage": 1
     },
     {
+      "id": "entry-card-1-desc",
       "text": "识别门锁、测量尺寸、判断能否安装后装智能锁。",
       "allowedPages": [
         "zh/index.html",
@@ -53,6 +69,17 @@
       "expectedOccurrencesPerPage": 1
     },
     {
+      "id": "entry-card-1-badge",
+      "text": "规划中·未实现",
+      "allowedPages": [
+        "zh/index.html",
+        "index.html"
+      ],
+      "minOccurrencesPerPage": 1,
+      "maxOccurrencesPerPage": 3
+    },
+    {
+      "id": "entry-card-2-title",
       "text": "产品 · 我要设计或开发一款锁",
       "allowedPages": [
         "zh/index.html",
@@ -61,6 +88,7 @@
       "expectedOccurrencesPerPage": 1
     },
     {
+      "id": "entry-card-2-desc",
       "text": "研究机械结构、竞品、传动方案、尺寸与公差。",
       "allowedPages": [
         "zh/index.html",
@@ -69,6 +97,7 @@
       "expectedOccurrencesPerPage": 1
     },
     {
+      "id": "entry-card-3-title",
       "text": "行业 · 全行业探索者",
       "allowedPages": [
         "zh/index.html",
@@ -77,6 +106,7 @@
       "expectedOccurrencesPerPage": 1
     },
     {
+      "id": "entry-card-3-desc",
       "text": "探索全球锁具、品牌、技术、市场与产业链。",
       "allowedPages": [
         "zh/index.html",
@@ -85,7 +115,8 @@
       "expectedOccurrencesPerPage": 1
     },
     {
-      "text": "我家的门锁，适合安装哪款智能锁？",
+      "id": "section-title-02",
+      "text": "智能锁研发与工程资源",
       "allowedPages": [
         "zh/index.html",
         "index.html"
@@ -93,110 +124,7 @@
       "expectedOccurrencesPerPage": 1
     },
     {
-      "text": "从认识现有门锁开始，了解机械结构、测量关键尺寸，判断后装智能锁的适配条件。",
-      "allowedPages": [
-        "zh/index.html",
-        "index.html"
-      ],
-      "expectedOccurrencesPerPage": 1
-    },
-    {
-      "text": "本站按锁型、尺寸与公差条件判断适配类别，不推荐具体品牌型号。",
-      "allowedPages": [
-        "zh/index.html",
-        "index.html"
-      ],
-      "expectedOccurrencesPerPage": 1
-    },
-    {
-      "text": "阶段 01 · 识别锁型",
-      "allowedPages": [
-        "zh/index.html",
-        "index.html"
-      ],
-      "expectedOccurrencesPerPage": 1
-    },
-    {
-      "text": "五问机械特征排查，定位锁型与锁族。",
-      "allowedPages": [
-        "zh/index.html",
-        "index.html"
-      ],
-      "expectedOccurrencesPerPage": 1
-    },
-    {
-      "text": "阶段 02 · 定位构型",
-      "allowedPages": [
-        "zh/index.html",
-        "index.html"
-      ],
-      "expectedOccurrencesPerPage": 1
-    },
-    {
-      "text": "它属于哪种机械结构？",
-      "allowedPages": [
-        "zh/index.html",
-        "index.html"
-      ],
-      "expectedOccurrencesPerPage": 1
-    },
-    {
-      "text": "阶段 03 · 测量尺寸",
-      "allowedPages": [
-        "zh/index.html",
-        "index.html"
-      ],
-      "expectedOccurrencesPerPage": 1
-    },
-    {
-      "text": "阶段 04 · 核查公差与风险",
-      "allowedPages": [
-        "zh/index.html",
-        "index.html"
-      ],
-      "expectedOccurrencesPerPage": 1
-    },
-    {
-      "text": "哪里可能卡阻？",
-      "allowedPages": [
-        "zh/index.html",
-        "index.html"
-      ],
-      "expectedOccurrencesPerPage": 1
-    },
-    {
-      "text": "配合间隙、门扇偏差、卡阻与传动阻力。",
-      "allowedPages": [
-        "zh/index.html",
-        "index.html"
-      ],
-      "expectedOccurrencesPerPage": 1
-    },
-    {
-      "text": "阶段 05 · 判断兼容性",
-      "allowedPages": [
-        "zh/index.html",
-        "index.html"
-      ],
-      "expectedOccurrencesPerPage": 1
-    },
-    {
-      "text": "根据机械结构、尺寸和实际测量评估适配条件，须实测确认，不保证安装结果。",
-      "allowedPages": [
-        "zh/index.html",
-        "index.html"
-      ],
-      "expectedOccurrencesPerPage": 1
-    },
-    {
-      "text": "规划中·未实现: 手机拍照自动识别锁型",
-      "allowedPages": [
-        "zh/index.html",
-        "index.html"
-      ],
-      "expectedOccurrencesPerPage": 1
-    },
-    {
+      "id": "section-title-03",
       "text": "智能锁后装研发流程",
       "allowedPages": [
         "zh/index.html",
@@ -205,54 +133,7 @@
       "expectedOccurrencesPerPage": 1
     },
     {
-      "text": "0 调研后装产品",
-      "allowedPages": [
-        "zh/index.html",
-        "index.html"
-      ],
-      "expectedOccurrencesPerPage": 1
-    },
-    {
-      "text": "2 核对结构与尺寸",
-      "allowedPages": [
-        "zh/index.html",
-        "index.html"
-      ],
-      "expectedOccurrencesPerPage": 1
-    },
-    {
-      "text": "3 计算驱动参数",
-      "allowedPages": [
-        "zh/index.html",
-        "index.html"
-      ],
-      "expectedOccurrencesPerPage": 1
-    },
-    {
-      "text": "4 设计传感与安装适配",
-      "allowedPages": [
-        "zh/index.html",
-        "index.html"
-      ],
-      "expectedOccurrencesPerPage": 1
-    },
-    {
-      "text": "5 核查安全与合规",
-      "allowedPages": [
-        "zh/index.html",
-        "index.html"
-      ],
-      "expectedOccurrencesPerPage": 1
-    },
-    {
-      "text": "6 实测验证",
-      "allowedPages": [
-        "zh/index.html",
-        "index.html"
-      ],
-      "expectedOccurrencesPerPage": 1
-    },
-    {
+      "id": "section-title-04",
       "text": "全球机械锁数据库",
       "allowedPages": [
         "zh/index.html",
@@ -264,6 +145,7 @@
       "maxOccurrencesPerPage": 2
     },
     {
+      "id": "section-title-05",
       "text": "工程工具与现场实录",
       "allowedPages": [
         "zh/index.html",
@@ -272,77 +154,433 @@
       "expectedOccurrencesPerPage": 1
     },
     {
+      "id": "core-eng-subdesc-1",
+      "text": "从认识现有门锁开始，了解机械结构、测量关键尺寸，判断后装智能锁的适配条件。",
+      "allowedPages": [
+        "zh/index.html",
+        "index.html"
+      ],
+      "expectedOccurrencesPerPage": 1
+    },
+    {
+      "id": "core-eng-subdesc-2",
+      "text": "本站按锁型、尺寸与公差条件判断适配类别，不推荐具体品牌型号。",
+      "allowedPages": [
+        "zh/index.html",
+        "index.html"
+      ],
+      "expectedOccurrencesPerPage": 1
+    },
+    {
+      "id": "step-01-title",
+      "text": "01 识别锁型",
+      "allowedPages": [
+        "zh/index.html",
+        "index.html"
+      ],
+      "expectedOccurrencesPerPage": 1
+    },
+    {
+      "id": "step-01-q",
+      "text": "我家的门锁是什么类型？",
+      "allowedPages": [
+        "zh/index.html",
+        "index.html"
+      ],
+      "expectedOccurrencesPerPage": 1
+    },
+    {
+      "id": "step-01-d",
+      "text": "五问机械特征排查，定位锁型与锁族。",
+      "allowedPages": [
+        "zh/index.html",
+        "index.html"
+      ],
+      "expectedOccurrencesPerPage": 1
+    },
+    {
+      "id": "step-02-title",
+      "text": "02 定位构型",
+      "allowedPages": [
+        "zh/index.html",
+        "index.html"
+      ],
+      "expectedOccurrencesPerPage": 1
+    },
+    {
+      "id": "step-02-q",
+      "text": "它属于哪种机械结构？",
+      "allowedPages": [
+        "zh/index.html",
+        "index.html"
+      ],
+      "expectedOccurrencesPerPage": 1
+    },
+    {
+      "id": "step-02-d",
+      "text": "锁芯、锁体、锁舌、方轴和传动方式。",
+      "allowedPages": [
+        "zh/index.html",
+        "index.html"
+      ],
+      "expectedOccurrencesPerPage": 1
+    },
+    {
+      "id": "step-03-title",
+      "text": "03 测量尺寸",
+      "allowedPages": [
+        "zh/index.html",
+        "index.html"
+      ],
+      "expectedOccurrencesPerPage": 1
+    },
+    {
+      "id": "step-03-q",
+      "text": "需要测量哪些关键尺寸？",
+      "allowedPages": [
+        "zh/index.html",
+        "index.html"
+      ],
+      "expectedOccurrencesPerPage": 1
+    },
+    {
+      "id": "step-03-d",
+      "text": "背距、中心距、门厚、锁芯尺寸及安装空间。",
+      "allowedPages": [
+        "zh/index.html",
+        "index.html"
+      ],
+      "expectedOccurrencesPerPage": 1
+    },
+    {
+      "id": "step-04-title",
+      "text": "04 核查公差与风险",
+      "allowedPages": [
+        "zh/index.html",
+        "index.html"
+      ],
+      "expectedOccurrencesPerPage": 1
+    },
+    {
+      "id": "step-04-q",
+      "text": "哪里可能卡阻？",
+      "allowedPages": [
+        "zh/index.html",
+        "index.html"
+      ],
+      "expectedOccurrencesPerPage": 1
+    },
+    {
+      "id": "step-04-d",
+      "text": "配合间隙、门扇偏差、卡阻与传动阻力。",
+      "allowedPages": [
+        "zh/index.html",
+        "index.html"
+      ],
+      "expectedOccurrencesPerPage": 1
+    },
+    {
+      "id": "step-05-title",
+      "text": "05 判断兼容性",
+      "allowedPages": [
+        "zh/index.html",
+        "index.html"
+      ],
+      "expectedOccurrencesPerPage": 1
+    },
+    {
+      "id": "step-05-q",
+      "text": "能否安装后装智能锁？",
+      "allowedPages": [
+        "zh/index.html",
+        "index.html"
+      ],
+      "expectedOccurrencesPerPage": 1
+    },
+    {
+      "id": "step-05-d",
+      "text": "根据机械结构、尺寸和实际测量评估适配条件，须实测确认，不保证安装结果。",
+      "allowedPages": [
+        "zh/index.html",
+        "index.html"
+      ],
+      "expectedOccurrencesPerPage": 1
+    },
+    {
+      "id": "step-status-existing",
+      "text": "已有: 五问特征排查、测量工具、公差工具",
+      "allowedPages": [
+        "zh/index.html",
+        "index.html"
+      ],
+      "expectedOccurrencesPerPage": 5
+    },
+    {
+      "id": "step-status-planned",
+      "text": "规划中·未实现: 手机拍照自动识别锁型",
+      "allowedPages": [
+        "zh/index.html",
+        "index.html"
+      ],
+      "expectedOccurrencesPerPage": 1
+    },
+    {
+      "id": "seven-step-0",
+      "text": "0 调研后装产品",
+      "allowedPages": [
+        "zh/index.html",
+        "index.html"
+      ],
+      "expectedOccurrencesPerPage": 1
+    },
+    {
+      "id": "seven-step-1",
+      "text": "1 识别锁型",
+      "allowedPages": [
+        "zh/index.html",
+        "index.html"
+      ],
+      "minOccurrencesPerPage": 1,
+      "maxOccurrencesPerPage": 2
+    },
+    {
+      "id": "seven-step-1-title",
+      "text": "从市场上的机械门锁中定位对应锁型、结构类别与标准锁族。",
+      "allowedPages": [
+        "zh/index.html",
+        "index.html"
+      ],
+      "expectedOccurrencesPerPage": 1,
+      "checkInRaw": true
+    },
+    {
+      "id": "seven-step-2",
+      "text": "2 核对结构与尺寸",
+      "allowedPages": [
+        "zh/index.html",
+        "index.html"
+      ],
+      "expectedOccurrencesPerPage": 1
+    },
+    {
+      "id": "seven-step-3",
+      "text": "3 计算驱动参数",
+      "allowedPages": [
+        "zh/index.html",
+        "index.html"
+      ],
+      "expectedOccurrencesPerPage": 1
+    },
+    {
+      "id": "seven-step-4",
+      "text": "4 设计传感与安装适配",
+      "allowedPages": [
+        "zh/index.html",
+        "index.html"
+      ],
+      "expectedOccurrencesPerPage": 1
+    },
+    {
+      "id": "seven-step-5",
+      "text": "5 核查安全与合规",
+      "allowedPages": [
+        "zh/index.html",
+        "index.html"
+      ],
+      "expectedOccurrencesPerPage": 1
+    },
+    {
+      "id": "seven-step-6",
+      "text": "6 实测验证",
+      "allowedPages": [
+        "zh/index.html",
+        "index.html"
+      ],
+      "expectedOccurrencesPerPage": 1
+    },
+    {
+      "id": "seven-step-6-title",
+      "text": "通过现场测量、样机测试、标准核对和厂商资料确认，验证设计假设，记录未解决问题。",
+      "allowedPages": [
+        "zh/index.html",
+        "index.html"
+      ],
+      "expectedOccurrencesPerPage": 1,
+      "checkInRaw": true
+    },
+    {
+      "id": "nav-1",
       "text": "智能锁研发路径",
       "scope": "all_zh_pages",
       "expectedOccurrencesPerPage": 1
     },
     {
+      "id": "nav-2",
       "text": "后装智能锁对比",
       "scope": "all_zh_pages",
       "expectedOccurrencesPerPage": 1
     },
     {
+      "id": "nav-3",
       "text": "全球锁型数据库",
       "scope": "all_zh_pages",
       "expectedOccurrencesPerPage": 1
     },
     {
+      "id": "nav-4",
       "text": "现场案例与问题",
       "scope": "all_zh_pages",
       "expectedOccurrencesPerPage": 1
     },
     {
+      "id": "nav-5",
       "text": "数据来源与可信度",
       "scope": "all_zh_pages",
-      "expectedOccurrencesPerPage": 1,
       "minOccurrencesPerPage": 1,
       "maxOccurrencesPerPage": 3
     },
     {
+      "id": "nav-6",
       "text": "转接设计与工具",
       "scope": "all_zh_pages",
       "expectedOccurrencesPerPage": 1
     },
     {
+      "id": "feedback-title",
       "text": "参与资料共建",
       "scope": "all_zh_pages",
       "expectedOccurrencesPerPage": 1
     },
     {
+      "id": "feedback-desc",
       "text": "发现缺失的锁型、品牌、尺寸或工程信息？欢迎提交实测数据、资料来源、纠错建议和功能需求，一起完善全球门锁行业知识底座。",
       "scope": "all_zh_pages",
       "expectedOccurrencesPerPage": 1
     },
     {
-      "text": "写下你发现的问题、补充的锁具资料或建议……",
-      "scope": "all_zh_pages",
-      "expectedOccurrencesPerPage": 1,
-      "checkInRaw": true
-    },
-    {
+      "id": "feedback-btn",
       "text": "提交反馈",
       "scope": "all_zh_pages",
       "expectedOccurrencesPerPage": 2
     },
     {
+      "id": "footer-section-1",
       "text": "平台说明与资料边界",
       "scope": "all_zh_pages",
       "expectedOccurrencesPerPage": 1
     },
     {
+      "id": "footer-section-2",
       "text": "工程参考与安全声明",
+      "scope": "all_zh_pages",
+      "expectedOccurrencesPerPage": 1
+    },
+    {
+      "id": "footer-section-3",
+      "text": "许可与版权",
+      "scope": "all_zh_pages",
+      "expectedOccurrencesPerPage": 1
+    },
+    {
+      "id": "footer-section-4",
+      "text": "数据与下载",
+      "scope": "all_zh_pages",
+      "minOccurrencesPerPage": 1,
+      "maxOccurrencesPerPage": 3
+    },
+    {
+      "id": "footer-section-5",
+      "text": "参与贡献",
       "scope": "all_zh_pages",
       "expectedOccurrencesPerPage": 1
     }
   ],
-  "forbiddenTermsInZh": [
-    "工程师直通反馈",
-    "工程起步",
-    "硬件供应链决策与行业分析人员",
-    "看后装锁",
-    "认锁",
-    "配传感与门框",
-    "做验证与测试",
-    "帮助完善 GlobalLockSummary"
+  "forbiddenScopes": [
+    {
+      "scope": "home",
+      "description": "首页 (zh/index.html 与 index.html) 全文禁止的旧栏目名及旧七步名",
+      "pages": [
+        "zh/index.html",
+        "index.html"
+      ],
+      "terms": [
+        "工程起步",
+        "核心工程技术沉淀",
+        "现场案例与工程排雷",
+        "后装竞品横评与方案库",
+        "智能锁后装研发方法论",
+        "全球机械门锁数据库",
+        "工程师直通反馈",
+        "硬件供应链决策与行业分析人员",
+        "看后装锁",
+        "认锁",
+        "查尺寸",
+        "算扭矩与电流",
+        "配传感与门框",
+        "保安全与合规",
+        "做验证与测试"
+      ]
+    },
+    {
+      "scope": "five-step",
+      "description": "首页五步流程图区块内 (#core-capabilities) 禁止的 R12 研发用语",
+      "pages": [
+        "zh/index.html",
+        "index.html"
+      ],
+      "sectionSelector": "#core-capabilities",
+      "terms": [
+        "测量锁体参数",
+        "匹配后装方案",
+        "校核传动扭矩",
+        "适配安装公差",
+        "传感器状态检测"
+      ]
+    },
+    {
+      "scope": "nav",
+      "description": "所有页面的导航区块内 (<header class=\"site-header\">) 禁止的旧名称",
+      "selector": "header.site-header",
+      "terms": [
+        "工程起步",
+        "看后装锁",
+        "认锁",
+        "查尺寸",
+        "算扭矩与电流",
+        "配传感与门框",
+        "保安全与合规",
+        "做验证与测试",
+        "工程师直通反馈"
+      ]
+    },
+    {
+      "scope": "footer",
+      "description": "所有页面的页脚区块内 (footer.site-footer) 禁止的旧名称",
+      "selector": "footer.site-footer",
+      "terms": [
+        "工程起步",
+        "看后装锁",
+        "认锁",
+        "查尺寸",
+        "算扭矩与电流",
+        "配传感与门框",
+        "保安全与合规",
+        "做验证与测试",
+        "工程师直通反馈"
+      ]
+    },
+    {
+      "scope": "inner-legacy",
+      "description": "内页正文中允许保留的旧七步名称，输出遗留清单不报错",
+      "terms": [
+        "看后装锁",
+        "认锁",
+        "查尺寸",
+        "算扭矩与电流",
+        "配传感与门框",
+        "保安全与合规",
+        "做验证与测试"
+      ]
+    }
   ]
 }

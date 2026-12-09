@@ -253,7 +253,7 @@ ${product ? `      <div>
       </p>
       <p style="margin: 0 0 0.5rem; font-size: 0.8rem; color: var(--color-text-muted, #64748b); line-height: 1.6;">
         ${lang === "zh"
-          ? '<strong>许可与版权：</strong>本站文字与自有数据遵循 CC BY 4.0 许可开放。第三方实物照片与图纸保留原权利人版权或遵循对应来源协议，详见图源与版权页标注，不自动适用本站 CC BY 4.0。品牌名与标准编号归各自权利人所有。'
+          ? '<strong>许可与版权：</strong>本站文字与自有数据遵循 CC BY 4.0 许可开放。第三方实物照片与图纸保留原权利人版权或遵循对应来源协议，详见图源与版权页标注，不自动适用本站许可。品牌名与标准编号归各自权利人所有。'
           : '<strong>License &amp; Copyright:</strong> Text and proprietary datasets are licensed under CC BY 4.0. Third-party hardware photos and engineering drawings remain copyrighted by their respective owners and do not automatically inherit CC BY 4.0. Brand names and standard designations belong to their respective holders.'}
       </p>
       <p style="margin: 0; font-size: 0.8rem;">
