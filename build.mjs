@@ -285,11 +285,13 @@ function rewriteNav(nav, lang = 'en') {
     let subItems = null;
 
     if (item.href.includes('design-pipeline') || item.href.includes('site-map')) {
-      label = isZh ? `${rawLabel} (${lpCount}步)` : `${rawLabel} (${lpCount} Steps)`;
+      label = isZh ? '智能锁研发路径' : `${rawLabel} (${lpCount} Steps)`;
       item.href = `/${lang}/#design-pipeline`;
+    } else if (item.href.includes('competitors')) {
+      label = isZh ? '后装智能锁对比' : rawLabel;
     } else if (item.href.includes('index.html') && !item.href.includes('retrofit-index') && !item.href.includes('indigenous') && !item.href.includes('data-hub')) {
       // 锁型总览 (全动态读取，指向独立图库页 /<lang>/locks/index.html)
-      label = `${rawLabel} (${totalLocks})`;
+      label = isZh ? '全球锁型数据库' : `${rawLabel} (${totalLocks})`;
       item.href = `/${lang}/locks/index.html`;
       subItems = [
         { label: isZh ? `🇺🇸 北美标准板块 (${naCount}款)` : `🇺🇸 North America (${naCount})`, href: isZh ? '/zh/categories/na.html' : '/en/categories/na.html' },
@@ -311,8 +313,8 @@ function rewriteNav(nav, lang = 'en') {
         { label: isZh ? `🇸🇬 组屋双门案例 (${Math.round(casesCount * 0.22)}篇)` : `🇸🇬 HDB Gate Cases (${Math.round(casesCount * 0.22)})`, href: isZh ? '/zh/install-gallery.html#sea' : '/en/install-gallery.html#sea' }
       ];
     } else if (item.href.includes('adapters.html')) {
-      // 转接工具 (全动态 12)
-      label = `${rawLabel} (${adaptersCount})`;
+      // 转接设计与工具
+      label = isZh ? '转接设计与工具' : `${rawLabel} (${adaptersCount})`;
       let adpList = [];
       try {
         const adpItems = JSON.parse(readFileSync(join(CONTENT, 'catalog', 'adapters-bom.json'), 'utf8'));
@@ -325,8 +327,8 @@ function rewriteNav(nav, lang = 'en') {
         { label: isZh ? 'ADP-01 变径衬套轴套 (7转8mm)' : 'ADP-01 Spindle Sleeve', href: isZh ? '/zh/adapters.html#adp-01' : '/en/adapters.html#adp-01' }
       ];
     } else if (item.href.includes('field-issues.html')) {
-      // 现场实录 (整合工程实录与避坑案例)
-      label = isZh ? `现场实录 (${casesCount})` : `Field Records (${casesCount})`;
+      // 现场案例与问题
+      label = isZh ? '现场案例与问题' : `Field Records (${casesCount})`;
       subItems = [
         { label: isZh ? 'FL-01 门框扣板剪切错位摩擦' : 'FL-01 Strike Binding', href: isZh ? '/zh/field-issues.html#fl-01' : '/en/field-issues.html#fl-01' },
         { label: isZh ? 'FL-02 欧标无离合锁死破门' : 'FL-02 Euro Lockout', href: isZh ? '/zh/field-issues.html#fl-02' : '/en/field-issues.html#fl-02' },

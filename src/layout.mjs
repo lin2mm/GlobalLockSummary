@@ -39,11 +39,22 @@ export function layout(opts) {
   } = opts;
 
   const url = `${baseUrl}/${path}`.replace(/([^:])\/{2,}/g, '$1/');
+  // Navigation with Mandated Labels (FROZEN_COPY)
+  const zhNavMapping = {
+    '/zh/site-map.html': '智能锁研发路径',
+    '/zh/competitors.html': '后装智能锁对比',
+    '/zh/index.html': '全球锁型数据库',
+    '/zh/field-issues.html': '现场案例与问题',
+    '/zh/sources-confidence.html': '数据来源与可信度',
+    '/zh/adapters.html': '转接设计与工具'
+  };
+
   const nav = (site.navigation[lang] || site.navigation.en || []).map((item) => {
     const href = item.href.split('#')[0].replace(/^\/+/, '');
     const active = href === path || (path.endsWith('/') && `${href}index.html` === path)
       ? ' aria-current="page"' : '';
-    return `<a class="nav__link" href="${esc(item.href)}"${active}>${esc(item.label)}</a>`;
+    const label = (lang === 'zh' && zhNavMapping[item.href]) ? zhNavMapping[item.href] : item.label;
+    return `<a class="nav__link" href="${esc(item.href)}"${active}>${esc(label)}</a>`;
   }).join('\n          ');
 
   const product = site.product && site.product.url
@@ -85,17 +96,18 @@ ${!isZh ? `        <span style="display: inline-block; font-size: 0.72rem; font-
           COMMUNITY &amp; FEEDBACK
         </span>` : ''}
         <h2 style="font-size: 1.15rem; font-weight: 800; color: #0B1D47; margin: 0 0 0.25rem; line-height: 1.35;">
-          ${isZh ? '帮助完善 GlobalLockSummary' : 'Help Improve GlobalLockSummary'}
+          ${isZh ? '参与资料共建' : 'Help Improve GlobalLockSummary'}
         </h2>
+        <!-- FROZEN_COPY: user-mandated text, do not change in later rounds -->
         <p style="font-size: 0.88rem; color: #334155; margin: 0 0 0.5rem; line-height: 1.5;">
           ${isZh
-            ? '发现缺少的信息？无论是门锁使用者、安装人员、产品工程师还是行业研究者，都可以直接提交锁型资料、尺寸更正、功能需求或避坑建议：'
+            ? '发现缺失的锁型、品牌、尺寸或工程信息？欢迎提交实测数据、资料来源、纠错建议和功能需求，一起完善全球门锁行业知识底座。'
             : 'Spot missing specs? Whether you are a homeowner, installer, hardware engineer, or researcher, submit missing lock data, dimension corrections, feature requests, or installation tips directly:'}
         </p>
         <p style="font-size: 0.8rem; color: #475569; margin: 0 0 0.75rem; line-height: 1.45;">
           ${isZh
-            ? '可提交缺少的锁型与品牌、实测公差与图纸、纠错或功能建议。需要了解完整协作规范？'
-            : 'Submit missing lock families, measured tolerances, CAD references, or feature requests. Need contribution details?'}
+            ? '了解完整协作规范：'
+            : 'Need contribution details?'}
           <a href="${isZh ? '/zh/contribute.html' : '/en/contribute.html'}" style="color: var(--color-brand-blue, #1d4ed8); text-decoration: underline; font-weight: 600;">
             ${isZh ? '了解如何参与 →' : 'Learn how to contribute &rarr;'}
           </a>
@@ -104,13 +116,13 @@ ${!isZh ? `        <span style="display: inline-block; font-size: 0.72rem; font-
 
       <div class="feedback__one-click-form" style="display: flex; gap: 8px; align-items: center; width: 100%; flex-wrap: wrap;">
         <span style="font-size: 0.82rem; font-weight: 700; color: #0B1D47; white-space: nowrap; display: flex; align-items: center; gap: 4px;">
-          💬 ${isZh ? '直接提交信息补充与建议' : 'Submit Feedback &amp; Data'}:
+          💬 ${isZh ? '提交反馈' : 'Submit Feedback &amp; Data'}:
         </span>
         <input type="text" data-feedback-hp style="display: none !important;" tabindex="-1" autocomplete="off" aria-hidden="true" />
-        <input type="text" data-feedback-message placeholder="${isZh ? '写下缺少的锁型、实测尺寸纠错或功能建议（站内直接提交，自动附带页面链接）...' : 'Type missing specs, dimension corrections, or requests (direct submission, page URL auto-attached)...'}"
+        <input type="text" data-feedback-message placeholder="${isZh ? '写下你发现的问题、补充的锁具资料或建议……' : 'Type missing specs, dimension corrections, or requests (direct submission, page URL auto-attached)...'}"
           style="flex: 1; min-width: 220px; padding: 7px 12px; border: 1px solid #cbd5e1; border-radius: 4px; font-size: 0.82rem; background: #fff;" />
         <button type="button" data-feedback-submit style="padding: 7px 18px; font-size: 0.82rem; background: #0B1D47; color: #fff; border: 1px solid #0B1D47; border-radius: 4px; cursor: pointer; white-space: nowrap; font-weight: 600;">
-          ${isZh ? '直接提交' : 'Submit'}
+          ${isZh ? '提交反馈' : 'Submit'}
         </button>
         <button type="button" data-feedback-copy style="display: none; padding: 7px 12px; font-size: 0.82rem; background: #fff; color: #475569; border: 1px solid #cbd5e1; border-radius: 4px; cursor: pointer; white-space: nowrap;">
           ${isZh ? '复制反馈' : 'Copy'}
@@ -205,6 +217,7 @@ ${alternates.map((a) => `  <link rel="alternate" hreflang="${esc(a.lang)}" href=
     ${feedback}
   </main>
 
+  <!-- FROZEN_COPY: user-mandated text, do not change in later rounds -->
   <footer class="site-footer">
     <div class="wrap site-footer__grid">
       <div>
@@ -212,16 +225,14 @@ ${alternates.map((a) => `  <link rel="alternate" hreflang="${esc(a.lang)}" href=
         <p class="site-footer__text">${esc(site.footer.tagline[lang] || site.footer.tagline.en)}</p>
       </div>
       <nav aria-label="${esc(site.footer.resourcesLabel[lang] || 'Resources')}">
-        <p class="site-footer__title">${esc(site.footer.resourcesLabel[lang] || 'Resources')}</p>
+        <p class="site-footer__title">${lang === 'zh' ? '数据与下载' : esc(site.footer.resourcesLabel[lang] || 'Resources')}</p>
         <ul class="site-footer__list">
           ${lang === "zh" ? `<li><a href="/zh/data.html">数据与下载 (Data Hub)</a></li>` : `<li><a href="/en/data.html">Data &amp; Downloads</a></li>`}
-
-          
         </ul>
       </nav>
       <div>
-        <p class="site-footer__title">${esc(site.footer.licenseLabel[lang] || 'License')}</p>
-        <p class="site-footer__text">${esc(site.footer.licenseText[lang] || site.footer.licenseText.en)}</p>
+        <p class="site-footer__title">${lang === 'zh' ? '参与贡献' : (site.footer.participateLabel?.[lang] || 'Contribute')}</p>
+        <p class="site-footer__text"><a href="${lang === 'zh' ? '/zh/contribute.html' : '/en/contribute.html'}" style="color: inherit; text-decoration: underline;">${lang === 'zh' ? '了解如何参与 →' : 'Learn How to Contribute &rarr;'}</a></p>
       </div>
 ${product ? `      <div>
         <p class="site-footer__title">${esc(product.label)}</p>
@@ -232,8 +243,13 @@ ${product ? `      <div>
     <div class="wrap site-footer__meta">
       <p style="margin: 0 0 0.65rem; font-size: 0.8rem; color: var(--color-text-muted, #64748b); line-height: 1.6;">
         ${lang === "zh"
-          ? '<strong>平台定位：</strong>全球机械门锁结构与后装工程资料平台。<strong>核心叙事：</strong>现场真实门锁 → 机械结构与尺寸数据库 → 智能锁兼容性与研发方案。<strong>资料边界：</strong>参数按来源状态标注，包括官方资料（<span class="status-dot status-dot--verified" aria-hidden="true"></span>绿色）、二手参考（<span class="status-dot status-dot--secondary" aria-hidden="true"></span>黄色）、工程假设（<span class="status-dot status-dot--hypothesis" aria-hidden="true"></span>蓝色）及未获取信息（<span class="status-dot status-dot--unacquired" aria-hidden="true"></span>灰色空心），具体以对应页面说明为准。<strong>研发参考声明：</strong>本站为研发参考资料，未标注来源数值代表工程假设或待核；在制造、安装或依赖任何锁具前须对照原始标准并实测确认。防火门与疏散通道门必须保留经认证且可机械开启的逃生通道。'
-          : '<strong>Platform Scope:</strong> Open engineering reference for global mechanical door locks and smart retrofit design. <strong>Core Workflow:</strong> Field physical locks &rarr; Mechanical dimension database &rarr; Retrofit compatibility analysis. <strong>Data Classification:</strong> Content is classified by source state into verified standards (<span class="status-dot status-dot--verified" aria-hidden="true"></span>green), secondary references (<span class="status-dot status-dot--secondary" aria-hidden="true"></span>yellow), engineering hypotheses (<span class="status-dot status-dot--hypothesis" aria-hidden="true"></span>blue), and unacquired data (<span class="status-dot status-dot--unacquired" aria-hidden="true"></span>gray hollow circle); specific scope is detailed on respective pages. <strong>Engineering Reference Notice:</strong> Uncited values indicate hypotheses or pending verification. Verify against original standards and physical measurements before manufacturing, installing, or relying on any lock. Fire-rated and escape-route doors must keep a certified, mechanically operable egress path.'}
+          ? '<strong>平台说明与资料边界：</strong>全球机械门锁结构与后装工程资料平台。核心叙事：现场真实门锁 → 机械结构与尺寸数据库 → 智能锁兼容性与研发方案。参数按来源状态标注，包括官方资料（<span class="status-dot status-dot--verified" aria-hidden="true"></span>绿色）、二手参考（<span class="status-dot status-dot--secondary" aria-hidden="true"></span>黄色）、工程假设（<span class="status-dot status-dot--hypothesis" aria-hidden="true"></span>蓝色）及未获取信息（<span class="status-dot status-dot--unacquired" aria-hidden="true"></span>灰色空心），具体以对应页面说明为准。'
+          : '<strong>Platform Scope &amp; Boundaries:</strong> Open engineering reference for global mechanical door locks and smart retrofit design. Core Workflow: Field physical locks &rarr; Mechanical dimension database &rarr; Retrofit compatibility analysis. Content is classified by source state into verified standards (<span class="status-dot status-dot--verified" aria-hidden="true"></span>green), secondary references (<span class="status-dot status-dot--secondary" aria-hidden="true"></span>yellow), engineering hypotheses (<span class="status-dot status-dot--hypothesis" aria-hidden="true"></span>blue), and unacquired data (<span class="status-dot status-dot--unacquired" aria-hidden="true"></span>gray hollow circle); specific scope is detailed on respective pages.'}
+      </p>
+      <p style="margin: 0 0 0.65rem; font-size: 0.8rem; color: var(--color-text-muted, #64748b); line-height: 1.6;">
+        ${lang === "zh"
+          ? '<strong>工程参考与安全声明：</strong>本站为研发参考资料，未标注来源数值代表工程假设或待核；在制造、安装或依赖任何锁具前须对照原始标准并实测确认。防火门与疏散通道门必须保留经认证且可机械开启的逃生通道。'
+          : '<strong>Engineering Reference &amp; Safety Notice:</strong> Uncited values indicate hypotheses or pending verification. Verify against original standards and physical measurements before manufacturing, installing, or relying on any lock. Fire-rated and escape-route doors must keep a certified, mechanically operable egress path.'}
       </p>
       <p style="margin: 0 0 0.5rem; font-size: 0.8rem; color: var(--color-text-muted, #64748b); line-height: 1.6;">
         ${lang === "zh"
