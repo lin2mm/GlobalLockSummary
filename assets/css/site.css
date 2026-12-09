@@ -4069,8 +4069,8 @@ h3 .bilingual-title__en {
   margin: 4px 0;
 }
 
-/* Responsive Media Query <= 900px */
-@media (max-width: 900px) {
+/* Responsive Media Query <= 1000px */
+@media (max-width: 1000px) {
   .r18-tree-container {
     flex-direction: column;
     align-items: stretch;
@@ -4104,7 +4104,7 @@ h3 .bilingual-title__en {
 /* Scoped Search Input & Button in Homepage */
 .home-search-bar .search-input {
   background: #ffffff;
-  border: 1.5px solid #94a3b8;
+  border: 1.5px solid #64748b;
   color: #0f172a;
 }
 
