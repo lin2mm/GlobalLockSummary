@@ -9,12 +9,12 @@
 - **工程假设 · 待核实 (Engineering Hypothesis · Pending Verification)**：
   - **核心语义**：有工程依据的推测，但尚未经过充分测量、计算或实测验证，不应当作已确认参数或兼容性结论。
   - **红线约束**：绝不能当作已确认的五金模具参数或后装兼容性结论；必须引导工程师在开模投产前进行实测核对。
-- **与全站可信度类别的边界（仅限颜色类别，具体色值与实现待盘点确认）**：
-  1. **官方资料**：绿色，代表官方规范、标准图纸、一手厂商手册；
-  2. **二手参考**：黄色，代表公开评测、拆解视频、行业研报；
-  3. **工程假设**：灰蓝色虚线，代表有工程推测依据但未经验证；
-  4. **未获取信息**：灰色空心，代表数据完全缺失；
-  5. **操作与交互类链接 (CTAs)**：独立使用深蓝色，不使用工程假设的灰蓝色块，避免混淆操作入口与置信度状态。
+- **与全站可信度类别的边界（仅限颜色类别）**：
+  1. **官方资料**：绿色（真实类名 `.badge--verified`，`#1e7e34` 边框，`#f4faf6` 底色，`#1e7e34` 文字），代表官方规范、标准图纸、一手厂商手册；
+  2. **二手参考**：黄色（真实类名 `.badge--pending`，`#d97706` 边框，`#fffbeb` 底色，`#92400e` 文字），代表公开评测、拆解视频、行业研报；
+  3. **工程假设**：灰蓝色虚线（真实类名 `.badge--hypo` 与 `.trust-hypothesis`），代表有工程推测依据但未经验证；
+  4. **未获取信息**：灰色空心（真实类名 `.badge--unacquired`，`#94a3b8` 边框，`#f8fafc` 底色，`#475569` 文字），代表数据完全缺失；
+  5. **操作与交互类链接 (CTAs)**：独立使用深蓝色（`#0B1D47` / `#1e40af`），不使用工程假设的灰蓝色块，避免混淆操作入口与置信度状态。
 - **不可仅凭颜色区分**：虚线边框与状态文字必须同时出现，禁止单纯靠颜色传递可信度状态。
 
 ---
@@ -28,26 +28,26 @@
 
 ## 3. CSS 组件类名、属性与对比度核算
 
-全站通过统一前缀 `.trust-hypothesis` 提供样式定义，具体规则声明于 `assets/css/site.css`（行号约 4210–4250）：
+全站通过统一前缀 `.trust-hypothesis` 提供样式定义，具体规则声明于 `assets/css/site.css`：
 
 ### 3.1 真实 CSS 规则声明依据
-- `.trust-hypothesis`（`assets/css/site.css:4210`）：
+- `.trust-hypothesis`（`assets/css/site.css`）：
   - `background: #f0f4f8;`
   - `border: 1.5px dashed #64748b;`
   - `border-radius: 6px;`
   - `padding: 1rem 1.25rem;`
   - `box-sizing: border-box;`
-- `.trust-hypothesis__status`（`assets/css/site.css:4225`）：
+- `.trust-hypothesis__status`（`assets/css/site.css`）：
   - `color: #1e3a8a;`
   - `background: #e2e8f0;`
   - `border: 1px solid #64748b;`
-  - `font-size: 0.75rem;`（*说明：当前 CSS 声明为 0.75rem；在根字号 16px 时相当于 12px，实际像素值待核实；是否上调至 14px 待人工预览后确认*）
+  - `font-size: 0.75rem;`
   - `font-weight: 700;`
-- `.trust-hypothesis__title`（`assets/css/site.css:4237`）：
+- `.trust-hypothesis__title`（`assets/css/site.css`）：
   - `color: #0f2347;`
   - `font-size: 1rem;`
   - `font-weight: 700;`
-- `.trust-hypothesis__desc`（`assets/css/site.css:4245`）：
+- `.trust-hypothesis__desc`（`assets/css/site.css`）：
   - `color: #334155;`
   - `font-size: 0.88rem;`
 
@@ -60,7 +60,7 @@
 
 ---
 
-## 4. 全站落地现状与待盘点清单
+## 4. 全站落地现状
 
-- **中文首页现状**：经只读盘点，当前中文首页聚焦于宏观行业入口与通用研发流程，无独立局部的“工程假设”参数提示块，因此首页保持原有结构，不生造内容。
-- **后续待盘点页面清单**：全站其他内页的历史内联样式、表格占位符与置信度标签是否适配迁移至 `.trust-hypothesis`，列为**待盘点**，需在后续专项治理中逐页核查后确认，本阶段不做推测。
+- **中文首页现状**：当前中文首页聚焦于宏观行业入口与通用研发流程，无独立局部的“工程假设”参数提示块，因此首页保持原有结构，不生造内容。
+- **全站置信度徽章现状**：全站现有置信度体系使用 `.badge--verified`、`.badge--pending`、`.badge--hypo` 及 `.badge--unacquired`。`.trust-hypothesis` 作为复合卡片组件规则存在于 CSS 中，供需要完整虚线卡片与状态说明的区域调用。
