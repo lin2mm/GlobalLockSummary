@@ -2415,7 +2415,12 @@ Sitemap: ${BASE_URL}/sitemap.xml
   if (existsSync(join(ROOT, 'docs'))) {
     cpSync(join(ROOT, 'docs'), join(OUT, 'docs'), { recursive: true });
   }
-  if (existsSync(join(ROOT, 'public'))) cpSync(join(ROOT, 'public'), OUT, { recursive: true });
+  if (existsSync(join(ROOT, 'public'))) {
+    cpSync(join(ROOT, 'public'), OUT, {
+      recursive: true,
+      filter: (src) => !src.includes('s10-layout')
+    });
+  }
 
   // Copy content/data/pages to _site/data/pages for machine-readable JSON mirrors
   // Copy content/catalog/retrofit-index.json to _site/data/retrofit-index.json

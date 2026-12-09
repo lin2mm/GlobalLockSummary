@@ -211,8 +211,9 @@ description: 面向智能门锁硬件工程师、产品决策者与专业安装�
 <section class="home-section" id="contribute" aria-label="帮助完善知识库">
   <div class="home-contribute-card">
     <div class="home-contribute-header">
+      <span class="home-eng-start-badge">COMMUNITY &amp; FEEDBACK</span>
       <h2 class="home-contribute-title">帮助完善 GlobalLockSummary</h2>
-      <p class="home-contribute-subtitle">发现缺少的信息？</p>
+      <p class="home-contribute-subtitle">发现缺少的信息？向全球工程知识库提供补充</p>
     </div>
     <p class="home-contribute-intro">无论你是门锁使用者、安装人员、产品工程师还是行业研究者，都可以提交资料补充、页面修正或功能需求。</p>
     <div class="home-contribute-scope">
