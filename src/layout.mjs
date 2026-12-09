@@ -81,9 +81,9 @@ export function layout(opts) {
   const feedback = `<section class="feedback feedback--ultra-compact" id="feedback" data-feedback data-page-title="${esc(title)}" data-page-path="${esc(path)}" data-i18n='${feedbackData}' style="margin-top: 2rem; padding: 1.25rem 1.5rem; background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 8px;">
     <div style="max-width: 960px; margin: 0 auto;">
       <div style="margin-bottom: 0.75rem;">
-        <span style="display: inline-block; font-size: 0.72rem; font-weight: 700; color: #1d4ed8; background: #dbeafe; padding: 2px 6px; border-radius: 4px; text-transform: uppercase; margin-bottom: 0.35rem;">
-          ${isZh ? 'COMMUNITY &amp; FEEDBACK · 信息补充与反馈' : 'COMMUNITY &amp; FEEDBACK'}
-        </span>
+${!isZh ? `        <span style="display: inline-block; font-size: 0.72rem; font-weight: 700; color: #1d4ed8; background: #dbeafe; padding: 2px 6px; border-radius: 4px; text-transform: uppercase; margin-bottom: 0.35rem;">
+          COMMUNITY &amp; FEEDBACK
+        </span>` : ''}
         <h2 style="font-size: 1.15rem; font-weight: 800; color: #0B1D47; margin: 0 0 0.25rem; line-height: 1.35;">
           ${isZh ? '帮助完善 GlobalLockSummary' : 'Help Improve GlobalLockSummary'}
         </h2>
@@ -129,15 +129,8 @@ export function layout(opts) {
   }).join('\n          ');
 
 
-  // N5: Unified Engineering Disclaimer Banner for Key Research Pages
-  const isHomePage = !path || path === 'index.html' || path === 'zh/index.html' || path === 'en/index.html' || path === 'zh' || path === 'en' || path === 'zh/' || path === 'en/' || path === '/' || path === '';
-  const isKeyResearchPage = !isHomePage && (['competitors', 'locks', 'torque'].some(p => (path && path.toLowerCase().includes(p))) || (path && path.toLowerCase().includes('index') && !path.toLowerCase().endsWith('index.html')));
-  const unifiedDisclaimer = isKeyResearchPage ? `
-    <div class="wrap" style="margin: 10px auto 16px; padding: 10px 16px; background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #0B1D47; border-radius: 4px; font-size: 0.82rem; color: #334155; line-height: 1.5;">
-      ${lang === 'zh'
-        ? '⚖️ <strong>研发参考声明：</strong>本站为研发参考资料：未标注来源的数值为工程假设或待核，请以官方资料和自测为准；发现问题请使用页面的反馈入口。'
-        : '⚖️ <strong>Engineering Reference Disclaimer:</strong> This portal provides R&D engineering reference data. Values without cited sources represent engineering hypotheses or pending verification; refer to official documentation and bench testing. Report discrepancies via the feedback widget.'}
-    </div>` : '';
+  // N5: Top disclaimer banner removed per Task B (consolidated exclusively in footer)
+  const unifiedDisclaimer = '';
 
   const crumbs = breadcrumbs.length
     ? `<nav class="breadcrumbs" aria-label="Breadcrumb"><ol>${breadcrumbs
