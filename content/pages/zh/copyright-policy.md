@@ -55,7 +55,7 @@ GlobalLockSummary 知识库中由维护团队编写的下列内容均在 **知�
 
 ### 现场入口卡配图 (FIELD · 我眼前的这把锁)
 
-- **配图路径**：`assets/images/temp-unlicensed/entry-field-v2.webp`（及 `.jpg` 回退）
+- **配图路径**：`assets/images/entry/entry-field-v2.webp`（及 `.jpg` 回退）
 - **授权说明**：**用户指定保留，授权未核实**。该实拍参考素材来源于业务参考截图（`image-7.png`）的无损局部裁切件，**不适用本站 CC BY 4.0 授权**，亦非站内原创内容。仅作内部评审占位展示，支持权利人随时联系下架。
 - **历史依据**：恢复自基线提交 `03390bc784251a0dea123360f518cdf27ad89292`。
 

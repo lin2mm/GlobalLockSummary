@@ -78,23 +78,47 @@ export function layout(opts) {
 
   const privacyNote = `<div style="width: 100%; font-size: 0.72rem; color: #64748b; margin-top: 4px;">${isZh ? '隐私说明：反馈内容仅用于锁型兼容分析与工程纠错；数据保留期限待定；若使用第三方表单工具则由该工具处理。' : 'Privacy Note: Feedback is used solely for lock compatibility & technical corrections. Retention period to be determined. Third-party forms are processed by the respective provider.'}</div>`;
 
-  const feedback = `<section class="feedback feedback--ultra-compact" id="feedback" data-feedback data-page-title="${esc(title)}" data-page-path="${esc(path)}" data-i18n='${feedbackData}'>
-    <div class="feedback__one-click-form" style="display: flex; gap: 8px; align-items: center; width: 100%; max-width: 960px; margin: 0 auto; flex-wrap: wrap;">
-      <span style="font-size: 0.82rem; font-weight: 700; color: #0B1D47; white-space: nowrap; display: flex; align-items: center; gap: 4px;">
-        💬 ${isZh ? '工程师直通反馈' : 'Feedback'}:
-      </span>
-      <input type="text" data-feedback-hp style="display: none !important;" tabindex="-1" autocomplete="off" aria-hidden="true" />
-      <input type="text" data-feedback-message placeholder="${isZh ? '写下锁型补充、尺寸纠错或建议（站内提交，自动附带页面链接）...' : 'Type note or missing spec (in-site direct submit, page URL auto-attached)...'}"
-        style="flex: 1; min-width: 220px; padding: 7px 12px; border: 1px solid #cbd5e1; border-radius: 4px; font-size: 0.82rem; background: #fff;" />
-      <button type="button" data-feedback-submit style="padding: 7px 18px; font-size: 0.82rem; background: #0B1D47; color: #fff; border: 1px solid #0B1D47; border-radius: 4px; cursor: pointer; white-space: nowrap; font-weight: 600;">
-        ${isZh ? '直接提交' : 'Submit'}
-      </button>
-      <button type="button" data-feedback-copy style="display: none; padding: 7px 12px; font-size: 0.82rem; background: #fff; color: #475569; border: 1px solid #cbd5e1; border-radius: 4px; cursor: pointer; white-space: nowrap;">
-        ${isZh ? '复制反馈' : 'Copy'}
-      </button>
-      ${externalFormBtn}
-      <span data-feedback-status style="font-size: 0.80rem; font-weight: 500;"></span>
-      ${privacyNote}
+  const feedback = `<section class="feedback feedback--ultra-compact" id="feedback" data-feedback data-page-title="${esc(title)}" data-page-path="${esc(path)}" data-i18n='${feedbackData}' style="margin-top: 2rem; padding: 1.25rem 1.5rem; background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 8px;">
+    <div style="max-width: 960px; margin: 0 auto;">
+      <div style="margin-bottom: 0.75rem;">
+        <span style="display: inline-block; font-size: 0.72rem; font-weight: 700; color: #1d4ed8; background: #dbeafe; padding: 2px 6px; border-radius: 4px; text-transform: uppercase; margin-bottom: 0.35rem;">
+          ${isZh ? 'COMMUNITY &amp; FEEDBACK · 信息补充与反馈' : 'COMMUNITY &amp; FEEDBACK'}
+        </span>
+        <h2 style="font-size: 1.15rem; font-weight: 800; color: #0B1D47; margin: 0 0 0.25rem; line-height: 1.35;">
+          ${isZh ? '帮助完善 GlobalLockSummary' : 'Help Improve GlobalLockSummary'}
+        </h2>
+        <p style="font-size: 0.88rem; color: #334155; margin: 0 0 0.5rem; line-height: 1.5;">
+          ${isZh
+            ? '发现缺少的信息？无论是门锁使用者、安装人员、产品工程师还是行业研究者，都可以直接提交锁型资料、尺寸更正、功能需求或避坑建议：'
+            : 'Spot missing specs? Whether you are a homeowner, installer, hardware engineer, or researcher, submit missing lock data, dimension corrections, feature requests, or installation tips directly:'}
+        </p>
+        <p style="font-size: 0.8rem; color: #475569; margin: 0 0 0.75rem; line-height: 1.45;">
+          ${isZh
+            ? '可提交缺少的锁型与品牌、实测公差与图纸、纠错或功能建议。需要了解完整协作规范？'
+            : 'Submit missing lock families, measured tolerances, CAD references, or feature requests. Need contribution details?'}
+          <a href="${isZh ? '/zh/contribute.html' : '/en/contribute.html'}" style="color: var(--color-brand-blue, #1d4ed8); text-decoration: underline; font-weight: 600;">
+            ${isZh ? '了解如何参与 →' : 'Learn how to contribute &rarr;'}
+          </a>
+        </p>
+      </div>
+
+      <div class="feedback__one-click-form" style="display: flex; gap: 8px; align-items: center; width: 100%; flex-wrap: wrap;">
+        <span style="font-size: 0.82rem; font-weight: 700; color: #0B1D47; white-space: nowrap; display: flex; align-items: center; gap: 4px;">
+          💬 ${isZh ? '直接提交信息补充与建议' : 'Submit Feedback &amp; Data'}:
+        </span>
+        <input type="text" data-feedback-hp style="display: none !important;" tabindex="-1" autocomplete="off" aria-hidden="true" />
+        <input type="text" data-feedback-message placeholder="${isZh ? '写下缺少的锁型、实测尺寸纠错或功能建议（站内直接提交，自动附带页面链接）...' : 'Type missing specs, dimension corrections, or requests (direct submission, page URL auto-attached)...'}"
+          style="flex: 1; min-width: 220px; padding: 7px 12px; border: 1px solid #cbd5e1; border-radius: 4px; font-size: 0.82rem; background: #fff;" />
+        <button type="button" data-feedback-submit style="padding: 7px 18px; font-size: 0.82rem; background: #0B1D47; color: #fff; border: 1px solid #0B1D47; border-radius: 4px; cursor: pointer; white-space: nowrap; font-weight: 600;">
+          ${isZh ? '直接提交' : 'Submit'}
+        </button>
+        <button type="button" data-feedback-copy style="display: none; padding: 7px 12px; font-size: 0.82rem; background: #fff; color: #475569; border: 1px solid #cbd5e1; border-radius: 4px; cursor: pointer; white-space: nowrap;">
+          ${isZh ? '复制反馈' : 'Copy'}
+        </button>
+        ${externalFormBtn}
+        <span data-feedback-status style="font-size: 0.80rem; font-weight: 500;"></span>
+        ${privacyNote}
+      </div>
     </div>
   </section>`;
 
@@ -106,7 +130,8 @@ export function layout(opts) {
 
 
   // N5: Unified Engineering Disclaimer Banner for Key Research Pages
-  const isKeyResearchPage = ['index', 'competitors', 'locks', 'torque'].some(p => (path && path.toLowerCase().includes(p))) || (!path || path === 'zh' || path === 'en' || path === 'zh/' || path === 'en/' || path === '/' || path === '');
+  const isHomePage = !path || path === 'index.html' || path === 'zh/index.html' || path === 'en/index.html' || path === 'zh' || path === 'en' || path === 'zh/' || path === 'en/' || path === '/' || path === '';
+  const isKeyResearchPage = !isHomePage && (['competitors', 'locks', 'torque'].some(p => (path && path.toLowerCase().includes(p))) || (path && path.toLowerCase().includes('index') && !path.toLowerCase().endsWith('index.html')));
   const unifiedDisclaimer = isKeyResearchPage ? `
     <div class="wrap" style="margin: 10px auto 16px; padding: 10px 16px; background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #0B1D47; border-radius: 4px; font-size: 0.82rem; color: #334155; line-height: 1.5;">
       ${lang === 'zh'
@@ -212,12 +237,20 @@ ${product ? `      <div>
       </div>` : ''}
     </div>
     <div class="wrap site-footer__meta">
+      <p style="margin: 0 0 0.65rem; font-size: 0.8rem; color: var(--color-text-muted, #64748b); line-height: 1.6;">
+        ${lang === "zh"
+          ? '<strong>平台定位：</strong>全球机械门锁结构与后装工程资料平台。<strong>核心叙事：</strong>现场真实门锁 → 机械结构与尺寸数据库 → 智能锁兼容性与研发方案。<strong>资料边界：</strong>参数按来源状态标注，包括官方资料（<span class="status-dot status-dot--verified" aria-hidden="true"></span>绿色）、二手参考（<span class="status-dot status-dot--secondary" aria-hidden="true"></span>黄色）、工程假设（<span class="status-dot status-dot--hypothesis" aria-hidden="true"></span>蓝色）及未获取信息（<span class="status-dot status-dot--unacquired" aria-hidden="true"></span>灰色空心），具体以对应页面说明为准。<strong>研发参考声明：</strong>本站为研发参考资料，未标注来源数值代表工程假设或待核；在制造、安装或依赖任何锁具前须对照原始标准并实测确认。防火门与疏散通道门必须保留经认证且可机械开启的逃生通道。'
+          : '<strong>Platform Scope:</strong> Open engineering reference for global mechanical door locks and smart retrofit design. <strong>Core Workflow:</strong> Field physical locks &rarr; Mechanical dimension database &rarr; Retrofit compatibility analysis. <strong>Data Classification:</strong> Content is classified by source state into verified standards (<span class="status-dot status-dot--verified" aria-hidden="true"></span>green), secondary references (<span class="status-dot status-dot--secondary" aria-hidden="true"></span>yellow), engineering hypotheses (<span class="status-dot status-dot--hypothesis" aria-hidden="true"></span>blue), and unacquired data (<span class="status-dot status-dot--unacquired" aria-hidden="true"></span>gray hollow circle); specific scope is detailed on respective pages. <strong>Engineering Reference Notice:</strong> Uncited values indicate hypotheses or pending verification. Verify against original standards and physical measurements before manufacturing, installing, or relying on any lock. Fire-rated and escape-route doors must keep a certified, mechanically operable egress path.'}
+      </p>
       <p style="margin: 0 0 0.5rem; font-size: 0.8rem; color: var(--color-text-muted, #64748b); line-height: 1.6;">
         ${lang === "zh"
-          ? '本站资料按来源与验证状态区分（<span class="status-dot status-dot--verified" aria-hidden="true"></span>官方资料、<span class="status-dot status-dot--secondary" aria-hidden="true"></span>二手参考、<span class="status-dot status-dot--hypothesis" aria-hidden="true"></span>工程假设及未获取信息），具体来源与适用范围以对应页面说明为准。在制造、安装或依赖任何锁具前须对照原始标准并实测确认。防火门与疏散通道门必须保留经认证、可机械开启的逃生通道。'
-          : 'Data is classified by source and verification state (<span class="status-dot status-dot--verified" aria-hidden="true"></span>verified standards, <span class="status-dot status-dot--secondary" aria-hidden="true"></span>secondary references, <span class="status-dot status-dot--hypothesis" aria-hidden="true"></span>engineering hypotheses, and unacquired data); specific scope is detailed on respective pages. Verify against original standards and physical measurements before manufacturing, installing, or relying on any lock. Fire-rated and escape-route doors must keep a certified, mechanically operable egress path.'}
+          ? '<strong>许可与版权：</strong>本站文字与自有数据遵循 CC BY 4.0 许可开放。第三方实物照片与图纸保留原权利人版权或遵循对应来源协议，详见图源与版权页标注，不自动适用本站 CC BY 4.0。品牌名与标准编号归各自权利人所有。'
+          : '<strong>License &amp; Copyright:</strong> Text and proprietary datasets are licensed under CC BY 4.0. Third-party hardware photos and engineering drawings remain copyrighted by their respective owners and do not automatically inherit CC BY 4.0. Brand names and standard designations belong to their respective holders.'}
       </p>
       <p style="margin: 0; font-size: 0.8rem;">
+        <a href="${lang === "zh" ? "/zh/data.html" : "/en/data.html"}" style="color: var(--color-brand-blue, #1d4ed8); text-decoration: underline; margin-right: 1.25rem;">
+          ${lang === "zh" ? '数据与下载 (Data Hub) →' : 'Data &amp; Downloads &rarr;'}
+        </a>
         <a href="${lang === "zh" ? "/zh/contribute.html" : "/en/contribute.html"}" style="color: var(--color-brand-blue, #1d4ed8); text-decoration: underline; font-weight: 600;">
           ${lang === "zh" ? '了解如何参与 →' : 'Learn How to Contribute &rarr;'}
         </a>

@@ -3220,3 +3220,9 @@ h3 .bilingual-title__en {
 .status-dot--hypothesis {
   background-color: #2563eb; /* blue */
 }
+
+/* Unacquired status dot: gray hollow circle */
+.status-dot--unacquired {
+  background-color: transparent;
+  border: 1.5px solid #94a3b8;
+}
