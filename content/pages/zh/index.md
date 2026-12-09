@@ -29,8 +29,12 @@ description: 面向智能门锁硬件工程师、产品决策者与专业安装�
   <div class="task-card-grid">
     <!-- Card 1: 现场 · 我眼前的这把锁 (面向所有现场使用者，含普通房主与安装人员) -->
     <div class="ui-card task-card" style="display: flex; flex-direction: column; overflow: hidden; border: 1px solid #cbd5e1; border-radius: 8px; background: #ffffff;">
-      <div class="task-card-media" style="width: 100%; height: 220px; overflow: hidden; background: #0f172a;">
-        <img src="/assets/images/diagrams/entry-field-schematic.svg" alt="门锁现场量测基准原创结构示意图：包含门扇边缘、锁舌与卡尺基准" loading="lazy" style="width: 100%; height: 100%; object-fit: contain; display: block;" width="800" height="500">
+      <div class="task-card-media" style="width: 100%; height: 220px; overflow: hidden; background: #f1f5f9;">
+        <!-- FIELD_IMAGE_FREEZE: 用户指定保留实拍参考图，授权未核实，禁止自动删除或重写为原创/CC BY 4.0；历史依据: commit 03390bc784251a0dea123360f518cdf27ad89292 (assets/images/temp-unlicensed/entry-field-v2.webp) -->
+        <picture>
+          <source srcset="/assets/images/temp-unlicensed/entry-field-v2.webp" type="image/webp">
+          <img src="/assets/images/temp-unlicensed/entry-field-v2.jpg" alt="操作者双手持手机横屏近距离拍摄门锁锁舌侧面核验兼容性与尺寸" loading="lazy" style="width: 100%; height: 100%; object-fit: cover; display: block;" width="800" height="549">
+        </picture>
       </div>
       <div style="padding: 1.25rem; display: flex; flex-direction: column; flex: 1;">
         <div class="task-card-header">
