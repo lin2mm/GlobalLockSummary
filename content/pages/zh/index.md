@@ -81,15 +81,74 @@ description: 面向智能门锁硬件工程师、产品决策者与专业安装�
   </div>
 </section>
 
-<!-- 3. 第二屏：全球机械锁数据库总览 -->
-<section class="home-section" id="catalog" aria-label="全球机械锁数据库总览" style="margin-top: 3rem;">
-  <div style="display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 1rem; margin-bottom: 1rem;">
+<!-- 2. 用户视角说明行 -->
+<div class="home-audience-bar">
+  适合谁使用：门锁识别与安装人员 | 智能锁产品与机械工程师 | 技术研究与产品决策人员
+</div>
+
+<!-- 3. 工程起步 (Engineering Start) -->
+<section class="home-section" id="engineering-start" aria-label="工程起步">
+  <div class="home-eng-start-card">
+    <div class="home-eng-start-header">
+      <span class="home-eng-start-badge">ENGINEERING START</span>
+      <h2 class="home-eng-start-title">工程起步：7 步后装研发路径与工程资源</h2>
+    </div>
+
+    <div class="home-nav-strip-wrap">
+      <div class="home-nav-strip-label-row">
+        <span class="home-nav-strip-label">🗺️ 研发工程流程路径：</span>
+        <a href="/zh/site-map.html" target="_self" class="home-nav-strip-maplink">查看全站地图 →</a>
+      </div>
+      <div class="home-nav-strip-steps">
+        <a href="/zh/competitors.html" target="_self" class="home-step-btn">0 看后装锁</a>
+        <span class="home-step-arrow">→</span>
+        <a href="/zh/identify.html" target="_self" class="home-step-btn">1 认锁</a>
+        <span class="home-step-arrow">→</span>
+        <a href="/zh/dimension-reference.html" target="_self" class="home-step-btn">2 查尺寸</a>
+        <span class="home-step-arrow">→</span>
+        <a href="/zh/torque-current-estimate.html" target="_self" class="home-step-btn">3 算扭矩与电流</a>
+        <span class="home-step-arrow">→</span>
+        <a href="/zh/state-sensing.html" target="_self" class="home-step-btn">4 配传感与门框</a>
+        <span class="home-step-arrow">→</span>
+        <a href="/zh/drive-protection.html" target="_self" class="home-step-btn">5 保安全与合规</a>
+        <span class="home-step-arrow">→</span>
+        <a href="/zh/open-items.html" target="_self" class="home-step-btn">6 做验证与测试</a>
+      </div>
+    </div>
+
+    <div class="home-resources-subblock">
+      <h3 class="home-resources-subtitle">常用辅助工程资源</h3>
+      <div class="home-resources-grid">
+        <div class="home-resource-item">
+          <h4 class="home-resource-item-title"><a href="/zh/measure.html" target="_self">精准量测指南 →</a></h4>
+          <p class="home-resource-item-desc">卡尺实测锁芯内外半长、方轴、背距与扣盒口袋深度公差。</p>
+        </div>
+        <div class="home-resource-item">
+          <h4 class="home-resource-item-title"><a href="/zh/torque-current-estimate.html" target="_self">扭矩与电流估算器 →</a></h4>
+          <p class="home-resource-item-desc">基于传动力矩物理公式与电机负载特性的初步选型模型。</p>
+        </div>
+        <div class="home-resource-item">
+          <h4 class="home-resource-item-title"><a href="/zh/field-issues.html" target="_self">避坑实录与现场问题 →</a></h4>
+          <p class="home-resource-item-desc">门框下垂、偏心卡阻、天地杆阻力与扩孔防裂排查实录。</p>
+        </div>
+        <div class="home-resource-item">
+          <h4 class="home-resource-item-title"><a href="/zh/adapters.html" target="_self">转接件与配件 →</a></h4>
+          <p class="home-resource-item-desc">拨片、转接轴套、垫片与安装固定结构 BOM 清单参考。</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 4. 全球机械锁数据库 -->
+<section class="home-section" id="catalog" aria-label="全球机械锁数据库总览">
+  <div style="display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 1.25rem;">
     <div>
       <div style="font-size: 0.75rem; font-weight: 700; color: #475569; margin-bottom: 0.25rem; text-transform: uppercase;">全行业任何人</div>
-      <h2 class="home-section-title" style="margin-bottom: 0.25rem;">全球机械锁数据库总览</h2>
+      <h2 class="home-section-title" style="margin-bottom: 0.25rem;">全球机械锁数据库</h2>
       <p class="home-section-desc" style="margin: 0;">收录全球锁型、品牌与结构资料，任何人都可以查询和探索。</p>
     </div>
-    <a class="btn btn-secondary" href="/zh/locks/index.html" style="text-decoration: none;">进入全球数据库 →</a>
+    <a class="btn btn-secondary" href="/zh/locks/" style="text-decoration: none;" target="_self">进入全球数据库 →</a>
   </div>
 
   <!-- 三项宏观指标 -->
@@ -111,119 +170,63 @@ description: 面向智能门锁硬件工程师、产品决策者与专业安装�
     </div>
   </div>
 
-  <!-- 八个地区紧凑入口网格 (紧凑卡片，不展开大篇幅 details) -->
-  <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 1rem; margin-bottom: 1.5rem;">
-    <a href="/zh/categories/europe5.html" style="display: block; padding: 1rem; border: 1px solid #cbd5e1; border-radius: 6px; background: #ffffff; text-decoration: none; color: inherit;">
+  <!-- 八个地区紧凑入口网格 -->
+  <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 1rem;">
+    <a href="/zh/categories/europe5.html" target="_self" style="display: block; padding: 1rem; border: 1px solid #cbd5e1; border-radius: 6px; background: #ffffff; text-decoration: none;">
       <div style="font-weight: 700; color: #0B1D47; margin-bottom: 0.25rem;">🇪🇺 欧陆五国板块</div>
       <div style="font-size: 0.8rem; color: #64748b;">收录 16 款 · 基准: DIN 18251 欧标插芯锁</div>
     </a>
-    <a href="/zh/categories/na.html" style="display: block; padding: 1rem; border: 1px solid #cbd5e1; border-radius: 6px; background: #ffffff; text-decoration: none; color: inherit;">
+    <a href="/zh/categories/na.html" target="_self" style="display: block; padding: 1rem; border: 1px solid #cbd5e1; border-radius: 6px; background: #ffffff; text-decoration: none;">
       <div style="font-weight: 700; color: #0B1D47; margin-bottom: 0.25rem;">🇺🇸 北美标准板块</div>
       <div style="font-size: 0.8rem; color: #64748b;">收录 14 款 · 基准: 美标单缸插销死锁 (Schlage B60)</div>
     </a>
-    <a href="/zh/categories/uk-anz.html" style="display: block; padding: 1rem; border: 1px solid #cbd5e1; border-radius: 6px; background: #ffffff; text-decoration: none; color: inherit;">
+    <a href="/zh/categories/uk-anz.html" target="_self" style="display: block; padding: 1rem; border: 1px solid #cbd5e1; border-radius: 6px; background: #ffffff; text-decoration: none;">
       <div style="font-weight: 700; color: #0B1D47; margin-bottom: 0.25rem;">🇦🇺🇬🇧 澳洲与英国板块</div>
       <div style="font-size: 0.8rem; color: #64748b;">收录 16 款 · 基准: 澳式外装双扣死锁 (Lockwood 001)</div>
     </a>
-    <a href="/zh/categories/sea.html" style="display: block; padding: 1rem; border: 1px solid #cbd5e1; border-radius: 6px; background: #ffffff; text-decoration: none; color: inherit;">
+    <a href="/zh/categories/sea.html" target="_self" style="display: block; padding: 1rem; border: 1px solid #cbd5e1; border-radius: 6px; background: #ffffff; text-decoration: none;">
       <div style="font-weight: 700; color: #0B1D47; margin-bottom: 0.25rem;">🇸🇬🇲🇾 东南亚板块</div>
       <div style="font-size: 0.8rem; color: #64748b;">收录 14 款 · 基准: 新加坡 HDB 铁闸双门联动锁</div>
     </a>
-    <a href="/zh/categories/latam.html" style="display: block; padding: 1rem; border: 1px solid #cbd5e1; border-radius: 6px; background: #ffffff; text-decoration: none; color: inherit;">
+    <a href="/zh/categories/latam.html" target="_self" style="display: block; padding: 1rem; border: 1px solid #cbd5e1; border-radius: 6px; background: #ffffff; text-decoration: none;">
       <div style="font-weight: 700; color: #0B1D47; margin-bottom: 0.25rem;">🌎 拉美新兴板块</div>
       <div style="font-size: 0.8rem; color: #64748b;">收录 10 款 · 基准: 巴西 ABNT 极窄背距插芯锁 (PADO)</div>
     </a>
-    <a href="/zh/categories/jp-kr.html" style="display: block; padding: 1rem; border: 1px solid #cbd5e1; border-radius: 6px; background: #ffffff; text-decoration: none; color: inherit;">
-      <div style="font-weight: 700; color: #0B1D47; margin-bottom: 0.25rem;">🇯🇵🇰🇷 日韩精工板块 <span style="font-size: 0.7rem; font-weight: normal; color: #854d0e; background: #fef9c3; padding: 1px 4px; border-radius: 3px;">收录较少</span></div>
+    <a href="/zh/categories/jp-kr.html" target="_self" style="display: block; padding: 1rem; border: 1px solid #cbd5e1; border-radius: 6px; background: #ffffff; text-decoration: none;">
+      <div style="font-weight: 700; color: #0B1D47; margin-bottom: 0.25rem;">🇯🇵🇰🇷 日韩精工板块 <span style="font-size: 0.72rem; background: #fef3c7; color: #92400e; padding: 1px 5px; border-radius: 3px;">资料待补</span></div>
       <div style="font-size: 0.8rem; color: #64748b;">收录 1 款 · 基准: 日本 MIWA 13LA / B5 执手锁</div>
     </a>
-    <a href="/zh/categories/gcc.html" style="display: block; padding: 1rem; border: 1px solid #cbd5e1; border-radius: 6px; background: #ffffff; text-decoration: none; color: inherit;">
-      <div style="font-weight: 700; color: #0B1D47; margin-bottom: 0.25rem;">🇦🇪🇸🇦 中东海湾板块 <span style="font-size: 0.7rem; font-weight: normal; color: #854d0e; background: #fef9c3; padding: 1px 4px; border-radius: 3px;">收录较少</span></div>
+    <a href="/zh/categories/gcc.html" target="_self" style="display: block; padding: 1rem; border: 1px solid #cbd5e1; border-radius: 6px; background: #ffffff; text-decoration: none;">
+      <div style="font-weight: 700; color: #0B1D47; margin-bottom: 0.25rem;">🇦🇪🇸🇦 中东海湾板块 <span style="font-size: 0.72rem; background: #fef3c7; color: #92400e; padding: 1px 5px; border-radius: 3px;">资料待补</span></div>
       <div style="font-size: 0.8rem; color: #64748b;">收录 2 款 · 基准: 海湾厚木门英标 85mm 重型插芯锁</div>
     </a>
-    <a href="/zh/categories/af-sa.html" style="display: block; padding: 1rem; border: 1px solid #cbd5e1; border-radius: 6px; background: #ffffff; text-decoration: none; color: inherit;">
-      <div style="font-weight: 700; color: #0B1D47; margin-bottom: 0.25rem;">🇮🇳🇿🇦 非洲与南亚板块 <span style="font-size: 0.7rem; font-weight: normal; color: #854d0e; background: #fef9c3; padding: 1px 4px; border-radius: 3px;">收录较少</span></div>
+    <a href="/zh/categories/af-sa.html" target="_self" style="display: block; padding: 1rem; border: 1px solid #cbd5e1; border-radius: 6px; background: #ffffff; text-decoration: none;">
+      <div style="font-weight: 700; color: #0B1D47; margin-bottom: 0.25rem;">🇮🇳🇿🇦 非洲与南亚板块 <span style="font-size: 0.72rem; background: #fef3c7; color: #92400e; padding: 1px 5px; border-radius: 3px;">资料待补</span></div>
       <div style="font-size: 0.8rem; color: #64748b;">收录 2 款 · 基准: 印度 Godrej 三插销外装防撬死锁</div>
     </a>
   </div>
 </section>
 
-<!-- 4. 紧凑导航地图条 (第二屏之后) -->
-<section class="home-section" aria-label="全站工程导航地图条" style="margin-top: 2.5rem;">
-  <div style="background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 8px; padding: 1rem 1.25rem;">
-    <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 0.75rem; margin-bottom: 0.75rem;">
-      <span style="font-size: 0.85rem; font-weight: 800; color: #0B1D47;">🗺️ 研发工程流程路径：</span>
-      <a href="/zh/site-map.html" style="font-size: 0.82rem; font-weight: 700; color: #1d4ed8; text-decoration: none;">查看全站地图 →</a>
+<!-- 5. 帮助完善 GlobalLockSummary -->
+<section class="home-section" id="contribute" aria-label="帮助完善知识库">
+  <div class="home-contribute-card">
+    <div class="home-contribute-header">
+      <h2 class="home-contribute-title">帮助完善 GlobalLockSummary</h2>
+      <p class="home-contribute-subtitle">发现缺少的信息？</p>
     </div>
-    <div style="display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center;">
-      <a href="/zh/competitors.html" target="_self" style="padding: 4px 8px; background: #ffffff; border: 1px solid #cbd5e1; border-radius: 4px; font-size: 0.8rem; font-weight: 600; color: #0f172a; text-decoration: none;">0 看后装锁</a>
-      <span style="color: #94a3b8; font-size: 0.8rem;">→</span>
-      <a href="/zh/identify.html" target="_self" style="padding: 4px 8px; background: #ffffff; border: 1px solid #cbd5e1; border-radius: 4px; font-size: 0.8rem; font-weight: 600; color: #0f172a; text-decoration: none;">1 认锁</a>
-      <span style="color: #94a3b8; font-size: 0.8rem;">→</span>
-      <a href="/zh/dimension-reference.html" target="_self" style="padding: 4px 8px; background: #ffffff; border: 1px solid #cbd5e1; border-radius: 4px; font-size: 0.8rem; font-weight: 600; color: #0f172a; text-decoration: none;">2 查尺寸</a>
-      <span style="color: #94a3b8; font-size: 0.8rem;">→</span>
-      <a href="/zh/torque-current-estimate.html" target="_self" style="padding: 4px 8px; background: #ffffff; border: 1px solid #cbd5e1; border-radius: 4px; font-size: 0.8rem; font-weight: 600; color: #0f172a; text-decoration: none;">3 算扭矩与电流</a>
-      <span style="color: #94a3b8; font-size: 0.8rem;">→</span>
-      <a href="/zh/state-sensing.html" target="_self" style="padding: 4px 8px; background: #ffffff; border: 1px solid #cbd5e1; border-radius: 4px; font-size: 0.8rem; font-weight: 600; color: #0f172a; text-decoration: none;">4 配传感与门框</a>
-      <span style="color: #94a3b8; font-size: 0.8rem;">→</span>
-      <a href="/zh/drive-protection.html" target="_self" style="padding: 4px 8px; background: #ffffff; border: 1px solid #cbd5e1; border-radius: 4px; font-size: 0.8rem; font-weight: 600; color: #0f172a; text-decoration: none;">5 保安全与合规</a>
-      <span style="color: #94a3b8; font-size: 0.8rem;">→</span>
-      <a href="/zh/open-items.html" target="_self" style="padding: 4px 8px; background: #ffffff; border: 1px solid #cbd5e1; border-radius: 4px; font-size: 0.8rem; font-weight: 600; color: #0f172a; text-decoration: none;">6 做验证与测试</a>
+    <p class="home-contribute-intro">无论你是门锁使用者、安装人员、产品工程师还是行业研究者，都可以提交资料补充、页面修正或功能需求。</p>
+    <div class="home-contribute-scope">
+      <div class="home-contribute-scope-title">你可以提交：</div>
+      <ul class="home-contribute-list">
+        <li>缺少的锁型、品牌或产品资料；</li>
+        <li>希望增加的尺寸、结构或工程信息；</li>
+        <li>不准确、过时或需要修正的内容；</li>
+        <li>新的数据库、工具或功能需求；</li>
+        <li>使用过程中遇到的问题与建议。</li>
+      </ul>
     </div>
-  </div>
-</section>
-
-<!-- 5. 少量工程资源入口 -->
-<section class="home-section" id="resources" aria-label="工程支撑资源" style="margin-top: 2.5rem;">
-  <h2 class="home-section-title" style="margin-bottom: 0.25rem;">工程支撑资源</h2>
-  <p class="home-section-desc" style="margin: 0 0 1rem;">现场测量、动力选型与五金配合的常用辅助页面：</p>
-  
-  <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 1rem;">
-    <div class="ui-card" style="padding: 1rem; border: 1px solid #cbd5e1; border-radius: 6px; background: #ffffff;">
-      <h3 style="font-size: 0.95rem; font-weight: 700; margin: 0 0 0.35rem;"><a href="/zh/measure.html" style="color: #0B1D47; text-decoration: none;">精准量测指南 →</a></h3>
-      <p style="font-size: 0.8rem; color: #475569; margin: 0;">卡尺实测锁芯内外半长、方轴、背距与扣盒口袋深度公差。</p>
-    </div>
-    <div class="ui-card" style="padding: 1rem; border: 1px solid #cbd5e1; border-radius: 6px; background: #ffffff;">
-      <h3 style="font-size: 0.95rem; font-weight: 700; margin: 0 0 0.35rem;"><a href="/zh/torque-current-estimate.html" style="color: #0B1D47; text-decoration: none;">扭矩与电流估算器 →</a></h3>
-      <p style="font-size: 0.8rem; color: #475569; margin: 0;">基于传动力矩物理公式与电机负载特性的初步选型模型。</p>
-    </div>
-    <div class="ui-card" style="padding: 1rem; border: 1px solid #cbd5e1; border-radius: 6px; background: #ffffff;">
-      <h3 style="font-size: 0.95rem; font-weight: 700; margin: 0 0 0.35rem;"><a href="/zh/field-issues.html" style="color: #0B1D47; text-decoration: none;">避坑实录与现场问题 →</a></h3>
-      <p style="font-size: 0.8rem; color: #475569; margin: 0;">门框下垂、偏心卡阻、天地杆阻力与扩孔防裂排查实录。</p>
-    </div>
-    <div class="ui-card" style="padding: 1rem; border: 1px solid #cbd5e1; border-radius: 6px; background: #ffffff;">
-      <h3 style="font-size: 0.95rem; font-weight: 700; margin: 0 0 0.35rem;"><a href="/zh/adapters.html" style="color: #0B1D47; text-decoration: none;">转接工具与配件 →</a></h3>
-      <p style="font-size: 0.8rem; color: #475569; margin: 0;">拨片、转接轴套、垫片与安装固定结构 BOM 清单参考。</p>
-    </div>
-  </div>
-</section>
-
-<!-- 6. 数据可信度与反馈入口 -->
-<section class="home-section" id="confidence" aria-label="数据置信度四档规范" style="margin-top: 2.5rem; margin-bottom: 2rem;">
-  <div style="display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 1rem; margin-bottom: 0.75rem;">
-    <div>
-      <h2 class="home-section-title" style="margin-bottom: 0.25rem;">数据置信度四档规范</h2>
-      <p class="home-section-desc" style="margin: 0;">全站数据严格执行四档置信度标识与物理隔离红线：</p>
-    </div>
-    <a href="/zh/sources-confidence.html" style="font-size: 0.85rem; color: #0B1D47; font-weight: 600; text-decoration: none;">查看可信度分级体系细则 →</a>
-  </div>
-  
-  <div class="confidence-badges-bar">
-    <div class="confidence-badge-item">
-      <span class="badge badge--verified">★ 官方资料 (Verified)</span>
-      <span class="confidence-desc">国家/行业标准正文、一手厂商规格书、官方认证报告</span>
-    </div>
-    <div class="confidence-badge-item">
-      <span class="badge badge--pending">二手参考 (Secondary Ref)</span>
-      <span class="confidence-desc">第三方技术文章、机构横向评测、行业媒体实测报道</span>
-    </div>
-    <div class="confidence-badge-item">
-      <span class="badge badge--hypo">工程假设 (Engineering Hypo)</span>
-      <span class="confidence-desc">理论物理推导公式、电机传动效率模型、工程经验假设</span>
-    </div>
-    <div class="confidence-badge-item">
-      <span class="badge badge--unacquired">未获取 (Unacquired)</span>
-      <span class="confidence-desc">缺乏公开统一标准，或行业各厂尺寸发散无法查表，需实测</span>
+    <div class="home-contribute-actions">
+      <a class="btn btn-primary" href="/zh/contribute.html" target="_self">了解如何参与 →</a>
     </div>
   </div>
 </section>
