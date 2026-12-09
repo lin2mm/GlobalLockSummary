@@ -213,9 +213,9 @@ description: 面向智能门锁硬件工程师、产品决策者与专业安装�
     <div class="home-contribute-header">
       <span class="home-eng-start-badge">COMMUNITY &amp; FEEDBACK</span>
       <h2 class="home-contribute-title">帮助完善 GlobalLockSummary</h2>
-      <p class="home-contribute-subtitle">发现缺少的信息？向全球工程知识库提供补充</p>
+      <p class="home-contribute-subtitle">发现缺少的信息？直接提交资料补充与建议</p>
     </div>
-    <p class="home-contribute-intro">无论你是门锁使用者、安装人员、产品工程师还是行业研究者，都可以提交资料补充、页面修正或功能需求。</p>
+    <p class="home-contribute-intro">无论你是门锁使用者、安装人员、产品工程师还是行业研究者，都可以直接提交资料补充、页面修正或功能需求。</p>
     <div class="home-contribute-scope">
       <div class="home-contribute-scope-title">你可以提交：</div>
       <ul class="home-contribute-list">
@@ -227,7 +227,7 @@ description: 面向智能门锁硬件工程师、产品决策者与专业安装�
       </ul>
     </div>
     <div class="home-contribute-actions">
-      <a class="btn btn-primary" href="/zh/contribute.html" target="_self">了解如何参与 →</a>
+      <a class="btn btn-primary" href="#feedback" target="_self">直接提交信息补充与功能需求 →</a>
     </div>
   </div>
 </section>
