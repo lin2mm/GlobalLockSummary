@@ -214,8 +214,8 @@ ${product ? `      <div>
     <div class="wrap site-footer__meta">
       <p style="margin: 0 0 0.5rem; font-size: 0.8rem; color: var(--color-text-muted, #64748b); line-height: 1.6;">
         ${lang === "zh"
-          ? '本站资料按来源与验证状态区分（官方资料、二手参考、工程假设及未获取信息），具体来源与适用范围以对应页面说明为准。在制造、安装或依赖任何锁具前须对照原始标准并实测确认。防火门与疏散通道门必须保留经认证、可机械开启的逃生通道。'
-          : 'Data is classified by source and verification state (verified standards, secondary references, engineering hypotheses, and unacquired data); specific scope is detailed on respective pages. Verify against original standards and physical measurements before manufacturing, installing, or relying on any lock. Fire-rated and escape-route doors must keep a certified, mechanically operable egress path.'}
+          ? '本站资料按来源与验证状态区分（<span class="status-dot status-dot--verified" aria-hidden="true"></span>官方资料、<span class="status-dot status-dot--secondary" aria-hidden="true"></span>二手参考、<span class="status-dot status-dot--hypothesis" aria-hidden="true"></span>工程假设及未获取信息），具体来源与适用范围以对应页面说明为准。在制造、安装或依赖任何锁具前须对照原始标准并实测确认。防火门与疏散通道门必须保留经认证、可机械开启的逃生通道。'
+          : 'Data is classified by source and verification state (<span class="status-dot status-dot--verified" aria-hidden="true"></span>verified standards, <span class="status-dot status-dot--secondary" aria-hidden="true"></span>secondary references, <span class="status-dot status-dot--hypothesis" aria-hidden="true"></span>engineering hypotheses, and unacquired data); specific scope is detailed on respective pages. Verify against original standards and physical measurements before manufacturing, installing, or relying on any lock. Fire-rated and escape-route doors must keep a certified, mechanically operable egress path.'}
       </p>
       <p style="margin: 0; font-size: 0.8rem;">
         <a href="${lang === "zh" ? "/zh/contribute.html" : "/en/contribute.html"}" style="color: var(--color-brand-blue, #1d4ed8); text-decoration: underline; font-weight: 600;">

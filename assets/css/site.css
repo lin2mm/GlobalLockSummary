@@ -3201,3 +3201,22 @@ h3 .bilingual-title__en {
     font-size: 0.82rem;
   }
 }
+
+/* Footer status dot indicator */
+.status-dot {
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  margin-right: 4px;
+  vertical-align: middle;
+}
+.status-dot--verified {
+  background-color: #16a34a; /* green */
+}
+.status-dot--secondary {
+  background-color: #ca8a04; /* yellow / amber */
+}
+.status-dot--hypothesis {
+  background-color: #2563eb; /* blue */
+}
