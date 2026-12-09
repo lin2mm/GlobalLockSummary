@@ -1,6 +1,6 @@
 ---
 title: "门锁状态感知与入扣传感方案工程分析 (State Sensing)"
-description: "探讨后装智能门锁状态感知与入扣检测方案：四维状态真值表、多点锁单个传感局限、四大入扣传感技术对比、四态电阻编码原理及 FPC 尾巴验证计划（全标 工程假设工程假设）。"
+description: "整理公开官方资料中智能锁及其门状态配件对门状态、锁状态、校准状态和异常状态的感知与反馈方式,涵盖 August、Tedee、SwitchBot、Nuki,并标明未公开的技术信息。"
 slug: "state-sensing.html"
 lang: "zh"
 ---
@@ -17,184 +17,163 @@ lang: "zh"
   <a href="/zh/site-map" style="color: #cbd5e1; text-decoration: underline;">查看全站 7 步地图 →</a>
 </div>
 
-<div class="overview-header" style="background: #0f172a; color: #ffffff; padding: 24px; border-radius: 8px; margin-bottom: 24px;">
-  <div style="display: inline-block; padding: 3px 8px; background: #1e293b; border: 1px solid #334155; border-radius: 4px; font-size: 0.72rem; font-weight: 700; color: #38bdf8; text-transform: uppercase; margin-bottom: 10px;">
-    Engineering Hypothesis · 可信度 D（工程假设）
-  </div>
-  <h1 style="margin: 0 0 10px; font-size: 1.75rem; font-weight: 800; letter-spacing: -0.02em; color: #ffffff;">门锁状态感知与入扣传感方案工程分析</h1>
-  <p style="margin: 0; font-size: 0.94rem; color: #cbd5e1; line-height: 1.5; max-width: 820px;">
-    后装智能锁的一大工程痛点在于“误报已锁”。本页面系统分析输出轴位置、门位、锁舌入扣与抬把手状态的组合判定逻辑。本页所有方案与对比<b>全量标定为可信度 D（工程假设）或可信度 E（未获取/待核）</b>，不作为确定性结论。
-  </p>
-</div>
+# 全球智能锁状态感知技术参考
+## 智能锁及门状态配件
 
-<div class="page-key-takeaway" style="background: #f8fafc; border-left: 4px solid #2563eb; border-radius: 0 6px 6px 0; padding: 12px 16px; margin-bottom: 20px; font-size: 0.9rem; font-weight: 600; color: #1e293b; box-shadow: 0 1px 2px rgba(0,0,0,0.03);">
-  【本页重点】：根据门缝间隙选择门磁霍尔或陀螺仪姿态算法，杜绝假锁或虚掩上锁的安全误判隐患。
-</div>
+本页整理公开官方资料中，智能锁及其门状态配件对**门状态、锁状态、校准状态和异常状态**的感知与反馈方式。重点是区分“门是否开/关”与“锁是否上锁/解锁”：两者相关，但不是同一个状态。
 
-<h2 id="truth-table">1. 状态真值表：四维状态与“可否报告已锁”判定</h2>
+> **资料边界：** 本页只陈述官方资料明确公开的产品功能、安装关系、校准步骤和故障提示。官方没有披露的内部传感器型号、电路、算法或判定阈值，一律标为“未公开”，不根据产品表现反推内部结构。
 
-<p style="font-size: 0.90rem; color: #334155; line-height: 1.6;">
-  仅凭电机旋钮转动到设定角度，工程上不建议得出“门已锁好”的结论。严谨的状态感知必须融合<b>输出轴绝对位置</b>、<b>门位（开/关）</b>、<b>锁舌是否到位伸入扣盒（入扣）</b>以及<b>多点锁抬把手就绪状态</b>四个维度：
-</p>
+## 01｜品牌与产品案例
 
-<div style="overflow-x: auto; margin-bottom: 24px;">
-  <table style="width: 完全; border-collapse: collapse; font-size: 0.84rem; text-align: left; background: #ffffff; border: 1px solid #cbd5e1;">
-    <thead>
-      <tr style="background: #f1f5f9; color: #0f172a;">
-        <th style="padding: 8px 10px; border: 1px solid #cbd5e1;">组合编号</th>
-        <th style="padding: 8px 10px; border: 1px solid #cbd5e1;">输出轴位置</th>
-        <th style="padding: 8px 10px; border: 1px solid #cbd5e1;">门位状态</th>
-        <th style="padding: 8px 10px; border: 1px solid #cbd5e1;">锁舌入扣</th>
-        <th style="padding: 8px 10px; border: 1px solid #cbd5e1;">抬把手就绪 (MPL)</th>
-        <th style="padding: 8px 10px; border: 1px solid #cbd5e1;">物理实际状态</th>
-        <th style="padding: 8px 10px; border: 1px solid #cbd5e1;">可否报告已锁</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr>
-        <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-weight: 600;">S1</td>
-        <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">已打到位</td>
-        <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">关门</td>
-        <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">完全入扣</td>
-        <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">是（或单点锁不适用）</td>
-        <td style="padding: 8px 10px; border: 1px solid #e2e8f0; color: #166534; font-weight: 600;">完全上锁</td>
-        <td style="padding: 8px 10px; border: 1px solid #e2e8f0; color: #166534; font-weight: 700;">✅ 可报告已锁</td>
-      </tr>
-      <tr>
-        <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-weight: 600;">S2</td>
-        <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">已打到位</td>
-        <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">开门</td>
-        <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">未入扣</td>
-        <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">—</td>
-        <td style="padding: 8px 10px; border: 1px solid #e2e8f0; color: #dc2626; font-weight: 600;">门开着锁舌空打</td>
-        <td style="padding: 8px 10px; border: 1px solid #e2e8f0; color: #dc2626; font-weight: 700;">❌ 应严格避免报告已锁 (报警)</td>
-      </tr>
-      <tr>
-        <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-weight: 600;">S3</td>
-        <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">已打到位</td>
-        <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">关门</td>
-        <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">未入扣</td>
-        <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">—</td>
-        <td style="padding: 8px 10px; border: 1px solid #e2e8f0; color: #dc2626; font-weight: 600;">锁舌顶在门框外（虚锁）</td>
-        <td style="padding: 8px 10px; border: 1px solid #e2e8f0; color: #dc2626; font-weight: 700;">❌ 应严格避免报告已锁 (极危险)</td>
-      </tr>
-      <tr>
-        <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-weight: 600;">S4</td>
-        <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">已打到位</td>
-        <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">关门</td>
-        <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">中央入扣</td>
-        <td style="padding: 8px 10px; border: 1px solid #e2e8f0; color: #d97706; font-weight: 600;">否 (未抬把手)</td>
-        <td style="padding: 8px 10px; border: 1px solid #e2e8f0; color: #d97706; font-weight: 600;">多点锁未布防 (副锁点悬空)</td>
-        <td style="padding: 8px 10px; border: 1px solid #e2e8f0; color: #d97706; font-weight: 700;">⚠️ 仅报“把手未抬” (禁报已锁)</td>
-      </tr>
-      <tr>
-        <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-weight: 600;">S5</td>
-        <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">未到位/堵转</td>
-        <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">关门</td>
-        <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">部分入扣</td>
-        <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">是</td>
-        <td style="padding: 8px 10px; border: 1px solid #e2e8f0; color: #dc2626; font-weight: 600;">锁舌卡阻阻滞中途</td>
-        <td style="padding: 8px 10px; border: 1px solid #e2e8f0; color: #dc2626; font-weight: 700;">❌ 卡阻报警并停机锁存</td>
-      </tr>
-      <tr>
-        <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-weight: 600;">S6</td>
-        <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">任意</td>
-        <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">离线/未知</td>
-        <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">离线/未知</td>
-        <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">—</td>
-        <td style="padding: 8px 10px; border: 1px solid #e2e8f0; color: #64748b; font-weight: 600;">门框传感器离线</td>
-        <td style="padding: 8px 10px; border: 1px solid #e2e8f0; color: #64748b; font-weight: 700;">⚠️ 仅报告“推断锁定”或“未验证”</td>
-      </tr>
-    </tbody>
-  </table>
-</div>
+### August Smart Lock + DoorSense
 
-<div style="background: #fff1f2; border: 1.5px solid #f43f5e; border-radius: 6px; padding: 14px 18px; margin-bottom: 24px;">
-  <b style="color: #9f1239;">多点联动锁特别警示：</b>
-  在多点锁门上，<b>单个中央扣盒内的传感器无法证明全门上下钩舌全部已锁好</b>。若未上抬把手，上下副锁舌并未伸入扣盒，此时单凭中央锁芯转到位就报告“已安全上锁”属于致命误报，极易导致风雨渗透或被直接外力撬开。
-</div>
+August 的 DoorSense 资料涉及门状态检测、校准和读数验证。其官方帮助资料中，Connected by August / Yale Access 一节的排障说明提到使用磁场帮助判断门状态，并指出磁场变化可能影响读数。
 
-<h2 id="sensor-comparison">2. 入扣传感技术候选方案对比 (工程倾向)</h2>
+DoorSense 可与 Smart Lock 在 App 中一起校准；官方建议通过实际开关门验证门状态。如果读数不准确，可重新进行 Door State Calibration。官方还建议将 DoorSense 外壳向锁体方向移近后重新校准。
 
-<p style="font-size: 0.90rem; color: #334155; line-height: 1.6;">
-  下表列出适用于门框扣盒内的四大候选入扣检测方案。当前工程倾向为：<b>微动开关或弹性探针作主证据，压力传感仅作辅助</b>。所有方案均标记为可信度 D（工程假设）：
-</p>
+Connected by August / Yale Access 一节还提醒：锁周围磁场发生变化可能影响 DoorSense 读数，例如拆下并重新安装锁的前面板，或在锁附近放置其他磁铁。
 
-<div style="overflow-x: auto; margin-bottom: 24px;">
-  <table style="width: 完全; border-collapse: collapse; font-size: 0.84rem; text-align: left; background: #ffffff; border: 1px solid #cbd5e1;">
-    <thead>
-      <tr style="background: #f1f5f9; color: #0f172a;">
-        <th style="padding: 8px 10px; border: 1px solid #cbd5e1;">方案名称</th>
-        <th style="padding: 8px 10px; border: 1px solid #cbd5e1;">物理工作原理</th>
-        <th style="padding: 8px 10px; border: 1px solid #cbd5e1;">核心优势</th>
-        <th style="padding: 8px 10px; border: 1px solid #cbd5e1;">潜在工程风险</th>
-        <th style="padding: 8px 10px; border: 1px solid #cbd5e1;">台架需验证项目</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr>
-        <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-weight: 600;">1. 封闭式微动开关</td>
-        <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">锁舌推入扣盒底面，物理触碰杠杆滑片触发弹簧触点</td>
-        <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">通断边界明确；功耗为零（常开/中断唤醒）；抗电磁干扰强</td>
-        <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">机械触点可能疲劳；扣盒内若有木屑粉尘可能卡死杠杆</td>
-        <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">10 万次机械寿命台架；粉尘喷涂阻滞测试</td>
-      </tr>
-      <tr>
-        <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-weight: 600;">2. 弹性金属探针</td>
-        <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">双探针或弹片被金属锁舌端面压合形成闭合回路</td>
-        <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">结构极其扁平；可直接贴合在浅扣盒底部</td>
-        <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">探针表面氧化会导致接触电阻剧增；锁舌表面喷漆绝缘导致失效</td>
-        <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">盐雾腐蚀后接触电阻；不同表面处理锁舌兼容性</td>
-      </tr>
-      <tr>
-        <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-weight: 600;">3. 薄膜压力传感器</td>
-        <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">压敏电阻薄膜（FSR），阻值随锁舌挤压力增大而下降</td>
-        <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">厚度小于 0.5 mm；无机械运动部件，不产生撞击机械声</td>
-        <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">锁舌到位时若仅仅虚掩轻触，压力可能不足；长期受压存在漂移</td>
-        <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">不同温湿度下静态压力衰减曲线；锁舌轻触边界阈值</td>
-      </tr>
-      <tr>
-        <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-weight: 600;">4. 电感涡流式接近传感</td>
-        <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">微型高频线圈检测金属锁舌接近时产生的涡流损耗阻尼</td>
-        <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">完全无物理接触，零机械磨损；绝对防尘防水</td>
-        <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">待机需周期性脉冲振荡，静态功耗偏高；对非铁磁金属灵敏度差异大</td>
-        <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">纽扣电池供电下脉冲占空比与平均待机电流测试</td>
-      </tr>
-    </tbody>
-  </table>
-</div>
+- **可确认：** 官方资料描述了 DoorSense 与锁联合校准、实际开关门验证，以及读数不准确时的重新校准处理；Connected by August / Yale Access 一节的排障说明提到磁场与读数的关系。
+- **不能据此推断：** 所有 DoorSense 型号或所有软件版本的内部检测方式完全相同；也不能据此确定内部传感器型号、具体算法或锁舌是否完全伸出。
+- **官方资料：** [How to Install: DoorSense™](https://support.august.com/what-is-doorsensetm-Hk4vL1A_z)
 
-<h2 id="resistor-coding">3. 四态电阻编码设计原则 (区分断线与短路)</h2>
+### Tedee Door Sensor（兼容 PRO、GO、GO2）+ GO / PRO 锁体校准
 
-<p style="font-size: 0.90rem; color: #334155; line-height: 1.6;">
-  在门框模块与扣盒传感器之间，如果仅使用简单的两线常开触点，线路被暴力剪断时将呈现为“无限大电阻”，与“锁舌未入扣（开路）”在电学上完全无法区分；线路被雨水浸泡短路时将呈现为“零欧姆”，与“锁舌入扣（闭合）”完全无法区分。
-</p>
-<div style="background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 8px; padding: 18px; margin-bottom: 24px;">
-  <h3 style="margin-top: 0; font-size: 1.05rem; color: #0f172a;">四态电阻编码原则</h3>
-  <ul style="font-size: 0.86rem; color: #334155; line-height: 1.7; margin-bottom: 0;">
-    <li><b>设计架构：</b>传感器端串并联两个参考电阻（内嵌在扣盒端部），单片机 ADC 引脚通过上拉电阻采样回路电压。</li>
-    <li><b>状态 1（开关闭合 / 锁舌完全入扣）：</b>仅串联电阻接入，回路阻值为基准阻值 R1，ADC 读取第一特征窗口。</li>
-    <li><b>状态 2（开关断开 / 锁舌未入扣）：</b>串联与并联电阻同时接入，回路阻值为 R1 + R2，ADC 读取第二特征窗口。</li>
-    <li><b>状态 3（引线断开 / FPC 尾巴断裂）：</b>回路处于绝对开路，阻值趋近无穷大，ADC 被上拉至电源轨，判定为“线路破坏断线”。</li>
-    <li><b>状态 4（引线短路 / 水汽导通）：</b>回路被直接搭接短路，阻值趋近于零，ADC 下拉至地平面，判定为“线路短路故障”。</li>
-  </ul>
-  <p style="font-size: 0.80rem; color: #64748b; margin-top: 8px; margin-bottom: 0;">
-    注：本站坚持工程通用原则，不指定具体阻值数值，硬件工程师可根据低功耗与抗噪要求选取 10kΩ 至 100kΩ 量级匹配。
-  </p>
-</div>
+Tedee Door Sensor 是独立的门状态传感器组件。官方安装资料展示了传感器与磁体分别安装在门框和门扇上的方式，并通过 App 校准门关闭位置及门微开位置；校准后需要实际开关门，确认 App 中的门状态图示会相应变化。Tedee 的公开说明涉及测量传感器与磁体之间的距离，官方未披露其内部检测方式。
 
-<h2 id="fpc-validation-plan">4. FPC 柔性印制电路尾巴验证计划</h2>
+Tedee GO / PRO 的锁体校准是另一项独立流程：官方说明校准用于让锁了解完成上锁和解锁所需的旋转范围；步骤包括上锁、解锁，以及在启用相关功能时进行拉簧校准。锁体校准不能与 Door Sensor 的门状态校准混为一谈。
 
-<p style="font-size: 0.90rem; color: #334155; line-height: 1.6;">
-  若传感器置于门框扣盒内，信号需要通过薄膜 FPC 柔性排线引出门缝。该方案面临严酷的机械与环境应力，需开展以下台架验证（结论与通过标准待台架数据确定）：
-</p>
+- **可确认：** Door Sensor 兼容 PRO、GO、GO2；独立感知门状态；GO / PRO 锁体有旋转范围校准；两类校准目标不同。
+- **不能据此推断：** 锁体内部采用何种角度传感器或编码器；门传感器的具体内部检测算法。
+- **官方资料：** [Tedee Door Sensor](https://tedee.com/knowledge-base/tedee-door-sensor/) · [Tedee GO/PRO: calibration](https://tedee.com/knowledge-base/tedee-go-pro-calibration/)
 
-<ol style="font-size: 0.88rem; color: #334155; line-height: 1.7; margin-bottom: 24px;">
-  <li><b>锁舌长期剪切撞击试验：</b>模拟门扇被大风吹关或暴力关门时，锁舌前角对 FPC 边缘的剪切冲击；测试在 5 万次关门循环后铜箔阻值变化与绝缘皮破损情况；通过标准待台架确定。</li>
-  <li><b>门缝极限公差与挤压试验：</b>欧洲门缝常见 2.5–4.5 mm，但变形门门缝可能收缩至 1.0 mm。测试在此极限厚度下 FPC 是否被门扇压扁阻断；通过标准待台架确定。</li>
-  <li><b>材料耐候与阻燃性试验：</b>测试聚酰亚胺（PI）基材在零下 25°C 低温脆化开裂临界点与 60°C 暴晒软化粘连；通过标准待台架确定。</li>
-  <li><b>防火门密封完整性影响：</b>加装贯穿门缝的排线是否会破坏遇热膨胀防火胶条（Intumescent strip）的发泡闭合，需对照 EN 1634-1 进行专项耐火测试评估；通过标准待台架确定。</li>
-</ol>
+### SwitchBot Lock / Lock Pro
+
+SwitchBot 官方资料需要按型号区分。
+
+**SwitchBot Lock：**
+- 官方说明 Lock 可通过磁体检测门打开和关闭。
+- 官方给出的安装参考为：磁体与锁体的水平距离不超过 30 mm，垂直距离不超过 95 mm。垂直距离按锁的高度调节安装座完全拉出时的状态计算。
+- 门开关状态检测页说明，磁体应以白色标记面或其反面朝向锁的安装区域；磁性感应区域位于电池安装区域。
+- 官方校准说明指出，首次安装需要校准，以记录上锁和解锁位置；可在设置中重新校准。
+- 官方资料将更换电池后重新校准、同轴度不佳导致旋转阻力或卡滞、电量不足影响旋转力等问题，明确归于 SwitchBot Lock。不能将这些限定条件自动套用到 Lock Pro。
+- SwitchBot 另有针对 Lock 的 App 状态与实际门锁状态不一致的排查说明，适用条件包括 App 版本 8.4 或更高版本、固件版本 6.8 或更高版本。处理方式包括更新 App 和固件、重新校准；如果使用钥匙操作后状态不同步，指引要求改用钥匙重新校准。该说明仅适用于 SwitchBot Lock。
+
+**SwitchBot Lock Pro：**
+- 官方说明 Lock Pro 的磁性感应区域位于旋钮下方左侧；磁体可安装在旋钮主体任一侧，水平距离应为 20–40 mm。该磁体安装页未提及磁体方向。
+- Lock Pro 首次安装需手动校准，以记录上锁和解锁位置。官方校准流程还包含门虚掩约 10 cm 时的开锁测试，以及关门后的上锁测试。
+- 官方 App 帮助页说明可查看门状态图示。
+- 不把 SwitchBot Lock 的磁体安装朝向、水平/垂直距离、状态不同步排查条件或特定故障说明自动扩展到 Lock Pro，除非对应 Lock Pro 官方资料另有明确说明。
+
+- **可确认：** 两个型号均有官方磁体安装及门状态相关说明；两者的磁性感应区域和安装距离要求不同；两者均有锁定/解锁位置校准流程。
+- **不能据此推断：** 磁性感应器件的具体型号、内部角度检测方案、校准即代表锁舌已完全到位。
+- **官方资料：**
+- [SwitchBot Lock：门开关状态检测](https://support.switch-bot.com/hc/en-us/articles/4416708439191-Check-the-Status-of-a-Door-Opening-and-Closing-with-SwitchBot-Lock)
+- [SwitchBot Lock：校准与重新校准](https://support.switch-bot.com/hc/en-us/articles/4416608744215-Calibrate-and-Recalibrate-SwitchBot-Lock)
+- [SwitchBot Lock Pro：磁体安装](https://support.switch-bot.com/hc/en-us/articles/19627524497687-How-to-Install-the-Magnet-of-SwitchBot-Lock-Pro)
+- [SwitchBot Lock Pro：门状态查看](https://support.switch-bot.com/hc/en-us/articles/21148815315863-How-to-Check-the-Status-of-a-Door-Opening-and-Closing-with-SwitchBot-Lock-Pro)
+- [SwitchBot Lock Pro：校准与重新校准](https://support.switch-bot.com/hc/en-us/articles/20338729091223-How-to-Calibrate-or-Recalibrate-SwitchBot-Lock-Pro)
+- [SwitchBot Lock：状态与实际情况不一致时的处理](https://support.switch-bot.com/hc/en-us/articles/4417215711511-What-to-Do-If-the-Status-of-SwitchBot-Lock-on-the-App-Does-Not-Match-In-Real-Life-Situation)
+- [SwitchBot Lock：卡滞排查](https://support.switch-bot.com/hc/en-us/articles/7911260542999-What-to-Do-If-My-SwitchBot-Lock-Gets-Jammed)
+
+### Nuki Smart Lock + Nuki Door Sensor
+
+Nuki Door Sensor 由传感器和磁体组成。Nuki Door Sensor 的安装和排障资料适用于 Smart Lock 3.0 及更新型号；官方安装说明建议将传感器安装在门框、磁体安装在门扇内侧。官方给出的传感器与磁体间距为 0.5–3 cm；传感器上**距离 LED 最远的那条边**应与磁体下边缘齐平。
+
+Nuki 官方校准说明明确指出：Door Sensor 会在门关闭、虚掩和打开等不同状态下测量磁场强度，以学习并识别这些门状态。门应在校准各步骤间缓慢移动。官方也说明，温度变化或传感器/磁体位置变化可能需要重新校准。
+
+Nuki 的 “motor blocked” 是锁体无法按要求转动时出现的异常提示。该故障说明页面没有区分具体 Smart Lock 型号。官方列举的可能原因包括门体阻力或障碍物，并建议检查门是否能手动顺畅上锁、检查电量。官方的重新校准建议对应手动上锁无需用力的情形；如果手动上锁存在阻力，应先排除阻力问题。该提示属于锁体异常反馈，不等于门磁检测方式，也不能单凭该提示推断内部采用电流检测或某一种特定传感器。
+
+Smart Lock 2.0 另有内置门传感器（beta）相关说明，不应与适用于 Smart Lock 3.0 及更新型号的外置 Nuki Door Sensor 配件混为一谈。
+
+- **可确认：** Smart Lock 3.0 及更新型号的 Door Sensor 通过磁场强度变化识别门状态；“motor blocked”是 Nuki 故障说明页面描述的锁体异常提示，该页面未区分型号；在手动上锁无需用力时，官方建议重新校准。
+- **不能据此推断：** 锁体内部堵转检测的具体硬件、算法或阈值。
+- **官方资料：** [Installation & setup of the Door Sensor](https://help.nuki.io/hc/en-001/articles/4402761161489-Installation-setup-of-the-Door-Sensor) · [Troubleshooting guide for the Door Sensor](https://help.nuki.io/hc/en-001/articles/4408430799761-Troubleshooting-guide-for-the-Door-Sensor) · [Resolve the Smart Lock’s “motor blocked” error](https://help.nuki.io/hc/en-001/articles/33845417966097-Resolve-the-Smart-Lock-s-motor-blocked-error)
+
+## 02｜检测方式分类
+
+### A. 磁体与传感器配对式门状态检测
+
+部分产品在门框与门扇相对位置安装磁体与传感器，通过门打开、关闭或虚掩时两者之间的相对关系变化，识别门状态。不同品牌公开描述的检测依据并不完全相同：
+
+- August DoorSense：Connected by August / Yale Access 一节的排障说明提到磁场与门状态判断及读数变化的关系。
+- Nuki Door Sensor：官方明确说明在关闭、虚掩、打开状态下测量磁场强度；该 Door Sensor 资料适用于 Smart Lock 3.0 及更新型号。
+- SwitchBot Lock / Lock Pro：官方说明磁体安装位置与门状态检测功能；两个型号的感应区域和安装距离分别处理。
+- Tedee Door Sensor：官方说明传感器与磁体配对安装，并通过门状态校准；其公开说明涉及传感器与磁体之间的距离判断。
+
+**边界：** 不同品牌的产品结构、磁体布局、传感器位置和校准流程并不相同。不能因为都使用磁体，就认定其内部器件、采样方式或算法相同。尤其不能把某一品牌明确披露的“磁场强度”或“磁场”表述自动套用到其他品牌。
+
+### B. 锁体旋转位置校准 / 位置记录
+
+部分智能锁在安装或重新校准时，让设备学习上锁与解锁位置或所需旋转范围。
+
+本页有官方资料支持的案例：
+- Tedee GO / PRO：官方称校准用于确定完成上锁和解锁所需的旋转范围。
+- SwitchBot Lock / Lock Pro：官方称校准用于记录上锁和解锁位置。
+
+**边界：** “记录位置”或“学习旋转范围”是官方公开的功能描述，不足以证明内部使用编码器、磁性角度传感器、霍尔器件或其他特定硬件；也不等于系统能独立确认门锁锁舌已完全到位。
+
+### C. 异常状态与故障排查
+
+不同品牌的官方资料中包含异常提示或故障排查情形，例如 Nuki 的 “motor blocked”，以及 SwitchBot Lock 的卡滞排查和 App 状态与实际情况不一致问题。
+
+这些资料说明用户可能遇到相应的异常或状态不一致情形，但不能一概表述为设备都会主动上报 “Jammed” 或“状态不同步”。SwitchBot 的相关页面属于用户排查指引，并未据此证明设备会主动上报 Jammed 或状态不同步提示。
+
+**边界：** 异常提示是产品反馈或排查资料中的信息，不应直接当作一种独立传感器类别。若官方没有披露内部检测原理，不应写成“电流检测”“扭矩检测”或“编码器堵转判断”。
+
+## 03｜安装位置与结构
+
+| 产品 / 组件 | 官方公开的安装关系或位置 | 官方公开的关键要求 |
+|---|---|---|
+| August DoorSense | DoorSense 安装在门框附近，与 August Smart Lock 配合 | Connected by August / Yale Access 一节的排障说明提到磁场与读数的关系；官方建议校准并验证开关门状态；读数不准确时可将外壳向锁体方向移近后重新校准 |
+| Nuki Door Sensor | 传感器在门框，磁体在门扇内侧；适用于 Smart Lock 3.0 及更新型号 | 两者间距 0.5–3 cm；传感器上距离 LED 最远的边与磁体下边缘齐平；按 App 流程校准 |
+| Tedee Door Sensor | 传感器与磁体分别安装在门框/门扇相对位置 | 通过门关闭和微开位置进行校准，并按官方步骤验证门状态变化；兼容 PRO、GO、GO2 |
+| SwitchBot Lock | 磁体配合锁体磁性感应区域；感应区域位于电池安装区域 | 水平距离不超过 30 mm；垂直距离不超过 95 mm，按高度调节安装座完全拉出时计算；白色标记面或其反面朝向锁的安装区域 |
+| SwitchBot Lock Pro | 磁体安装在旋钮主体任一侧 | 感应区域在旋钮下方左侧；水平距离 20–40 mm；该磁体安装页未提及磁体方向 |
+
+安装尺寸是各品牌、各型号的官方条件，不可跨型号套用。实际安装还应以对应产品最新官方安装说明及门体结构为准。
+
+<h2 id="truth-table">04｜检测逻辑与状态区分</h2>
+
+本页所引用的官方资料涉及以下不同状态或信息类别：
+
+| 状态维度 | 表示什么 | 不能据此直接认定什么 |
+|---|---|---|
+| 门状态：Open / Closed / Ajar | 门扇相对门框的位置，或门状态传感器识别出的状态 | 锁舌是否已伸出 |
+| 锁状态：Locked / Unlocked | 智能锁报告的锁定/解锁状态 | 门扇一定已关闭，或门已达到安防要求 |
+| 旋转位置 / 校准状态 | 锁体已学习的旋转范围或位置参考 | 锁舌真实机械位置已被独立验证 |
+| 异常提示：Motor blocked 等 | 官方资料中描述的锁体异常提示或故障排查情形 | 内部一定采用电流、扭矩或某种特定传感器 |
+| App 状态与现场不一致 | 用户看到的 App 状态与实际门锁情况不一致；SwitchBot 对 Lock 提供了相应排查说明 | 设备一定会主动发出独立的“状态同步异常”告警 |
+
+**重要区分：**
+- 门已关闭，不代表锁已上锁。
+- 锁显示已上锁，不应在没有独立门状态证据时推断门已关闭。
+- 校准完成只代表完成了产品定义的校准流程，不自动构成锁舌到位的独立证明。
+- 官方故障排查说明不能替代对门体、锁体和安装状态的现场检查。
+
+<h2 id="sensor-comparison">05｜横向对比</h2>
+
+| 品牌 / 产品 | 门状态检测 | 锁体位置校准 | 异常反馈 / 备注 |
+|---|---|---|---|
+| August Smart Lock + DoorSense | DoorSense 门状态检测；Connected by August / Yale Access 一节的排障说明提到磁场与读数的关系 | Lock 与 DoorSense 可联合校准 | 磁场环境变化可能影响读数；官方建议将外壳向锁体方向移近后重新校准 |
+| Tedee Door Sensor（兼容 PRO、GO、GO2）+ GO / PRO | 独立 Door Sensor；官方说明涉及传感器与磁体之间的距离判断及门状态校准 | GO / PRO 有锁体旋转范围校准 | 门状态校准与锁体旋转范围校准是不同流程 |
+| SwitchBot Lock | 磁体检测门开/关 | 记录上锁/解锁位置 | 官方提供卡滞排查、电池和重新校准说明；另有 App 状态与实际情况不一致的排查指引，注明 App 8.4+、固件 6.8+ |
+| SwitchBot Lock Pro | 官方提供门状态查看及磁体安装说明 | 记录上锁/解锁位置 | 磁体水平距离 20–40 mm；该磁体安装页未提及磁体方向；不将 Lock 专属故障说明自动扩展到 Lock Pro |
+| Nuki Smart Lock + Door Sensor | Door Sensor 的安装和排障资料适用于 Smart Lock 3.0 及更新型号；通过不同门状态下的磁场强度识别门状态 | motor-blocked 页面未描述锁体位置校准 | motor-blocked 页面未区分 Smart Lock 型号；重新校准建议对应手动上锁无需用力的情形，有阻力时应先排除阻力；Smart Lock 2.0 的内置传感器（beta）与外置 Door Sensor 不同 |
+
+## 06｜待验证问题与未公开信息
+
+以下问题不在缺少证据时作推断：
+
+1. 各品牌锁体内部是否采用编码器、霍尔传感器、磁性角度传感器或其他位置检测器件。
+2. 各品牌如何将电机运行、旋转位置或机械阻力转换为 Jammed / Motor blocked 等异常提示。
+3. 各品牌是否检测锁舌实际伸出长度，以及是否存在独立于旋转位置的锁舌到位反馈。
+4. 不同门厚、门框结构、锁芯类型、多点锁机构和门体变形对检测准确性的量化影响。
+5. 各品牌传感器的采样频率、阈值、滤波、误差范围和失效安全策略。
+
+**当前结论：** 官方资料足以确认若干智能锁产品通过磁体与传感器配对关系识别门状态，并通过锁体校准建立上锁与解锁的位置参考；不同品牌对检测依据的公开描述并不相同。现有公开资料不足以还原各品牌锁体内部的完整传感器架构或算法。
+
 
 <div style="padding: 12px 16px; background: #f1f5f9; border-radius: 6px; font-size: 0.84rem; color: #475569;">
   相关设计分支：<a href="/zh/design-guide#branch-3" style="color: #2563eb; text-decoration: underline;">分支 3: 动力基准与力矩指标</a> · <a href="/zh/retrofit-index" style="color: #2563eb; text-decoration: underline;">改装设计全景索引树</a> · <a href="/zh/sources-confidence" style="color: #2563eb; text-decoration: underline;">数据可信度分级体系</a>

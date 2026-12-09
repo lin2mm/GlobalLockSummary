@@ -347,19 +347,19 @@ slug: "retrofit-index.html"
       <ul class="tree-node-list" style="list-style: none; padding-left: 20px; margin: 0; position: relative;">
         <li class="tree-node-item" id="s5-1" style="position: relative; padding: 6px 0 6px 20px; font-size: 0.88rem; color: #334155; line-height: 1.5;">
           <span style="font-family: ui-monospace, monospace; font-size: 0.78rem; font-weight: 700; color: #64748b; margin-right: 6px;"></span>
-          <span style="font-weight: 600; color: #0f172a;">4D State Truth Table (Actuator/Door/Bolt/Handle)</span>
+          <span style="font-weight: 600; color: #0f172a;">04 Detection Logic and State Distinctions</span>
           <span style="display: inline-block; font-size: 0.70rem; font-weight: 600; padding: 1px 6px; border-radius: 3px; background: #f1f5f9; color: #475569; border: 1px solid #cbd5e1; margin-left: 6px;">
             Engineering Hypothesis (Model)
           </span>
-           <a href="/en/state-sensing#truth-table" target="_blank" rel="noopener noreferrer" aria-label="4D State Truth Table (Actuator/Door/Bolt/Handle) (opens in a new tab)" style="color: #2563eb; font-weight: 600; text-decoration: underline; margin-left: 8px; font-size: 0.80rem;">Details &#8599;</a>
+           <a href="/en/state-sensing#truth-table" target="_blank" rel="noopener noreferrer" aria-label="04 Detection Logic and State Distinctions (opens in a new tab)" style="color: #2563eb; font-weight: 600; text-decoration: underline; margin-left: 8px; font-size: 0.80rem;">Details &#8599;</a>
         </li>
         <li class="tree-node-item" id="s5-2" style="position: relative; padding: 6px 0 6px 20px; font-size: 0.88rem; color: #334155; line-height: 1.5;">
           <span style="font-family: ui-monospace, monospace; font-size: 0.78rem; font-weight: 700; color: #64748b; margin-right: 6px;"></span>
-          <span style="font-weight: 600; color: #0f172a;">Strike Pocket Sensor Modality Comparison</span>
+          <span style="font-weight: 600; color: #0f172a;">05 Cross-Product Comparison</span>
           <span style="display: inline-block; font-size: 0.70rem; font-weight: 600; padding: 1px 6px; border-radius: 3px; background: #f1f5f9; color: #475569; border: 1px solid #cbd5e1; margin-left: 6px;">
             Engineering Hypothesis (Model)
           </span>
-           <a href="/en/state-sensing#sensor-comparison" target="_blank" rel="noopener noreferrer" aria-label="Strike Pocket Sensor Modality Comparison (opens in a new tab)" style="color: #2563eb; font-weight: 600; text-decoration: underline; margin-left: 8px; font-size: 0.80rem;">Details &#8599;</a>
+           <a href="/en/state-sensing#sensor-comparison" target="_blank" rel="noopener noreferrer" aria-label="05 Cross-Product Comparison (opens in a new tab)" style="color: #2563eb; font-weight: 600; text-decoration: underline; margin-left: 8px; font-size: 0.80rem;">Details &#8599;</a>
         </li>
         <li class="tree-node-item" id="s5-3" style="position: relative; padding: 6px 0 6px 20px; font-size: 0.88rem; color: #334155; line-height: 1.5;">
           <span style="font-family: ui-monospace, monospace; font-size: 0.78rem; font-weight: 700; color: #64748b; margin-right: 6px;"></span>

@@ -45,13 +45,13 @@ for b in tree:
             c['status'] = {'zh': '工程假设', 'en': 'Engineering Hypothesis'}
             c['tier'] = 'D'
         elif cid == 'node-5-1':
-            c['name'] = {'zh': '四维状态真值表 (轴位/门位/入扣/抬把手)', 'en': '4D State Truth Table (Actuator/Door/Bolt/Handle)'}
+            c['name'] = {'zh': '04 检测逻辑与状态区分', 'en': '04 Detection Logic and State Distinctions'}
             c['link'] = '/zh/state-sensing#truth-table'
             c['linkEn'] = '/en/state-sensing#truth-table'
             c['status'] = {'zh': '工程假设', 'en': 'Engineering Hypothesis'}
             c['tier'] = 'D'
         elif cid == 'node-5-2':
-            c['name'] = {'zh': '入扣传感方案对比 (微动/探针/压力/电感)', 'en': 'Strike Pocket Sensor Modality Comparison'}
+            c['name'] = {'zh': '05 横向对比', 'en': '05 Cross-Product Comparison'}
             c['link'] = '/zh/state-sensing#sensor-comparison'
             c['linkEn'] = '/en/state-sensing#sensor-comparison'
             c['status'] = {'zh': '工程假设', 'en': 'Engineering Hypothesis'}

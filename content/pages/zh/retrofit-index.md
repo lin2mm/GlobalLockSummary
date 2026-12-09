@@ -347,19 +347,19 @@ slug: "retrofit-index.html"
       <ul class="tree-node-list" style="list-style: none; padding-left: 20px; margin: 0; position: relative;">
         <li class="tree-node-item" id="s5-1" style="position: relative; padding: 6px 0 6px 20px; font-size: 0.88rem; color: #334155; line-height: 1.5;">
           <span style="font-family: ui-monospace, monospace; font-size: 0.78rem; font-weight: 700; color: #64748b; margin-right: 6px;"></span>
-          <span style="font-weight: 600; color: #0f172a;">四维状态真值表 (轴位/门位/入扣/抬把手)</span>
+          <span style="font-weight: 600; color: #0f172a;">04 检测逻辑与状态区分</span>
           <span style="display: inline-block; font-size: 0.70rem; font-weight: 600; padding: 1px 6px; border-radius: 3px; background: #f1f5f9; color: #475569; border: 1px solid #cbd5e1; margin-left: 6px;">
             工程假设 (模型推导)
           </span>
-           <a href="/zh/state-sensing#truth-table" target="_blank" rel="noopener noreferrer" aria-label="四维状态真值表 (轴位/门位/入扣/抬把手) (在新标签页打开)" style="color: #2563eb; font-weight: 600; text-decoration: underline; margin-left: 8px; font-size: 0.80rem;">详情 ↗</a>
+           <a href="/zh/state-sensing#truth-table" target="_blank" rel="noopener noreferrer" aria-label="04 检测逻辑与状态区分 (在新标签页打开)" style="color: #2563eb; font-weight: 600; text-decoration: underline; margin-left: 8px; font-size: 0.80rem;">详情 ↗</a>
         </li>
         <li class="tree-node-item" id="s5-2" style="position: relative; padding: 6px 0 6px 20px; font-size: 0.88rem; color: #334155; line-height: 1.5;">
           <span style="font-family: ui-monospace, monospace; font-size: 0.78rem; font-weight: 700; color: #64748b; margin-right: 6px;"></span>
-          <span style="font-weight: 600; color: #0f172a;">入扣传感方案对比 (微动/探针/压力/电感)</span>
+          <span style="font-weight: 600; color: #0f172a;">05 横向对比</span>
           <span style="display: inline-block; font-size: 0.70rem; font-weight: 600; padding: 1px 6px; border-radius: 3px; background: #f1f5f9; color: #475569; border: 1px solid #cbd5e1; margin-left: 6px;">
             工程假设 (模型推导)
           </span>
-           <a href="/zh/state-sensing#sensor-comparison" target="_blank" rel="noopener noreferrer" aria-label="入扣传感方案对比 (微动/探针/压力/电感) (在新标签页打开)" style="color: #2563eb; font-weight: 600; text-decoration: underline; margin-left: 8px; font-size: 0.80rem;">详情 ↗</a>
+           <a href="/zh/state-sensing#sensor-comparison" target="_blank" rel="noopener noreferrer" aria-label="05 横向对比 (在新标签页打开)" style="color: #2563eb; font-weight: 600; text-decoration: underline; margin-left: 8px; font-size: 0.80rem;">详情 ↗</a>
         </li>
         <li class="tree-node-item" id="s5-3" style="position: relative; padding: 6px 0 6px 20px; font-size: 0.88rem; color: #334155; line-height: 1.5;">
           <span style="font-family: ui-monospace, monospace; font-size: 0.78rem; font-weight: 700; color: #64748b; margin-right: 6px;"></span>

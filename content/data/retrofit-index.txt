@@ -31,8 +31,8 @@
 │   ├── 末级输出轴绝对磁编码器 (Output-Shaft Magnetic Absolute Encoder) [官方资料 / OEM Verified] -> /zh/design-guide#branch-4
 │   └── 功耗预算与续航估算 (Power Budget & Battery Life Estimation) [工程假设 / Engineering Hypothesis] -> /zh/frame-module#power-budget
 ├── 5 状态感知与门框模块 / 5 State Sensing & Strike Module [工程假设 / Engineering Hypothesis]
-│   ├── 四维状态真值表 (轴位/门位/入扣/抬把手) (4D State Truth Table (Actuator/Door/Bolt/Handle)) [工程假设 / Engineering Hypothesis] -> /zh/state-sensing#truth-table
-│   ├── 入扣传感方案对比 (微动/探针/压力/电感) (Strike Pocket Sensor Modality Comparison) [工程假设 / Engineering Hypothesis] -> /zh/state-sensing#sensor-comparison
+│   ├── 04 检测逻辑与状态区分 (04 Detection Logic and State Distinctions) [工程假设 / Engineering Hypothesis] -> /zh/state-sensing#truth-table
+│   ├── 05 横向对比 (05 Cross-Product Comparison) [工程假设 / Engineering Hypothesis] -> /zh/state-sensing#sensor-comparison
 │   ├── 薄膜 FPC 尾巴与门缝应力验证计划 (FPC Ribbon Routing & Rebate Validation Plan) [工程假设 / Bench Pending] -> /zh/state-sensing#fpc-validation-plan
 │   ├── 门框模块供电与微瓦功耗方法 (Frame Module Power & Microwatt Budgeting) [工程假设 / Engineering Hypothesis] -> /zh/frame-module#power-budget
 │   └── 离线时报推断锁定或未验证 (Report Inferred Lock or Unverified Offline) [官方资料 / OEM Verified] -> /zh/field-issues#fl-04

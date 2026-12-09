@@ -469,8 +469,8 @@
       {
         "id": "node-5-1",
         "name": {
-          "zh": "四维状态真值表 (轴位/门位/入扣/抬把手)",
-          "en": "4D State Truth Table (Actuator/Door/Bolt/Handle)"
+          "zh": "04 检测逻辑与状态区分",
+          "en": "04 Detection Logic and State Distinctions"
         },
         "status": {
           "zh": "工程假设",
@@ -483,8 +483,8 @@
       {
         "id": "node-5-2",
         "name": {
-          "zh": "入扣传感方案对比 (微动/探针/压力/电感)",
-          "en": "Strike Pocket Sensor Modality Comparison"
+          "zh": "05 横向对比",
+          "en": "05 Cross-Product Comparison"
         },
         "status": {
           "zh": "工程假设",
