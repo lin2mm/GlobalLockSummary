@@ -192,128 +192,110 @@ description: 全球门锁行业知识底座：全球机械门锁识别、后装�
 </section>
 
 <!-- ==========================================
-     03 智能锁研发流程：智能锁后装研发流程
+     03 智能锁研发流程：经典正交树形图 (方案 A)
      ========================================== -->
 <section class="home-section" id="engineering-start" aria-label="智能锁后装研发流程">
-  <div class="r15-flow-card">
-    <div class="r15-flow-header">
+  <div class="r18-tree-card">
+    <div class="r18-tree-header">
       <!-- FROZEN_COPY: user-mandated text, do not change in later rounds -->
-      <span class="r15-flow-eyebrow home-eng-start-badge--eyebrow">智能锁研发与工程资源</span>
+      <span class="r18-tree-eyebrow">智能锁研发与工程资源</span>
       <!-- FROZEN_COPY: user-mandated text, do not change in later rounds -->
-      <h2 class="r15-flow-title">智能锁后装研发流程</h2>
-      <p class="r15-flow-desc">系统化后装工程研发链路：覆盖前期研究、方案设计、并行研发、集成装配到测试验证迭代：</p>
+      <h2 class="r18-tree-title">智能锁后装研发流程</h2>
+      <p class="r18-tree-desc">采用正交树形架构清晰表达研发主干、分叉中枢、三向协同推进与系统集成闭环：</p>
     </div>
 
-    <div class="r15-flow-container">
-      <!-- 阶段 1: 前期研究 -->
-      <div class="r15-flow-stage">
-        <div class="r15-stage-head">
-          <div class="r15-stage-title-wrap">
-            <span class="r15-stage-tag">阶段一</span>
-            <span class="r15-stage-title">前期研究</span>
-          </div>
-          <span class="r15-stage-subtitle">市售竞品调研 · 机械锁型分类 · 尺寸与公差基准</span>
+    <!-- 桌面端正交树形图 (标准内容宽布局) -->
+    <div class="r18-tree-desktop-wrap">
+      <!-- Col 1: 前期分析 4 节点 -->
+      <div class="r18-tree-col-early">
+        <div class="r18-tree-node-box">
+          <a href="/zh/competitors.html" target="_self" class="r18-tree-node-a"><svg class="r18-tree-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg> 0 调研后装产品</a>
         </div>
-        <div class="r15-node-list">
-          <!-- FROZEN_COPY: user-mandated text, do not change in later rounds -->
-          <a href="/zh/competitors.html" target="_self" class="r15-node-btn">0 调研后装产品</a>
-          <!-- FROZEN_COPY: user-mandated text, do not change in later rounds -->
-          <a href="/zh/identify.html" target="_self" class="r15-node-btn" title="从市场上的机械门锁中定位对应锁型、结构类别与标准锁族。">1 识别锁型</a>
-          <!-- FROZEN_COPY: user-mandated text, do not change in later rounds -->
-          <a href="/zh/dimension-reference.html" target="_self" class="r15-node-btn">2 核对结构与尺寸</a>
+        <div class="r18-tree-node-box">
+          <a href="/zh/identify.html" target="_self" class="r18-tree-node-a" title="从市场上的机械门锁中定位对应锁型、结构类别与标准锁族。"><svg class="r18-tree-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"></path><line x1="7" y1="7" x2="7.01" y2="7"></line></svg> 1 识别锁型</a>
+        </div>
+        <div class="r18-tree-node-box">
+          <a href="/zh/dimension-reference.html" target="_self" class="r18-tree-node-a"><svg class="r18-tree-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21.3 8.7 8.7 21.3c-1 1-2.5 1-3.4 0l-2.6-2.6c-1-1-1-2.5 0-3.4L15.3 2.7c1-1 2.5-1 3.4 0l2.6 2.6c1 1 1 2.5 0 3.4Z"></path><path d="m14.5 3.5 2 2"></path><path d="m11.5 6.5 2 2"></path><path d="m8.5 9.5 2 2"></path><path d="m5.5 12.5 2 2"></path></svg> 2 核对结构与尺寸</a>
+        </div>
+        <div class="r18-tree-node-box">
+          <a href="/zh/torque-current-estimate.html" target="_self" class="r18-tree-node-a"><svg class="r18-tree-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="2" width="16" height="20" rx="2"></rect><line x1="8" y1="6" x2="16" y2="6"></line><line x1="16" y1="14" x2="16" y2="14.01"></line><line x1="12" y1="14" x2="12" y2="14.01"></line><line x1="8" y1="14" x2="8" y2="14.01"></line><line x1="12" y1="18" x2="12" y2="18.01"></line><line x1="8" y1="18" x2="8" y2="18.01"></line></svg> 3 计算驱动参数</a>
         </div>
       </div>
 
-      <div class="r15-stage-connector" aria-hidden="true">↓</div>
+      <!-- Trunk Arrow -->
+      <div class="r18-tree-ortho-trunk" aria-hidden="true">
+        <svg width="40" height="24" viewBox="0 0 40 24" fill="none">
+          <line x1="0" y1="12" x2="32" y2="12" stroke="#94a3b8" stroke-width="2"></line>
+          <polygon points="32,8 39,12 32,16" fill="#94a3b8"></polygon>
+        </svg>
+      </div>
 
-      <!-- 阶段 2: 工程方案设计 -->
-      <div class="r15-flow-stage">
-        <div class="r15-stage-head">
-          <div class="r15-stage-title-wrap">
-            <span class="r15-stage-tag">阶段二</span>
-            <span class="r15-stage-title">工程方案设计</span>
-          </div>
-          <span class="r15-stage-subtitle">传动方案 · 驱动参数 · 安装适配</span>
-        </div>
-        <div class="r15-node-list">
-          <!-- FROZEN_COPY: user-mandated text, do not change in later rounds -->
-          <a href="/zh/torque-current-estimate.html" target="_self" class="r15-node-btn">3 计算驱动参数</a>
-          <!-- FROZEN_COPY: user-mandated text, do not change in later rounds -->
-          <a href="/zh/state-sensing.html" target="_self" class="r15-node-btn">4 设计传感与安装适配</a>
-          <a href="/zh/retrofit/index.html" target="_self" class="r15-node-btn r15-node-btn--aux">后装改造架构对照 →</a>
+      <!-- Col 2: 分叉中枢 -->
+      <div class="r18-tree-col-fork">
+        <div class="r18-tree-fork-box">
+          <a href="/zh/state-sensing.html" target="_self" class="r18-tree-node-a"><svg class="r18-tree-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="18" r="3"></circle><circle cx="6" cy="6" r="3"></circle><path d="M13 6h3a2 2 0 0 1 2 2v7"></path><line x1="6" y1="9" x2="6" y2="21"></line></svg> 4 设计传感与安装适配</a>
         </div>
       </div>
 
-      <div class="r15-stage-connector" aria-hidden="true">↓</div>
+      <!-- 90-degree Fork SVG -->
+      <svg class="r18-tree-ortho-bifurcate" viewBox="0 0 60 240" fill="none" aria-hidden="true">
+        <line x1="0" y1="120" x2="60" y2="120" stroke="#0B1D47" stroke-width="2"></line>
+        <line x1="20" y1="36" x2="20" y2="204" stroke="#0B1D47" stroke-width="2"></line>
+        <line x1="20" y1="36" x2="52" y2="36" stroke="#0B1D47" stroke-width="2"></line>
+        <polygon points="52,32 59,36 52,40" fill="#0B1D47"></polygon>
+        <line x1="20" y1="204" x2="52" y2="204" stroke="#0B1D47" stroke-width="2"></line>
+        <polygon points="52,200 59,204 52,208" fill="#0B1D47"></polygon>
+        <polygon points="52,116 59,120 52,124" fill="#0B1D47"></polygon>
+      </svg>
 
-      <!-- 阶段 3: 三个并行研发方向 -->
-      <div class="r15-parallel-wrap">
-        <div class="r15-parallel-header">
-          <span>⚡ 方案设计后的并行研发推进（三方向协同）</span>
+      <!-- Col 3: 三个并行研发方向 -->
+      <div class="r18-tree-col-tracks">
+        <div class="r18-tree-track-card r18-tree-track-card--mech">
+          <div class="r18-tree-track-title r18-tree-track-title--mech"><svg class="r18-tree-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"></circle><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"></path></svg> 机械研发</div>
+          <p class="r18-tree-sub-text">结构设计、驱动与传动、材料与公差</p>
         </div>
-        <div class="r15-parallel-grid">
-          <div class="r15-track-card r15-track-card--mech">
-            <div class="r15-track-title">机械研发</div>
-            <p class="r15-track-desc">驱动机构、减速传动、结构壳体、转接适配件与离合机构设计</p>
-          </div>
-          <div class="r15-track-card r15-track-card--elec">
-            <div class="r15-track-title">电子研发</div>
-            <p class="r15-track-desc">主控电路、H 桥电机驱动、电源与电池管理、门位锁舌传感拓扑</p>
-          </div>
-          <div class="r15-track-card r15-track-card--soft">
-            <div class="r15-track-title">软件研发</div>
-            <p class="r15-track-desc">电机运动控制、堵转保护、低功耗无线通信、状态同步与交互逻辑</p>
-          </div>
+        <div class="r18-tree-track-card r18-tree-track-card--elec">
+          <div class="r18-tree-track-title r18-tree-track-title--elec"><svg class="r18-tree-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2"></rect><rect x="9" y="9" width="6" height="6"></rect><line x1="9" y1="1" x2="9" y2="4"></line><line x1="15" y1="1" x2="15" y2="4"></line><line x1="9" y1="20" x2="9" y2="23"></line><line x1="15" y1="20" x2="15" y2="23"></line><line x1="20" y1="9" x2="23" y2="9"></line><line x1="20" y1="14" x2="23" y2="14"></line><line x1="1" y1="9" x2="4" y2="9"></line><line x1="1" y1="14" x2="4" y2="14"></line></svg> 电子研发</div>
+          <p class="r18-tree-sub-text">电路设计、电源管理、电机与传感器</p>
         </div>
-      </div>
-
-      <div class="r15-stage-connector" aria-hidden="true">↓</div>
-
-      <!-- 阶段 4: 系统集成与样机 -->
-      <div class="r15-integ-box">
-        <div class="r15-integ-title">🧩 系统集成与样机</div>
-        <div class="r15-integ-steps">
-          <span class="r15-integ-pill">机械结构集成</span>
-          <span class="r15-integ-sep">+</span>
-          <span class="r15-integ-pill">电子系统集成</span>
-          <span class="r15-integ-sep">+</span>
-          <span class="r15-integ-pill">控制软件联调</span>
-          <span class="r15-integ-sep">→</span>
-          <span class="r15-integ-pill" style="border-color: #0B1D47; background: #e2e8f0; font-weight: 700; color: #0B1D47;">样机装配</span>
+        <div class="r18-tree-track-card r18-tree-track-card--soft">
+          <div class="r18-tree-track-title r18-tree-track-title--soft"><svg class="r18-tree-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg> 软件研发</div>
+          <p class="r18-tree-sub-text">控制系统、通信、逻辑与算法</p>
         </div>
       </div>
 
-      <div class="r15-stage-connector" aria-hidden="true">↓</div>
+      <!-- 90-degree Converge SVG -->
+      <svg class="r18-tree-ortho-converge" viewBox="0 0 60 240" fill="none" aria-hidden="true">
+        <line x1="0" y1="36" x2="40" y2="36" stroke="#0B1D47" stroke-width="2"></line>
+        <line x1="0" y1="120" x2="60" y2="120" stroke="#0B1D47" stroke-width="2"></line>
+        <line x1="0" y1="204" x2="40" y2="204" stroke="#0B1D47" stroke-width="2"></line>
+        <line x1="40" y1="36" x2="40" y2="204" stroke="#0B1D47" stroke-width="2"></line>
+        <polygon points="52,116 59,120 52,124" fill="#0B1D47"></polygon>
+      </svg>
 
-      <!-- 阶段 5: 测试验证与迭代 -->
-      <div class="r15-flow-stage">
-        <div class="r15-stage-head">
-          <div class="r15-stage-title-wrap">
-            <span class="r15-stage-tag">阶段三</span>
-            <span class="r15-stage-title">测试验证与迭代</span>
-          </div>
-          <span class="r15-stage-subtitle">安全准入关卡 · 实测台架闭环 · 设计迭代</span>
+      <!-- Col 4: 终点闭环 -->
+      <div class="r18-tree-col-end">
+        <div class="r18-tree-integ-box">
+          <div class="r18-tree-integ-title"><svg class="r18-tree-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 2 7 12 12 22 7 12 2"></polygon><polyline points="2 17 12 22 22 17"></polyline><polyline points="2 12 12 17 22 12"></polyline></svg> 系统集成与样机验证</div>
+          <p class="r18-tree-sub-text">机械、电子、软件协同集成 → 样机测试 → 问题修正 → 迭代优化</p>
         </div>
-        <div class="r15-node-list">
-          <!-- FROZEN_COPY: user-mandated text, do not change in later rounds -->
-          <a href="/zh/drive-protection.html" target="_self" class="r15-node-btn">5 核查安全与合规</a>
-          <!-- FROZEN_COPY: user-mandated text, do not change in later rounds -->
-          <a href="/zh/open-items.html" target="_self" class="r15-node-btn" title="通过现场测量、样机测试、标准核对和厂商资料确认，验证设计假设，记录未解决问题。">6 实测验证</a>
+        <div class="r18-tree-node-box" style="border-left-color: #2563eb;">
+          <a href="/zh/drive-protection.html" target="_self" class="r18-tree-node-a"><svg class="r18-tree-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg> 5 核查安全与合规</a>
         </div>
-        <div class="r15-iteration-note">
-          <span class="r15-iteration-highlight">台架测试 · 现场实测 · 问题记录 · 设计修正与迭代</span>
-          <span class="r15-iteration-arrow">⤾ 返回对应研发方向</span>
+        <div class="r18-tree-node-box" style="border-left-color: #16a34a;">
+          <a href="/zh/open-items.html" target="_self" class="r18-tree-node-a" title="通过现场测量、样机测试、标准核对和厂商资料确认，验证设计假设，记录未解决问题。"><svg class="r18-tree-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg> 6 实测验证</a>
         </div>
       </div>
     </div>
 
     <!-- 底部说明与完整地图入口 -->
-    <div class="r15-flow-footer">
-      <p class="r15-flow-notice">示意流程:三个研发方向并行推进,最后汇入系统集成和验证,不是完全线性的开发过程。此为流程说明,不代表本站已提供全部测试或工具。</p>
-      <a href="/zh/site-map.html" target="_self" class="r15-flow-maplink">查看完整研发地图 →</a>
+    <div class="r18-tree-footer">
+      <p class="r18-tree-notice">示意流程:三个研发方向并行推进,最后汇入系统集成和验证,不是完全线性的开发过程。此为流程说明,不代表本站已提供全部测试或工具。</p>
+      <a href="/zh/site-map.html" target="_self" class="r18-tree-maplink">查看完整研发地图 →</a>
     </div>
   </div>
 </section>
+
 
 <!-- ==========================================
      04 全球覆盖板块：宏观三指标 + 8 大地理板块概览

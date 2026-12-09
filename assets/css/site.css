@@ -3742,3 +3742,250 @@ h3 .bilingual-title__en {
     align-items: flex-start;
   }
 }
+
+/* ==========================================================================
+   R18: Orthogonal Tree Diagram (Homepage R&D Roadmap - Variant A)
+   ========================================================================== */
+
+.r18-tree-card {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  padding: 1.5rem;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+.r18-tree-header {
+  margin-bottom: 1.25rem;
+}
+
+.r18-tree-eyebrow {
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: #475569;
+  background: #f1f5f9;
+  padding: 2px 8px;
+  border-radius: 4px;
+  display: inline-block;
+  margin-bottom: 0.35rem;
+}
+
+.r18-tree-title {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #0f172a;
+  margin: 0 0 0.5rem;
+}
+
+.r18-tree-desc {
+  font-size: 0.92rem;
+  color: #334155;
+  margin: 0;
+  line-height: 1.55;
+}
+
+/* Icon & Node Link Styling */
+.r18-tree-icon {
+  width: 15px;
+  height: 15px;
+  display: inline-block;
+  vertical-align: middle;
+  flex-shrink: 0;
+}
+
+.r18-tree-node-a {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #0B1D47;
+  text-decoration: none;
+  box-sizing: border-box;
+  transition: all 0.15s ease-in-out;
+}
+
+.r18-tree-node-a:hover {
+  color: #2563eb;
+}
+
+.r18-tree-sub-text {
+  font-size: 12px;
+  color: #64748b;
+  line-height: 1.4;
+  margin: 0;
+}
+
+/* Desktop Horizontal Layout */
+.r18-tree-desktop-wrap {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 0;
+  width: 100%;
+  overflow-x: auto;
+  padding-bottom: 0.5rem;
+  -webkit-overflow-scrolling: touch;
+}
+
+.r18-tree-col-early {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 220px;
+  flex-shrink: 0;
+}
+
+.r18-tree-node-box {
+  background: #f8fafc;
+  border: 1px solid #cbd5e1;
+  border-left: 4px solid #0B1D47;
+  border-radius: 4px;
+  padding: 8px 10px;
+}
+
+.r18-tree-node-box:hover {
+  border-color: #94a3b8;
+  background: #f1f5f9;
+}
+
+/* Orthogonal trunk to fork */
+.r18-tree-ortho-trunk {
+  width: 50px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.r18-tree-col-fork {
+  width: 210px;
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.r18-tree-fork-box {
+  background: #eff6ff;
+  border: 1px solid #93c5fd;
+  border-left: 4px solid #1d4ed8;
+  border-radius: 4px;
+  padding: 10px 12px;
+}
+
+/* 90-degree bifurcation SVG connector */
+.r18-tree-ortho-bifurcate {
+  width: 60px;
+  height: 240px;
+  flex-shrink: 0;
+}
+
+.r18-tree-col-tracks {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: 240px;
+  flex-shrink: 0;
+}
+
+.r18-tree-track-card {
+  border-radius: 4px;
+  padding: 8px 12px;
+  box-sizing: border-box;
+}
+
+.r18-tree-track-card--mech {
+  background: #f1f5f9;
+  border: 1px solid #cbd5e1;
+  border-left: 4px solid #0B1D47;
+}
+
+.r18-tree-track-card--elec {
+  background: #eff6ff;
+  border: 1px solid #bfdbfe;
+  border-left: 4px solid #1d4ed8;
+}
+
+.r18-tree-track-card--soft {
+  background: #f0fdfa;
+  border: 1px solid #99f6e4;
+  border-left: 4px solid #0d9488;
+}
+
+.r18-tree-track-title {
+  font-size: 14px;
+  font-weight: 700;
+  margin: 0 0 4px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.r18-tree-track-title--mech { color: #0B1D47; }
+.r18-tree-track-title--elec { color: #1d4ed8; }
+.r18-tree-track-title--soft { color: #0d9488; }
+
+/* Converge SVG connector */
+.r18-tree-ortho-converge {
+  width: 60px;
+  height: 240px;
+  flex-shrink: 0;
+}
+
+.r18-tree-col-end {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 240px;
+  flex-shrink: 0;
+}
+
+.r18-tree-integ-box {
+  background: #f8fafc;
+  border: 1px dashed #94a3b8;
+  border-radius: 4px;
+  padding: 8px 10px;
+}
+
+.r18-tree-integ-title {
+  font-size: 13px;
+  font-weight: 700;
+  color: #0B1D47;
+  margin-bottom: 2px;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+/* Tree Footer */
+.r18-tree-footer {
+  margin-top: 1.25rem;
+  padding-top: 0.85rem;
+  border-top: 1px solid #e2e8f0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.r18-tree-notice {
+  font-size: 0.8rem;
+  color: #64748b;
+  margin: 0;
+  line-height: 1.45;
+  flex: 1 1 300px;
+}
+
+.r18-tree-maplink {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #1d4ed8;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.r18-tree-maplink:hover {
+  text-decoration: underline;
+}
