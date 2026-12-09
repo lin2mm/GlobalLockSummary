@@ -3989,3 +3989,43 @@ h3 .bilingual-title__en {
 .r18-tree-maplink:hover {
   text-decoration: underline;
 }
+
+/* ==========================================================================
+   R17: Homepage CTA & Search De-emphasis
+   ========================================================================== */
+
+/* Chinese Homepage Search Button De-emphasis */
+.page-home-zh .search-form .search-btn {
+  background: #f1f5f9;
+  color: #1e293b !important;
+  border: 1px solid #cbd5e1;
+  font-weight: 600;
+}
+
+.page-home-zh .search-form .search-btn:hover {
+  background: #e2e8f0;
+  border-color: #94a3b8;
+  color: #0f172a !important;
+}
+
+/* Chinese Homepage Three Major Task Entry CTAs (Calm Industrial Navy) */
+.page-home-zh .task-card-cta {
+  background: #0B1D47;
+  color: #ffffff !important;
+  border: 1px solid #0B1D47;
+  display: inline-block;
+  width: 100%;
+  text-align: center;
+  text-decoration: none;
+  font-weight: 600;
+  padding: 0.65rem 1rem;
+  border-radius: var(--radius-btn, 6px);
+  transition: all 0.2s ease;
+  box-sizing: border-box;
+}
+
+.page-home-zh .task-card-cta:hover {
+  background: #1e3a8a;
+  border-color: #1e3a8a;
+  color: #ffffff !important;
+}

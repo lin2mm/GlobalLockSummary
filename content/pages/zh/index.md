@@ -50,7 +50,7 @@ description: 全球门锁行业知识底座：全球机械门锁识别、后装�
           <span style="font-size: 0.78rem; color: #64748b; margin-left: 4px;">手机拍照识别规划中，当前提供五问特征排查向导</span>
         </div>
         <div style="margin-top: auto;">
-          <a href="/zh/identify.html" class="btn btn-primary" style="display: inline-block; width: 100%; text-align: center; text-decoration: none;" target="_self">识别我的门锁 →</a>
+          <a href="/zh/identify.html" class="task-card-cta" target="_self">识别我的门锁 →</a>
         </div>
       </div>
     </div>
@@ -71,7 +71,7 @@ description: 全球门锁行业知识底座：全球机械门锁识别、后装�
         <!-- FROZEN_COPY: user-mandated text, do not change in later rounds -->
         <p style="font-size: 0.88rem; color: #334155; margin: 0 0 1.25rem; line-height: 1.5;">研究机械结构、竞品、传动方案、尺寸与公差。</p>
         <div style="margin-top: auto;">
-          <a href="/zh/design-guide.html" class="btn btn-primary" style="display: inline-block; width: 100%; text-align: center; text-decoration: none;" target="_self">开始智能锁研发 →</a>
+          <a href="/zh/design-guide.html" class="task-card-cta" target="_self">开始智能锁研发 →</a>
         </div>
       </div>
     </div>
@@ -92,7 +92,7 @@ description: 全球门锁行业知识底座：全球机械门锁识别、后装�
         <!-- FROZEN_COPY: user-mandated text, do not change in later rounds -->
         <p style="font-size: 0.88rem; color: #334155; margin: 0 0 1.25rem; line-height: 1.5;">探索全球锁具、品牌、技术、市场与产业链。</p>
         <div style="margin-top: auto;">
-          <a href="/zh/locks/index.html" class="btn btn-primary" style="display: inline-block; width: 100%; text-align: center; text-decoration: none;" target="_self">探索全球锁具数据库 →</a>
+          <a href="/zh/locks/index.html" class="task-card-cta" target="_self">探索全球锁具数据库 →</a>
         </div>
       </div>
     </div>
