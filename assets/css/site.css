@@ -3346,3 +3346,22 @@ h3 .bilingual-title__en {
     content: "↓";
   }
 }
+
+
+.home-eng-start-badge--eyebrow {
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: #475569;
+  background: #f1f5f9;
+  padding: 2px 8px;
+  border-radius: 4px;
+  display: inline-block;
+  margin-bottom: 6px;
+  line-height: 1.2;
+}
+
+@media (max-width: 600px) {
+  .home-eng-start-badge--eyebrow {
+    margin-bottom: 4px;
+  }
+}

@@ -284,14 +284,17 @@ function rewriteNav(nav, lang = 'en') {
     let label = rawLabel;
     let subItems = null;
 
+    let countBadge = '';
     if (item.href.includes('design-pipeline') || item.href.includes('site-map')) {
-      label = isZh ? '智能锁研发路径' : `${rawLabel} (${lpCount} Steps)`;
+      label = '智能锁研发路径';
+      countBadge = `<span class="nav-count" title="研发流程节点数" aria-label="研发流程节点数">(${lpCount || 7}步)</span>`;
       item.href = `/${lang}/#design-pipeline`;
     } else if (item.href.includes('competitors')) {
-      label = isZh ? '后装智能锁对比' : rawLabel;
+      label = '后装智能锁对比';
     } else if (item.href.includes('index.html') && !item.href.includes('retrofit-index') && !item.href.includes('indigenous') && !item.href.includes('data-hub')) {
       // 锁型总览 (全动态读取，指向独立图库页 /<lang>/locks/index.html)
-      label = isZh ? '全球锁型数据库' : `${rawLabel} (${totalLocks})`;
+      label = '全球锁型数据库';
+      countBadge = `<span class="nav-count" title="数据库记录数" aria-label="数据库记录数">(${totalLocks})</span>`;
       item.href = `/${lang}/locks/index.html`;
       subItems = [
         { label: isZh ? `🇺🇸 北美标准板块 (${naCount}款)` : `🇺🇸 North America (${naCount})`, href: isZh ? '/zh/categories/na.html' : '/en/categories/na.html' },
@@ -304,17 +307,11 @@ function rewriteNav(nav, lang = 'en') {
         { label: isZh ? `🇮🇳 非洲南亚板块 (${afCount}款)` : `🇮🇳 South Asia & Africa (${afCount})`, href: isZh ? '/zh/categories/af-sa.html' : '/en/categories/af-sa.html' }
       ];
     } else if (item.href.includes('install-gallery.html')) {
-      // 工程实录 (全动态 41)
       label = `${rawLabel} (${casesCount})`;
-      subItems = [
-        { label: isZh ? `🇺🇸 北美现场案例 (${Math.round(casesCount * 0.28)}篇)` : `🇺🇸 North America Field (${Math.round(casesCount * 0.28)})`, href: isZh ? '/zh/install-gallery.html#na' : '/en/install-gallery.html#na' },
-        { label: isZh ? `🇪🇺 欧标开槽案例 (${Math.round(casesCount * 0.26)}篇)` : `🇪🇺 Euro Chisel Cases (${Math.round(casesCount * 0.26)})`, href: isZh ? '/zh/install-gallery.html#eu' : '/en/install-gallery.html#eu' },
-        { label: isZh ? `🇦🇺 澳式夜闩工单 (${Math.round(casesCount * 0.24)}篇)` : `🇦🇺 Lockwood Cases (${Math.round(casesCount * 0.24)})`, href: isZh ? '/zh/install-gallery.html#oc' : '/en/install-gallery.html#oc' },
-        { label: isZh ? `🇸🇬 组屋双门案例 (${Math.round(casesCount * 0.22)}篇)` : `🇸🇬 HDB Gate Cases (${Math.round(casesCount * 0.22)})`, href: isZh ? '/zh/install-gallery.html#sea' : '/en/install-gallery.html#sea' }
-      ];
     } else if (item.href.includes('adapters.html')) {
       // 转接设计与工具
-      label = isZh ? '转接设计与工具' : `${rawLabel} (${adaptersCount})`;
+      label = '转接设计与工具';
+      countBadge = `<span class="nav-count" title="工具数量" aria-label="工具数量">(${adaptersCount})</span>`;
       let adpList = [];
       try {
         const adpItems = JSON.parse(readFileSync(join(CONTENT, 'catalog', 'adapters-bom.json'), 'utf8'));
@@ -328,7 +325,8 @@ function rewriteNav(nav, lang = 'en') {
       ];
     } else if (item.href.includes('field-issues.html')) {
       // 现场案例与问题
-      label = isZh ? '现场案例与问题' : `Field Records (${casesCount})`;
+      label = '现场案例与问题';
+      countBadge = `<span class="nav-count" title="案例条数" aria-label="案例条数">(${casesCount})</span>`;
       subItems = [
         { label: isZh ? 'FL-01 门框扣板剪切错位摩擦' : 'FL-01 Strike Binding', href: isZh ? '/zh/field-issues.html#fl-01' : '/en/field-issues.html#fl-01' },
         { label: isZh ? 'FL-02 欧标无离合锁死破门' : 'FL-02 Euro Lockout', href: isZh ? '/zh/field-issues.html#fl-02' : '/en/field-issues.html#fl-02' },
@@ -361,6 +359,7 @@ function rewriteNav(nav, lang = 'en') {
     return {
       ...item,
       label,
+      countBadge,
       subItems,
       href: item.href.startsWith('/') ? item.href : `/${item.href}`
     };

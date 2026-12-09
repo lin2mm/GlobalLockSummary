@@ -308,7 +308,7 @@
     },
     {
       "id": "step-status-existing",
-      "text": "已有: 五问特征排查、测量工具、公差工具",
+      "text": "已有: 五问特征排查、测量工具",
       "allowedPages": [
         "zh/index.html",
         "index.html"

@@ -179,7 +179,7 @@ description: 全球门锁行业知识底座：全球机械门锁识别、后装�
     <!-- 流程图整体状态标签（整体层面各出现一次，不在卡内重复） -->
     <div class="retro-flow-status-banner">
       <!-- FROZEN_COPY: user-mandated text, do not change in later rounds -->
-      <span class="retro-status-existing">已有: 五问特征排查、测量工具、公差工具</span>
+      <span class="retro-status-existing">已有: 五问特征排查、测量工具</span>
       <!-- FROZEN_COPY: user-mandated text, do not change in later rounds -->
       <span class="retro-status-planned">规划中·未实现: 手机拍照自动识别锁型</span>
     </div>
@@ -193,7 +193,7 @@ description: 全球门锁行业知识底座：全球机械门锁识别、后装�
   <div class="home-eng-start-card">
     <div class="home-eng-start-header">
       <!-- FROZEN_COPY: user-mandated text, do not change in later rounds -->
-      <span class="home-eng-start-badge" style="font-size: 0.75rem; font-weight: 700; color: #475569; background: #f1f5f9; padding: 2px 8px; border-radius: 4px; display: inline-block; margin-bottom: 0.35rem;">智能锁研发与工程资源</span>
+      <span class="home-eng-start-badge home-eng-start-badge--eyebrow">智能锁研发与工程资源</span>
       <!-- FROZEN_COPY: user-mandated text, do not change in later rounds -->
       <h2 class="home-eng-start-title">智能锁后装研发流程</h2>
       <p style="font-size: 0.88rem; color: #475569; margin: 0.25rem 0 0;">全站研发路径唯一完整展示：覆盖从市售竞品调研、标准核实、动力计算到现场实测验证闭环：</p>

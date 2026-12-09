@@ -54,7 +54,8 @@ export function layout(opts) {
     const active = href === path || (path.endsWith('/') && `${href}index.html` === path)
       ? ' aria-current="page"' : '';
     const label = (lang === 'zh' && zhNavMapping[item.href]) ? zhNavMapping[item.href] : item.label;
-    return `<a class="nav__link" href="${esc(item.href)}"${active}>${esc(label)}</a>`;
+    const badge = item.countBadge || "";
+    return `<a class="nav__link" href="${esc(item.href)}"${active}>${esc(label)}${badge}</a>`;
   }).join('\n          ');
 
   const product = site.product && site.product.url
