@@ -3365,3 +3365,38 @@ h3 .bilingual-title__en {
     margin-bottom: 4px;
   }
 }
+
+/* Entry Card Media Responsive Aspect Ratio & Constraints */
+.task-card-media {
+  width: 100%;
+  aspect-ratio: 5 / 3;
+  overflow: hidden;
+  max-width: 800px;
+  max-height: 480px;
+}
+
+.task-card-media picture,
+.task-card-media img {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.task-card-media-field img {
+  object-fit: cover;
+  object-position: center center;
+}
+
+.task-card-media-product {
+  background-color: #405266;
+}
+
+.task-card-media-product img {
+  object-fit: contain;
+  object-position: center center;
+}
+
+.task-card-media-industry img {
+  object-fit: cover;
+  object-position: center center;
+}

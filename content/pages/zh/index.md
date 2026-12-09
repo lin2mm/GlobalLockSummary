@@ -31,11 +31,10 @@ description: 全球门锁行业知识底座：全球机械门锁识别、后装�
   <div class="task-card-grid">
     <!-- Card 1: 现场 · 我眼前的这把锁 -->
     <div class="ui-card task-card" style="display: flex; flex-direction: column; overflow: hidden; border: 1px solid #cbd5e1; border-radius: 8px; background: #ffffff;">
-      <div class="task-card-media" style="width: 100%; height: 220px; overflow: hidden; background: #f1f5f9;">
-        <!-- FIELD_IMAGE_FREEZE: 用户指定保留实拍参考图，授权未核实，禁止自动删除或重写为原创/CC BY 4.0；历史依据: commit 03390bc784251a0dea123360f518cdf27ad89292 (assets/images/entry/entry-field-v2.webp) -->
+      <div class="task-card-media task-card-media-field">
         <picture>
-          <source srcset="/assets/images/entry/entry-field-v2.webp" type="image/webp">
-          <img src="/assets/images/entry/entry-field-v2.jpg" alt="操作者双手持手机横屏近距离拍摄门锁锁舌侧面核验兼容性与尺寸" loading="lazy" style="width: 100%; height: 100%; object-fit: cover; display: block;" width="800" height="549">
+          <source srcset="/assets/images/entry/entry-field-v3.webp" type="image/webp">
+          <img src="/assets/images/entry/entry-field-v3.jpg" alt="双手横握手机拍摄半开木门上的黑色分体式执手和旋钮，手机屏幕里显示的是同一扇门的取景画面" loading="lazy" width="800" height="480">
         </picture>
       </div>
       <div style="padding: 1.25rem; display: flex; flex-direction: column; flex: 1;">
@@ -58,8 +57,11 @@ description: 全球门锁行业知识底座：全球机械门锁识别、后装�
 
     <!-- Card 2: 产品 · 我要设计或开发一款锁 -->
     <div class="ui-card task-card" style="display: flex; flex-direction: column; overflow: hidden; border: 1px solid #cbd5e1; border-radius: 8px; background: #ffffff;">
-      <div class="task-card-media" style="width: 100%; height: 220px; overflow: hidden; background: #0f172a;">
-        <img src="/assets/images/diagrams/entry-product-schematic.svg" alt="欧标锁芯与嵌入式锁体装配配合原创结构示意图：包含传动凸轮、方榫与锁舌传动" loading="lazy" style="width: 100%; height: 100%; object-fit: contain; display: block;" width="800" height="500">
+      <div class="task-card-media task-card-media-product">
+        <picture>
+          <source srcset="/assets/images/entry/entry-product-v2.webp" type="image/webp">
+          <img src="/assets/images/entry/entry-product-v2.jpg" alt="多点联动锁体结构立体示意图，中央主锁盒与向两侧延伸的联动杆和锁钩" loading="lazy" width="1200" height="609">
+        </picture>
       </div>
       <div style="padding: 1.25rem; display: flex; flex-direction: column; flex: 1;">
         <div class="task-card-header">
@@ -76,8 +78,11 @@ description: 全球门锁行业知识底座：全球机械门锁识别、后装�
 
     <!-- Card 3: 行业 · 全行业探索者 -->
     <div class="ui-card task-card" style="display: flex; flex-direction: column; overflow: hidden; border: 1px solid #cbd5e1; border-radius: 8px; background: #ffffff;">
-      <div class="task-card-media" style="width: 100%; height: 220px; overflow: hidden; background: #0b1120;">
-        <img src="/assets/images/diagrams/entry-industry-schematic.svg" alt="全球主流机械锁具核心构型图谱原创结构示意图：包含插芯锁体、美标死锁、外装夜闩与锁芯" loading="lazy" style="width: 100%; height: 100%; object-fit: contain; display: block;" width="800" height="500">
+      <div class="task-card-media task-card-media-industry">
+        <picture>
+          <source srcset="/assets/images/entry/entry-industry-v2.webp" type="image/webp">
+          <img src="/assets/images/entry/entry-industry-v2.jpg" alt="锁匠工作台上陈列的多种锁体、锁芯和钥匙，背景是挂满钥匙坯的货架" loading="lazy" width="800" height="480">
+        </picture>
       </div>
       <div style="padding: 1.25rem; display: flex; flex-direction: column; flex: 1;">
         <div class="task-card-header">

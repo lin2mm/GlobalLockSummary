@@ -198,3 +198,20 @@
 | **I-4** | `industry-cand-4` | `https://depositphotos.com/` | `image-search/collection-of-different-mechanical-door--2.jpg` | 1700×1133 (800×533) | `9c9b583f7f...` / `a6e60b21fa...` | 34 + 17 + 17 + 8 + 8 | **84** | 否 | 包含球形锁、插芯锁、挂锁等多形态锁具集合矩阵 |
 | **I-5** | `industry-cand-5` | `https://istockphoto.com/` | `image-search/mechanical-door-locks-collection-white-b-1.jpg` | 1600×1066 (800×533) | `4bb14b0b14...` / `e7e311a2f6...` | 33 + 17 + 16 + 8 + 8 | **82** | 否 | 多规格欧标、美标插芯锁体金属白底多品类并列排布 |
 | **I-6** | `industry-cand-6` | `https://archiexpo.com/` | `image-search/locks-display-showroom-exhibition-retail-3.jpg` | 1200×904 (800×602) | `dbdb88c3e6...` / `bf4e4bdf00...` | 32 + 16 + 16 + 8 + 8 | **80** | 否 | 建筑五金展厅工程门锁实物样品展示墙 |
+
+---
+
+## 中文首页三张任务入口卡更新记录 (R13 Entrance Cards Replacement)
+
+本节记录针对首页三大任务入口卡进行的视觉升级与响应式容器优化。被替换的旧素材文件（`entry-field-v2.jpg`、`entry-field-v2.webp`、`entry-product-schematic.svg`、`entry-industry-schematic.svg`）仍保留在仓库内作为历史依据，不再被首页引用。
+
+| 文件名 / 格式 | 对应入口卡位置 | 原图来源 / 上传名 | 像素尺寸 (输出 / 原图) | SHA256 (WebP / JPEG) | 授权状态 / 许可证 | 处理参数与工程说明 |
+|---|---|---|---|---|---|---|
+| `entry-field-v3.webp`<br>`entry-field-v3.jpg` | 现场 · 我眼前的这把锁 | `candidate-field-mockup.png` (用户选定“选项 2”) | 输出: 800×480 (5:3)<br>原图: 1360×768 (16:9) | WebP: `bab757744367ada3c88b9729711f9b9cd0d05b1f40005aabf6fadbefae4ea111`<br>JPEG: `4d0bfad8d96e225b8bfe5f3d86c88682322466429468178d365b9a405acfe7fb` | **AI 生成示意图，授权待确认**<br>生成方式: AI 提示词生成 (以用户提供的木门黑色分体把手旋钮锁及手持手机拍摄参考图为提示特征生成，输入图来源未知) | 裁切框: 原图 X:40, Y:0, 1280×768 (左右各切 40px，完整保留双手、手机外壳与屏幕)，等比缩放至 800×480，质量 82 (WebP: 25KB, JPEG: 49KB)。<br>作者/元数据: 无。 |
+| `entry-product-v2.webp`<br>`entry-product-v2.jpg` | 产品 · 我要设计或开发一款锁 | `image-8.png` (CANDI-01) | 输出: 1200×609 (1.97:1)<br>原图: 1920×975 (1.97:1) | WebP: `6a6fa0968697c10e21de78c37d3932c5862db138c2a00037b1097868055d6011`<br>JPEG: `ab72500aa66f58aa705ba4def17cba2f344e1a3c5cdc9528fd74f46d883c1329` | **用户提供，授权待确认**<br>来源: 来源未知，作者未知 | 不裁切，完整保留主锁体与所有两端联动杆件与锁钩；等比缩放至 1200×609，质量 82 (WebP: 21KB, JPEG: 48KB)。容器采用 `#405266` 配合 `object-fit: contain`。<br>作者/元数据: 无。 |
+| `entry-industry-v2.webp`<br>`entry-industry-v2.jpg` | 行业 · 全行业探索者 | `image-9.png` (CANDI-02) | 输出: 800×480 (5:3)<br>原图: 1311×1115 (1.18:1) | WebP: `05b2670a514991dd3ee89ee17e88a47f5b26a0cb12e7177041b4badee7d89e28`<br>JPEG: `6e2f0c79a676ca6acd85a2c7df7d6ae058ee08ddb1a9ad738dec6d1ab3b259eb` | **用户提供，授权待确认**<br>来源: 来源未知，作者未知 | 裁切框: 原图 X:0, Y:180, 1311×786 (裁去顶部部分钥匙架与底部空桌面，保留立式 DIN 锁体及全排欧标/美标锁芯)，等比缩放至 800×480，质量 82 (WebP: 68KB, JPEG: 89KB)。<br>作者/元数据: 无。 |
+
+### 占位与后续替换说明 (Placeholders and Replacement Roadmap)
+1. **现阶段定位**：本轮三张入口卡图片均作为方案确定后的正式原型占位，不代表正式商业授权已经完备；
+2. **替换计划**：现场入口后续计划以项目组团队自拍的真实木门/欧标锁实装照片替代；产品与行业图待取得正式工程图纸/摄影权授权后再行替代；
+3. **安全确认**：本文件 `docs/image-sources.md` 处于 `docs/` 目录，构建脚本明确排除该目录进入发布产物 `_site`。
