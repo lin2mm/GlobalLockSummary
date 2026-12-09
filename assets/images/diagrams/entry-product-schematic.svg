@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="100%" height="100%">
+  <defs>
+    <linearGradient id="pCaseGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e293b"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="pCylGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#fef08a"/>
+      <stop offset="40%" stop-color="#eab308"/>
+      <stop offset="100%" stop-color="#ca8a04"/>
+    </linearGradient>
+    <linearGradient id="pSteelGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f1f5f9"/>
+      <stop offset="50%" stop-color="#cbd5e1"/>
+      <stop offset="100%" stop-color="#94a3b8"/>
+    </linearGradient>
+    <filter id="pShadow" x="-5%" y="-5%" width="110%" height="110%">
+      <feDropShadow dx="3" dy="5" stdDeviation="5" flood-opacity="0.25"/>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="800" height="500" fill="#0f172a"/>
+  <rect x="20" y="20" width="760" height="460" rx="12" fill="#111827" stroke="#1f2937" stroke-width="1.5"/>
+
+  <!-- Exploded View Alignment Axis -->
+  <line x1="80" y1="290" x2="720" y2="290" stroke="#38bdf8" stroke-width="1.5" stroke-dasharray="6 4" opacity="0.6"/>
+  <text x="715" y="282" text-anchor="end" fill="#38bdf8" font-family="monospace" font-size="11">装配对准中轴线 (CYLINDER ASSEMBLY AXIS)</text>
+
+  <!-- 1. Mortise Lock Case (嵌入式锁体剖视) -->
+  <g transform="translate(420, 80)" filter="url(#pShadow)">
+    <!-- Case body outline -->
+    <rect x="0" y="20" width="180" height="280" rx="6" fill="url(#pCaseGrad)" stroke="#475569" stroke-width="2"/>
+    <!-- Forend Plate -->
+    <rect x="180" y="0" width="22" height="320" rx="3" fill="url(#pSteelGrad)" stroke="#64748b" stroke-width="1.5"/>
+    <circle cx="191" cy="25" r="4" fill="#1e293b"/>
+    <circle cx="191" cy="295" r="4" fill="#1e293b"/>
+
+    <!-- Latch mechanism (斜舌与联动件) -->
+    <polygon points="180,60 230,60 215,95 180,95" fill="url(#pSteelGrad)" stroke="#475569" stroke-width="1.5"/>
+    <rect x="90" y="65" width="90" height="25" fill="#334155" stroke="#64748b" stroke-width="1"/>
+    <path d="M 60,77 Q 75,70 90,77" fill="none" stroke="#94a3b8" stroke-width="2"/> <!-- Spring -->
+
+    <!-- Deadbolt mechanism (方舌与驱动臂) -->
+    <rect x="180,140" width="55" height="38" rx="2" fill="url(#pSteelGrad)" stroke="#475569" stroke-width="1.5"/>
+    <rect x="80" y="145" width="100" height="28" fill="#334155" stroke="#64748b" stroke-width="1"/>
+
+    <!-- Spindle Follower (执手方榫套) -->
+    <circle cx="70" cy="77" r="18" fill="#1e293b" stroke="#cbd5e1" stroke-width="2"/>
+    <rect x="63" y="70" width="14" height="14" fill="#f8fafc" rx="1"/>
+    <text x="70" y="112" text-anchor="middle" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="11" font-weight="600">执手方榫</text>
+
+    <!-- Mortise Euro Cutout (锁体欧标槽开孔) -->
+    <circle cx="70" cy="210" r="15" fill="#020617" stroke="#38bdf8" stroke-width="2"/>
+    <path d="M 60,218 L 80,218 L 76,248 L 64,248 Z" fill="#020617" stroke="#38bdf8" stroke-width="2"/>
+    <circle cx="70" cy="252" r="4" fill="#38bdf8"/> <!-- Fixing screw hole -->
+    <text x="70" y="278" text-anchor="middle" fill="#38bdf8" font-family="system-ui, sans-serif" font-size="11" font-weight="600">锁芯安装配合孔</text>
+
+    <text x="10" y="45" fill="#cbd5e1" font-family="system-ui, sans-serif" font-size="13" font-weight="800">嵌入式锁体 (MORTISE CASE)</text>
+  </g>
+
+  <!-- 2. Euro Profile Cylinder (欧标圆柱锁芯 - 独立抽引示意) -->
+  <g transform="translate(130, 200)" filter="url(#pShadow)">
+    <!-- Outer Euro Profile Body -->
+    <path d="M 40,20 A 24,24 0 0,1 88,20 L 88,60 L 78,85 A 8,8 0 0,1 64,90 A 8,8 0 0,1 50,85 L 40,60 Z" fill="url(#pCylGrad)" stroke="#b45309" stroke-width="2"/>
+    <path d="M 120,20 A 24,24 0 0,1 168,20 L 168,60 L 158,85 A 8,8 0 0,1 144,90 A 8,8 0 0,1 130,85 L 120,60 Z" fill="url(#pCylGrad)" stroke="#b45309" stroke-width="2"/>
+    
+    <!-- Central Cam Section (旋转凸轮) -->
+    <rect x="88" y="32" width="32" height="48" fill="#1e293b" stroke="#64748b" stroke-width="1.5"/>
+    <!-- Cam Lever (传动凸轮叶片) -->
+    <path d="M 104,50 L 104,12 A 8,8 0 0,1 118,18 L 112,50 Z" fill="#38bdf8" stroke="#0284c7" stroke-width="2"/>
+    <text x="104" y="-2" text-anchor="middle" fill="#38bdf8" font-family="system-ui, sans-serif" font-size="11" font-weight="800">传动凸轮 (CAM)</text>
+
+    <!-- Keyway & Fixing Screw -->
+    <rect x="58" y="24" width="12" height="28" rx="2" fill="#78350f"/>
+    <circle cx="104" cy="82" r="5" fill="#0f172a" stroke="#ca8a04" stroke-width="1.5"/> <!-- M5 screw hole -->
+    <text x="104" y="104" text-anchor="middle" fill="#e2e8f0" font-family="system-ui, sans-serif" font-size="11" font-weight="700">M5 固定螺栓孔</text>
+
+    <text x="104" y="130" text-anchor="middle" fill="#fef08a" font-family="system-ui, sans-serif" font-size="13" font-weight="800">欧标槽型圆柱锁芯 (EURO CYLINDER)</text>
+  </g>
+
+  <!-- Exploded Assembly Arrows -->
+  <g stroke="#38bdf8" stroke-width="2" fill="none" opacity="0.9">
+    <path d="M 285,290 L 470,290"/>
+    <polygon points="480,290 468,284 468,296" fill="#38bdf8"/>
+    <text x="380" y="280" text-anchor="middle" fill="#38bdf8" font-family="system-ui, sans-serif" font-size="12" font-weight="700">插入配合与同轴锁定</text>
+  </g>
+
+  <!-- Callout Label Cards -->
+  <rect x="50" y="45" width="220" height="52" rx="6" fill="#0f172a" stroke="#334155" stroke-width="1.5"/>
+  <text x="65" y="68" fill="#38bdf8" font-family="system-ui, sans-serif" font-size="11" font-weight="700" letter-spacing="1">MECHANICAL INTEGRATION</text>
+  <text x="65" y="88" fill="#f8fafc" font-family="system-ui, sans-serif" font-size="14" font-weight="800">锁芯与嵌入式锁体配合结构</text>
+
+  <!-- Bottom Disclaimer -->
+  <text x="400" y="468" text-anchor="middle" fill="#64748b" font-family="system-ui, -apple-system, sans-serif" font-size="11">原创结构示意图 · 非实物照片 · 非精确尺寸图 · 不代表任何认证标准 · 遵循 CC BY 4.0</text>
+</svg>

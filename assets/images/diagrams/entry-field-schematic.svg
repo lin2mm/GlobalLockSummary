@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="100%" height="100%">
+  <defs>
+    <linearGradient id="doorGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1e293b"/>
+      <stop offset="100%" stop-color="#334155"/>
+    </linearGradient>
+    <linearGradient id="metalGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="50%" stop-color="#cbd5e1"/>
+      <stop offset="100%" stop-color="#94a3b8"/>
+    </linearGradient>
+    <linearGradient id="caliperGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#0284c7"/>
+    </linearGradient>
+    <filter id="shadow" x="-5%" y="-5%" width="110%" height="110%">
+      <feDropShadow dx="2" dy="4" stdDeviation="4" flood-opacity="0.15"/>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="800" height="500" fill="#0f172a"/>
+  <rect x="20" y="20" width="760" height="460" rx="12" fill="#1e293b" stroke="#334155" stroke-width="1.5"/>
+
+  <!-- Grid lines subtle -->
+  <g stroke="#334155" stroke-width="1" stroke-dasharray="4 4" opacity="0.4">
+    <line x1="60" y1="100" x2="740" y2="100"/>
+    <line x1="60" y1="200" x2="740" y2="200"/>
+    <line x1="60" y1="300" x2="740" y2="300"/>
+    <line x1="60" y1="400" x2="740" y2="400"/>
+    <line x1="200" y1="60" x2="200" y2="440"/>
+    <line x1="400" y1="60" x2="400" y2="440"/>
+    <line x1="600" y1="60" x2="600" y2="440"/>
+  </g>
+
+  <!-- Door Section (Wood Grain / Slate Solid) -->
+  <rect x="120" y="70" width="220" height="360" rx="4" fill="url(#doorGrad)" stroke="#475569" stroke-width="2" filter="url(#shadow)"/>
+  <text x="140" y="105" fill="#94a3b8" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" letter-spacing="1">门扇边缘与实测基准 (DOOR EDGE)</text>
+
+  <!-- Mortise Forend Plate (Faceplate) on edge -->
+  <rect x="340" y="90" width="36" height="320" rx="3" fill="url(#metalGrad)" stroke="#64748b" stroke-width="2" filter="url(#shadow)"/>
+  <!-- Forend screw holes -->
+  <circle cx="358" cy="115" r="4.5" fill="#1e293b" stroke="#64748b" stroke-width="1.5"/>
+  <circle cx="358" cy="385" r="4.5" fill="#1e293b" stroke="#64748b" stroke-width="1.5"/>
+
+  <!-- Latch Bolt (斜舌) -->
+  <polygon points="376,170 425,170 410,205 376,205" fill="url(#metalGrad)" stroke="#475569" stroke-width="1.5"/>
+  <!-- Deadbolt (方舌) -->
+  <rect x="376" y="245" width="60" height="40" rx="2" fill="url(#metalGrad)" stroke="#475569" stroke-width="1.5"/>
+
+  <!-- Keyway & Spindle Hole indicator inside lock body area -->
+  <circle cx="230" cy="188" r="14" fill="#0f172a" stroke="#64748b" stroke-width="2"/>
+  <rect x="224" y="182" width="12" height="12" fill="#38bdf8" rx="1"/>
+  <!-- Euro cylinder cutout silhouette -->
+  <circle cx="230" cy="275" r="10" fill="#0f172a" stroke="#64748b" stroke-width="1.5"/>
+  <path d="M 223,280 L 237,280 L 234,298 L 226,298 Z" fill="#0f172a" stroke="#64748b" stroke-width="1.5"/>
+
+  <!-- Caliper Measurement Demonstration (现场量规测绘示意) -->
+  <g transform="translate(320, 220)" filter="url(#shadow)">
+    <!-- Caliper Main Beam -->
+    <rect x="0" y="0" width="280" height="18" rx="2" fill="#0284c7" stroke="#38bdf8" stroke-width="1.5"/>
+    <!-- Scale ticks -->
+    <path d="M 30,0 v 6 M 50,0 v 10 M 70,0 v 6 M 90,0 v 10 M 110,0 v 6 M 130,0 v 10 M 150,0 v 6 M 170,0 v 10 M 190,0 v 6 M 210,0 v 10 M 230,0 v 6 M 250,0 v 10" stroke="#bae6fd" stroke-width="1.5"/>
+    <!-- Caliper Fixed Jaw -->
+    <path d="M 20,0 L 20,95 L 45,95 L 35,18 Z" fill="#0369a1" stroke="#38bdf8" stroke-width="1.5"/>
+    <!-- Caliper Sliding Jaw -->
+    <rect x="135" y="-6" width="45" height="30" rx="3" fill="#0f172a" stroke="#38bdf8" stroke-width="1.5"/>
+    <path d="M 140,24 L 140,95 L 120,95 L 135,24 Z" fill="#0284c7" stroke="#38bdf8" stroke-width="1.5"/>
+    <!-- Digital / Dial readout box -->
+    <rect x="145" y="-2" width="25" height="14" rx="2" fill="#022c22" stroke="#10b981" stroke-width="1"/>
+    <text x="148" y="9" fill="#34d399" font-family="monospace" font-size="9" font-weight="700">OK</text>
+  </g>
+
+  <!-- Dimension Indicator Guidelines (无伪造数字，标明测绘要素) -->
+  <!-- Backset (背距) -->
+  <line x1="340" y1="140" x2="230" y2="140" stroke="#38bdf8" stroke-width="1.5" stroke-dasharray="3 3"/>
+  <circle cx="340" cy="140" r="3" fill="#38bdf8"/>
+  <circle cx="230" cy="140" r="3" fill="#38bdf8"/>
+  <text x="255" y="132" fill="#38bdf8" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="700">背距基准</text>
+
+  <!-- Centers / PZ (中心距) -->
+  <line x1="180" y1="188" x2="180" y2="285" stroke="#f59e0b" stroke-width="1.5" stroke-dasharray="3 3"/>
+  <circle cx="180" cy="188" r="3" fill="#f59e0b"/>
+  <circle cx="180" cy="285" r="3" fill="#f59e0b"/>
+  <text x="120" y="242" fill="#f59e0b" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="700">中心距 (PZ)</text>
+
+  <!-- Faceplate height (面板高度) -->
+  <line x1="320" y1="90" x2="320" y2="410" stroke="#10b981" stroke-width="1.5" stroke-dasharray="3 3"/>
+  <path d="M 316,92 L 320,88 L 324,92 M 316,408 L 320,412 L 324,408" stroke="#10b981" stroke-width="1.5" fill="none"/>
+  <text x="248" y="360" fill="#10b981" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="700">面板长度与厚度</text>
+
+  <!-- Title Badge Top Right -->
+  <rect x="520" y="45" width="240" height="60" rx="6" fill="#0f172a" stroke="#334155" stroke-width="1.5"/>
+  <text x="535" y="70" fill="#38bdf8" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="700" letter-spacing="1">FIELD MEASUREMENT</text>
+  <text x="535" y="92" fill="#f8fafc" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="800">现场门边实测与量规尺寸</text>
+
+  <!-- Disclaimer footnote in SVG -->
+  <text x="400" y="468" text-anchor="middle" fill="#64748b" font-family="system-ui, -apple-system, sans-serif" font-size="11">原创结构示意图 · 非实物照片 · 非精确尺寸图 · 不代表任何认证标准 · 遵循 CC BY 4.0</text>
+</svg>
