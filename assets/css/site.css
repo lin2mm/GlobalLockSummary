@@ -3744,7 +3744,7 @@ h3 .bilingual-title__en {
 }
 
 /* ==========================================================================
-   R18: Orthogonal Tree Diagram (Homepage R&D Roadmap - Variant A)
+   R18 / R19-2: Responsive Orthogonal Tree Diagram (Homepage R&D Roadmap)
    ========================================================================== */
 
 .r18-tree-card {
@@ -3760,14 +3760,14 @@ h3 .bilingual-title__en {
 }
 
 .r18-tree-eyebrow {
-  font-size: 0.75rem;
+  font-size: 14px;
   font-weight: 700;
   color: #475569;
   background: #f1f5f9;
-  padding: 2px 8px;
+  padding: 3px 10px;
   border-radius: 4px;
   display: inline-block;
-  margin-bottom: 0.35rem;
+  margin-bottom: 0.5rem;
 }
 
 .r18-tree-title {
@@ -3778,7 +3778,7 @@ h3 .bilingual-title__en {
 }
 
 .r18-tree-desc {
-  font-size: 0.92rem;
+  font-size: 14px;
   color: #334155;
   margin: 0;
   line-height: 1.55;
@@ -3786,8 +3786,8 @@ h3 .bilingual-title__en {
 
 /* Icon & Node Link Styling */
 .r18-tree-icon {
-  width: 15px;
-  height: 15px;
+  width: 16px;
+  height: 16px;
   display: inline-block;
   vertical-align: middle;
   flex-shrink: 0;
@@ -3796,44 +3796,56 @@ h3 .bilingual-title__en {
 .r18-tree-node-a {
   display: inline-flex;
   align-items: center;
-  gap: 6px;
+  gap: 8px;
   font-size: 14px;
   font-weight: 600;
   color: #0B1D47;
   text-decoration: none;
   box-sizing: border-box;
-  transition: all 0.15s ease-in-out;
+  transition: color 0.15s ease-in-out;
 }
 
 .r18-tree-node-a:hover {
-  color: #2563eb;
+  color: #1d4ed8;
+  text-decoration: underline;
+}
+
+.r18-tree-node-a:focus-visible {
+  outline: 2px solid #1e40af;
+  outline-offset: 2px;
+  border-radius: 2px;
 }
 
 .r18-tree-sub-text {
-  font-size: 12px;
-  color: #64748b;
-  line-height: 1.4;
+  font-size: 14px;
+  color: #334155;
+  line-height: 1.45;
   margin: 0;
 }
 
-/* Desktop Horizontal Layout */
-.r18-tree-desktop-wrap {
+/* Main Container: Flex on desktop, column on <=900px */
+.r18-tree-container {
   display: flex;
   flex-direction: row;
   align-items: center;
   gap: 0;
   width: 100%;
-  overflow-x: auto;
-  padding-bottom: 0.5rem;
-  -webkit-overflow-scrolling: touch;
+  box-sizing: border-box;
 }
 
+.r18-tree-list-reset {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+/* Col 1: Early 4 nodes */
 .r18-tree-col-early {
   display: flex;
   flex-direction: column;
   gap: 10px;
-  width: 220px;
-  flex-shrink: 0;
+  flex: 1 1 210px;
+  min-width: 190px;
 }
 
 .r18-tree-node-box {
@@ -3849,50 +3861,106 @@ h3 .bilingual-title__en {
   background: #f1f5f9;
 }
 
-/* Orthogonal trunk to fork */
+.r18-tree-node-box--blue {
+  border-left-color: #1e40af;
+}
+
+.r18-tree-node-box--green {
+  border-left-color: #15803d;
+}
+
+/* Trunk Connector */
 .r18-tree-ortho-trunk {
-  width: 50px;
+  width: 36px;
   flex-shrink: 0;
   display: flex;
   align-items: center;
   justify-content: center;
 }
 
+/* Col 2: Fork Node 4 & Aux Link */
 .r18-tree-col-fork {
-  width: 210px;
-  flex-shrink: 0;
+  flex: 1 1 200px;
+  min-width: 180px;
   display: flex;
   flex-direction: column;
+  gap: 8px;
   justify-content: center;
 }
 
 .r18-tree-fork-box {
   background: #eff6ff;
   border: 1px solid #93c5fd;
-  border-left: 4px solid #1d4ed8;
+  border-left: 4px solid #1e40af;
   border-radius: 4px;
   padding: 10px 12px;
 }
 
-/* 90-degree bifurcation SVG connector */
+.r18-tree-aux-link {
+  display: inline-flex;
+  align-items: center;
+  font-size: 14px;
+  font-weight: 600;
+  color: #1e40af;
+  text-decoration: none;
+  padding: 2px 4px;
+  transition: color 0.15s ease-in-out;
+}
+
+.r18-tree-aux-link:hover {
+  text-decoration: underline;
+  color: #1d4ed8;
+}
+
+.r18-tree-aux-link:focus-visible {
+  outline: 2px solid #1e40af;
+  outline-offset: 2px;
+  border-radius: 2px;
+}
+
+/* 90-degree SVG Connectors */
 .r18-tree-ortho-bifurcate {
-  width: 60px;
+  width: 48px;
   height: 240px;
   flex-shrink: 0;
 }
 
-.r18-tree-col-tracks {
-  display: flex;
-  flex-direction: column;
-  gap: 12px;
-  width: 240px;
+.r18-tree-ortho-converge {
+  width: 48px;
+  height: 240px;
   flex-shrink: 0;
+}
+
+/* Col 3: Three parallel tracks with group border */
+.r18-tree-col-tracks {
+  flex: 1 1 230px;
+  min-width: 200px;
+  border: 1.5px dashed #94a3b8;
+  border-radius: 6px;
+  padding: 8px 10px;
+  background: #f8fafc;
+  box-sizing: border-box;
+}
+
+.r18-tree-parallel-header {
+  font-size: 14px;
+  font-weight: 700;
+  color: #0B1D47;
+  margin: 0 0 8px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
 }
 
 .r18-tree-track-card {
   border-radius: 4px;
-  padding: 8px 12px;
+  padding: 8px 10px;
   box-sizing: border-box;
+  margin-bottom: 8px;
+}
+
+.r18-tree-track-card:last-child {
+  margin-bottom: 0;
 }
 
 .r18-tree-track-card--mech {
@@ -3904,13 +3972,13 @@ h3 .bilingual-title__en {
 .r18-tree-track-card--elec {
   background: #eff6ff;
   border: 1px solid #bfdbfe;
-  border-left: 4px solid #1d4ed8;
+  border-left: 4px solid #1e40af;
 }
 
 .r18-tree-track-card--soft {
   background: #f0fdfa;
   border: 1px solid #99f6e4;
-  border-left: 4px solid #0d9488;
+  border-left: 4px solid #0f766e;
 }
 
 .r18-tree-track-title {
@@ -3923,22 +3991,16 @@ h3 .bilingual-title__en {
 }
 
 .r18-tree-track-title--mech { color: #0B1D47; }
-.r18-tree-track-title--elec { color: #1d4ed8; }
-.r18-tree-track-title--soft { color: #0d9488; }
+.r18-tree-track-title--elec { color: #1e40af; }
+.r18-tree-track-title--soft { color: #0f766e; }
 
-/* Converge SVG connector */
-.r18-tree-ortho-converge {
-  width: 60px;
-  height: 240px;
-  flex-shrink: 0;
-}
-
+/* Col 4: End Converge */
 .r18-tree-col-end {
   display: flex;
   flex-direction: column;
   gap: 10px;
-  width: 240px;
-  flex-shrink: 0;
+  flex: 1 1 230px;
+  min-width: 200px;
 }
 
 .r18-tree-integ-box {
@@ -3949,16 +4011,16 @@ h3 .bilingual-title__en {
 }
 
 .r18-tree-integ-title {
-  font-size: 13px;
+  font-size: 14px;
   font-weight: 700;
   color: #0B1D47;
-  margin-bottom: 2px;
+  margin-bottom: 4px;
   display: flex;
   align-items: center;
   gap: 5px;
 }
 
-/* Tree Footer */
+/* Footer Notice & Map Link */
 .r18-tree-footer {
   margin-top: 1.25rem;
   padding-top: 0.85rem;
@@ -3971,23 +4033,68 @@ h3 .bilingual-title__en {
 }
 
 .r18-tree-notice {
-  font-size: 0.8rem;
-  color: #64748b;
+  font-size: 14px;
+  color: #475569;
   margin: 0;
   line-height: 1.45;
   flex: 1 1 300px;
 }
 
 .r18-tree-maplink {
-  font-size: 0.85rem;
+  font-size: 14px;
   font-weight: 600;
-  color: #1d4ed8;
+  color: #1e40af;
   text-decoration: none;
   white-space: nowrap;
 }
 
 .r18-tree-maplink:hover {
   text-decoration: underline;
+  color: #1d4ed8;
+}
+
+.r18-tree-maplink:focus-visible {
+  outline: 2px solid #1e40af;
+  outline-offset: 2px;
+  border-radius: 2px;
+}
+
+/* Mobile Downward Connectors (hidden on desktop) */
+.r18-tree-down-arrow {
+  display: none;
+  text-align: center;
+  color: #64748b;
+  font-size: 14px;
+  font-weight: 700;
+  margin: 4px 0;
+}
+
+/* Responsive Media Query <= 900px */
+@media (max-width: 900px) {
+  .r18-tree-container {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 8px;
+  }
+
+  .r18-tree-ortho-trunk,
+  .r18-tree-ortho-bifurcate,
+  .r18-tree-ortho-converge {
+    display: none;
+  }
+
+  .r18-tree-down-arrow {
+    display: block;
+  }
+
+  .r18-tree-col-early,
+  .r18-tree-col-fork,
+  .r18-tree-col-tracks,
+  .r18-tree-col-end {
+    width: 100%;
+    min-width: 0;
+    flex: none;
+  }
 }
 
 /* ==========================================================================
