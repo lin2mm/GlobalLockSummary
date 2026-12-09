@@ -2047,16 +2047,39 @@ emitPage({
         ? '全球机械门锁锁族目录：结构、必测参数与公差、相关标准与可用改造架构。'
         : 'Catalog of the world\'s mechanical door lock families: anatomy, required measurements with tolerances, standards and retrofit architectures.',
       bodyHtml: `<h1>${lang === 'zh' ? '锁型图库' : 'Lock Catalog'}</h1>
-<div class="entry-page-intro">
-  <div class="entry-page-purpose">${lang === 'zh' ? '📌 本页用途：收录全球主流工业地理板块机械门锁族目录，提供结构原理、几何公差与加装方案。' : '📌 Purpose: Comprehensive catalog of global mechanical door lock families, detailing anatomy, critical tolerances, and retrofit viability.'}</div>
-  <ul class="entry-page-benefits">
-    <li>${lang === 'zh' ? '17 大机械锁族全收录：覆盖欧洲、北美、亚太、海湾等主流区域构型' : '17 standardized lock families: Comprehensive coverage across Europe, North America, APAC, and GCC'}</li>
-    <li>${lang === 'zh' ? '关键量测参数与公差：明确背距、锁芯外径、方轴截面与门厚要求' : 'Critical measurements &amp; tolerances: Standard backset, cylinder dimensions, spindle sizes, and door thickness'}</li>
-    <li>${lang === 'zh' ? '适用标准与改造架构：关联 EN、ANSI、JIS 规范并指引适配电机总成' : 'Applicable standards &amp; retrofit architectures: Direct cross-reference to EN, ANSI, JIS specs and adapter kits'}</li>
-  </ul>
-  <div class="entry-page-nav-actions">
-    <a class="btn btn-primary" href="/${lang}/locks/table">${lang === 'zh' ? '下一步：进入锁型参数速查表 →' : 'Next Step: View Lock Parameter Table &rarr;'}</a>
-    <a class="back-home-link" href="/${lang}/">${lang === 'zh' ? '← 返回首页' : '&larr; Return to Homepage'}</a>
+<div class="entry-page-intro" style="background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 8px; padding: 1.25rem 1.5rem; margin-bottom: 2rem;">
+  <div style="font-size: 0.82rem; font-weight: 700; color: #475569; text-transform: uppercase; margin-bottom: 0.35rem;">${lang === 'zh' ? '技术研究与产品决策人员入口 (INDUSTRY PORTAL)' : 'INDUSTRY PORTAL'}</div>
+  <div class="entry-page-purpose" style="font-size: 1.1rem; font-weight: 800; color: #0B1D47; margin-bottom: 0.75rem;">
+    🎯 ${lang === 'zh' ? '核心解决问题：我要研究全球锁具市场及行业格局（8 大地理板块与 17 个标准化锁族规范）。' : 'Comprehensive catalog of global mechanical door lock families.'}
+  </div>
+  <p style="font-size: 0.9rem; color: #334155; line-height: 1.6; margin: 0 0 1rem;">
+    ${lang === 'zh' ? '收录全球 8 大地理板块主流锁型图谱、17 个标准化锁族参数与 DIN/EN/ANSI 工业体系，提供结构原理、实测公差与区域装配生态。' : '17 standardized lock families: Comprehensive coverage across Europe, North America, APAC, and GCC.'}
+  </p>
+
+  <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1rem; margin-bottom: 1.25rem;">
+    <div style="background: #ffffff; border: 1px solid #e2e8f0; border-radius: 6px; padding: 0.85rem 1rem;">
+      <div style="font-size: 0.85rem; font-weight: 700; color: #0B1D47; margin-bottom: 0.35rem;">📋 ${lang === 'zh' ? '行业调研需关注的维度' : 'Key Dimensions'}</div>
+      <ul style="font-size: 0.82rem; color: #475569; margin: 0; padding-left: 1.2rem; line-height: 1.5;">
+        <li>${lang === 'zh' ? '<strong>标准规范体系</strong>：EN 12209 / DIN 18251（欧洲）、ANSI/BHMA（北美）、JIS（日本）' : 'Standards: EN, DIN, ANSI, JIS'}</li>
+        <li>${lang === 'zh' ? '<strong>典型几何与背距</strong>：欧洲 55/60mm、北美 60/70mm、日本 64mm、巴西 20/40mm 极窄背距' : 'Backset dimensions across regions'}</li>
+        <li>${lang === 'zh' ? '<strong>区域防撬与安装习惯</strong>：新加坡 HDB 铁闸双门间距、印度三插销外装防撬死锁' : 'Regional installation patterns'}</li>
+      </ul>
+    </div>
+    <div style="background: #ffffff; border: 1px solid #e2e8f0; border-radius: 6px; padding: 0.85rem 1rem;">
+      <div style="font-size: 0.85rem; font-weight: 700; color: #0B1D47; margin-bottom: 0.35rem;">⚖️ ${lang === 'zh' ? '数据置信度说明' : 'Data Confidence'}</div>
+      <ul style="font-size: 0.82rem; color: #475569; margin: 0; padding-left: 1.2rem; line-height: 1.5;">
+        <li>${lang === 'zh' ? '<strong>官方资料 (Verified)</strong>：标准图号、官方厂商尺寸已完成三方交叉校验' : 'Verified specs'}</li>
+        <li>${lang === 'zh' ? '<strong>待核数据与假定</strong>：部分冷门地区（如日韩精工、海湾厚木门）标明“资料待补”' : 'Pending verification markers'}</li>
+        <li>${lang === 'zh' ? '<strong>数据更新跟踪</strong>：所有收录锁型附带来源 Tier 分级与实物图片记录' : 'Sourced provenance'}</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="entry-page-nav-actions" style="display: flex; flex-wrap: wrap; gap: 0.75rem; align-items: center;">
+    <a class="btn btn-primary" href="/${lang}/locks/table" style="text-decoration: none;">${lang === 'zh' ? '下一步：进入锁型参数速查表 →' : 'Next Step: View Lock Parameter Table &rarr;'}</a>
+    <a class="btn btn-secondary" href="/${lang}/sources-confidence.html" style="text-decoration: none;">${lang === 'zh' ? '查看可信度分级体系 →' : 'Sources & Confidence &rarr;'}</a>
+    <a class="btn btn-secondary" href="/${lang}/site-map.html" style="text-decoration: none;">${lang === 'zh' ? '全站地图 →' : 'Site Map &rarr;'}</a>
+    <a class="back-home-link" href="/${lang}/index.html" style="font-size: 0.85rem; color: #64748b; text-decoration: underline; margin-left: auto;">${lang === 'zh' ? '← 返回首页' : '&larr; Return to Homepage'}</a>
   </div>
 </div>
 ${li.html}`,
@@ -2240,11 +2263,47 @@ ${li.html}`,
     }
 
     // Search page
+    const searchIntro = lang === 'zh' ? `<div class="entry-page-intro" style="background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 8px; padding: 1.25rem 1.5rem; margin-bottom: 2rem;">
+  <div style="font-size: 0.82rem; font-weight: 700; color: #475569; text-transform: uppercase; margin-bottom: 0.35rem;">全站检索入口 (GLOBAL SEARCH PORTAL)</div>
+  <div class="entry-page-purpose" style="font-size: 1.1rem; font-weight: 800; color: #0B1D47; margin-bottom: 0.75rem;">
+    🎯 核心解决问题：通过锁族代号、技术标准号、品牌或几何尺寸直接检索工程数据库。
+  </div>
+  <p style="font-size: 0.9rem; color: #334155; line-height: 1.6; margin: 0 0 1rem;">
+    支持全库 17 大锁族、17 项行业标准（DIN/EN/ANSI/JIS/ABNT）与 75+ 款实拍样本毫秒级离线分词检索。
+  </p>
+
+  <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1rem; margin-bottom: 1.25rem;">
+    <div style="background: #ffffff; border: 1px solid #e2e8f0; border-radius: 6px; padding: 0.85rem 1rem;">
+      <div style="font-size: 0.85rem; font-weight: 700; color: #0B1D47; margin-bottom: 0.35rem;">📋 推荐检索关键词与资料项</div>
+      <ul style="font-size: 0.82rem; color: #475569; margin: 0; padding-left: 1.2rem; line-height: 1.5;">
+        <li><strong>锁族代号</strong>：Euro Profile、Deadbolt、Mortise、Nightlatch、Miwa</li>
+        <li><strong>国际标准号</strong>：DIN 18251、EN 12209、ANSI A156.2、BS 3621</li>
+        <li><strong>关键几何参数</strong>：PZ 72、PZ 92、Backset 55mm、Backset 60mm、8mm 方轴</li>
+      </ul>
+    </div>
+    <div style="background: #ffffff; border: 1px solid #e2e8f0; border-radius: 6px; padding: 0.85rem 1rem;">
+      <div style="font-size: 0.85rem; font-weight: 700; color: #0B1D47; margin-bottom: 0.35rem;">⚖️ 索引范围与数据置信度说明</div>
+      <ul style="font-size: 0.82rem; color: #475569; margin: 0; padding-left: 1.2rem; line-height: 1.5;">
+        <li><strong>索引范围</strong>：锁族参数、标准规范、改造架构与来源文献条目；</li>
+        <li><strong>未包含部分</strong>：非标准民用自制锁具、未收录厂商私有未公开料号；</li>
+        <li><strong>未找到结果时</strong>：可进入分类板块逐级查找或参考下方快速导航。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="entry-page-nav-actions" style="display: flex; flex-wrap: wrap; gap: 0.75rem; align-items: center;">
+    <a class="btn btn-primary" href="/zh/locks/index.html" style="text-decoration: none;">直接浏览全球锁型图库 →</a>
+    <a class="btn btn-secondary" href="/zh/dimension-reference.html" style="text-decoration: none;">尺寸基准速查表 →</a>
+    <a class="btn btn-secondary" href="/zh/site-map.html" style="text-decoration: none;">全站工程地图 →</a>
+    <a class="back-home-link" href="/zh/index.html" style="font-size: 0.85rem; color: #64748b; text-decoration: underline; margin-left: auto;">← 返回首页</a>
+  </div>
+</div>` : '';
+
     emitPage({
       lang, slug: 'search.html',
       title: t(site.ui, 'search', lang),
       description: lang === 'zh' ? '在锁型、标准、尺寸与改造架构中搜索。' : 'Search locks, standards, dimensions and retrofit architectures.',
-      bodyHtml: `<h1>${escapeHtml(t(site.ui, 'search', lang))}</h1>\n${searchFragment(lang)}`,
+      bodyHtml: `<h1>${escapeHtml(t(site.ui, 'search', lang))}</h1>\n${searchIntro}\n${searchFragment(lang)}`,
       breadcrumbs: [...homeCrumb, { label: t(site.ui, 'search', lang) }],
     });
   }

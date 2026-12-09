@@ -5,6 +5,43 @@ layout: "default"
 lang: "zh"
 ---
 
+<div class="entry-page-intro" style="background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 8px; padding: 1.25rem 1.5rem; margin-bottom: 2rem;">
+  <div style="font-size: 0.82rem; font-weight: 700; color: #475569; text-transform: uppercase; margin-bottom: 0.35rem;">数据治理与可信度入口 (DATA CONFIDENCE PORTAL)</div>
+  <div class="entry-page-purpose" style="font-size: 1.1rem; font-weight: 800; color: #0B1D47; margin-bottom: 0.75rem;">
+    🎯 核心解决问题：如何让研发工程师与机构设计人员清晰分辨哪些数据是已验证的官方标准、哪些仅是工程假设？
+  </div>
+  <p style="font-size: 0.9rem; color: #334155; line-height: 1.6; margin: 0 0 1rem;">
+    本站坚持“无来源不写、不凭记忆估算”。确立四档工程置信度分级体系（官方资料、二手参考、工程假设、未获取），定义每条参数的工程可用边界。
+  </p>
+
+  <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1rem; margin-bottom: 1.25rem;">
+    <div style="background: #ffffff; border: 1px solid #e2e8f0; border-radius: 6px; padding: 0.85rem 1rem;">
+      <div style="font-size: 0.85rem; font-weight: 700; color: #0B1D47; margin-bottom: 0.35rem;">📋 工程师使用数据时需准备与核对的资料</div>
+      <ul style="font-size: 0.82rem; color: #475569; margin: 0; padding-left: 1.2rem; line-height: 1.5;">
+        <li><strong>官方资料 (Verified)</strong>：对应国家/行业标准代号与版本年份（如 DIN 18251-1:2002）</li>
+        <li><strong>工程假设 (Hypo)</strong>：传动效率取值（60%~75%）与电池在极限低温（-20℃）工况衰减率</li>
+        <li><strong>待核实测 (Unacquired)</strong>：非欧标特殊异形锁芯公差、极端安装门缝必须执行样件自测</li>
+      </ul>
+    </div>
+    <div style="background: #ffffff; border: 1px solid #e2e8f0; border-radius: 6px; padding: 0.85rem 1rem;">
+      <div style="font-size: 0.85rem; font-weight: 700; color: #0B1D47; margin-bottom: 0.35rem;">⚖️ 四档置信度使用红线</div>
+      <ul style="font-size: 0.82rem; color: #475569; margin: 0; padding-left: 1.2rem; line-height: 1.5;">
+        <li><strong>可直接用于机构开模</strong>：仅限绿色【官方资料】且需校验版本号；</li>
+        <li><strong>仅供方案论证与选型预估</strong>：蓝色【二手参考】与黄色【工程假设】；</li>
+        <li><strong>严禁假设与盲改</strong>：灰色【未获取/待核】及涉及 EN 179/1125 防火逃生红线。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="entry-page-nav-actions" style="display: flex; flex-wrap: wrap; gap: 0.75rem; align-items: center;">
+    <a class="btn btn-primary" href="/zh/dimension-reference.html" style="text-decoration: none;">下一步：查对已标定尺寸基准表 →</a>
+    <a class="btn btn-secondary" href="/zh/locks/index.html" style="text-decoration: none;">浏览各锁族数据来源与评级 →</a>
+    <a class="btn btn-secondary" href="/zh/site-map.html" style="text-decoration: none;">全站工程地图 →</a>
+    <a class="back-home-link" href="/zh/index.html" style="font-size: 0.85rem; color: #64748b; text-decoration: underline; margin-left: auto;">← 返回首页</a>
+  </div>
+</div>
+
+
 <div class="sources-confidence-container" style="max-width: 960px; margin: 0 auto; line-height: 1.6; color: #1e293b;">
 
   <div class="hero-summary" style="background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 8px; padding: 18px 20px; margin-bottom: 24px;">

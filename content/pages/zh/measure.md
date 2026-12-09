@@ -3,6 +3,43 @@ title: 测量指南
 description: 如何正确测量门锁——背距、中心距、锁芯两段长度、面板、方轴与门厚，以及仍然可用的公差。
 ---
 
+<div class="entry-page-intro" style="background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 8px; padding: 1.25rem 1.5rem; margin-bottom: 2rem;">
+  <div style="font-size: 0.82rem; font-weight: 700; color: #475569; text-transform: uppercase; margin-bottom: 0.35rem;">工程支撑资源 (ENGINEERING RESOURCE)</div>
+  <div class="entry-page-purpose" style="font-size: 1.1rem; font-weight: 800; color: #0B1D47; margin-bottom: 0.75rem;">
+    🎯 核心解决问题：如何正确测量门锁物理尺寸（背距、中心距、锁芯内外分段、面板与门厚），避免改装失败在毫米级公差上。
+  </div>
+  <p style="font-size: 0.9rem; color: #334155; line-height: 1.6; margin: 0 0 1rem;">
+    改造失败绝大多数在毫米级几何干涉上，不在软件逻辑上。本指南定义必测 6 大核心尺寸、卡尺测量基准与允许公差带。
+  </p>
+
+  <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1rem; margin-bottom: 1.25rem;">
+    <div style="background: #ffffff; border: 1px solid #e2e8f0; border-radius: 6px; padding: 0.85rem 1rem;">
+      <div style="font-size: 0.85rem; font-weight: 700; color: #0B1D47; margin-bottom: 0.35rem;">📋 现场测量推荐准备的工具</div>
+      <ul style="font-size: 0.82rem; color: #475569; margin: 0; padding-left: 1.2rem; line-height: 1.5;">
+        <li><strong>数显游标卡尺</strong>：量测锁芯内外半长、方轴截面与导向板厚度（精度 0.05mm）</li>
+        <li><strong>钢直尺与深度规</strong>：测量背距（Backset）、中心距（PZ）与扣盒口袋深度</li>
+        <li><strong>拍照比对卡片</strong>：标准 ISO/IEC 7810 尺寸卡片作现场拍摄比例基准</li>
+      </ul>
+    </div>
+    <div style="background: #ffffff; border: 1px solid #e2e8f0; border-radius: 6px; padding: 0.85rem 1rem;">
+      <div style="font-size: 0.85rem; font-weight: 700; color: #0B1D47; margin-bottom: 0.35rem;">⚖️ 数据置信度与下一步衔接</div>
+      <ul style="font-size: 0.82rem; color: #475569; margin: 0; padding-left: 1.2rem; line-height: 1.5;">
+        <li><strong>数据支持</strong>：本页公差带严格对照 DIN 18251 与 ANSI/BHMA 现行标准；</li>
+        <li><strong>已获数据</strong>：标准背距（55/60/64/70mm）、标准中心距（72/85/92mm）；</li>
+        <li><strong>未获数据</strong>：部分冷门多点锁上下副锁偏心量，需遵循本文现场取样。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="entry-page-nav-actions" style="display: flex; flex-wrap: wrap; gap: 0.75rem; align-items: center;">
+    <a class="btn btn-primary" href="/zh/dimension-reference.html" style="text-decoration: none;">下一步：查对尺寸基准表 →</a>
+    <a class="btn btn-secondary" href="/zh/identify.html" style="text-decoration: none;">回现场锁型排查向导 →</a>
+    <a class="btn btn-secondary" href="/zh/torque-current-estimate.html" style="text-decoration: none;">算扭矩与电流 →</a>
+    <a class="back-home-link" href="/zh/index.html" style="font-size: 0.85rem; color: #64748b; text-decoration: underline; margin-left: auto;">← 返回首页</a>
+  </div>
+</div>
+
+
 改造失败在毫米上，不在软件上。以下是必须测量的项目、测量方法，以及你能承受多大误差。
 
 ## 工具

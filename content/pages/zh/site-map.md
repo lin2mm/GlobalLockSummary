@@ -149,12 +149,23 @@ lang: "zh"
 
     <!-- 分支 4: 全球数据库与标准 -->
     <details open style="border: 1px solid #e2e8f0; border-radius: 6px; padding: 0.75rem; background: #f8fafc;">
-      <summary style="font-weight: 700; color: #0B1D47; cursor: pointer; margin-bottom: 0.5rem;">🌐 全球锁具数据库与标准</summary>
+      <summary style="font-weight: 700; color: #0B1D47; cursor: pointer; margin-bottom: 0.5rem;">🌐 全球锁具数据库与 8 大地理板块</summary>
       <ul style="margin: 0; padding-left: 1.25rem; font-size: 0.85rem; color: #334155; line-height: 1.8;">
         <li><a href="/zh/locks/index.html">全球锁型图库</a> (75 款实拍与工程剖面)</li>
         <li><a href="/zh/locks/table.html">锁族参数表格速查矩阵</a> (17 锁族)</li>
         <li><a href="/zh/standards/index.html">国际五金工程标准索引</a> (DIN/EN/ANSI)</li>
         <li><a href="/zh/extended-resources.html">非欧区域扩展资料库</a></li>
+        <li style="margin-top: 4px; font-weight: 700; color: #0B1D47;">8 大工业地理板块细分入口：</li>
+        <li style="font-size: 0.8rem; line-height: 1.6;">
+          <a href="/zh/categories/europe5.html">🇪🇺 欧陆五国板块</a> · 
+          <a href="/zh/categories/na.html">🇺🇸 北美标准板块</a> · 
+          <a href="/zh/categories/uk-anz.html">🇦🇺🇬🇧 澳洲与英国板块</a> · 
+          <a href="/zh/categories/sea.html">🇸🇬🇲🇾 东南亚板块</a> · 
+          <a href="/zh/categories/latam.html">🌎 拉美新兴板块</a> · 
+          <a href="/zh/categories/jp-kr.html">🇯🇵🇰🇷 日韩精工板块</a> · 
+          <a href="/zh/categories/gcc.html">🇦🇪🇸🇦 中东海湾板块</a> · 
+          <a href="/zh/categories/af-sa.html">🇮🇳🇿🇦 非洲与南亚板块</a>
+        </li>
       </ul>
     </details>
 

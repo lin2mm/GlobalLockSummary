@@ -5,17 +5,39 @@ layout: "default"
 lang: "zh"
 ---
 
-<div class="entry-page-intro">
-  <div class="entry-page-purpose">📌 本页用途：为智能锁硬件与机械工程师提供研发设计决策参考、技术假设与准入要点。</div>
-  <ul class="entry-page-benefits">
-    <li>机械锁型工程分类：提炼 6 大机械构造与加装可行性分级</li>
-    <li>关键量测与公差参数：明确方轴、锁芯伸出量与门厚等核心基准</li>
-    <li>扭矩与电路动力假设：提供传动阻力估算与电机/电池设计参数</li>
-    <li>合规与安规要点：遵循欧洲准入与紧急逃生标准，落实驱动电路保护与安全设计</li>
-  </ul>
-  <div class="entry-page-nav-actions">
-    <a class="btn btn-primary" href="/zh/torque-current-estimate">下一步：扭矩与电机电流估算 →</a>
-    <a class="back-home-link" href="/zh/">← 返回首页</a>
+<div class="entry-page-intro" style="background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 8px; padding: 1.25rem 1.5rem; margin-bottom: 2rem;">
+  <div style="font-size: 0.82rem; font-weight: 700; color: #475569; text-transform: uppercase; margin-bottom: 0.35rem;">智能锁产品与机械工程师入口 (PRODUCT PORTAL)</div>
+  <div class="entry-page-purpose" style="font-size: 1.1rem; font-weight: 800; color: #0B1D47; margin-bottom: 0.75rem;">
+    🎯 核心解决问题：我要设计、开发或改进一款智能锁（贯穿 7 步工程研发闭环）。
+  </div>
+  <p style="font-size: 0.9rem; color: #334155; line-height: 1.6; margin: 0 0 1rem;">
+    本页为硬件决策主入口：涵盖锁型工程分类、动力选型、传动公差、状态传感与准入安规，串联完整研发流程。
+  </p>
+
+  <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1rem; margin-bottom: 1.25rem;">
+    <div style="background: #ffffff; border: 1px solid #e2e8f0; border-radius: 6px; padding: 0.85rem 1rem;">
+      <div style="font-size: 0.85rem; font-weight: 700; color: #0B1D47; margin-bottom: 0.35rem;">📋 研发立项前需准备的资料</div>
+      <ul style="font-size: 0.82rem; color: #475569; margin: 0; padding-left: 1.2rem; line-height: 1.5;">
+        <li><strong>目标市场标准号</strong>：DIN 18251（欧标）、ANSI/BHMA A156（美标）、JIS（日标）</li>
+        <li><strong>电机动力学边界</strong>：空载/堵转电流曲线、电池放电截止电压、最大阻尼扭矩裕量</li>
+        <li><strong>机械配合基准</strong>：转接轴套（8mm/7mm/扁尾）公差、锁芯外露凸出量（>=3mm）</li>
+      </ul>
+    </div>
+    <div style="background: #ffffff; border: 1px solid #e2e8f0; border-radius: 6px; padding: 0.85rem 1rem;">
+      <div style="font-size: 0.85rem; font-weight: 700; color: #0B1D47; margin-bottom: 0.35rem;">⚖️ 数据置信度与工程假设边界</div>
+      <ul style="font-size: 0.82rem; color: #475569; margin: 0; padding-left: 1.2rem; line-height: 1.5;">
+        <li><strong>已验证标准</strong>：EN 179/1125 逃生红线、DIN 18251 物理开孔尺寸；</li>
+        <li><strong>工程假设项</strong>：传动系统效率（假定 65%）、极限阻尼扭矩（假定 1.5 N·m）；</li>
+        <li><strong>研发闭环保障</strong>：各项未获取公差或极端低温放电特性必须通过台架试验标定。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="entry-page-nav-actions" style="display: flex; flex-wrap: wrap; gap: 0.75rem; align-items: center;">
+    <a class="btn btn-primary" href="/zh/torque-current-estimate.html" style="text-decoration: none;">下一步：算扭矩与电流估算 →</a>
+    <a class="btn btn-secondary" href="/zh/competitors.html" style="text-decoration: none;">前置：看成熟后装锁总览 →</a>
+    <a class="btn btn-secondary" href="/zh/site-map.html" style="text-decoration: none;">全站 7 步研发地图 →</a>
+    <a class="back-home-link" href="/zh/index.html" style="font-size: 0.85rem; color: #64748b; text-decoration: underline; margin-left: auto;">← 返回首页</a>
   </div>
 </div>
 
