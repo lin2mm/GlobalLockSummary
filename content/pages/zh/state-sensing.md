@@ -25,6 +25,103 @@ lang: "zh"
 
 > **资料边界：** 本页只陈述官方资料明确公开的产品功能、安装关系、校准步骤和故障提示。官方没有披露的内部传感器型号、电路、算法或判定阈值，一律标为“未公开”，不根据产品表现反推内部结构。
 
+<a id="top-four-state-truth-table"></a>
+
+## 1. 状态真值表：四维状态与“可否报告已锁”判定
+
+<p style="font-size: 0.90rem; color: #334155; line-height: 1.6;">
+  仅凭电机旋钮转动到设定角度，绝不能得出“门已锁好”的结论。严谨的状态感知必须融合<b>输出轴绝对位置</b>、<b>门位（开/关）</b>、<b>锁舌是否真正伸入扣盒（入扣）</b>以及<b>多点锁抬把手就绪状态</b>四个维度：
+</p>
+
+<div style="overflow-x: auto; margin-bottom: 24px;">
+  <table style="width: 100%; border-collapse: collapse; font-size: 0.84rem; text-align: left; background: #ffffff; border: 1px solid #cbd5e1;">
+    <thead>
+      <tr style="background: #f1f5f9; color: #0f172a;">
+        <th style="padding: 8px 10px; border: 1px solid #cbd5e1;">组合编号</th>
+        <th style="padding: 8px 10px; border: 1px solid #cbd5e1;">输出轴位置</th>
+        <th style="padding: 8px 10px; border: 1px solid #cbd5e1;">门位状态</th>
+        <th style="padding: 8px 10px; border: 1px solid #cbd5e1;">锁舌入扣</th>
+        <th style="padding: 8px 10px; border: 1px solid #cbd5e1;">抬把手就绪 (MPL)</th>
+        <th style="padding: 8px 10px; border: 1px solid #cbd5e1;">物理实际状态</th>
+        <th style="padding: 8px 10px; border: 1px solid #cbd5e1;">可否报告已锁</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-weight: 600;">S1</td>
+        <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">已打到位</td>
+        <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">关门</td>
+        <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">完全入扣</td>
+        <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">是（或单点锁不适用）</td>
+        <td style="padding: 8px 10px; border: 1px solid #e2e8f0; color: #166534; font-weight: 600;">完全上锁</td>
+        <td style="padding: 8px 10px; border: 1px solid #e2e8f0; color: #166534; font-weight: 700;">✅ 可报告已锁</td>
+      </tr>
+      <tr>
+        <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-weight: 600;">S2</td>
+        <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">已打到位</td>
+        <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">开门</td>
+        <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">未入扣</td>
+        <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">—</td>
+        <td style="padding: 8px 10px; border: 1px solid #e2e8f0; color: #dc2626; font-weight: 600;">门开着锁舌空打</td>
+        <td style="padding: 8px 10px; border: 1px solid #e2e8f0; color: #dc2626; font-weight: 700;">❌ 严禁报告已锁 (报警)</td>
+      </tr>
+      <tr>
+        <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-weight: 600;">S3</td>
+        <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">已打到位</td>
+        <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">关门</td>
+        <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">未入扣</td>
+        <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">—</td>
+        <td style="padding: 8px 10px; border: 1px solid #e2e8f0; color: #dc2626; font-weight: 600;">锁舌顶在门框外（虚锁）</td>
+        <td style="padding: 8px 10px; border: 1px solid #e2e8f0; color: #dc2626; font-weight: 700;">❌ 严禁报告已锁 (极危险)</td>
+      </tr>
+      <tr>
+        <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-weight: 600;">S4</td>
+        <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">已打到位</td>
+        <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">关门</td>
+        <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">中央入扣</td>
+        <td style="padding: 8px 10px; border: 1px solid #e2e8f0; color: #d97706; font-weight: 600;">否 (未抬把手)</td>
+        <td style="padding: 8px 10px; border: 1px solid #e2e8f0; color: #d97706; font-weight: 600;">多点锁未布防 (副锁点悬空)</td>
+        <td style="padding: 8px 10px; border: 1px solid #e2e8f0; color: #d97706; font-weight: 700;">⚠️ 仅报“把手未抬” (禁报已锁)</td>
+      </tr>
+      <tr>
+        <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-weight: 600;">S5</td>
+        <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">未到位/堵转</td>
+        <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">关门</td>
+        <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">部分入扣</td>
+        <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">是</td>
+        <td style="padding: 8px 10px; border: 1px solid #e2e8f0; color: #dc2626; font-weight: 600;">锁舌卡阻阻滞中途</td>
+        <td style="padding: 8px 10px; border: 1px solid #e2e8f0; color: #dc2626; font-weight: 700;">❌ 卡阻报警并停机锁存</td>
+      </tr>
+      <tr>
+        <td style="padding: 8px 10px; border: 1px solid #e2e8f0; font-weight: 600;">S6</td>
+        <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">任意</td>
+        <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">离线/未知</td>
+        <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">离线/未知</td>
+        <td style="padding: 8px 10px; border: 1px solid #e2e8f0;">—</td>
+        <td style="padding: 8px 10px; border: 1px solid #e2e8f0; color: #64748b; font-weight: 600;">门框传感器离线</td>
+        <td style="padding: 8px 10px; border: 1px solid #e2e8f0; color: #64748b; font-weight: 700;">⚠️ 仅报告“推断锁定”或“未验证”</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+<div style="background: #fff1f2; border: 1.5px solid #f43f5e; border-radius: 6px; padding: 14px 18px; margin-bottom: 24px;">
+  <b style="color: #9f1239;">多点联动锁特别警示：</b>
+  在多点锁门上，<b>单个中央扣盒内的传感器无法证明全门上下钩舌全部已锁好</b>。若未上抬把手，上下副锁舌并未伸入扣盒，此时单凭中央锁芯转到位就报告“已安全上锁”属于致命误报，极易导致风雨渗透或被直接外力撬开。
+</div>
+
+<a id="top-detected-facts"></a>
+
+## 核心原则:检测到的事实不会自动推出下一层结论
+
+| 检测到的事实 | 不能自动证明 |
+| --- | --- |
+| 电机停止 | 锁舌已到位 |
+| 旋钮转到校准位置 | 锁舌实际位置 |
+| 锁舌到位 | 门扇已经关闭 |
+| 门扇关闭 | 锁已锁定 |
+| 门位传感器显示关闭 | 锁舌已经伸出 |
+
 <a id="sensor-comparison"></a>
 
 ## 01｜品牌与产品横向对比
