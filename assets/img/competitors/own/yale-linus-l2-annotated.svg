@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="100%" height="auto" style="background: #0f172a; font-family: ui-sans-serif, system-ui, -apple-system, sans-serif;">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e293b"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="metalGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#334155"/>
+      <stop offset="50%" stop-color="#64748b"/>
+      <stop offset="100%" stop-color="#334155"/>
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="3" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="800" height="500" fill="url(#bgGrad)" rx="8"/>
+  <rect x="1" y="1" width="798" height="498" fill="none" stroke="#334155" stroke-width="2" rx="7"/>
+
+  <!-- Header -->
+  <text x="40" y="42" fill="#94a3b8" font-size="12" font-weight="600" letter-spacing="1.5">HARDWARE BENCHMARK &amp; TEARDOWN</text>
+  <text x="40" y="70" fill="#f8fafc" font-size="20" font-weight="800">Yale &middot; Linus L2 (ASSA ABLOY)</text>
+  <rect x="620" y="28" width="140" height="24" rx="12" fill="#1e3a8a" stroke="#3b82f6"/>
+  <text x="690" y="44" fill="#60a5fa" font-size="11" font-weight="700" text-anchor="middle">OWN VECTOR ARCHIVE</text>
+
+  <!-- Central Device Illustration -->
+  <g transform="translate(400, 260)">
+    <rect x="-90" y="-120" width="180" height="240" rx="16" fill="url(#metalGrad)" stroke="#94a3b8" stroke-width="2"/>
+    <circle cx="0" cy="-30" r="55" fill="#1e293b" stroke="#38bdf8" stroke-width="3" filter="url(#glow)"/>
+    <circle cx="0" cy="-30" r="45" fill="#0f172a" stroke="#64748b" stroke-width="1.5"/>
+    <circle cx="0" cy="-30" r="12" fill="#38bdf8"/>
+    <circle cx="0" cy="-30" r="32" fill="none" stroke="#0ea5e9" stroke-width="2" stroke-dasharray="8,4"/>
+    <rect x="-70" y="45" width="140" height="60" rx="6" fill="#0f172a" stroke="#475569" stroke-width="1"/>
+    <text x="0" y="80" fill="#94a3b8" font-size="11" font-weight="600" text-anchor="middle">MODULAR CORE / BAY</text>
+  </g>
+
+  <!-- Callout 1 -->
+  <g transform="translate(220, 200)">
+    <circle cx="0" cy="0" r="14" fill="#2563eb" stroke="#ffffff" stroke-width="2"/>
+    <text x="0" y="5" fill="#ffffff" font-size="12" font-weight="800" text-anchor="middle">1</text>
+    <path d="M 0 0 L 125 30" stroke="#38bdf8" stroke-width="1.5" stroke-dasharray="3,3" fill="none"/>
+    <rect x="-210" y="-24" width="200" height="48" rx="6" fill="#1e293b" stroke="#334155"/>
+    <text x="-198" y="-4" fill="#f8fafc" font-size="12" font-weight="700">Ergonomic Turn Lever</text>
+    <text x="-198" y="14" fill="#94a3b8" font-size="11">Bould Design industrial housing</text>
+  </g>
+
+  <!-- Callout 2 -->
+  <g transform="translate(220, 320)">
+    <circle cx="0" cy="0" r="14" fill="#2563eb" stroke="#ffffff" stroke-width="2"/>
+    <text x="0" y="5" fill="#ffffff" font-size="12" font-weight="800" text-anchor="middle">2</text>
+    <path d="M 0 0 L 110 0" stroke="#38bdf8" stroke-width="1.5" stroke-dasharray="3,3" fill="none"/>
+    <rect x="-210" y="-24" width="200" height="48" rx="6" fill="#1e293b" stroke="#334155"/>
+    <text x="-198" y="-4" fill="#f8fafc" font-size="12" font-weight="700">Quick-Swap Battery</text>
+    <text x="-198" y="14" fill="#94a3b8" font-size="11">Rechargeable lithium battery pack</text>
+  </g>
+
+  <!-- Callout 3 -->
+  <g transform="translate(580, 260)">
+    <circle cx="0" cy="0" r="14" fill="#2563eb" stroke="#ffffff" stroke-width="2"/>
+    <text x="0" y="5" fill="#ffffff" font-size="12" font-weight="800" text-anchor="middle">3</text>
+    <path d="M 0 0 L -120 40" stroke="#38bdf8" stroke-width="1.5" stroke-dasharray="3,3" fill="none"/>
+    <rect x="10" y="-24" width="200" height="48" rx="6" fill="#1e293b" stroke="#334155"/>
+    <text x="22" y="-4" fill="#f8fafc" font-size="12" font-weight="700">Direct Lock Mount</text>
+    <text x="22" y="14" fill="#94a3b8" font-size="11">Direct Euro cylinder key clamp</text>
+  </g>
+
+  <!-- Footer -->
+  <text x="40" y="475" fill="#64748b" font-size="10">GlobalLockSummary Bench Documentation &middot; Vector Schematics &middot; CC BY 4.0</text>
+</svg>

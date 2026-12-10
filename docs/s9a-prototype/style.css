@@ -1,0 +1,789 @@
+/* S9a Prototype Styles - Pure CSS, zero network dependencies */
+:root {
+  --color-brand-navy: #0B1D47;
+  --color-brand-blue: #1D4ED8;
+  --color-text: #0F172A;
+  --color-text-muted: #475569;
+  --color-border: #CBD5E1;
+  --color-border-subtle: #E2E8F0;
+  --bg-page: #FFFFFF;
+  --bg-subtle: #F8FAFC;
+  --radius: 8px;
+  --font-stack: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-stack);
+  background-color: var(--bg-page);
+  color: var(--color-text);
+  line-height: 1.6;
+  font-size: 15px;
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  color: var(--color-brand-blue);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+.site-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1.25rem;
+}
+
+/* Header */
+.site-header {
+  border-bottom: 1px solid var(--color-border);
+  padding: 1rem 0;
+  background: var(--bg-page);
+}
+
+.header-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.brand-title {
+  font-size: 1.25rem;
+  font-weight: 800;
+  color: var(--color-brand-navy);
+  letter-spacing: -0.01em;
+}
+
+.header-nav {
+  display: flex;
+  gap: 1.25rem;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.header-nav a {
+  color: var(--color-text);
+}
+
+/* Disclaimer banner */
+.disclaimer-banner {
+  background: var(--bg-subtle);
+  border-bottom: 1px solid var(--color-border-subtle);
+  padding: 0.5rem 0;
+  font-size: 0.82rem;
+  color: var(--color-text-muted);
+}
+
+/* Hero Section */
+.hero-section {
+  padding: 2.75rem 0 1.75rem;
+  text-align: center;
+}
+
+.hero-h1 {
+  font-size: 2.1rem;
+  font-weight: 800;
+  color: var(--color-brand-navy);
+  line-height: 1.25;
+  margin-bottom: 0.75rem;
+}
+
+.hero-subtitle {
+  font-size: 1.05rem;
+  color: var(--color-text-muted);
+  max-width: 860px;
+  margin: 0 auto 1.75rem;
+}
+
+.task-chain {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  background: var(--bg-subtle);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  padding: 0.75rem 1.25rem;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.task-chain-node {
+  color: var(--color-text);
+  padding: 0.25rem 0.5rem;
+  border-radius: 4px;
+  background: #FFFFFF;
+  border: 1px solid var(--color-border-subtle);
+}
+
+.task-chain-sep {
+  color: var(--color-text-muted);
+}
+
+/* Section Common */
+.section-block {
+  margin: 2.75rem 0;
+}
+
+.section-title {
+  font-size: 1.4rem;
+  font-weight: 800;
+  color: var(--color-brand-navy);
+  margin-bottom: 0.4rem;
+}
+
+.section-desc {
+  font-size: 0.92rem;
+  color: var(--color-text-muted);
+  margin-bottom: 1.25rem;
+}
+
+/* 3 Persona Cards */
+.persona-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.25rem;
+}
+
+.persona-card {
+  background: var(--bg-page);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+}
+
+.persona-tag {
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: var(--color-brand-blue);
+  margin-bottom: 0.5rem;
+}
+
+.persona-title {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: var(--color-brand-navy);
+  margin-bottom: 1rem;
+}
+
+.persona-features {
+  list-style: none;
+  margin-bottom: 1.5rem;
+  flex-grow: 1;
+}
+
+.persona-features li {
+  font-size: 0.88rem;
+  margin-bottom: 0.5rem;
+  padding-left: 1.2rem;
+  position: relative;
+  color: var(--color-text);
+}
+
+.persona-features li::before {
+  content: "•";
+  position: absolute;
+  left: 0;
+  color: var(--color-brand-blue);
+  font-weight: bold;
+}
+
+.persona-action {
+  margin-top: auto;
+}
+
+.btn-primary {
+  display: inline-block;
+  width: 100%;
+  text-align: center;
+  background: var(--color-brand-navy);
+  color: #FFFFFF;
+  padding: 0.65rem 1rem;
+  border-radius: 6px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  min-height: 44px;
+  line-height: 28px;
+}
+
+.btn-primary:hover {
+  background: #11285e;
+  text-decoration: none;
+}
+
+.persona-sublinks {
+  margin-top: 0.75rem;
+  font-size: 0.78rem;
+  color: var(--color-text-muted);
+}
+
+/* Compact Global Search Bar (Placed after Portals & before Journeys) */
+.compact-search-section {
+  margin: 1.75rem 0 2.25rem;
+  background: var(--bg-subtle);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  padding: 1rem 1.25rem;
+}
+
+.search-form-row {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+}
+
+.compact-search-input {
+  flex-grow: 1;
+  min-height: 44px;
+  padding: 0.6rem 1rem;
+  border: 1px solid var(--color-border);
+  border-radius: 6px;
+  font-size: 0.92rem;
+  color: var(--color-text);
+  background: #FFFFFF;
+}
+
+.compact-search-btn {
+  min-height: 44px;
+  min-width: 90px;
+  padding: 0.6rem 1.25rem;
+  background: var(--color-brand-navy);
+  color: #FFFFFF;
+  border: none;
+  border-radius: 6px;
+  font-weight: 700;
+  font-size: 0.92rem;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.compact-search-btn:hover {
+  background: #11285e;
+}
+
+/* User Journeys (3 Distinct Visual Structures) */
+.journey-super-block {
+  margin: 2.5rem 0;
+}
+
+/* 1. Field Journey: 5 Distinct Step Cards Grid */
+.journey-field-wrap {
+  margin-bottom: 1.75rem;
+}
+
+.journey-field-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 0.75rem;
+  margin-top: 0.75rem;
+}
+
+.journey-step-card {
+  background: #FFFFFF;
+  border: 1px solid var(--color-border);
+  border-radius: 6px;
+  padding: 0.85rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.journey-step-num {
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: var(--color-brand-blue);
+  margin-bottom: 0.25rem;
+}
+
+.journey-step-title {
+  font-size: 0.88rem;
+  font-weight: 700;
+  color: var(--color-brand-navy);
+  margin-bottom: 0.35rem;
+  line-height: 1.35;
+}
+
+.journey-step-desc {
+  font-size: 0.76rem;
+  color: var(--color-text-muted);
+  line-height: 1.4;
+  margin-bottom: 0.5rem;
+}
+
+.journey-step-link {
+  font-size: 0.78rem;
+  font-weight: 600;
+  margin-top: auto;
+}
+
+.badge-planned {
+  font-size: 0.65rem;
+  background: #fef9c3;
+  color: #854d0e;
+  padding: 1px 4px;
+  border-radius: 3px;
+  display: inline-block;
+  font-weight: normal;
+  margin-left: 2px;
+}
+
+/* 2. Product Journey: Single Orientation Card */
+.journey-product-card {
+  background: var(--bg-subtle);
+  border: 1px solid var(--color-border);
+  border-left: 4px solid var(--color-brand-navy);
+  border-radius: 0 var(--radius) var(--radius) 0;
+  padding: 1.25rem 1.5rem;
+  margin-bottom: 1.75rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.journey-product-text h4 {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--color-brand-navy);
+  margin-bottom: 0.25rem;
+}
+
+.journey-product-text p {
+  font-size: 0.88rem;
+  color: var(--color-text-muted);
+}
+
+.btn-goto-pipeline {
+  min-height: 44px;
+  padding: 0.5rem 1.25rem;
+  background: #FFFFFF;
+  border: 1px solid var(--color-brand-navy);
+  color: var(--color-brand-navy);
+  font-weight: 700;
+  font-size: 0.88rem;
+  border-radius: 6px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.btn-goto-pipeline:hover {
+  background: var(--color-brand-navy);
+  color: #FFFFFF;
+  text-decoration: none;
+}
+
+/* 3. Industry Journey: Database Taxonomy Navigation */
+.journey-industry-wrap {
+  background: #FFFFFF;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  padding: 1.25rem 1.5rem;
+}
+
+.taxonomy-nav-row {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+  margin-top: 0.75rem;
+}
+
+.taxonomy-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.5rem 0.85rem;
+  background: var(--bg-subtle);
+  border: 1px solid var(--color-border);
+  border-radius: 6px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--color-text);
+  min-height: 44px;
+}
+
+.taxonomy-item:hover {
+  border-color: var(--color-brand-navy);
+  background: #FFFFFF;
+  text-decoration: none;
+}
+
+.taxonomy-arrow {
+  color: var(--color-text-muted);
+  font-weight: bold;
+}
+
+/* 7-Step Engineering Pipeline - UNIQUE PLACE */
+.pipeline-section {
+  background: var(--bg-subtle);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  padding: 1.75rem;
+  margin: 3rem 0;
+}
+
+.pipeline-header {
+  margin-bottom: 1.25rem;
+}
+
+.pipeline-notice {
+  font-size: 0.84rem;
+  color: var(--color-text-muted);
+  margin-bottom: 0.5rem;
+}
+
+.pipeline-grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 0.5rem;
+}
+
+.step-card {
+  background: #FFFFFF;
+  border: 1px solid var(--color-border);
+  border-radius: 6px;
+  padding: 0.85rem 0.65rem;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 100px;
+}
+
+.step-card:hover {
+  border-color: var(--color-brand-navy);
+  text-decoration: none;
+}
+
+.step-num {
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: var(--color-brand-blue);
+  text-transform: uppercase;
+}
+
+.step-name {
+  font-size: 0.92rem;
+  font-weight: 700;
+  color: var(--color-brand-navy);
+  margin: 0.25rem 0;
+}
+
+.step-desc {
+  font-size: 0.74rem;
+  color: var(--color-text-muted);
+  line-height: 1.3;
+}
+
+/* Global Mechanical Lock Archive (Overview First, Expand Later) */
+.archive-overview-banner {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.archive-metric-card {
+  background: var(--bg-subtle);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  padding: 1.25rem;
+  text-align: center;
+}
+
+.archive-metric-num {
+  font-size: 1.85rem;
+  font-weight: 800;
+  color: var(--color-brand-navy);
+  line-height: 1.1;
+  margin-bottom: 0.35rem;
+}
+
+.archive-metric-label {
+  font-size: 0.92rem;
+  font-weight: 700;
+  color: var(--color-text);
+  margin-bottom: 0.25rem;
+}
+
+.archive-metric-scope {
+  font-size: 0.78rem;
+  color: var(--color-text-muted);
+  line-height: 1.35;
+}
+
+/* Regional Details Accordion */
+.region-accordion-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+
+.region-detail-item {
+  border: 1px solid var(--color-border);
+  border-radius: 6px;
+  background: #FFFFFF;
+  overflow: hidden;
+}
+
+.region-summary-row {
+  padding: 0.85rem 1.25rem;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.92rem;
+  font-weight: 600;
+  background: var(--bg-subtle);
+  min-height: 44px;
+}
+
+.region-summary-row:hover {
+  background: #F1F5F9;
+}
+
+.region-name-tag {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.region-count-badge {
+  font-size: 0.78rem;
+  font-weight: 700;
+  background: #E2E8F0;
+  color: #334155;
+  padding: 2px 8px;
+  border-radius: 4px;
+}
+
+.badge-low-coverage {
+  font-size: 0.72rem;
+  background: #fef9c3;
+  color: #854d0e;
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-weight: 600;
+  margin-left: 6px;
+}
+
+.region-expand-body {
+  padding: 1.25rem;
+  border-top: 1px solid var(--color-border-subtle);
+  background: #FFFFFF;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.region-baseline-info {
+  font-size: 0.88rem;
+  color: var(--color-text);
+}
+
+.placeholder-img-micro {
+  background: #E2E8F0;
+  border: 1px dashed var(--color-border);
+  padding: 0.5rem 1rem;
+  font-size: 0.75rem;
+  color: var(--color-text-muted);
+  border-radius: 4px;
+}
+
+/* Engineering Tools & Resources */
+.resources-bar {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  background: var(--bg-subtle);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  padding: 1.25rem 1.5rem;
+  font-size: 0.88rem;
+  flex-wrap: wrap;
+  margin: 2.5rem 0;
+}
+
+.resources-title {
+  font-weight: 700;
+  color: var(--color-brand-navy);
+}
+
+.competitor-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.25rem;
+}
+
+.competitor-card {
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  background: #FFFFFF;
+  overflow: hidden;
+}
+
+.placeholder-img-box {
+  background: #E2E8F0;
+  border-bottom: 1px solid var(--color-border);
+  padding: 2.5rem 1rem;
+  text-align: center;
+  color: var(--color-text-muted);
+  font-size: 0.82rem;
+  line-height: 1.4;
+}
+
+.placeholder-tag {
+  display: inline-block;
+  padding: 2px 6px;
+  background: #CBD5E1;
+  color: #0F172A;
+  border-radius: 3px;
+  font-size: 0.7rem;
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+
+.competitor-card-body {
+  padding: 1rem;
+}
+
+.badge-pending {
+  font-size: 0.68rem;
+  background: #fef9c3;
+  color: #854d0e;
+  padding: 2px 6px;
+  border-radius: 3px;
+  display: inline-block;
+  margin-bottom: 0.5rem;
+}
+
+.competitor-title {
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: var(--color-brand-navy);
+  margin-bottom: 0.25rem;
+}
+
+.competitor-spec {
+  font-size: 0.78rem;
+  color: var(--color-text-muted);
+  margin-bottom: 0.75rem;
+  line-height: 1.4;
+}
+
+/* Confidence Tiers */
+.confidence-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1rem;
+}
+
+.confidence-item {
+  border: 1px solid var(--color-border);
+  border-radius: 6px;
+  padding: 0.85rem;
+  background: #FFFFFF;
+}
+
+.confidence-tag {
+  font-size: 0.78rem;
+  font-weight: 700;
+  display: inline-block;
+  margin-bottom: 0.25rem;
+}
+
+.confidence-desc {
+  font-size: 0.78rem;
+  color: var(--color-text-muted);
+  line-height: 1.4;
+}
+
+/* Footer */
+.site-footer {
+  border-top: 1px solid var(--color-border);
+  padding: 2.5rem 0 3rem;
+  background: var(--bg-subtle);
+  margin-top: 4rem;
+  font-size: 0.82rem;
+  color: var(--color-text-muted);
+}
+
+.footer-row {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+/* Responsive Breakpoints - Mobile Viewport <= 768px & 360px Safe */
+@media (max-width: 768px) {
+  .hero-h1 {
+    font-size: 1.45rem;
+  }
+  
+  .persona-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .journey-field-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .pipeline-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .step-card {
+    text-align: left;
+    flex-direction: row;
+    align-items: center;
+    padding: 0.75rem 1rem;
+    min-height: 48px;
+  }
+  
+  .step-desc {
+    display: none;
+  }
+  
+  .archive-overview-banner {
+    grid-template-columns: 1fr;
+  }
+  
+  .competitor-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .confidence-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .search-form-row {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  
+  .compact-search-btn {
+    width: 100%;
+  }
+}

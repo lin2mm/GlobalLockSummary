@@ -11,3 +11,4 @@ npm-debug.log*
 *.swp
 .idea/
 .vscode/
+docs/verify-report.json

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="48" height="48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <title>August Silhouette</title>
+  <desc>Large knurled cylindrical deadbolt actuator</desc>
+  <circle cx="32" cy="32" r="24" fill="#0f172a" stroke="#334155" stroke-width="2" stroke-dasharray="2 2"/>
+  <circle cx="32" cy="32" r="18" fill="#1e293b" stroke="#38bdf8" stroke-width="2"/>
+  <line x1="32" y1="18" x2="32" y2="32" stroke="#38bdf8" stroke-width="3" stroke-linecap="round"/>
+</svg>

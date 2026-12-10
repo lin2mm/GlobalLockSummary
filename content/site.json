@@ -1,23 +1,34 @@
 {
   "name": "GlobalLockSummary",
-  "defaultLang": "en",
+  "defaultLang": "zh",
   "languages": {
-    "en": { "label": "English", "code": "en", "dir": "" },
-    "zh": { "label": "中文", "code": "zh", "dir": "zh" }
+    "en": {
+      "label": "English",
+      "code": "en",
+      "dir": ""
+    },
+    "zh": {
+      "label": "中文",
+      "code": "zh",
+      "dir": "zh"
+    }
   },
   "description": {
     "en": "Open knowledge base of the world's mechanical door locks: identify the lock you have, record its dimensions, and design the smart-lock retrofit that fits it.",
-    "zh": "全球机械门锁开放知识库：识别你现有的锁、记录它的尺寸参数，并设计与之匹配的智能锁改造方案。"
+    "zh": "全球机械门锁开放知识库：识别现有门锁、记录尺寸公差，设计与之匹配的后装智能锁（免换锁 / 租客无损加装）。"
   },
   "license": "CC BY 4.0",
   "urls": {
-    "repository": "https://github.com/lin2mm/GlobalLockSummary",
-    "issues": "https://github.com/lin2mm/GlobalLockSummary/issues"
+    "repository": "https://globallocksummary.pages.dev",
+    "issues": "#feedback"
   },
   "product": {
     "_comment": "Set `url` to publish a link to the commercial retrofit product site in the header, the footer and the identification result. Leave it empty and nothing renders — no empty hrefs, no placeholder link. Can be overridden at build time with PRODUCT_URL=… for testing.",
     "url": "",
-    "label": { "en": "Retrofit hardware", "zh": "智能改造产品" },
+    "label": {
+      "en": "Retrofit Smart Lock",
+      "zh": "后装智能锁"
+    },
     "note": {
       "en": "This site is an independent public reference. Adapters and retrofit kits are made by the maintainers.",
       "zh": "本站是独立的公益参考资料。适配件与改造套件由维护者生产。"
@@ -25,46 +36,335 @@
   },
   "navigation": {
     "en": [
-      { "label": "Home", "href": "index.html" },
-      { "label": "Identify", "href": "identify.html" },
-      { "label": "Measure", "href": "measure.html" },
-      { "label": "Retrofit", "href": "retrofit.html" },
-      { "label": "Locks", "href": "locks/index.html" },
-      { "label": "Standards", "href": "standards/index.html" },
-      { "label": "Contribute", "href": "contribute.html" }
+      {
+        "label": "Design Pipeline",
+        "href": "/en/site-map.html"
+      },
+      {
+        "label": "Competitors",
+        "href": "/en/competitors.html"
+      },
+      {
+        "label": "Lock Catalog",
+        "href": "/en/index.html"
+      },
+      {
+        "label": "Field Records",
+        "href": "/en/field-issues.html"
+      },
+      {
+        "label": "Data & Sources",
+        "href": "/en/sources-confidence.html"
+      },
+      {
+        "label": "Adapters",
+        "href": "/en/adapters.html"
+      }
     ],
     "zh": [
-      { "label": "首页", "href": "zh/index.html" },
-      { "label": "识别我的锁", "href": "zh/identify.html" },
-      { "label": "测量", "href": "zh/measure.html" },
-      { "label": "改造方案", "href": "zh/retrofit.html" },
-      { "label": "锁型库", "href": "zh/locks/index.html" },
-      { "label": "标准", "href": "zh/standards/index.html" },
-      { "label": "贡献", "href": "zh/contribute.html" }
+      {
+        "label": "智能锁研发路径",
+        "href": "/zh/site-map.html"
+      },
+      {
+        "label": "后装智能锁对比",
+        "href": "/zh/competitors.html"
+      },
+      {
+        "label": "全球锁型数据库",
+        "href": "/zh/locks/index.html"
+      },
+      {
+        "label": "现场案例与问题",
+        "href": "/zh/field-issues.html"
+      },
+      {
+        "label": "数据来源与可信度",
+        "href": "/zh/sources-confidence.html"
+      },
+      {
+        "label": "转接设计与工具",
+        "href": "/zh/adapters.html"
+      }
     ]
   },
   "ui": {
-    "skipToContent": { "en": "Skip to content", "zh": "跳到正文" },
-    "search": { "en": "Search", "zh": "搜索" },
-    "onThisPage": { "en": "On this page", "zh": "本页目录" },
-    "searchPlaceholder": { "en": "Search locks, standards, dimensions…", "zh": "搜索锁型、标准、尺寸…" },
-    "noResults": { "en": "No matches. Try a standard code (DIN 18251), a dimension (backset) or a brand.", "zh": "没有匹配结果。可以试试标准号（DIN 18251）、尺寸名（backset 锁芯中心距）或品牌名。" }
+    "skipToContent": {
+      "en": "Skip to content",
+      "zh": "跳到正文"
+    },
+    "search": {
+      "en": "Search",
+      "zh": "搜索"
+    },
+    "onThisPage": {
+      "en": "On this page",
+      "zh": "本页目录"
+    },
+    "searchPlaceholder": {
+      "en": "Search locks, standards, dimensions…",
+      "zh": "搜索锁型、标准、尺寸…"
+    },
+    "noResults": {
+      "en": "No matches. Try a standard code (DIN 18251), a dimension (backset) or a brand.",
+      "zh": "没有匹配结果。可以试试标准号（DIN 18251）、尺寸名（backset 锁芯中心距）或品牌名。"
+    }
   },
   "footer": {
     "tagline": {
       "en": "A public-benefit reference for lock designers retrofitting the world's existing mechanical locks.",
       "zh": "面向锁具设计师的公益参考资料，用于改造全球现存的机械门锁。"
     },
-    "resourcesLabel": { "en": "Machine-readable", "zh": "机器可读" },
-    "licenseLabel": { "en": "License", "zh": "许可" },
+    "resourcesLabel": {
+      "en": "Machine-readable",
+      "zh": "机器可读"
+    },
+    "licenseLabel": {
+      "en": "License",
+      "zh": "许可"
+    },
     "licenseText": {
-      "en": "Text and data are CC BY 4.0. Cite as “GlobalLockSummary” with a link. Brand names and standards codes belong to their owners.",
-      "zh": "文字与数据采用 CC BY 4.0 许可，引用请注明 “GlobalLockSummary” 并附链接。品牌名与标准编号归各自权利人所有。"
+      "en": "Text and proprietary data are CC BY 4.0. Cite as “GlobalLockSummary” with a link. Third-party hardware photos and diagrams remain copyright of their respective owners or licenses as attributed. Brand names and standards codes belong to their owners.",
+      "zh": "本站文字与自有数据遵循 CC BY 4.0 许可，引用请注明 “GlobalLockSummary” 并附链接。第三方硬件实物照片与图纸保留原权利人版权或遵循对应来源协议，详见图源标注。品牌名与标准编号归各自权利人所有。"
     },
     "disclaimer": {
       "en": "Reference data only. Verify against the original standard and a physical measurement before manufacturing, installing, or relying on any lock. Fire-rated and escape-route doors must keep a certified, mechanically operable egress path.",
       "zh": "本站内容仅供参考。在制造、安装或依赖任何锁具前，请对照原始标准并实测确认。防火门与疏散通道门必须保留经认证的、可机械开启的逃生通道。"
     },
-    "repository": { "en": "Source on GitHub", "zh": "GitHub 源码" }
-  }
+    "repository": {
+      "en": "Source on GitHub",
+      "zh": "GitHub 源码"
+    }
+  },
+  "feedback": {
+    "title": {
+      "en": "Engineer feedback (No GitHub required)",
+      "zh": "工程师反馈（免登录，站内直接提交）"
+    },
+    "hint": {
+      "en": "Need more lock data or spotted an issue? Submit directly here. No GitHub account needed.",
+      "zh": "发现缺少锁型、需要特定尺寸或反馈纠错？直接在下方一行留言提交，无需 GitHub 账号。"
+    },
+    "category": {
+      "en": "Feedback type",
+      "zh": "反馈类型"
+    },
+    "categories": {
+      "new-family": {
+        "en": "New lock family / missing data",
+        "zh": "补充新锁型 / 缺资料"
+      },
+      "correction": {
+        "en": "Dimension correction",
+        "zh": "尺寸 / 参数纠错"
+      },
+      "retrofit": {
+        "en": "Retrofit architecture detail",
+        "zh": "改造方案与阻碍"
+      },
+      "other": {
+        "en": "Other suggestions",
+        "zh": "其他需求与建议"
+      }
+    },
+    "message": {
+      "en": "Message (one line is fine)",
+      "zh": "反馈内容（输入一句话即可）"
+    },
+    "messagePlaceholder": {
+      "en": "e.g. Please add dimensions for Lockwood 001 deadlatch backset, or request sample...",
+      "zh": "例如：需要 Lockwood 001 的具体方轴尺寸，或申请增加某款防盗门锁数据..."
+    },
+    "contact": {
+      "en": "Contact info (optional)",
+      "zh": "联系方式（选填，邮箱/微信/手机，方便同步补充结果）"
+    },
+    "contactPlaceholder": {
+      "en": "Optional: email or phone",
+      "zh": "选填：邮箱或微信"
+    },
+    "submit": {
+      "en": "Submit feedback",
+      "zh": "立即提交反馈"
+    },
+    "submitting": {
+      "en": "Submitting...",
+      "zh": "正在提交..."
+    },
+    "submitted": {
+      "en": "Submitted! ID: ",
+      "zh": "提交成功！反馈编号："
+    },
+    "submitFailed": {
+      "en": "API offline. Please click Copy below to send via email/chat.",
+      "zh": "当前镜像未连接后端，可点击右侧“复制反馈”通过微信/邮件转发"
+    },
+    "tooShort": {
+      "en": "Please enter at least 3 characters",
+      "zh": "请至少输入3个字"
+    },
+    "openIssue": {
+      "en": "Open GitHub Issue (optional)",
+      "zh": "通过 GitHub Issue 提交（可选）"
+    },
+    "copy": {
+      "en": "Copy feedback to clipboard",
+      "zh": "复制反馈内容"
+    },
+    "copied": {
+      "en": "Copied to clipboard",
+      "zh": "已复制到剪贴板"
+    },
+    "note": {
+      "en": "Your input is securely received by the team. You can also copy to clipboard anytime.",
+      "zh": "反馈将直达维护工程师工作队列。中国国内工程师亦可一键复制内容，通过微信/工作群直接转发。"
+    }
+  },
+  "feedbackFormUrl": "",
+  "turnstileSiteKey": "",
+  "linkTarget": "_blank",
+  "learningPath": [
+    {
+      "step": 0,
+      "slug": "competitors.html",
+      "title": {
+        "zh": "0. 看后装锁 (8 大标杆品牌代际演进)",
+        "en": "0. Benchmark Competitors (8 Brands & Lineage)"
+      },
+      "shortTitle": {
+        "zh": "0. 看后装锁",
+        "en": "0. Competitors"
+      },
+      "target": {
+        "zh": "掌握全球 8 大标杆品牌代际演进与结构选型，对比免换芯夹钥匙与换专用锁芯的工程利弊。",
+        "en": "Benchmark 8 leading global brands across mechanical lineages and trade-offs."
+      },
+      "estReadTime": {
+        "zh": "8 分钟",
+        "en": "8 min"
+      }
+    },
+    {
+      "step": 1,
+      "slug": "design-guide.html",
+      "title": {
+        "zh": "1. 认锁 (3 类锁型与排他红线)",
+        "en": "1. Identify Locks (3 Lock Types & Red Lines)"
+      },
+      "shortTitle": {
+        "zh": "1. 认锁",
+        "en": "1. Identify"
+      },
+      "target": {
+        "zh": "区分欧标、北欧、瑞士与多点联动结构，严格核查逃生与防火排他红线。",
+        "en": "Classify Euro, Nordic, Swiss RZ and Multipoint kinematics; enforce fire & egress safety."
+      },
+      "estReadTime": {
+        "zh": "10 分钟",
+        "en": "10 min"
+      }
+    },
+    {
+      "step": 2,
+      "slug": "dimension-reference.html",
+      "title": {
+        "zh": "2. 查尺寸 (安装包络与公差基准)",
+        "en": "2. Measure Dimensions (Envelope & Tolerances)"
+      },
+      "shortTitle": {
+        "zh": "2. 查尺寸",
+        "en": "2. Dimensions"
+      },
+      "target": {
+        "zh": "核准锁芯 A/B 半长、旋钮外凸、背距、中心距与扣盒口袋深度公差。",
+        "en": "Verify cylinder half-lengths A/B, thumbturn projection, backset, PZ, and strike pocket tolerances."
+      },
+      "estReadTime": {
+        "zh": "12 分钟",
+        "en": "12 min"
+      }
+    },
+    {
+      "step": 3,
+      "slug": "torque-current-estimate.html",
+      "title": {
+        "zh": "3. 算扭矩与电流 (动力总成模型)",
+        "en": "3. Calculate Torque & Current (Powertrain Model)"
+      },
+      "shortTitle": {
+        "zh": "3. 算扭矩与电流",
+        "en": "3. Torque & Current"
+      },
+      "target": {
+        "zh": "基于 1S 供电工况与 35% 机械传动效率，计算不同锁体阻力下的电机工作电流与齿轮速比。",
+        "en": "Derive theoretical operating current and gearbox ratio based on 1S supply and 35% mechanical efficiency."
+      },
+      "estReadTime": {
+        "zh": "15 分钟",
+        "en": "15 min"
+      }
+    },
+    {
+      "step": 4,
+      "slug": "state-sensing.html",
+      "title": {
+        "zh": "4. 配传感与门框 (四维状态检测)",
+        "en": "4. State Sensing & Strike Module (4D Truth Table)"
+      },
+      "shortTitle": {
+        "zh": "4. 配传感与门框",
+        "en": "4. Sensing & Frame"
+      },
+      "target": {
+        "zh": "解耦门位与锁舌状态，构建四维真值表与门框独立传感微瓦级低功耗方案。",
+        "en": "Decouple door position from bolt engagement using 4D truth tables and microwatt frame sensing."
+      },
+      "estReadTime": {
+        "zh": "10 分钟",
+        "en": "10 min"
+      }
+    },
+    {
+      "step": 5,
+      "slug": "drive-protection.html",
+      "title": {
+        "zh": "5. 保安全与合规 (逃生防火与电路锁存)",
+        "en": "5. Drive Protection & Compliance (Safety & Circuit)"
+      },
+      "shortTitle": {
+        "zh": "5. 保安全与合规",
+        "en": "5. Protection & Safety"
+      },
+      "target": {
+        "zh": "设计 H 桥硬件锁存过流保护、手动优先机械离合与 RED/CRA 网络韧性合规路径。",
+        "en": "Specify H-bridge hardware fault latching, manual egress clutch override, and RED/CRA compliance."
+      },
+      "estReadTime": {
+        "zh": "10 分钟",
+        "en": "10 min"
+      }
+    },
+    {
+      "step": 6,
+      "slug": "open-items.html",
+      "title": {
+        "zh": "6. 做验证与测试 (台架与待核清单闭环)",
+        "en": "6. Verification & Test (Bench & Open Items)"
+      },
+      "shortTitle": {
+        "zh": "6. 做验证与测试",
+        "en": "6. Verification"
+      },
+      "target": {
+        "zh": "执行实验室台架测试原则，闭环核对现场待实测工程清单与厂商未披露参数。",
+        "en": "Execute laboratory bench testing protocols and verify unacquired parameters and field checklist."
+      },
+      "estReadTime": {
+        "zh": "8 分钟",
+        "en": "8 min"
+      }
+    }
+  ],
+  "copyright_zh": "本站自有文字、图表与原创工程数据采用 CC BY 4.0 许可协议；第三方商标、产品实拍与官方文档权利归原权利人所有，不适用本站 CC BY 4.0。",
+  "copyright_en": "Original text, diagrams, and site engineering datasets are licensed under CC BY 4.0. Third-party trademarks, product photos, and official documents remain the property of their respective owners and are not covered by CC BY 4.0."
 }

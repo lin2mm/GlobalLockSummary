@@ -1,0 +1,4 @@
+region,country_cluster,market_status,priority,key_standards_and_vendors,source_url,gap_notes
+东亚 (East Asia),日本 (Japan) / 韩国 (Korea),收录 1 款 (MIWA 欧标代工/JIS)，存量巨大但以推拉式电子锁与特种锁盒为主,P2 高优先级,"JIS A 1541, MIWA, GOAL, SHOWA, Samsung SDS",https://www.miwa-lock.biz/,日本独有的窄门框 75mm 嵌入口与连动锁舌需专用偏心拨叉适配
+中东海湾 (Middle East / GCC),阿联酋 (UAE) / 沙特阿拉伯 (KSA),收录 2 款，以重载高耐温欧标防火插芯锁为主,P2 中优先级,"SASO, GSO, Yale Middle East, ASSA ABLOY Middle East",https://www.assaabloy.com/ae/en,夏季环境温度超过 50°C，需高温锂电降额与重载防火防烟密封面补偿
+非南亚 (Africa / South Asia),印度 (India) / 南非 (South Africa),收录 2 款，印度以 Godrej 传统插芯为主，南非以 Union 英标为主,P2 中优先级,"IS 2209, SANS 4, Godrej Locking Solutions, ASSA ABLOY SA",https://www.godrej.com/godrej-locking-solutions-and-systems,门板厚度普遍偏薄 (30-38mm)，木质门框受雨季潮湿形变卡阻显著

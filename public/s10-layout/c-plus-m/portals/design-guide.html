@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex,nofollow" />
+  <title>S10-M: 产品研发入口模块线框图</title>
+  <link rel="stylesheet" href="../wireframe.css" />
+</head>
+<body>
+  <!-- 模块 M01: 顶部全局导航 (共用) -->
+  <header class="wf-header">
+    <div class="container wf-nav-wrap">
+      <a class="wf-logo" href="../index.html">[平台标志: 全球机械门锁开放工程平台]</a>
+      <div class="wf-nav-sections">
+        <ul class="wf-main-nav">
+          <li><a href="identify.html">现场作业</a></li>
+          <li><a href="design-guide.html" class="is-active">产品研发</a></li>
+          <li><a href="locks.html">行业数据库</a></li>
+        </ul>
+        <ul class="wf-sub-nav">
+          <li><a href="/zh/locks/index.html">全球数据库</a></li>
+          <li><a href="/zh/competitors.html">竞品</a></li>
+          <li><a href="/zh/adapters.html">资源</a></li>
+          <li><a href="/zh/search.html">搜索</a></li>
+        </ul>
+      </div>
+    </div>
+  </header>
+
+  <div class="wf-banner">
+    [架构线框图演示: 产品研发入口 portals/design-guide.html · 七步流程专属归属与工程工具/竞品关联]
+  </div>
+
+  <main class="container" style="padding-top: 1.5rem;">
+    <!-- 模块 P01: 研发页首说明与你将获得 -->
+    <section class="wf-module">
+      <div class="wf-module-header">
+        <span class="wf-module-id">P01</span>
+        <span class="wf-module-name">研发页首说明与你将获得 (Header Purpose & Benefits)</span>
+      </div>
+      <div class="wf-module-duty">职责：说明研发指南定位，提供结构分类、公差基准、动力假设与安规要点四项核心成果。</div>
+      <div class="wf-module-meta">内容来源: content/pages/zh/design-guide.md 第 9-20 行 · 数据来源: 无</div>
+      <div class="wf-module-action">下一步动作: 查看 7 步工程流程总览 → 目标: #pipeline-flow</div>
+    </section>
+
+    <!-- 模块 P02: 智能门锁后装研发 7 步工程流程 (全站唯一主页面) -->
+    <section class="wf-module" id="pipeline-flow">
+      <div class="wf-module-header">
+        <span class="wf-module-id">P02</span>
+        <span class="wf-module-name">智能门锁后装研发 7 步工程流程 (7-Step Engineering Pipeline)</span>
+      </div>
+      <div class="wf-module-duty">职责：全站唯一完整 7 步研发工作流（步骤 0 看竞品 至 步骤 6 做验证与测试），统一研发方法论。</div>
+      <div class="wf-module-meta">内容来源: content/pages/zh/index.md 第 185-220 行 · 数据来源: 无</div>
+      <div class="wf-grid-7" style="margin-top: 0.5rem;">
+        <div class="wf-sub-box">
+          <div class="wf-sub-box-title">步骤 0 · 看竞品</div>
+          <div class="wf-sub-box-desc">标杆动力机构拆解</div>
+          <div class="wf-module-action"><a href="#competitor-hub">竞品主专区 ↓</a></div>
+        </div>
+        <div class="wf-sub-box">
+          <div class="wf-sub-box-title">步骤 1 · 认锁</div>
+          <div class="wf-sub-box-desc">机械分类与红线</div>
+          <div class="wf-module-action"><a href="locks.html">锁型图库 →</a></div>
+        </div>
+        <div class="wf-sub-box">
+          <div class="wf-sub-box-title">步骤 2 · 查尺寸</div>
+          <div class="wf-sub-box-desc">安装包络公差矩阵</div>
+          <div class="wf-module-action"><a href="/zh/locks/table.html">速查表 →</a></div>
+        </div>
+        <div class="wf-sub-box">
+          <div class="wf-sub-box-title">步骤 3 · 算扭矩与电流</div>
+          <div class="wf-sub-box-desc">力矩与电机估算模型</div>
+          <div class="wf-module-action"><a href="/zh/torque-current-estimate.html">估算器 →</a></div>
+        </div>
+        <div class="wf-sub-box">
+          <div class="wf-sub-box-title">步骤 4 · 配传感与门框</div>
+          <div class="wf-sub-box-desc">门框状态与传感器</div>
+          <div class="wf-module-action"><a href="/zh/doorframe-sensor-module.html">传感模块 →</a></div>
+        </div>
+        <div class="wf-sub-box">
+          <div class="wf-sub-box-title">步骤 5 · 保安全与合规</div>
+          <div class="wf-sub-box-desc">驱动保护与芯片评估</div>
+          <div class="wf-module-action"><a href="/zh/drive-protection.html">驱动保护 →</a></div>
+        </div>
+        <div class="wf-sub-box">
+          <div class="wf-sub-box-title">步骤 6 · 做验证与测试</div>
+          <div class="wf-sub-box-desc">验证缺口与待核清单</div>
+          <div class="wf-module-action"><a href="/zh/open-items.html">待核清单 →</a></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 模块 P03: 步骤 0 主专区：成熟竞品方案深度拆解与技术对比 -->
+    <section class="wf-module" id="competitor-hub">
+      <div class="wf-module-header">
+        <span class="wf-module-id">P03</span>
+        <span class="wf-module-name">成熟竞品方案深度拆解与技术对比 (Step 0: Competitor Benchmark Hub)</span>
+      </div>
+      <div class="wf-module-duty">职责：竞品主页面，深度对比主流标杆电驱架构、齿轮减速箱、离合机构与续航数据。</div>
+      <div class="wf-module-meta">内容来源: content/pages/zh/competitors.md · 数据来源: content/catalog/smart-locks.json</div>
+      <div class="wf-module-action">下一步动作: 查看全部 12 款主流竞品深度评测 → 目标: /zh/competitors.html</div>
+    </section>
+
+    <!-- 模块 P04: 电机扭矩、转速与工作电流推导模型 -->
+    <section class="wf-module">
+      <div class="wf-module-header">
+        <span class="wf-module-id">P04</span>
+        <span class="wf-module-name">电机扭矩、转速与工作电流推导模型 (Torque & Current Engineering Tool)</span>
+      </div>
+      <div class="wf-module-duty">职责：传动力矩物理公式推导、五大典型工况速查表、传动阻力矩基准与电机初步选型模型。</div>
+      <div class="wf-module-meta">内容来源: content/pages/zh/torque-current-estimate.md · 数据来源: 无</div>
+      <div class="wf-module-action">下一步动作: 打开理论推导模型与参数速查 → 目标: /zh/torque-current-estimate.html</div>
+    </section>
+
+    <!-- 模块 P05: 电机驱动电路保护原则与台架候选芯片评估 -->
+    <section class="wf-module">
+      <div class="wf-module-header">
+        <span class="wf-module-id">P05</span>
+        <span class="wf-module-name">驱动电路保护原则与台架验证 (Drive Protection & Bench IC)</span>
+      </div>
+      <div class="wf-module-duty">职责：五大核心驱动保护原则（过流/反电动势/热关断）及 TI DRV8213 候选芯片评估。</div>
+      <div class="wf-module-meta">内容来源: content/pages/zh/drive-protection.md · 数据来源: 无</div>
+      <div class="wf-module-action">下一步动作: 查看驱动电路保护与阈值设计 → 目标: /zh/drive-protection.html</div>
+    </section>
+
+    <!-- 模块 P06: 门框传感器模块与解耦检测方案 -->
+    <section class="wf-module">
+      <div class="wf-module-header">
+        <span class="wf-module-id">P06</span>
+        <span class="wf-module-name">门框传感器模块设计 (Doorframe Sensor Module)</span>
+      </div>
+      <div class="wf-module-duty">职责：门位与锁舌状态独立检测的微瓦级传感器布局方案与磁阻/干簧管拓扑设计参考。</div>
+      <div class="wf-module-meta">内容来源: content/pages/zh/doorframe-sensor-module.md · 数据来源: 无</div>
+      <div class="wf-module-action">下一步动作: 查阅门框传感布局方案 → 目标: /zh/doorframe-sensor-module.html</div>
+    </section>
+
+    <!-- 模块 P07: 专利壁垒与规避设计参考 (非法律意见) -->
+    <section class="wf-module">
+      <div class="wf-module-header">
+        <span class="wf-module-id">P07</span>
+        <span class="wf-module-name">专利壁垒与规避设计参考 (Patent Barriers & FTO Design)</span>
+      </div>
+      <div class="wf-module-duty">职责：梳理欧洲、美国与日本公开专利的机械夹持与离合结构规避参考，提示非法律意见。</div>
+      <div class="wf-module-meta">内容来源: content/pages/zh/patent-avoidance.md · 数据来源: 无</div>
+      <div class="wf-module-action">下一步动作: 查阅公开专利规避设计参考 → 目标: /zh/patent-avoidance.html</div>
+    </section>
+
+    <!-- 模块 P08: 验证缺口与待核工程清单 -->
+    <section class="wf-module">
+      <div class="wf-module-header">
+        <span class="wf-module-id">P08</span>
+        <span class="wf-module-name">验证缺口与待核工程清单 (Open Items & Testing Gap)</span>
+      </div>
+      <div class="wf-module-duty">职责：步骤 6 的承接落地页，列出当前四个领域未核对条目与实测工程清单。</div>
+      <div class="wf-module-meta">内容来源: content/pages/zh/open-items.md · 数据来源: content/catalog/open-items.json</div>
+      <div class="wf-module-action">下一步动作: 查阅实测清单并提交验证数据 → 目标: /zh/open-items.html</div>
+    </section>
+
+    <!-- 模块 P09: 数据可信度规范分级入口 -->
+    <section class="wf-module">
+      <div class="wf-module-header">
+        <span class="wf-module-id">P09</span>
+        <span class="wf-module-name">数据可信度分级体系入口 (Confidence Tiering Reference)</span>
+      </div>
+      <div class="wf-module-duty">职责：指引工程师区分官方资料、台架实测、二手参考与工程假设四档标准。</div>
+      <div class="wf-module-meta">内容来源: content/pages/zh/sources-confidence.md · 数据来源: 无</div>
+      <div class="wf-module-action">下一步动作: 查阅四档可信度分级规范 → 目标: /zh/sources-confidence.html</div>
+    </section>
+  </main>
+
+  <!-- 模块 M08: 全局页脚 (共用) -->
+  <footer class="wf-footer">
+    <div class="container wf-footer-content">
+      <div>
+        <div style="font-weight: 800;">[模块 M08: 全局通用页脚]</div>
+        <div style="font-size: 0.8rem; color: var(--wf-gray);">职责: 呈现全站核心导航复本与机器可读数据下载。</div>
+      </div>
+      <div>
+        <a href="../index.html">返回首页</a> · <a href="identify.html">现场作业入口</a> · <a href="locks.html">行业数据库入口</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

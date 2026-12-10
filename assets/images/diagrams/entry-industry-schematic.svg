@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="100%" height="100%">
+  <defs>
+    <linearGradient id="iBgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+    <linearGradient id="iMetal1" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#94a3b8"/>
+    </linearGradient>
+    <linearGradient id="iBrass" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#fde047"/>
+      <stop offset="100%" stop-color="#ca8a04"/>
+    </linearGradient>
+    <filter id="iShadow" x="-5%" y="-5%" width="110%" height="110%">
+      <feDropShadow dx="2" dy="4" stdDeviation="4" flood-opacity="0.2"/>
+    </filter>
+  </defs>
+
+  <rect width="800" height="500" fill="#0b1120"/>
+  <rect x="20" y="20" width="760" height="460" rx="12" fill="#111827" stroke="#1e293b" stroke-width="1.5"/>
+
+  <!-- Section Header -->
+  <text x="50" y="65" fill="#38bdf8" font-family="system-ui, sans-serif" font-size="12" font-weight="700" letter-spacing="1">GLOBAL MECHANICAL HARDWARE MATRIX</text>
+  <text x="50" y="90" fill="#f8fafc" font-family="system-ui, sans-serif" font-size="18" font-weight="800">全球主流机械锁具核心构型图谱</text>
+
+  <!-- Grid of 4 major lock archetypes (Clean engineering silhouettes) -->
+
+  <!-- Panel 1: 欧标/德标插芯锁 (Mortise Lock) -->
+  <g transform="translate(50, 120)" filter="url(#iShadow)">
+    <rect width="155" height="280" rx="8" fill="#1e293b" stroke="#334155" stroke-width="1.5"/>
+    <text x="18" y="32" fill="#38bdf8" font-family="system-ui, sans-serif" font-size="12" font-weight="800">01 插芯锁体</text>
+    <text x="18" y="48" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="10">Mortise Case (DIN/EN)</text>
+    <!-- Silhouette -->
+    <rect x="35" y="70" width="75" height="150" rx="3" fill="#334155" stroke="#64748b" stroke-width="1.5"/>
+    <rect x="110" y="55" width="10" height="180" rx="2" fill="url(#iMetal1)"/>
+    <polygon points="120,85 138,85 132,102 120,102" fill="url(#iMetal1)"/>
+    <rect x="120" y="145" width="22" height="22" fill="url(#iMetal1)"/>
+    <circle cx="65" cy="100" r="8" fill="#0f172a" stroke="#cbd5e1"/>
+    <circle cx="65" cy="165" r="7" fill="#0f172a" stroke="#38bdf8"/>
+    <!-- Tag -->
+    <rect x="15" y="242" width="125" height="24" rx="4" fill="#0f172a"/>
+    <text x="77" y="258" text-anchor="middle" fill="#cbd5e1" font-family="system-ui, sans-serif" font-size="10" font-weight="600">欧陆 / 亚太高频应用</text>
+  </g>
+
+  <!-- Panel 2: 美标插销死锁 (ANSI Deadbolt) -->
+  <g transform="translate(225, 120)" filter="url(#iShadow)">
+    <rect width="155" height="280" rx="8" fill="#1e293b" stroke="#334155" stroke-width="1.5"/>
+    <text x="18" y="32" fill="#38bdf8" font-family="system-ui, sans-serif" font-size="12" font-weight="800">02 美标单缸死锁</text>
+    <text x="18" y="48" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="10">Cylindrical Deadbolt</text>
+    <!-- Silhouette -->
+    <circle cx="77" cy="115" r="38" fill="#334155" stroke="#64748b" stroke-width="2"/>
+    <circle cx="77" cy="115" r="22" fill="url(#iMetal1)" stroke="#475569" stroke-width="1.5"/>
+    <rect x="74" y="105" width="6" height="20" rx="2" fill="#0f172a"/>
+    <rect x="105" y="105" width="38" height="20" rx="2" fill="url(#iMetal1)"/>
+    <!-- Tailpiece / Latch bolt -->
+    <path d="M 40,195 L 115,195 L 115,215 L 40,215 Z" fill="#334155" stroke="#64748b" stroke-width="1.5"/>
+    <rect x="115" y="190" width="8" height="30" fill="url(#iMetal1)"/>
+    <rect x="123" y="196" width="18" height="18" rx="2" fill="url(#iMetal1)"/>
+    <!-- Tag -->
+    <rect x="15" y="242" width="125" height="24" rx="4" fill="#0f172a"/>
+    <text x="77" y="258" text-anchor="middle" fill="#cbd5e1" font-family="system-ui, sans-serif" font-size="10" font-weight="600">北美入户标准基准</text>
+  </g>
+
+  <!-- Panel 3: 澳英外装夜闩 (Rim Nightlatch) -->
+  <g transform="translate(400, 120)" filter="url(#iShadow)">
+    <rect width="155" height="280" rx="8" fill="#1e293b" stroke="#334155" stroke-width="1.5"/>
+    <text x="18" y="32" fill="#38bdf8" font-family="system-ui, sans-serif" font-size="12" font-weight="800">03 外装贴面夜闩</text>
+    <text x="18" y="48" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="10">Rim Lock / Nightlatch</text>
+    <!-- Silhouette Surface Box -->
+    <rect x="30" y="80" width="80" height="110" rx="6" fill="#1e293b" stroke="#64748b" stroke-width="2"/>
+    <circle cx="70" cy="120" r="18" fill="url(#iBrass)" stroke="#a16207" stroke-width="1.5"/>
+    <rect x="67" y="108" width="6" height="24" fill="#713f12" rx="1"/>
+    <!-- Pull lever or knob -->
+    <polygon points="110,105 132,105 124,125 110,125" fill="url(#iMetal1)"/>
+    <rect x="134" y="90" width="12" height="55" rx="3" fill="#334155" stroke="#64748b"/>
+    <!-- Tag -->
+    <rect x="15" y="242" width="125" height="24" rx="4" fill="#0f172a"/>
+    <text x="77" y="258" text-anchor="middle" fill="#cbd5e1" font-family="system-ui, sans-serif" font-size="10" font-weight="600">英澳 / 传统住宅防盗</text>
+  </g>
+
+  <!-- Panel 4: 欧标/圆柱锁芯族 (Euro / Oval Cylinders) -->
+  <g transform="translate(575, 120)" filter="url(#iShadow)">
+    <rect width="175" height="280" rx="8" fill="#1e293b" stroke="#334155" stroke-width="1.5"/>
+    <text x="18" y="32" fill="#38bdf8" font-family="system-ui, sans-serif" font-size="12" font-weight="800">04 锁芯独立族</text>
+    <text x="18" y="48" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="10">Profile &amp; Oval Cylinders</text>
+    <!-- Silhouette Double Cylinder -->
+    <g transform="translate(25, 80)">
+      <!-- Euro Profile Head -->
+      <path d="M 20,20 A 18,18 0 0,1 56,20 L 56,55 L 48,75 A 6,6 0 0,1 38,80 A 6,6 0 0,1 28,75 L 20,55 Z" fill="url(#iBrass)" stroke="#b45309" stroke-width="1.5"/>
+      <rect x="56" y="30" width="18" height="40" fill="#334155" stroke="#64748b"/>
+      <path d="M 74,20 A 18,18 0 0,1 110,20 L 110,55 L 102,75 A 6,6 0 0,1 92,80 A 6,6 0 0,1 82,75 L 74,55 Z" fill="url(#iBrass)" stroke="#b45309" stroke-width="1.5"/>
+      <rect x="34" y="28" width="8" height="18" rx="1" fill="#713f12"/>
+      <circle cx="65" cy="68" r="3.5" fill="#0f172a"/>
+    </g>
+    <!-- Key & Thumbturn indicator -->
+    <circle cx="87" cy="205" r="14" fill="#334155" stroke="#cbd5e1" stroke-width="1.5"/>
+    <text x="87" y="210" text-anchor="middle" fill="#f8fafc" font-family="system-ui, sans-serif" font-size="11" font-weight="700">PZ</text>
+    <!-- Tag -->
+    <rect x="15" y="242" width="145" height="24" rx="4" fill="#0f172a"/>
+    <text x="87" y="258" text-anchor="middle" fill="#cbd5e1" font-family="system-ui, sans-serif" font-size="10" font-weight="600">标准化模块化夹持</text>
+  </g>
+
+  <!-- Bottom Footnote Disclaimer -->
+  <text x="400" y="468" text-anchor="middle" fill="#64748b" font-family="system-ui, -apple-system, sans-serif" font-size="11">原创结构示意图 · 非实物照片 · 非精确尺寸图 · 不代表任何认证标准 · 遵循 CC BY 4.0</text>
+</svg>

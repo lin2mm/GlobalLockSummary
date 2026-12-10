@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex,nofollow" />
+  <title>门锁识别与现场排雷工作台 - 方案 C+ 原型</title>
+  <link rel="stylesheet" href="../style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="nav-container">
+      <a class="site-logo" href="../index.html">全球机械门锁开放工程平台</a>
+      <div class="nav-group-wrap">
+        <ul class="nav-main-links">
+          <li><a href="identify.html" class="is-active">现场作业</a></li>
+          <li><a href="design-guide.html">产品研发</a></li>
+          <li><a href="locks.html">行业数据库</a></li>
+        </ul>
+        <ul class="nav-sub-links">
+          <li><a href="/zh/index.html">数据库</a></li>
+          <li><a href="/zh/competitors.html">竞品</a></li>
+          <li><a href="/zh/adapters.html">资源</a></li>
+          <li><a href="/zh/search.html">搜索</a></li>
+        </ul>
+      </div>
+    </div>
+  </header>
+
+  <div class="prototype-banner">
+    ⚠️ S10-L.2 宏观架构原型演示页面 · 现场作业入口专区 · 静态演示不作为正式站点内容
+  </div>
+
+  <div class="portal-page-header">
+    <div class="container">
+      <span class="portal-role-tag">现场 · 快速识别与排雷</span>
+      <h1 class="portal-page-title">门锁识别与快速排雷工作台</h1>
+      <p style="color: #cbd5e1; margin: 0; font-size: 0.95rem;">
+        面向门锁识别与安装人员：缩小锁型范围、识别问题、测量关键尺寸并查阅对应机械结构与开孔定义。
+      </p>
+    </div>
+  </div>
+
+  <main class="site-main">
+    <div class="container">
+      <!-- 统一入口页骨架 -->
+      <section class="entry-page-intro">
+        <div class="entry-page-purpose">📌 本页用途：通过结构特征交互式缩小门锁分类范围，获取针对性测量与改造建议。</div>
+        <div style="font-size: 0.85rem; font-weight: 700; color: var(--color-primary-navy); margin-bottom: 0.5rem;">你将获得：</div>
+        <ul class="entry-page-benefits">
+          <li>交互式缩小锁型范围：回答 5 个机械特征问题，快速锁定门锁大类</li>
+          <li>关键量测指引：明确告知后续需要测量的准确尺寸与工程公差</li>
+          <li>显示可能的后装方向，需进一步测量确认</li>
+        </ul>
+        <div class="entry-page-nav-actions">
+          <a class="btn btn-primary" href="/zh/measure.html">下一步：获取精准测量指南 →</a>
+          <a class="back-home-link" href="../index.html">← 返回首页</a>
+        </div>
+      </section>
+
+      <!-- 现场五步工作流 (从首页完整移入) -->
+      <section class="portal-content-block">
+        <h2 class="portal-section-h2">现场旅程：快速识别与无损后装排雷</h2>
+        <p class="portal-section-p">面向门前现场与安装人员的轻量核验路径：</p>
+        <div class="journey-field-grid">
+          <div class="journey-step-card">
+            <div>
+              <div class="journey-step-num">步骤 1 · 识别</div>
+              <div class="journey-step-title">拍照识别门锁<span class="badge-planned">规划中·未实现</span></div>
+              <div class="journey-step-desc">交互式问答过滤机械特征</div>
+            </div>
+            <a class="journey-step-link" href="#wizard">进入向导 ↓</a>
+          </div>
+          <div class="journey-step-card">
+            <div>
+              <div class="journey-step-num">步骤 2 · 构型</div>
+              <div class="journey-step-title">确认机械结构</div>
+              <div class="journey-step-desc">对照 75 条门锁图谱锁定型号</div>
+            </div>
+            <a class="journey-step-link" href="locks.html">查阅图库 →</a>
+          </div>
+          <div class="journey-step-card">
+            <div>
+              <div class="journey-step-num">步骤 3 · 量规</div>
+              <div class="journey-step-title">测量尺寸与空间</div>
+              <div class="journey-step-desc">实测方轴、背距、中心距与门厚</div>
+            </div>
+            <a class="journey-step-link" href="/zh/measure.html">量测指南 →</a>
+          </div>
+          <div class="journey-step-card">
+            <div>
+              <div class="journey-step-num">步骤 4 · 公差</div>
+              <div class="journey-step-title">检查机械兼容性</div>
+              <div class="journey-step-desc">比对锁芯伸出量与门缝净空</div>
+            </div>
+            <a class="journey-step-link" href="/zh/engineering-matrices.html">比对公差 →</a>
+          </div>
+          <div class="journey-step-card">
+            <div>
+              <div class="journey-step-num">步骤 5 · 排雷</div>
+              <div class="journey-step-title">形成下一步行动</div>
+              <div class="journey-step-desc">排查阻尼卡死并形成行动建议</div>
+            </div>
+            <a class="journey-step-link" href="/zh/field-issues.html">避坑实录 →</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- 真实页面章节 1: 五问向导与拍照识别 -->
+      <section class="portal-content-block" id="wizard">
+        <h2 class="portal-section-h2">交互式五问向导 (识别锁族范围)</h2>
+        <p class="portal-section-p">
+          回答关于眼前这扇门的五个问题。向导会缩小锁族范围，然后告诉你必须测量哪些尺寸、以及哪些改造架构适用。你的回答不会上传到任何地方——全部在浏览器内运行。
+        </p>
+        <div class="image-placeholder" style="height: 100px;">
+          [功能占位: 交互式特征向导控件 · 拍照识别功能标注为「规划中·未实现」]
+        </div>
+        <p style="font-size: 0.85rem; color: var(--color-text-muted);">
+          🇯🇵 <strong>日本门锁快速反查：</strong>如果你的门侧面金属面板（フロント）上刻有英文字母（如 MIWA LA、MIWA 13LA、GOAL LX 等），可直接查阅 <a href="/zh/japan-engravings.html">日本主流门锁面板刻印速查字典</a>。
+        </p>
+      </section>
+
+      <!-- 真实页面章节 2: 手动判断顺序 -->
+      <section class="portal-content-block">
+        <h2 class="portal-section-h2">如果你更愿意手动判断</h2>
+        <p class="portal-section-p">
+          锁匠使用的物理判断顺序：先看锁舌（是否有独立插销方舌与斜舌），再看锁芯槽型（欧标槽型 DIN、美式圆柱旋钮还是日式面板），最后测量背距与方轴规格。
+        </p>
+        <div style="display: flex; gap: 0.75rem; flex-wrap: wrap;">
+          <a class="btn btn-secondary" href="/zh/measure.html">查阅完整尺寸测量规范 →</a>
+          <a class="btn btn-secondary" href="/zh/engineering-matrices.html">查阅机械安装公差矩阵 →</a>
+        </div>
+      </section>
+
+      <!-- 真实页面章节 3: 向导做不到什么与常见问题 -->
+      <section class="portal-content-block">
+        <h2 class="portal-section-h2">向导做不到什么与常见问题</h2>
+        <p class="portal-section-p">
+          向导无法替代实地测量；无法检测锁体内部机械卡阻或严重阻尼；无法确认防盗门的消防认证合规要求边界。
+        </p>
+        <div class="image-placeholder" style="height: 80px;">
+          [内容占位: 常见问题答疑与免责声明 · 完整内容参见正式现场识别页]
+        </div>
+        <div style="margin-top: 1rem;">
+          <a class="btn btn-secondary" href="/zh/field-issues.html">查阅现场避坑实录与装配实测 →</a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-container">
+      <div>
+        <p><strong>全球机械门锁开放工程平台</strong></p>
+        <p>开源工程技术资料，结构原理、尺寸公差、动力模型与合规参考。</p>
+      </div>
+      <ul class="footer-nav">
+        <li><a href="../index.html">首页</a></li>
+        <li><a href="identify.html">现场作业入口</a></li>
+        <li><a href="design-guide.html">产品研发入口</a></li>
+        <li><a href="locks.html">行业数据库入口</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>

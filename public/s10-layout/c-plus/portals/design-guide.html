@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex,nofollow" />
+  <title>智能锁产品研发与机械设计指南 - 方案 C+ 原型</title>
+  <link rel="stylesheet" href="../style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="nav-container">
+      <a class="site-logo" href="../index.html">全球机械门锁开放工程平台</a>
+      <div class="nav-group-wrap">
+        <ul class="nav-main-links">
+          <li><a href="identify.html">现场作业</a></li>
+          <li><a href="design-guide.html" class="is-active">产品研发</a></li>
+          <li><a href="locks.html">行业数据库</a></li>
+        </ul>
+        <ul class="nav-sub-links">
+          <li><a href="/zh/index.html">数据库</a></li>
+          <li><a href="/zh/competitors.html">竞品</a></li>
+          <li><a href="/zh/adapters.html">资源</a></li>
+          <li><a href="/zh/search.html">搜索</a></li>
+        </ul>
+      </div>
+    </div>
+  </header>
+
+  <div class="prototype-banner">
+    ⚠️ S10-L.2 宏观架构原型演示页面 · 产品研发入口专区 · 静态演示不作为正式站点内容
+  </div>
+
+  <div class="portal-page-header">
+    <div class="container">
+      <span class="portal-role-tag">研发 · 机械与产品研发</span>
+      <h1 class="portal-page-title">智能锁产品研发与机械设计指南</h1>
+      <p style="color: #cbd5e1; margin: 0; font-size: 0.95rem;">
+        面向硬件、机械工程师与产品经理：七步工程流程、成熟竞品方案、机械结构与尺寸资料及工程矩阵参考。
+      </p>
+    </div>
+  </div>
+
+  <main class="site-main">
+    <div class="container">
+      <!-- 统一入口页骨架 -->
+      <section class="entry-page-intro">
+        <div class="entry-page-purpose">📌 本页用途：为智能锁硬件与机械工程师提供研发设计决策参考、技术假设与合规要求要点。</div>
+        <div style="font-size: 0.85rem; font-weight: 700; color: var(--color-primary-navy); margin-bottom: 0.5rem;">你将获得：</div>
+        <ul class="entry-page-benefits">
+          <li>机械锁型工程分类：提炼 6 大机械构造与加装可行性分级</li>
+          <li>关键量测与公差参数：明确方轴、锁芯伸出量与门厚等核心基准</li>
+          <li>扭矩与电路动力假设：提供传动阻力估算与电机/电池设计参数</li>
+          <li>合规与安规要点：遵循欧洲合规要求与紧急逃生标准，落实驱动电路保护与安全设计</li>
+        </ul>
+        <div class="entry-page-nav-actions">
+          <a class="btn btn-primary" href="/zh/torque-current-estimate.html">下一步：扭矩与电机电流估算 →</a>
+          <a class="back-home-link" href="../index.html">← 返回首页</a>
+        </div>
+      </section>
+
+      <!-- 智能门锁后装研发 7 步工程流程 (完整展示，名称严格与 e8f36b6/首页源文件一致) -->
+      <section class="portal-content-block">
+        <div style="margin-bottom: 1.25rem;">
+          <div style="font-size: 0.88rem; color: var(--color-text-muted); margin-bottom: 0.5rem;">任务链是成果总览，七步是工程执行方法。可点击进入对应工程阶段：</div>
+          <h2 style="font-size: 1.25rem; font-weight: 700; color: var(--color-primary-navy); margin: 0;">🚀 智能门锁后装研发 7 步工程流程</h2>
+        </div>
+
+        <div class="pipeline-grid">
+          <a class="step-card" href="/zh/competitors.html">
+            <span class="step-num">步骤 0</span>
+            <span class="step-name">0 看竞品</span>
+            <span class="step-desc">8 款主流标杆动力与传动拆解</span>
+          </a>
+          <a class="step-card" href="locks.html">
+            <span class="step-num">步骤 1</span>
+            <span class="step-name">1 认锁</span>
+            <span class="step-desc">机械分类与排他红线识别</span>
+          </a>
+          <a class="step-card" href="/zh/locks/table.html">
+            <span class="step-num">步骤 2</span>
+            <span class="step-name">2 查尺寸</span>
+            <span class="step-desc">安装包络与公差基准矩阵</span>
+          </a>
+          <a class="step-card" href="/zh/torque-current-estimate.html">
+            <span class="step-num">步骤 3</span>
+            <span class="step-name">3 算扭矩与电流</span>
+            <span class="step-desc">动力总成力矩与电机估算模型</span>
+          </a>
+          <a class="step-card" href="/zh/doorframe-sensor-module.html">
+            <span class="step-num">步骤 4</span>
+            <span class="step-name">4 配传感与门框</span>
+            <span class="step-desc">门框状态与传感器拓扑设计</span>
+          </a>
+          <a class="step-card" href="/zh/drive-protection.html">
+            <span class="step-num">步骤 5</span>
+            <span class="step-name">5 保安全与合规</span>
+            <span class="step-desc">驱动电路保护原则与台架候选芯片评估</span>
+          </a>
+          <a class="step-card" href="/zh/open-items.html">
+            <span class="step-num">步骤 6</span>
+            <span class="step-name">6 做验证与测试</span>
+            <span class="step-desc">当前提供: 验证缺口与待核清单</span>
+          </a>
+        </div>
+      </section>
+
+      <!-- 真实研发指南章节 1: 10 秒工程师速查指南 -->
+      <section class="portal-content-block">
+        <h2 class="portal-section-h2">⏱️ 10 秒工程师速查指南 (10-Second Executive Summary)</h2>
+        <p class="portal-section-p">
+          后装锁方案并非“一把锁适配全球”；必须在确认机械锁芯具备双向应急功能、区分单点与抬把手多点，并核对转接件与门缝净空后方可安装。本页提炼 5 大核心设计分支，助您快速对齐硬件动力、电路与认证假设。
+        </p>
+        <div style="background-color: var(--color-bg-slate-50); border: 1px solid var(--color-border); padding: 1rem; border-radius: 6px; margin-bottom: 1rem;">
+          <a href="/zh/competitors.html" style="font-weight: 700; color: var(--color-engineering-blue); text-decoration: underline;">
+            ⚡ 研发前置：看成熟竞品 (Nuki/Tedee/Danalock/Yale) 如何适配与取舍 →
+          </a>
+        </div>
+      </section>
+
+      <!-- 真实研发指南章节 2: 5 个工程量测与动力学假设 -->
+      <section class="portal-content-block">
+        <h2 class="portal-section-h2">核心工程参数与物理量测基准</h2>
+        <p class="portal-section-p">
+          基于真实物理测绘与力矩推导，重点管控锁舌阻力矩、回弹弹簧反作用力、减速箱齿轮传动比与马达堵转保护电流。
+        </p>
+        <div style="display: flex; gap: 0.75rem; flex-wrap: wrap;">
+          <a class="btn btn-secondary" href="/zh/torque-current-estimate.html">电机扭矩与电流推导模型 →</a>
+          <a class="btn btn-secondary" href="/zh/drive-protection.html">电机驱动保护与台架验证 →</a>
+          <a class="btn btn-secondary" href="/zh/patent-avoidance.html">专利规避设计参考 (非法律意见) →</a>
+        </div>
+      </section>
+
+      <!-- 真实研发指南章节 3: 认证与合规待核清单 -->
+      <section class="portal-content-block">
+        <h2 class="portal-section-h2">认证与合规待核清单 (市场合规要求约束)</h2>
+        <p class="portal-section-p">
+          梳理 DIN 18252、EN 12209、BS 3621 等关键标准中的防破坏、防火安全与紧急逃生限制，规避投板后合规阻断风险。
+        </p>
+        <div style="margin-top: 1rem;">
+          <a class="btn btn-secondary" href="/zh/open-items.html">查阅待核事项四类细分表 →</a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-container">
+      <div>
+        <p><strong>全球机械门锁开放工程平台</strong></p>
+        <p>开源工程技术资料，结构原理、尺寸公差、动力模型与合规参考。</p>
+      </div>
+      <ul class="footer-nav">
+        <li><a href="../index.html">首页</a></li>
+        <li><a href="identify.html">现场作业入口</a></li>
+        <li><a href="design-guide.html">产品研发入口</a></li>
+        <li><a href="locks.html">行业数据库入口</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>

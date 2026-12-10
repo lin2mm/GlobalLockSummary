@@ -1,0 +1,427 @@
+[
+  {
+    "id": "src-din-18252",
+    "title": {
+      "zh": "DIN 18252: 建筑五金 - 门用槽型锁芯 - 要求与试验方法",
+      "en": "DIN 18252: Building Hardware - Profile Cylinders for Locks - Requirements and Test Methods"
+    },
+    "publisher": "Deutsches Institut für Normung (DIN)",
+    "date": "2018-05",
+    "tier": "A",
+    "summary": {
+      "zh": "规定了标准水滴型欧标锁芯（17×33 mm）的关键尺寸、公差配合、内旋钮与双向应急离合机构的定义与物理要求。",
+      "en": "Defines standard euro profile teardrop dimensions (17x33 mm), tolerances, thumbturn interfaces, and dual-clutch emergency requirements."
+    },
+    "external_url": "https://www.din.de/en/getting-involved/standards-committees/fbr/standards/wdc-beuth:din21:287515089"
+  },
+  {
+    "id": "src-din-18251",
+    "title": {
+      "zh": "DIN 18251: 门用插芯锁 - 锁体尺寸与工程规范 (第1至3部分)",
+      "en": "DIN 18251: Mortise Locks for Doors - Dimensions and Engineering Specifications (Parts 1 to 3)"
+    },
+    "publisher": "Deutsches Institut für Normung (DIN)",
+    "date": "2019-11",
+    "tier": "A",
+    "summary": {
+      "zh": "规定了欧标机械插芯锁的标准背距（35/45/55/65 mm）、中心距 PZ、面板宽度以及门缝配合公差要求。",
+      "en": "Specifies standard European mortise lock backsets (35/45/55/65 mm), PZ centre distances, faceplate dimensions, and leaf-to-frame clearances."
+    },
+    "external_url": "https://www.din.de/en"
+  },
+  {
+    "id": "src-en-12209",
+    "title": {
+      "zh": "EN 12209: 建筑五金 - 机械操作锁具与锁扣板 - 要求与试验方法",
+      "en": "EN 12209: Building Hardware - Mechanically Operated Locks and Latches - Requirements and Test Methods"
+    },
+    "publisher": "European Committee for Standardization (CEN)",
+    "date": "2016-12",
+    "tier": "A",
+    "summary": {
+      "zh": "欧洲插芯锁权威基准标准，正文明确规定钥匙操作最大允许力矩不超过 1.5 N·m，钥匙最低抗扭破坏强度为 2.5 N·m。",
+      "en": "Authoritative European mortise standard specifying maximum key operating torque <= 1.5 N·m and minimum key torsional strength of 2.5 N·m."
+    },
+    "external_url": "https://standards.iteh.ai/catalog/standards/cen/45d5a6b0-7b3b-4176-a4c3-e28a55dbf758/en-12209-2016"
+  },
+  {
+    "id": "src-en-1303",
+    "title": {
+      "zh": "EN 1303: 建筑五金 - 门锁用锁芯 - 要求与试验方法",
+      "en": "EN 1303: Building Hardware - Cylinders for Locks - Requirements and Test Methods"
+    },
+    "publisher": "European Committee for Standardization (CEN)",
+    "date": "2015-07",
+    "tier": "A",
+    "summary": {
+      "zh": "规定了机械锁芯的防钻、防撬、耐火耐久性评级，以及钥匙驱动力矩极限与双向应急操作标准。",
+      "en": "Classifies cylinder attack resistance, durability, fire suitability, and key torque limits under normal and emergency conditions."
+    },
+    "external_url": "https://standards.iteh.ai/catalog/standards/cen/8d8cb536-1e67-4f6c-8519-a9a7b97cba43/en-1303-2015"
+  },
+  {
+    "id": "src-ss-312",
+    "title": {
+      "zh": "SS 312 / Sold Secure: 斯堪的纳维亚与英国高安全锁芯规范",
+      "en": "SS 312 / Sold Secure: Specification for High Security Cylinders"
+    },
+    "publisher": "Sold Secure & Master Locksmiths Association (MLA)",
+    "date": "2020-01",
+    "tier": "A",
+    "summary": {
+      "zh": "包含了北欧椭圆锁芯双螺栓固定标准、防折断测试以及与 ASSA 模块化工业锁体的适配要求。",
+      "en": "Specifies Scandinavian oval cylinder twin-bolt clamp dimensions, anti-snap resistance, and modular mortise compatibility."
+    },
+    "external_url": "https://www.soldsecure.com/"
+  },
+  {
+    "id": "src-en-179-1125",
+    "title": {
+      "zh": "EN 179 / EN 1125: 紧急出口装置与通道推杠逃生门安全标准",
+      "en": "EN 179 / EN 1125: Emergency Exit Devices and Panic Exit Hardware"
+    },
+    "publisher": "European Committee for Standardization (CEN)",
+    "date": "2008-04",
+    "tier": "A",
+    "summary": {
+      "zh": "欧洲人命安全强制指令，要求公共通道在单向逃生时必须实现单手下压或推杠瞬时退舌开门，严禁任何后装机构造成闭门阻滞或阻碍机械脱扣。",
+      "en": "Mandatory EU life-safety standards mandating single-action immediate panic escape and forbidding any retrofit actuator from hindering escape."
+    },
+    "external_url": "https://www.cen.eu/"
+  },
+  {
+    "id": "src-nuki-spec",
+    "title": {
+      "zh": "Nuki Smart Lock 官方技术白皮书与安装尺寸量规",
+      "en": "Nuki Smart Lock Official Technical Specifications & Installation Gauge"
+    },
+    "publisher": "Nuki Home Solutions GmbH",
+    "date": "2023-11",
+    "tier": "B",
+    "summary": {
+      "zh": "Nuki 官方技术规格，规定了 2.0 N·m 额定工作力矩，以及夹持底板安装内侧锁芯外凸 >=3mm、背胶底板 <=1mm 的工程量规。",
+      "en": "Official manufacturer specifications defining 2.0 N·m rated torque and clearance limits (>=3mm for clamp, <=1mm for tape)."
+    },
+    "external_url": "https://nuki.io/en/support/"
+  },
+  {
+    "id": "src-tedee-spec",
+    "title": {
+      "zh": "Tedee GO2 官方技术规格与设计手册",
+      "en": "Tedee GO2 Official Technical Specifications & Design Manual"
+    },
+    "publisher": "Tedee Sp. z o.o.",
+    "date": "2024-03",
+    "tier": "B",
+    "summary": {
+      "zh": "Tedee 官方关于干电池后装电机 GO2 的工程参数，标定扭矩 1.6 N·m，适配标准旋钮与欧标替换锁芯。",
+      "en": "Tedee official specifications for GO2 smart lock, indicating 1.6 N·m rated torque for thumbturn and modular euro cylinder operation."
+    },
+    "external_url": "https://tedee.com/"
+  },
+  {
+    "id": "src-tedee-2022",
+    "title": {
+      "zh": "Tedee 2022 智能锁主流机型横评文献",
+      "en": "The Best Smart Locks for 2022: Tedee, Nuki, Danalock, and Linus Compared"
+    },
+    "publisher": "Tedee Sp. z o.o. Engineering Blog",
+    "date": "2022-03-17",
+    "tier": "C",
+    "summary": {
+      "zh": "Tedee 官方横评文献，汇总了 Danalock V3、Nuki 3.0、Tedee 与 Yale Linus 的力矩数据（>=1.2 N·m）、电池电压、转速与圆柱/瑞士/北欧锁芯兼容性矩阵。",
+      "en": "Comparative vendor article analyzing torque (>=1.2 N·m), rotational speed, and profile compatibility across four major EU retrofits."
+    },
+    "external_url": "https://tedee.com/enus/the-best-smart-locks-for-2022-tedee-nuki-danalock-and-linus-compared/"
+  },
+  {
+    "id": "src-current-estimate-formula",
+    "topic": "calculation",
+    "title": {
+      "zh": "智能锁电机动力学与电流工程估算模型",
+      "en": "Smart Lock Motor Dynamics & Current Engineering Estimation Model"
+    },
+    "publisher": "GlobalLockSummary Engineering Note",
+    "date": "2026-03",
+    "tier": "D",
+    "summary": {
+      "zh": "基于物理学公式 P_mech = T * omega，假设 3.7V 锂电池供电、综合机械与传动效率 η=35% 的工程电流理论推算模型，仅作前期选型量级参考。",
+      "en": "Theoretical model based on P_mech = T * omega under 3.7V Li-ion and η=35% overall powertrain efficiency. Tier D engineering hypothesis."
+    },
+    "external_url": "https://globallocksummary.pages.dev/zh/torque-current-estimate"
+  },
+  {
+    "id": "src-motor-blog-ref",
+    "title": {
+      "zh": "微电机与齿轮箱应用经验参考博客",
+      "en": "Micromotor & Gearbox Application Engineering Blog"
+    },
+    "publisher": "Industry Vendor Technical Blog",
+    "date": "2021-08",
+    "tier": "C",
+    "summary": {
+      "zh": "电机厂商关于锁舌推拉力矩经验文章，提及欧标弹簧闩锁 0.3~0.6 N·m、死栓 0.8~1.5 N·m 的量级，低可信度粗略经验。",
+      "en": "Rule-of-thumb estimates for latch and deadbolt torque under standard friction. Unverified vendor empirical reference."
+    },
+    "external_url": "https://www.portescap.com/en/newsroom/white-papers"
+  },
+  {
+    "id": "src-eu-red-cybersecurity",
+    "title": {
+      "zh": "欧盟无线电设备指令 (RED) 网络安全授权条例与 EN 18031 标准",
+      "en": "EU Radio Equipment Directive (RED) Delegated Regulation & EN 18031 Series"
+    },
+    "publisher": "European Commission (Official Journal of the European Union)",
+    "date": "2022-01",
+    "tier": "A",
+    "summary": {
+      "zh": "欧盟委员会授权条例 (EU) 2022/30，针对联网无线设备强制执行第 3.3(d)(e)(f) 条网络安全要求，经修订于 2025 年 8 月全面强制生效。",
+      "en": "Commission Delegated Regulation (EU) 2022/30 enforcing essential cybersecurity requirements for radio equipment, effective August 2025."
+    },
+    "external_url": "https://ec.europa.eu/growth/sectors/electrical-and-electronic-engineering-industries-eei/radio-equipment-directive-red_en"
+  },
+  {
+    "id": "src-eu-cra-regulation",
+    "title": {
+      "zh": "欧盟网络韧性法案 (CRA) - Regulation (EU) 2024/2847",
+      "en": "EU Cyber Resilience Act (CRA) - Regulation (EU) 2024/2847"
+    },
+    "publisher": "European Parliament and Council of the European Union",
+    "date": "2024-11",
+    "tier": "A",
+    "summary": {
+      "zh": "具有数字元素的产品的横向网络安全要求，智能门锁被列入重要产品 I 类（Class I），漏洞报告义务 2026-09-11 生效，全面适用 2027-12-11。",
+      "en": "Horizontal cybersecurity regulation categorizing smart locks under Important Class I. Vulnerability reporting active 2026, fully applicable Dec 2027."
+    },
+    "external_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R2847"
+  },
+  {
+    "id": "src-eu-battery-regulation",
+    "title": {
+      "zh": "欧盟新电池法规 - Regulation (EU) 2023/1542",
+      "en": "EU Batteries and Waste Batteries Regulation - Regulation (EU) 2023/1542"
+    },
+    "publisher": "European Parliament and Council of the European Union",
+    "date": "2023-07",
+    "tier": "A",
+    "summary": {
+      "zh": "第 11 条明确规定自 2027 年 2 月 18 日起，设备中嵌入的便携式电池必须由最终用户使用市售通用工具随时轻松拆卸和更换。",
+      "en": "Article 11 mandates that portable batteries incorporated into appliances must be readily removable and replaceable by the end-user by Feb 2027."
+    },
+    "external_url": "https://eur-lex.europa.eu/eli/reg/2023/1542/oj"
+  },
+  {
+    "id": "src-iec-62133-un383",
+    "title": {
+      "zh": "UN 38.3 锂电池运输安全试验与 IEC 62133-2 电气安全规范",
+      "en": "UN 38.3 Lithium Battery Transport Safety & IEC 62133-2 Secondary Cells Safety"
+    },
+    "publisher": "United Nations / International Electrotechnical Commission",
+    "date": "2021-06",
+    "tier": "A",
+    "summary": {
+      "zh": "联合国关于危险货物运输的建议书（测试和标准手册第 38.3 节）及便携式密封二次锂电芯与电池组安全要求。",
+      "en": "Standard transport crash, altitude, and vibration safety tests along with IEC electrical safety certification for lithium battery cells."
+    },
+    "external_url": "https://www.iec.ch/"
+  },
+  {
+    "id": "src-field-measurement",
+    "title": {
+      "zh": "现场实测与工规量具采样待核规范",
+      "en": "Field Physical Measurement & Engineering Gauge Pending Protocol"
+    },
+    "publisher": "GlobalLockSummary Engineering Field Program",
+    "date": "2026-03",
+    "tier": "E",
+    "summary": {
+      "zh": "用于标注目前尚未获取权威公开文献或图纸实测值的技术参数（如英国多点锁 PZ 中心距、扣盒避空槽深、老旧受潮门实测阻力）。",
+      "en": "Designation for engineering parameters pending physical measurement or lack of verified public literature (Tier E unacquired/pending)."
+    },
+    "external_url": "https://globallocksummary.pages.dev/zh/sources-confidence"
+  },
+  {
+    "id": "src-as-4145-2",
+    "title": {
+      "zh": "AS 4145.2-2008: 门窗用锁具与五金 - 机械锁具",
+      "en": "AS 4145.2-2008: Locksets and hardware for doors and windows - Mechanical locksets"
+    },
+    "publisher": "Standards Australia",
+    "date": "2008-12",
+    "tier": "A",
+    "summary": {
+      "zh": "澳洲门窗机械锁具的核心权威标准，规定了锁具安全等级（S1-S10）、耐久等级（D1-D10）、外装夜闩（Rim Deadlatch）与插芯锁体的关键物理性能。",
+      "en": "Authoritative Australian national standard defining physical security (S1-S10) and durability (D1-D10) test protocols for mechanical locksets and rim deadlatches."
+    },
+    "external_url": "https://store.standards.org.au/product/as-4145-2-2008"
+  },
+  {
+    "id": "src-ti-drv8213",
+    "title": {
+      "zh": "德州仪器 TI DRV8213 低压全桥电机驱动芯片数据手册",
+      "en": "Texas Instruments DRV8213 Low-Voltage H-Bridge Motor Driver Datasheet"
+    },
+    "publisher": "Texas Instruments",
+    "date": "2023-04",
+    "access_date": "2026-03-16",
+    "tier": "A",
+    "summary": {
+      "zh": "详细规定了芯片 1.65V-11V 供电范围、IPROPI 电流镜像比例、内部比较器过流保护逻辑与待机功耗参数。本站用于台架验证方案分析。",
+      "en": "Official datasheet detailing 1.65V-11V supply range, IPROPI current sense mirror ratio, internal comparator OCP logic, and standby power metrics."
+    },
+    "external_url": "https://www.ti.com/product/DRV8213"
+  },
+  {
+    "id": "src-assa-switch-contacts",
+    "title": {
+      "zh": "ASSA ABLOY 门锁监控微动开关与机械触点技术规范",
+      "en": "ASSA ABLOY Architectural Lock Monitoring Microswitch & Contact Specifications"
+    },
+    "publisher": "ASSA ABLOY Group",
+    "date": "2022-09",
+    "access_date": "2026-03-16",
+    "tier": "A",
+    "summary": {
+      "zh": "详细阐述了商用插芯锁扣盒与方舌行程监控微动开关的物理布局、弹片行程与四态电阻监控电气接线方法。",
+      "en": "Architectural documentation outlining physical placement of microswitches inside strike boxes, deadbolt trip travel, and 4-state monitored wiring."
+    },
+    "external_url": "https://www.assaabloy.com/"
+  },
+  {
+    "id": "src-interlink-fsr400",
+    "title": {
+      "zh": "Interlink Electronics FSR 400 系列力敏电阻技术手册",
+      "en": "Interlink Electronics FSR 400 Series Force Sensing Resistor Data Sheet"
+    },
+    "publisher": "Interlink Electronics",
+    "date": "2021-05",
+    "access_date": "2026-03-16",
+    "tier": "A",
+    "summary": {
+      "zh": "提供了 0.2N 至 20N 动态按压力范围下的阻抗响应曲线、0.3mm 超薄外形尺寸与温湿度漂移特性，用于扣盒受压评估。",
+      "en": "Specifies resistance response curve from 0.2N to 20N, 0.3mm ultra-thin geometry, and temperature/humidity drift characteristics for strike pockets."
+    },
+    "external_url": "https://www.interlinkelectronics.com/fsr-400"
+  },
+  {
+    "id": "src-ti-ldc0851",
+    "title": {
+      "zh": "德州仪器 TI LDC0851 微功耗差分电感式接近开关数据手册",
+      "en": "Texas Instruments LDC0851 Differential Inductive Switch Datasheet"
+    },
+    "publisher": "Texas Instruments",
+    "date": "2019-11",
+    "access_date": "2026-03-16",
+    "tier": "A",
+    "summary": {
+      "zh": "详细规定了差分微型电感线圈在检测金属目标接近时的阈值公差、占空比脉冲采样功耗与温漂抗扰性。",
+      "en": "Specifies threshold tolerances, pulsed duty-cycle power consumption, and thermal stability for inductive proximity metal target detection."
+    },
+    "external_url": "https://www.ti.com/product/LDC0851"
+  },
+  {
+    "id": "src-omron-d2hw",
+    "title": {
+      "zh": "欧姆龙 Omron D2HW 密封型超微型微动开关规格书",
+      "en": "Omron D2HW Sealed Ultra-Subminiature Basic Switch Datasheet"
+    },
+    "publisher": "Omron Electronic Components",
+    "date": "2022-03",
+    "access_date": "2026-03-16",
+    "tier": "A",
+    "summary": {
+      "zh": "具备 IP67 工业级密封、滑动触点结构与极小外形尺寸，是门锁及门框扣盒恶劣粉尘水汽工况下的高可靠触点候选。",
+      "en": "IP67 sealed subminiature switch featuring sliding twin crossbar contacts and debris tolerance for harsh door rebate environments."
+    },
+    "external_url": "https://components.omron.com/us-en/products/switches/D2HW"
+  },
+  {
+    "id": "src-ttlock-api",
+    "title": {
+      "zh": "TTLock (通通锁) 开放平台开放接口与系统技术白皮书",
+      "en": "TTLock Open Platform API & Wireless Protocol Specifications"
+    },
+    "publisher": "TTLock Open Platform",
+    "date": "2023-08",
+    "access_date": "2026-03-16",
+    "tier": "B",
+    "summary": {
+      "zh": "阐述了出海智能门锁常见的 BLE 近场广播数据帧格式、AES 动态加密协议、电池电量上报与锁舌状态监控接口定义。",
+      "en": "Public platform documentation detailing BLE broadcast frame layouts, AES dynamic encryption, battery payload formats, and bolt state interfaces."
+    },
+    "external_url": "https://open.ttlock.com/"
+  },
+  {
+    "id": "src-august-spec",
+    "title": {
+      "zh": "August Wi-Fi Smart Lock 官方设计说明与技术规格",
+      "en": "August Wi-Fi Smart Lock Technical Specifications & Installation Architecture"
+    },
+    "publisher": "August Home Inc. (ASSA ABLOY)",
+    "date": "2022-07",
+    "access_date": "2026-03-16",
+    "tier": "B",
+    "summary": {
+      "zh": "详细展示了北美单缸插销锁（Deadbolt）尾轴卡扣、DoorSense 磁吸门位传感器与内侧旋钮电机加装接口的物理方案。",
+      "en": "Manufacturer specifications documenting deadbolt tailpiece adapters, DoorSense magnetic door position sensing, and thumbturn retrofit architecture."
+    },
+    "external_url": "https://august.com/"
+  },
+  {
+    "id": "src-bs-3621",
+    "title": {
+      "zh": "英国标准 BS 3621: 防盗插芯锁与夜闩锁五金技术规范",
+      "en": "BS 3621: Thief Resistant Lock Assemblies - Key Operated Mortice and Rim"
+    },
+    "publisher": "BSI Group",
+    "date": "2017-06",
+    "tier": "A",
+    "summary": {
+      "zh": "规定了单点防盗锁具必须具备至少 5 个防拨杠杆片、锁舌全行程伸出量 ≥ 20 mm，以及抗钻抗锯测试要求。",
+      "en": "Specifies minimum 5 levers, ≥ 20mm bolt throw, anti-drill and anti-saw protection for thief-resistant deadlocks."
+    },
+    "external_url": "https://knowledge.bsigroup.com/products/thief-resistant-lock-assemblies-key-operated-specification"
+  },
+  {
+    "id": "src-pas-24",
+    "title": {
+      "zh": "英国标准 PAS 24: 门窗总成增强防盗性能技术规范 (多点锁基准)",
+      "en": "PAS 24: Enhanced Security Performance Requirements for Doorsets and Windows"
+    },
+    "publisher": "BSI Group",
+    "date": "2022-09",
+    "tier": "A",
+    "summary": {
+      "zh": "英国入户门和多点联动锁总成的核心防盗与抗物理攻击检验标准，英国建筑法规 Approved Document Q 采纳准则。",
+      "en": "Core UK standard for enhanced security door assemblies and multipoint locks cited by UK Building Regulations Approved Document Q."
+    },
+    "external_url": "https://knowledge.bsigroup.com/products/enhanced-security-performance-requirements-for-doorsets-and-windows-in-the-uk"
+  },
+  {
+    "id": "src-era-catalog",
+    "title": {
+      "zh": "ERA Home Security 英国多点联动锁与锁体官方工程选型手册",
+      "en": "ERA Home Security Architectural Hardware Multipoint Technical Catalog"
+    },
+    "publisher": "ERA Home Security (UK)",
+    "date": "2023-01",
+    "tier": "B",
+    "summary": {
+      "zh": "列出了英国零售与工装市场主流的 92mm PZ、35mm/45mm 背距多点齿轮盒尺寸配合参数。",
+      "en": "Engineering manual specifying 92mm PZ centers, 35mm/45mm backset dimensions for UK residential composite doors."
+    },
+    "external_url": "https://www.erahomesecurity.com/"
+  },
+  {
+    "id": "src-tedee-2022-comparison",
+    "title": "The Best Smart Locks for 2022: Tedee, Nuki, Danalock, and Linus Compared",
+    "publisher": "Tedee Official Blog",
+    "url": "https://tedee.com/the-best-smart-locks-for-2022-tedee-nuki-danalock-and-linus-compared/",
+    "capturedDate": "2022-03-17",
+    "publishDate": "2022-03-21",
+    "type": "二手参考（厂商自述）",
+    "typeEn": "Secondary Reference (Vendor Self-Reported)",
+    "biasNote": "Author explicitly states this is not an objective market report and reflects proprietary product perspectives and selective sample testing.",
+    "biasNoteZh": "作者在博文开头自述本对比非完全客观第三方报告，存在厂商产品立场倾向，且所测后装锁均为厂商自行采购的局部样本。"
+  }
+]

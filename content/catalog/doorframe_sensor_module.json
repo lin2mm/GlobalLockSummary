@@ -1,0 +1,51 @@
+{
+  "module_id": "MOD-DFS-01",
+  "name_zh": "门框独立无线传感模组 (Doorframe Sensing Module)",
+  "name_en": "Autonomous Doorframe Sensing Module",
+  "dimensions": {
+    "length_mm": 42.0,
+    "width_mm": 18.0,
+    "thickness_mm": 6.5,
+    "weight_grams": 14.2
+  },
+  "power_architecture": {
+    "battery_type": "CR2450 Lithium Coin Cell",
+    "nominal_voltage": 3.0,
+    "capacity_mah": 620,
+    "sleep_current_ua": 0.45,
+    "active_current_ma": 4.8,
+    "active_duration_ms": 12,
+    "daily_events_assumed": 50,
+    "calculated_battery_life_years": 4.8,
+    "minimum_guaranteed_years": 3.5
+  },
+  "sensing_channels": [
+    {
+      "channel": "DPS_MAGNETIC",
+      "ic": "TMR / Ultra-Low-Power Hall Latched",
+      "purpose_zh": "门框闭合对齐判定",
+      "purpose_en": "Door closure frame alignment detection",
+      "standby_current_na": 150
+    },
+    {
+      "channel": "BPS_OPTICAL_OR_PROXIMITY",
+      "ic": "VCNL4040 / Micro-switch plunger in strike box",
+      "purpose_zh": "锁舌深入扣板盒深度探测 (>=18mm)",
+      "purpose_en": "Deadbolt penetration depth probe (>=18mm inside strike pocket)",
+      "standby_current_na": 300
+    },
+    {
+      "channel": "IMU_ACCEL",
+      "ic": "LIS2DW12 / MC3672 Ultra-low power accelerometer",
+      "purpose_zh": "门扇撞击/撬动震动事件中断唤醒",
+      "purpose_en": "Vibration/impact interrupt wakeup for forced entry detection",
+      "standby_current_na": 380
+    }
+  ],
+  "wireless_protocol": {
+    "primary": "BLE 5.2 Coded PHY / Proprietary 2.4GHz Sync",
+    "tx_power_dbm": 0,
+    "payload_bytes": 16,
+    "ack_latency_ms": 8.5
+  }
+}

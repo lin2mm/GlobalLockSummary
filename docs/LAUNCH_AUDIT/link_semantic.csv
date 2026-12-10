@@ -1,0 +1,723 @@
+link_text,target_url,target_h1,similarity_score
+"GlobalLockSummary
+       (在新标签页打开)","/zh/","全球机械门锁开放知识库与实物图谱",0.00
+"设计路径 (7步) (在新标签页打开)","/zh/","全球机械门锁开放知识库与实物图谱",0.00
+"GlobalLockSummary (在新标签页打开)","/zh/","全球机械门锁开放知识库与实物图谱",0.00
+"返回首页 (在新标签页打开)","/zh/","全球机械门锁开放知识库与实物图谱",0.00
+"8大工业板块图库 (在新标签页打开)","/zh/","全球机械门锁开放知识库与实物图谱",0.00
+"English","/en/adapters","Hardware Adapters &amp; BOM Gallery",0.00
+"中文","/zh/adapters","标准转接工具与五金配件库",0.00
+"(在新标签页打开)","/zh/locks/us-deadbolt","单缸插销锁（ANSI/BHMA A156.36）",0.00
+"(在新标签页打开)","/zh/locks/euro-cylinder-mortise","欧标槽型锁芯 + 插芯锁体（DIN）",0.00
+"(在新标签页打开)","/zh/locks/jp-miwa-case","日式插芯锁体与锁芯（MIWA / GOAL 类）",0.00
+"门框扣盒可调不锈钢垫片组 (Strike Plate Shims & Spacers) (在新标签页打开)","/zh/locks/us-deadbolt","单缸插销锁（ANSI/BHMA A156.36）",0.00
+"(在新标签页打开)","/zh/locks/au-deadlatch","澳洲活舌锁与死锁",0.00
+"澳式 Lockwood 001/355 水滴形大旋钮转接夹具 (Teardrop Turn Adapter) (在新标签页打开)","/zh/locks/au-deadlatch","澳洲活舌锁与死锁",0.00
+"(在新标签页打开)","/zh/locks/sg-metal-gate-lock","新加坡 HDB 金属防盗闸锁",0.00
+"拉美/亚太超薄夹板门贯穿防压溃加强圈 (Door Reinforcement Escutcheon) (在新标签页打开)","/zh/locks/sg-metal-gate-lock","新加坡 HDB 金属防盗闸锁",0.00
+"(在新标签页打开)","/zh/locks/kr-pushpull-mortise","韩系推拉式数字锁基座（插芯锁体）",0.00
+"欧标多点联动门下沉抬把手助力扭簧机构 (Lift-to-Lock Pre-load Lever) (在新标签页打开)","/zh/locks/kr-pushpull-mortise","韩系推拉式数字锁基座（插芯锁体）",0.00
+"(在新标签页打开)","/zh/locks/us-mortise","美式插芯锁组（ANSI/BHMA A156.13）",0.00
+"澳洲旧锁改造成品金属遮盖修饰大背板 (Retrofit Escutcheon Cover Plate) (在新标签页打开)","/zh/locks/us-mortise","美式插芯锁组（ANSI/BHMA A156.13）",0.00
+"(在新标签页打开)","/zh/locks/uk-5-lever-mortice","五拨杆插芯锁（BS 3621）",0.00
+"门框高低差可调节 3D 悬臂门磁延伸支架 (Adjustable Door Sensor Extension Bracket) (在新标签页打开)","/zh/locks/uk-5-lever-mortice","五拨杆插芯锁（BS 3621）",0.00
+"中文","/zh/adjacent-products","相邻五金领域加装改造技术调研与借鉴",0.00
+"分支 1: 认锁型与机构分类 (在新标签页打开)","/zh/design-guide","智能锁硬件工程师设计要点与工程假设指南",0.00
+"中文","/zh/bestseller-matrix","📊 海外电商代表性防盗机械锁兼容性条目统计 (本库收录)",0.00
+"中文","/zh/competitor-reviews","全球后装智能锁外部评测与对比文献索引",0.00
+"中文","/zh/competitors-august-wifi","August Wi-Fi Smart Lock (4th Gen) 竞品工程解析",0.00
+"中文","/zh/competitors-brands","全球后装智能锁标杆品牌档案库",0.00
+"查看工程拆解与时间线 &rarr; (在新标签页打开)","/zh/competitors-tedee-pro","Tedee PRO",0.00
+"查看工程拆解与时间线 &rarr; (在新标签页打开)","/zh/competitors-danalock-v3","Danalock V3",0.00
+"查看工程拆解与时间线 &rarr; (在新标签页打开)","/zh/competitors-switchbot-lock-pro","SwitchBot Lock Pro",0.00
+"English","/en/competitors-danalock-v3","Danalock V3",0.00
+"中文","/zh/competitors-danalock-v3","Danalock V3",0.00
+"中文","/zh/competitors-level-bolt","Level Bolt 隐形智能锁竞品工程解析",0.00
+"English","/en/competitors-loqed-touch","LOQED Touch Smart Lock",0.00
+"中文","/zh/competitors-loqed-touch","LOQED Touch Smart Lock",0.00
+"中文","/zh/competitors-nuki-3","Nuki Smart Lock 3.0 / 3.0 Pro",0.00
+"中文","/zh/competitors-nuki-4-pro","Nuki Smart Lock 4.0 Pro",0.00
+"中文","/zh/competitors-nuki-smart-lock-ultra","Nuki Smart Lock Ultra",0.00
+"English","/en/competitors-switchbot-lock-pro","SwitchBot Lock Pro",0.00
+"中文","/zh/competitors-switchbot-lock-pro","SwitchBot Lock Pro",0.00
+"English","/en/competitors-tedee-go","Tedee GO",0.00
+"中文","/zh/competitors-tedee-go","Tedee GO",0.00
+"English","/en/competitors-tedee-go2","Tedee GO2",0.00
+"中文","/zh/competitors-tedee-go2","Tedee GO2",0.00
+"English","/en/competitors-tedee-pro","Tedee PRO",0.00
+"中文","/zh/competitors-tedee-pro","Tedee PRO",0.00
+"中文","/zh/competitors-timeline","智能锁代际演进与上市时间线",0.00
+"[查看独立子页 ↗] (在新标签页打开)","/zh/competitors-nuki-3","Nuki Smart Lock 3.0 / 3.0 Pro",0.00
+"[查看独立子页 ↗] (在新标签页打开)","/zh/competitors-nuki-4-pro","Nuki Smart Lock 4.0 Pro",0.00
+"[查看独立子页 ↗] (在新标签页打开)","/zh/competitors-nuki-smart-lock-ultra","Nuki Smart Lock Ultra",0.00
+"[查看独立子页 ↗] (在新标签页打开)","/zh/competitors-tedee-pro","Tedee PRO",0.00
+"[查看独立子页 ↗] (在新标签页打开)","/zh/competitors-tedee-go","Tedee GO",0.00
+"[查看独立子页 ↗] (在新标签页打开)","/zh/competitors-tedee-go2","Tedee GO2",0.00
+"[查看独立子页 ↗] (在新标签页打开)","/zh/competitors-danalock-v3","Danalock V3",0.00
+"中文","/zh/competitors-yale-linus-l2","Yale Linus Smart Lock L2",0.00
+"中文","/zh/competitors","主流后装智能锁竞品工程对比总览",0.00
+"下一步: 1. 认锁体 (3类锁型+排他红线) &rarr; (在新标签页打开)","/zh/design-guide","智能锁硬件工程师设计要点与工程假设指南",0.00
+"English","/en/contribute","Contribute",0.00
+"中文","/zh/contribute","贡献",0.00
+"中文","/zh/copyright-policy","版权、引用与下架机制说明",0.00
+"中文","/zh/data-hub","全球机械门锁工程数据中心与 B2B 资产枢纽",0.00
+"中文","/zh/data","开放数据与机器可读文件下载",0.00
+"中文","/zh/design-guide","智能锁硬件工程师设计要点与工程假设指南",0.00
+"↗ (在新标签页打开)","/zh/euro-locks-catalog","欧洲 22 款实物锁型图谱全录",0.00
+"↗ (在新标签页打开)","/zh/multipoint-locks","多点联动锁 (MPL) 机械机制与后装条件",0.00
+"↗ (在新标签页打开)","/zh/locks/nordic-oval-cylinder","北欧椭圆锁芯（斯堪的纳维亚锁族）",0.00
+"↗ (在新标签页打开)","/zh/locks/swiss-round-cylinder","瑞士圆柱锁芯（Ø22 mm Rundzylinder / RZ）",0.00
+"↗ (在新标签页打开)","/zh/locks/uk-oval-cylinder","英标椭圆锁芯（uPVC 与复合门）[待核实测]",0.00
+"↗ (在新标签页打开)","/zh/euro-locks-overview","欧洲门锁统计与图片总览",0.00
+"↗ (在新标签页打开)","/zh/dimension-reference","后装智能锁关键物理尺寸工程速查表",0.00
+"↗ (在新标签页打开)","/zh/measure","测量指南",0.00
+"↗ (在新标签页打开)","/zh/sources/src-en-12209","EN 12209: 建筑五金 - 机械操作锁具与锁扣板 - 要求与试验方法",0.00
+"↗ (在新标签页打开)","/zh/tedee-2022-smart-locks-compared","Tedee 2022 智能锁对比整理与兼容矩阵",0.00
+"↗ (在新标签页打开)","/zh/torque-current-estimate","电机扭矩、转速与工作电流理论推导模型",0.00
+"&larr; 上一步 (在新标签页打开)","/zh/competitors","主流后装智能锁竞品工程对比总览",0.00
+"中文","/zh/dimension-reference","后装智能锁关键物理尺寸工程速查表",0.00
+"怎么量半长 ↗ (在新标签页打开)","/zh/measure","测量指南",0.00
+"怎么量量规指导 (在新标签页打开)","/zh/measure","测量指南",0.00
+"分支 2: 几何尺寸配合与量规 (在新标签页打开)","/zh/design-guide","智能锁硬件工程师设计要点与工程假设指南",0.00
+"&larr; 上一步 (在新标签页打开)","/zh/design-guide","智能锁硬件工程师设计要点与工程假设指南",0.00
+"中文","/zh/doorframe-sensor-module","门框独立传感模组设计与微瓦功耗方案",0.00
+"中文","/zh/drilling-templates","📐 海外主流防盗锁 1:1 官方开孔打样模板",0.00
+"中文","/zh/drive-protection","电机驱动电路保护原则与台架验证",0.00
+"分支 4: 电机驱动与减速比 (在新标签页打开)","/zh/design-guide","智能锁硬件工程师设计要点与工程假设指南",0.00
+"&larr; 上一步 (在新标签页打开)","/zh/state-sensing","门锁状态感知与入扣传感方案工程分析",0.00
+"下一步: 6. 做验证与测试 &rarr; (在新标签页打开)","/zh/open-items","待核对条目与实测工程清单",0.00
+"English","/en/euro-locks-catalog","European 22 Physical Lock Models Catalog",0.00
+"中文","/zh/euro-locks-catalog","欧洲 22 款实物锁型图谱全录",0.00
+"锁族技术页 → (在新标签页打开)","/zh/locks/euro-cylinder-mortise","欧标槽型锁芯 + 插芯锁体（DIN）",0.00
+"锁族技术页 → (在新标签页打开)","/zh/locks/multipoint-upvc","多点联动锁（uPVC / 复合门）",0.00
+"锁族技术页 → (在新标签页打开)","/zh/locks/rim-nightlatch","外装夜锁（贴面安装）",0.00
+"锁族技术页 → (在新标签页打开)","/zh/locks/uk-5-lever-mortice","五拨杆插芯锁（BS 3621）",0.00
+"English","/en/euro-locks-overview","European Locks Overview &amp; Specifications",0.00
+"中文","/zh/euro-locks-overview","欧洲门锁统计与图片总览",0.00
+"中文","/zh/extended-resources","全球门锁与非欧区域扩展资料库",0.00
+"English","/en/field-issues","Field Failure Gallery &amp; Installation Pitfalls",0.00
+"中文","/zh/field-issues","现场实录与故障工单",0.00
+"查看对应锁族图谱与公差 → (在新标签页打开)","/zh/locks/us-deadbolt","单缸插销锁（ANSI/BHMA A156.36）",0.00
+"查看对应锁族图谱与公差 → (在新标签页打开)","/zh/locks/euro-cylinder-mortise","欧标槽型锁芯 + 插芯锁体（DIN）",0.00
+"查看对应锁族图谱与公差 → (在新标签页打开)","/zh/locks/sg-metal-gate-lock","新加坡 HDB 金属防盗闸锁",0.00
+"澳式 Lockwood 001 辅助舌悬空导致卡片即开 (在新标签页打开)","/zh/locks/au-deadlatch","澳洲活舌锁与死锁",0.00
+"查看对应锁族图谱与公差 → (在新标签页打开)","/zh/locks/au-deadlatch","澳洲活舌锁与死锁",0.00
+"(在新标签页打开)","/zh/categories/latam","🌎 拉美新兴板块",0.00
+"查看对应锁族图谱与公差 → (在新标签页打开)","/zh/categories/latam","🌎 拉美新兴板块",0.00
+"(在新标签页打开)","/zh/categories/gcc","🇦🇪🇸🇦 中东海湾板块",0.00
+"查看对应锁族图谱与公差 → (在新标签页打开)","/zh/categories/gcc","🇦🇪🇸🇦 中东海湾板块",0.00
+"ADP-07 可调不锈钢垫片组 (在新标签页打开)","/zh/adapters","标准转接工具与五金配件库",0.00
+"中文","/zh/frame-module","门框传感模块供电与近场无线握手工程分析",0.00
+"中文","/zh/glossary","📚 出海门锁五金与智能化改造工程词典",0.00
+"中文","/zh/identify","识别我的锁",0.00
+"中文","/zh/","全球机械门锁开放知识库与实物图谱",0.00
+"2. 查尺寸 (安装包络与公差基准) &rarr;
+       (在新标签页打开)","/zh/locks/table","锁型参数速查表",0.00
+"中文","/zh/indigenous-guides","全球机械门锁工业索引与本土辨锁指南",0.00
+"中文","/zh/install-gallery","🔧 全球各类安装工程实物案例图库",0.00
+"🇦🇺🇬🇧 澳英体系 (在新标签页打开)","/zh/categories/uk-anz","🇦🇺🇬🇧 澳洲与英国板块",0.00
+"查看施工图谱与锁型 →
+           (在新标签页打开)","/zh/locks/us-deadbolt","单缸插销锁（ANSI/BHMA A156.36）",0.00
+"北美标准 54mm 大孔与门边斜舌孔打孔开孔夹具实操 (在新标签页打开)","/zh/locks/us-deadbolt","单缸插销锁（ANSI/BHMA A156.36）",0.00
+"美标可调锁舌 60mm 与 70mm 背距现场拨动切换 (在新标签页打开)","/zh/locks/us-deadbolt","单缸插销锁（ANSI/BHMA A156.36）",0.00
+"查看施工图谱与锁型 →
+           (在新标签页打开)","/zh/locks/us-mortise","美式插芯锁组（ANSI/BHMA A156.13）",0.00
+"查看施工图谱与锁型 →
+           (在新标签页打开)","/zh/locks/us-bored-lever","开孔式把手锁 / 球形锁（ANSI/BHMA A156.2）",0.00
+"门框防盗加长扣板 (Reinforced Strike Plate) 3英寸螺钉锚固 (在新标签页打开)","/zh/locks/us-deadbolt","单缸插销锁（ANSI/BHMA A156.36）",0.00
+"查看施工图谱与锁型 →
+           (在新标签页打开)","/zh/locks/euro-cylinder-mortise","欧标槽型锁芯 + 插芯锁体（DIN）",0.00
+"查看施工图谱与锁型 →
+           (在新标签页打开)","/zh/locks/multipoint-upvc","多点联动锁（uPVC / 复合门）",0.00
+"查看施工图谱与锁型 →
+           (在新标签页打开)","/zh/locks/uk-5-lever-mortice","五拨杆插芯锁（BS 3621）",0.00
+"澳式外装夜锁 (在新标签页打开)","/zh/locks/au-deadlatch","澳洲活舌锁与死锁",0.00
+"澳式外装夜锁 Lockwood 001 门体内安装底架与原厂图纸对照 (在新标签页打开)","/zh/locks/au-deadlatch","澳洲活舌锁与死锁",0.00
+"查看施工图谱与锁型 →
+           (在新标签页打开)","/zh/locks/au-deadlatch","澳洲活舌锁与死锁",0.00
+"澳式安全指示旋钮实态 (SafetyRelease LockAlert Indicator) (在新标签页打开)","/zh/locks/au-deadlatch","澳洲活舌锁与死锁",0.00
+"查看施工图谱与锁型 →
+           (在新标签页打开)","/zh/locks/rim-nightlatch","外装夜锁（贴面安装）",0.00
+"查看施工图谱与锁型 →
+           (在新标签页打开)","/zh/locks/sg-metal-gate-lock","新加坡 HDB 金属防盗闸锁",0.00
+"查看施工图谱与锁型 →
+           (在新标签页打开)","/zh/locks/kr-pushpull-mortise","韩系推拉式数字锁基座（插芯锁体）",0.00
+"查看施工图谱与锁型 →
+           (在新标签页打开)","/zh/locks/sg-hdb-mortise","新加坡 HDB 主门插芯锁组与铁闸锁",0.00
+"查看施工图谱与锁型 →
+           (在新标签页打开)","/zh/locks/in-mortise-rim","印度插芯把手锁、外装夜锁与球形锁",0.00
+"北美旧门 1-1/2 英寸 (38mm) 小孔位扩孔至 54mm 标准大孔 (在新标签页打开)","/zh/locks/us-deadbolt","单缸插销锁（ANSI/BHMA A156.36）",0.00
+"Schlage B60 死锁斜舌导向套筒（Drive-in Latch）敲入装配 (在新标签页打开)","/zh/locks/us-deadbolt","单缸插销锁（ANSI/BHMA A156.36）",0.00
+"北美铰链下沉导致门框扣板严重剪切错位（Strike Plate Shifting）排查 (在新标签页打开)","/zh/locks/us-deadbolt","单缸插销锁（ANSI/BHMA A156.36）",0.00
+"Lockwood 001 辅助锁舌（Auxiliary Latch）未完全压入导致的假锁死 (在新标签页打开)","/zh/locks/au-deadlatch","澳洲活舌锁与死锁",0.00
+"澳式经典木门 32mm 圆孔锁芯贯穿与加长连杆销 (Tail Extension) (在新标签页打开)","/zh/locks/au-deadlatch","澳洲活舌锁与死锁",0.00
+"中文","/zh/japan-engravings","🇯🇵 日本主流门锁面板刻印速查字典 (フロント刻印)",0.00
+"🖼️ 图片卡视图 (在新标签页打开)","/zh/locks/","锁型图库",0.00
+"中文","/zh/market-signals","企业规模与公开市场信号",0.00
+"中文","/zh/measure","测量指南",0.00
+"中文","/zh/multipoint-locks","多点联动锁 (MPL) 机械机制与后装条件",0.00
+"中文","/zh/open-items","待核对条目与实测工程清单",0.00
+"&larr; 上一步 (在新标签页打开)","/zh/drive-protection","电机驱动电路保护原则与台架验证",0.00
+"中文","/zh/patent-avoidance","后装智能锁专利壁垒与海外规避设计Patent FTO Guide",0.00
+"English","/en/photo","Photo measure",0.00
+"中文","/zh/photo","拍照量尺寸",0.00
+"详情 ↗","/zh/competitors","主流后装智能锁竞品工程对比总览",0.00
+"详情 ↗","/zh/design-guide","智能锁硬件工程师设计要点与工程假设指南",0.00
+"详情 ↗","/zh/patent-avoidance","后装智能锁专利壁垒与海外规避设计Patent FTO Guide",0.00
+"详情 ↗","/zh/euro-locks-overview","欧洲门锁统计与图片总览",0.00
+"详情 ↗","/zh/measure","测量指南",0.00
+"详情 ↗","/zh/adapters","标准转接工具与五金配件库",0.00
+"详情 ↗","/zh/dimension-reference","后装智能锁关键物理尺寸工程速查表",0.00
+"详情 ↗","/zh/tedee-2022-smart-locks-compared","Tedee 2022 智能锁对比整理与兼容矩阵",0.00
+"详情 ↗","/zh/drive-protection","电机驱动电路保护原则与台架验证",0.00
+"详情 ↗","/zh/frame-module","门框传感模块供电与近场无线握手工程分析",0.00
+"详情 ↗","/zh/state-sensing","门锁状态感知与入扣传感方案工程分析",0.00
+"详情 ↗","/zh/field-issues","现场实录与故障工单",0.00
+"详情 ↗","/zh/adjacent-products","相邻五金领域加装改造技术调研与借鉴",0.00
+"详情 ↗","/zh/sources-confidence","数据来源规范与可信度分级体系",0.00
+"中文","/zh/retrofit","智能锁改造架构与工程避坑指南",0.00
+"English","/en/search","Search",0.00
+"中文","/zh/search","搜索",0.00
+"中文","/zh/sensor-architecture","锁舌与门位传感解耦架构与 4D 真值表",0.00
+"← 返回竞品与工程体系
+   (在新标签页打开)","/zh/competitors-brands","全球后装智能锁标杆品牌档案库",0.00
+"中文","/zh/site-map","全站工程页面关系地图与分级导览",0.00
+"← 返回首页
+   (在新标签页打开)","/zh/","全球机械门锁开放知识库与实物图谱",0.00
+"1. 认锁体 (3类锁型与排他红线) →
+     (在新标签页打开)","/zh/design-guide","智能锁硬件工程师设计要点与工程假设指南",0.00
+"5. 保安全与合规 (逃生防火规范) →
+     (在新标签页打开)","/zh/drive-protection","电机驱动电路保护原则与台架验证",0.00
+"实物测绘照片库 (在新标签页打开)","/zh/photo","拍照量尺寸",0.00
+"中文","/zh/sources-confidence","数据来源规范与可信度分级体系",0.00
+"/zh/euro-locks-overview (在新标签页打开)","/zh/euro-locks-overview","欧洲门锁统计与图片总览",0.00
+"/zh/design-guide (在新标签页打开)","/zh/design-guide","智能锁硬件工程师设计要点与工程假设指南",0.00
+"/zh/euro-locks-catalog (在新标签页打开)","/zh/euro-locks-catalog","欧洲 22 款实物锁型图谱全录",0.00
+"/zh/locks/nordic... (在新标签页打开)","/zh/locks/nordic-oval-cylinder","北欧椭圆锁芯（斯堪的纳维亚锁族）",0.00
+"src-current-estimate-formula (在新标签页打开)","/zh/sources/src-current-estimate-formula","智能锁电机动力学与电流工程估算模型",0.00
+"src-motor-blog-ref (在新标签页打开)","/zh/sources/src-motor-blog-ref","微电机与齿轮箱应用经验参考博客",0.00
+"src-field-measurement (在新标签页打开)","/zh/sources/src-field-measurement","现场实测与工规量具采样待核规范",0.00
+"中文","/zh/state-sensing","门锁状态感知与入扣传感方案工程分析",0.00
+"分支 3: 动力基准与力矩指标 (在新标签页打开)","/zh/design-guide","智能锁硬件工程师设计要点与工程假设指南",0.00
+"&larr; 上一步 (在新标签页打开)","/zh/torque-current-estimate","电机扭矩、转速与工作电流理论推导模型",0.00
+"下一步: 5. 保安全与合规 &rarr; (在新标签页打开)","/zh/drive-protection","电机驱动电路保护原则与台架验证",0.00
+"中文","/zh/tedee-2022-smart-locks-compared","Tedee 2022 智能锁对比整理与兼容矩阵",0.00
+"中文","/zh/torque-current-estimate","电机扭矩、转速与工作电流理论推导模型",0.00
+"&larr; 上一步 (在新标签页打开)","/zh/dimension-reference","后装智能锁关键物理尺寸工程速查表",0.00
+"中文","/zh/visitor-overview","全球机械门锁选型与智能改装指南",0.00
+"🇪🇺 欧洲槽型双锁芯 (Euro Profile)
+    德法西意荷公寓标配，支持 Nuki 类贴锁内插钥匙无损改装（租客首选）。
+   (在新标签页打开)","/zh/categories/europe5","🇪🇺 欧陆五国板块",0.00
+"北美防风气密胶条反弹力 (Weatherstripping Compression) 阻力测试 (在新标签页打开)","/zh/locks/us-deadbolt","单缸插销锁（ANSI/BHMA A156.36）",0.02
+"2. 欧标抬把手多点锁
+        
+        
+          
+            欧标锁芯 + 抬把手多点锁
+            欧陆入户防盗门主流；机械必须人手上抬把手出舌，电机仅锁闭凸轮，需防死锁。
+          
+          进入锁族页面 →
+        
+       (在新标签页打开)","/zh/locks/multipoint-upvc","多点联动锁（uPVC / 复合门）",0.02
+"超厚门超长高碳钢预截槽方轴与螺栓包 (Ultra-Thick Door Long-Spindle Kit) (在新标签页打开)","/zh/locks/euro-cylinder-mortise","欧标槽型锁芯 + 插芯锁体（DIN）",0.02
+"美式联动防盗执手锁 (Interconnected Lockset) 逃生联动实操 (在新标签页打开)","/zh/locks/us-bored-lever","开孔式把手锁 / 球形锁（ANSI/BHMA A156.2）",0.02
+"巴西现代旋转轴心门 (Porta Pivotante) 滚珠碰珠锁体 (Fechadura Rolete) (在新标签页打开)","/zh/locks/euro-cylinder-mortise","欧标槽型锁芯 + 插芯锁体（DIN）",0.02
+"🇦🇺 澳洲 Lockwood 001 表面夜闩锁
+    澳洲/新西兰独栋木门主流，内侧水滴形旋钮需搭配专用夹具无损加装。
+   (在新标签页打开)","/zh/categories/uk-anz","🇦🇺🇬🇧 澳洲与英国板块",0.02
+"欧标防撬保护护盖 (Security Escutcheon / Rosette) 穿透固定螺栓处理 (在新标签页打开)","/zh/locks/euro-cylinder-mortise","欧标槽型锁芯 + 插芯锁体（DIN）",0.02
+"智利与安第斯山脉 ODIS 重型外装圆柱锁 (Cerrojo Sobreponer) 安装 (在新标签页打开)","/zh/locks/in-mortise-rim","印度插芯把手锁、外装夜锁与球形锁",0.02
+"⚡ 研发前置：看成熟竞品 (Nuki/Tedee/Danalock/Yale) 如何适配与取舍 → (在新标签页打开)","/zh/competitors","主流后装智能锁竞品工程对比总览",0.02
+"拉美十字十字钥匙重型防盗外装锁 (Fechadura Sobrepor Tetra) (在新标签页打开)","/zh/locks/in-mortise-rim","印度插芯把手锁、外装夜锁与球形锁",0.02
+"🇺🇸 北美民居单插销锁 (Deadbolt)
+    美国/加拿大最常见单插销锁，加装智能锁仅需更换内旋钮，保留外钥匙孔。
+   (在新标签页打开)","/zh/categories/na","🇺🇸 北美标准板块",0.02
+"法国 7mm 转 8mm 方轴开槽变径套管 (Spindle Adapter Sleeve) (在新标签页打开)","/zh/locks/euro-cylinder-mortise","欧标槽型锁芯 + 插芯锁体（DIN）",0.02
+"北美插销与门框扣板沉孔错位摩擦 (Strike Binding) (在新标签页打开)","/zh/locks/us-deadbolt","单缸插销锁（ANSI/BHMA A156.36）",0.02
+"美标单插销死锁 (Deadbolt) 扁平尾轴与自对中安装拆解 (在新标签页打开)","/zh/locks/us-deadbolt","单缸插销锁（ANSI/BHMA A156.36）",0.02
+"English","/en/multipoint-locks","Multipoint Locks (MPL) Kinematics &amp; Retrofit Feasibility",0.02
+"English","/en/visitor-overview","Global Mechanical Locks &amp; Smart Retrofit Buyer Guide",0.02
+"English","/en/patent-avoidance","Retrofit Smart Lock Patent Avoidance &amp; FTO Guide",0.02
+"澳式双扣死锁 Lockwood 355 双向防撬钩舌与门框扣板闭合 (在新标签页打开)","/zh/locks/au-deadlatch","澳洲活舌锁与死锁",0.02
+"English","/en/data","Open Datasets &amp; Machine-Readable Downloads",0.02
+"意大利 CISA 重型双弹簧防撬外装电控锁体现场接线 (在新标签页打开)","/zh/locks/euro-cylinder-mortise","欧标槽型锁芯 + 插芯锁体（DIN）",0.02
+"English","/en/competitors-brands","Global Retrofit Smart Lock Brand Directory",0.03
+"5. 保安全与合规 (逃生防火与电路锁存) &rarr;
+       (在新标签页打开)","/zh/drive-protection","电机驱动电路保护原则与台架验证",0.03
+"查看工程拆解与时间线 &rarr; (在新标签页打开)","/zh/competitors-yale-linus-l2","Yale Linus Smart Lock L2",0.03
+"查看工程拆解与时间线 &rarr; (在新标签页打开)","/zh/competitors-level-bolt","Level Bolt 隐形智能锁竞品工程解析",0.03
+"English","/en/competitors-timeline","Smart Lock Iteration &amp; Launch Timeline",0.03
+"下一步: 2. 查尺寸 (安装包络与公差) &rarr; (在新标签页打开)","/zh/dimension-reference","后装智能锁关键物理尺寸工程速查表",0.03
+"English","/en/install-gallery","🔧 Global Lock Installation Field Cases Gallery",0.03
+"English","/en/tedee-2022-smart-locks-compared","Tedee 2022 Smart Locks Comparison &amp; Matrix",0.03
+"English","/en/competitors-level-bolt","Level Bolt Invisible Smart Lock Teardown",0.03
+"English","/en/copyright-policy","Copyright, Fair Use &amp; Takedown Policy",0.03
+"0. 看竞品 (8 大标杆品牌代际演进) &rarr;
+       (在新标签页打开)","/zh/competitors","主流后装智能锁竞品工程对比总览",0.03
+"查看工程拆解与时间线 &rarr; (在新标签页打开)","/zh/competitors-loqed-touch","LOQED Touch Smart Lock",0.03
+"拉美 30mm 中空薄门拧紧螺栓导致门皮塌陷与锁舌卡滞 (在新标签页打开)","/zh/categories/latam","🌎 拉美新兴板块",0.03
+"下一步: 4. 配传感与门框 &rarr; (在新标签页打开)","/zh/state-sensing","门锁状态感知与入扣传感方案工程分析",0.03
+"查看美标插销死锁图谱 → (在新标签页打开)","/zh/locks/us-deadbolt","单缸插销锁（ANSI/BHMA A156.36）",0.03
+"← 返回全球 8 大工业板块主图库
+   (在新标签页打开)","/zh/","全球机械门锁开放知识库与实物图谱",0.03
+"美标管式执手锁 (在新标签页打开)","/zh/locks/us-bored-lever","开孔式把手锁 / 球形锁（ANSI/BHMA A156.2）",0.03
+"数据与开放下载汇总 (在新标签页打开)","/zh/data-hub","全球机械门锁工程数据中心与 B2B 资产枢纽",0.03
+"查看施工图谱与锁型 →
+           (在新标签页打开)","/zh/locks/jp-miwa-case","日式插芯锁体与锁芯（MIWA / GOAL 类）",0.03
+"0. 看竞品 (8大品牌代际演进) →
+     (在新标签页打开)","/zh/competitors","主流后装智能锁竞品工程对比总览",0.03
+"2. 查尺寸 (安装包络与公差) →
+     (在新标签页打开)","/zh/dimension-reference","后装智能锁关键物理尺寸工程速查表",0.03
+"English","/en/design-guide","Smart Lock Hardware Engineering Design Guide &amp; Technical Assumptions",0.04
+"English","/en/","Open Knowledge Base &amp; Visual Gallery of World Mechanical Door Locks",0.04
+"澳标 Selector 3772 商业插芯锁体 23mm 窄边面板铝型材安装 (在新标签页打开)","/zh/locks/us-mortise","美式插芯锁组（ANSI/BHMA A156.13）",0.04
+"English","/en/bestseller-matrix","🛒 Global E-Commerce Bestsellers &amp; Smart Retrofit Compatibility Matrix",0.04
+"重型商业插芯锁 Schlage L9000 门体开孔与内部连动连杆装配 (在新标签页打开)","/zh/locks/us-mortise","美式插芯锁组（ANSI/BHMA A156.13）",0.04
+"src-eu-red-cybersecurity (在新标签页打开)","/zh/sources/src-eu-red-cybersecurity","欧盟无线电设备指令 (RED) 网络安全授权条例与 EN 18031 标准",0.04
+"Kwikset SmartKey 单插销死锁内侧旋钮垫片浮动公差 (在新标签页打开)","/zh/locks/us-deadbolt","单缸插销锁（ANSI/BHMA A156.36）",0.04
+"外装十字防盗锁 (在新标签页打开)","/zh/locks/in-mortise-rim","印度插芯把手锁、外装夜锁与球形锁",0.04
+"知识共享许可与版权声明 (在新标签页打开)","/zh/copyright-policy","版权、引用与下架机制说明",0.04
+"欧式窄框铝合金门断桥型材 (Narrow Stile) 35mm 小背距插芯锁改装 (在新标签页打开)","/zh/locks/euro-cylinder-mortise","欧标槽型锁芯 + 插芯锁体（DIN）",0.04
+"English","/en/adjacent-products","Adjacent Hardware Retrofit Survey &amp; Engineering Takeaways",0.04
+"English","/en/retrofit","Smart Lock Retrofit Architectures &amp; Engineering Pitfalls",0.04
+"src-era-catalog (在新标签页打开)","/zh/sources/src-era-catalog","ERA Home Security 英国多点联动锁与锁体官方工程选型手册",0.04
+"德国 8mm 转 9mm 防火逃生方轴加粗套管 (DIN Panik Sleeve) (在新标签页打开)","/zh/locks/euro-cylinder-mortise","欧标槽型锁芯 + 插芯锁体（DIN）",0.04
+"查看工程拆解与时间线 &rarr; (在新标签页打开)","/zh/competitors-august-wifi","August Wi-Fi Smart Lock (4th Gen) 竞品工程解析",0.04
+"English","/en/competitors-yale-linus-l2","Yale Linus Smart Lock L2",0.04
+"测量向导 (How to Measure) → (在新标签页打开)","/zh/measure","测量指南",0.04
+"English","/en/doorframe-sensor-module","Doorframe Sensing Module &amp; Micro-Watt Architecture",0.04
+"1. 认锁 (3 类锁型与排他红线) &rarr;
+       (在新标签页打开)","/zh/locks/","锁型图库",0.04
+"欧标双向锁芯钥匙柄薄形夹持爪 (Nuki-Style Key Clamp) (在新标签页打开)","/zh/locks/euro-cylinder-mortise","欧标槽型锁芯 + 插芯锁体（DIN）",0.04
+"巴西 ABNT NBR 14913 极窄背距 (40/45mm) 薄门插芯锁安装 (在新标签页打开)","/zh/locks/euro-cylinder-mortise","欧标槽型锁芯 + 插芯锁体（DIN）",0.04
+"English","/en/competitors-nuki-3","Nuki Smart Lock 3.0 / 3.0 Pro",0.04
+"English","/en/competitor-reviews","Global Smart Lock External Reviews &amp; Benchmark Index",0.04
+"English","/en/competitors-nuki-4-pro","Nuki Smart Lock 4.0 Pro",0.05
+"English","/en/competitors-nuki-smart-lock-ultra","Nuki Smart Lock Ultra",0.05
+"English","/en/competitors","Retrofit Smart Lock Competitors Engineering Benchmark",0.05
+"分级说明 (在新标签页打开)","/zh/sources-confidence","数据来源规范与可信度分级体系",0.05
+"欧标双锁芯无应急离合导致的彻底反锁 (Lockout Risk) (在新标签页打开)","/zh/locks/euro-cylinder-mortise","欧标槽型锁芯 + 插芯锁体（DIN）",0.05
+"北美 ANSI Deadbolt 十字/扁条万向阶梯适配盘 (Universal Tailpiece Cam) (在新标签页打开)","/zh/locks/us-deadbolt","单缸插销锁（ANSI/BHMA A156.36）",0.05
+"English","/en/drive-protection","Motor Drive Circuit Protection &amp; Bench Validation",0.05
+"巴西 Stam 40mm 极窄插芯锁锌合金把手方轴同心度偏差 (在新标签页打开)","/zh/locks/euro-cylinder-mortise","欧标槽型锁芯 + 插芯锁体（DIN）",0.05
+"English","/en/japan-engravings","🇯🇵 Japan Faceplate Engravings Lookup Directory (フロント刻印)",0.05
+"English","/en/dimension-reference","Critical Physical Dimensions Engineering Reference Table",0.05
+"English","/en/torque-current-estimate","Motor Torque, Speed &amp; Operating Current Derivation",0.05
+"← 返回后装设计参考指南 (Design Guide)
+   (在新标签页打开)","/zh/design-guide","智能锁硬件工程师设计要点与工程假设指南",0.05
+"English","/en/sensor-architecture","Decoupled Bolt &amp; Door Sensing &amp; 4D Truth Table",0.05
+"English","/en/site-map","Engineering Site Map &amp; Hierarchical Directory",0.05
+"English","/en/identify","Identify your lock",0.05
+"English","/en/extended-resources","Global Extended Hardware &amp; Regional Archive",0.05
+"专利规避分析 (在新标签页打开)","/zh/patent-avoidance","后装智能锁专利壁垒与海外规避设计Patent FTO Guide",0.05
+"English","/en/sources-confidence","Data Sources &amp; Confidence Tiering System",0.05
+"🇦🇪 中东海湾超厚大门 (GCC Doors)
+    沙特与阿联酋 60~85mm 厚门，推荐选用大扭矩全自动推拉锁与宽温耐热系统。
+   (在新标签页打开)","/zh/categories/gcc","🇦🇪🇸🇦 中东海湾板块",0.05
+"4. 配传感与门框 (四维状态检测) &rarr;
+       (在新标签页打开)","/zh/state-sensing","门锁状态感知与入扣传感方案工程分析",0.05
+"English","/en/measure","Measuring guide",0.06
+"门框独立传感微瓦级低功耗方案 (在新标签页打开)","/zh/frame-module","门框传感模块供电与近场无线握手工程分析",0.06
+"English","/en/competitors-august-wifi","August Wi-Fi Smart Lock (4th Gen) Teardown",0.06
+"查看工程拆解与时间线 &rarr; (在新标签页打开)","/zh/competitors-nuki-smart-lock-ultra","Nuki Smart Lock Ultra",0.06
+"6. 做验证与测试 (台架与待核清单闭环) &rarr;
+       (在新标签页打开)","/zh/open-items","待核对条目与实测工程清单",0.06
+"日本 MIWA B5 防盗捏合旋钮双侧斜坡抓手 (Pinch Gripper) (在新标签页打开)","/zh/locks/jp-miwa-case","日式插芯锁体与锁芯（MIWA / GOAL 类）",0.06
+"法国三点式表面外装插芯锁 (Serrure 3 Points en Applique) 连杆 (在新标签页打开)","/zh/locks/euro-cylinder-mortise","欧标槽型锁芯 + 插芯锁体（DIN）",0.06
+"避坑实录 (在新标签页打开)","/zh/field-issues","现场实录与故障工单",0.06
+"下一步: 3. 算扭矩与电流 &rarr; (在新标签页打开)","/zh/torque-current-estimate","电机扭矩、转速与工作电流理论推导模型",0.06
+"英标经典外装夜闩 (Yale Traditional Rim Nightlatch) 60mm 安装 (在新标签页打开)","/zh/locks/rim-nightlatch","外装夜锁（贴面安装）",0.06
+"门框门位与锁舌检测传感器模块 (在新标签页打开)","/zh/doorframe-sensor-module","门框独立传感模组设计与微瓦功耗方案",0.06
+"欧标锁芯内侧外露长度测量（Cylinder Protrusion）与夹具选型 (在新标签页打开)","/zh/locks/euro-cylinder-mortise","欧标槽型锁芯 + 插芯锁体（DIN）",0.06
+"English","/en/indigenous-guides","Global Indigenous Lock Standards &amp; Identification Matrix",0.06
+"查看 2022 竞品横向对比快照 →
+   (在新标签页打开)","/zh/competitors","主流后装智能锁竞品工程对比总览",0.06
+"新加坡组屋铁闸门与木门把手极端碰撞 ( (在新标签页打开)","/zh/locks/sg-metal-gate-lock","新加坡 HDB 金属防盗闸锁",0.06
+"韩系/东南亚推拉一体自动锁体 (Push-Pull Mortise) 电动小离合 (在新标签页打开)","/zh/locks/kr-pushpull-mortise","韩系推拉式数字锁基座（插芯锁体）",0.06
+"src-assa-switch-contacts (在新标签页打开)","/zh/sources/src-assa-switch-contacts","ASSA ABLOY 门锁监控微动开关与机械触点技术规范",0.06
+"English","/en/frame-module","Frame Sensing Module Power &amp; Near-Field Wireless Analysis",0.06
+"🖼️ Picture Cards (Opens in new tab)","/en/locks/","Lock Catalog",0.06
+"4. 配传感与门框 (状态检测) →
+     (在新标签页打开)","/zh/state-sensing","门锁状态感知与入扣传感方案工程分析",0.06
+"美标商业插芯锁 (在新标签页打开)","/zh/locks/us-mortise","美式插芯锁组（ANSI/BHMA A156.13）",0.07
+"📊 表格速查 (在新标签页打开)","/zh/locks/table","锁型参数速查表",0.07
+"锁型识别指南 (在新标签页打开)","/zh/identify","识别我的锁",0.07
+"English","/en/data-hub","Global Mechanical Lock Engineering Data &amp; B2B API Hub",0.07
+"English","/en/state-sensing","Lock State Sensing &amp; Strike Bolt Detection Analysis",0.07
+"全站地图 (可折叠索引树) → (在新标签页打开)","/zh/site-map","全站工程页面关系地图与分级导览",0.07
+"新加坡组屋防盗门锁 (在新标签页打开)","/zh/locks/sg-hdb-mortise","新加坡 HDB 主门插芯锁组与铁闸锁",0.07
+"6. 做验证与测试 (待核清单闭环) →
+     (在新标签页打开)","/zh/open-items","待核对条目与实测工程清单",0.07
+"本土机械锁辨别库 (在新标签页打开)","/zh/indigenous-guides","全球机械门锁工业索引与本土辨锁指南",0.07
+"五金工程术语词汇表 (在新标签页打开)","/zh/glossary","📚 出海门锁五金与智能化改造工程词典",0.07
+"查看全站 7 步地图 → (在新标签页打开)","/zh/site-map","全站工程页面关系地图与分级导览",0.08
+"← 返回知识库首页
+   (在新标签页打开)","/zh/","全球机械门锁开放知识库与实物图谱",0.08
+"英标5拨杆防盗插芯死锁 (在新标签页打开)","/zh/locks/uk-5-lever-mortice","五拨杆插芯锁（BS 3621）",0.08
+"English","/en/market-signals","Enterprise Scale &amp; Public Market Signals",0.08
+"查看英国五拨杆锁图谱 → (在新标签页打开)","/zh/locks/uk-5-lever-mortice","五拨杆插芯锁（BS 3621）",0.08
+"欧标木门插芯槽开凿 (Mortise Pocket Chiseling) 与锁体面板沉入 (在新标签页打开)","/zh/locks/euro-cylinder-mortise","欧标槽型锁芯 + 插芯锁体（DIN）",0.08
+"查看来源数据手册 → (在新标签页打开)","/zh/sources/src-ti-drv8213","德州仪器 TI DRV8213 低压全桥电机驱动芯片数据手册",0.08
+"← 返回全站地图
+   (在新标签页打开)","/zh/site-map","全站工程页面关系地图与分级导览",0.08
+"Nuki 来源卡 ↗ (在新标签页打开)","/zh/sources/src-nuki-spec","Nuki Smart Lock 官方技术白皮书与安装尺寸量规",0.08
+"English","/en/glossary","📚 Bilingual Mechanical &amp; Smart Retrofit Engineering Glossary",0.08
+"3. 算扭矩与电流 (动力总成模型) &rarr;
+       (在新标签页打开)","/zh/torque-current-estimate","电机扭矩、转速与工作电流理论推导模型",0.08
+"新加坡组屋 HDB 早期木门 Yale YDM4109 机械锁孔改造换装 (在新标签页打开)","/zh/locks/sg-hdb-mortise","新加坡 HDB 主门插芯锁组与铁闸锁",0.08
+"英国传统木门 Union 3 拨杆插芯锁（3-Lever Sashlock）面板更新 (在新标签页打开)","/zh/locks/uk-5-lever-mortice","五拨杆插芯锁（BS 3621）",0.08
+"日本刻字速查 (在新标签页打开)","/zh/japan-engravings","🇯🇵 日本主流门锁面板刻印速查字典 (フロント刻印)",0.08
+"English","/en/drilling-templates","📐 Global Official Lock Drilling Templates &amp; Dimensions Guide",0.09
+"欧标槽型双锁芯双向应急离合 (Gefahrenfunktion) 实态测试 (在新标签页打开)","/zh/locks/euro-cylinder-mortise","欧标槽型锁芯 + 插芯锁体（DIN）",0.09
+"7. 英国椭圆与夜闩
+        
+        
+          
+            英国椭圆锁芯与夜闩
+            英国复合门与木门常见；18×32 mm 椭圆身；Yale/Tedee 提供专用英标转接底盘。
+          
+          进入锁族页面 →
+        
+       (在新标签页打开)","/zh/locks/uk-oval-cylinder","英标椭圆锁芯（uPVC 与复合门）[待核实测]",0.09
+"English","/en/open-items","Open Items &amp; Field Verification List",0.09
+"日本 GOAL TX / TTX 锁体薄面板与防震门框缓冲胶条阻力 (在新标签页打开)","/zh/locks/jp-miwa-case","日式插芯锁体与锁芯（MIWA / GOAL 类）",0.09
+"竞品对比 (在新标签页打开)","/zh/competitors","主流后装智能锁竞品工程对比总览",0.09
+"数据与来源 (在新标签页打开)","/zh/sources-confidence","数据来源规范与可信度分级体系",0.09
+"3. 算扭矩与电流 (动力总成模型) →
+     (在新标签页打开)","/zh/torque-current-estimate","电机扭矩、转速与工作电流理论推导模型",0.09
+"转接件与工具 (在新标签页打开)","/zh/adapters","标准转接工具与五金配件库",0.10
+"查看澳式活舌死锁图谱 → (在新标签页打开)","/zh/locks/au-deadlatch","澳洲活舌锁与死锁",0.10
+"中东海湾地区极端烈日暴晒导致金属门热胀冷缩卡死 (在新标签页打开)","/zh/categories/gcc","🇦🇪🇸🇦 中东海湾板块",0.10
+"3. 英国 uPVC 多点锁
+        
+        
+          
+            英国 uPVC / 复合门多点锁
+            中心距未获取，需实测（德系多点锁 92 mm PZ 待核）；需抬把手；必须选用 TS 007 3 星级防折断锁芯。
+          
+          进入锁族页面 →
+        
+       (在新标签页打开)","/zh/locks/multipoint-upvc","多点联动锁（uPVC / 复合门）",0.10
+"查看公开信号 →
+   (在新标签页打开)","/zh/market-signals","企业规模与公开市场信号",0.10
+"金属铁闸锁 (在新标签页打开)","/zh/locks/sg-metal-gate-lock","新加坡 HDB 金属防盗闸锁",0.10
+"src-ss-312 (在新标签页打开)","/zh/sources/src-ss-312","SS 312 / Sold Secure: 斯堪的纳维亚与英国高安全锁芯规范",0.10
+"src-nuki-spec (在新标签页打开)","/zh/sources/src-nuki-spec","Nuki Smart Lock 官方技术白皮书与安装尺寸量规",0.10
+"Invisible In-Bore Architecture
+    Level Bolt (隐形锁芯)
+    内置隐藏于 ANSI 54mm (2-1/8"") 门孔内，门内外保留原装机械把手与执手五金。
+    官方产品规格来源: level.co/level-bolt ↗
+   (在新标签页打开)","/zh/competitors-level-bolt","Level Bolt 隐形智能锁竞品工程解析",0.11
+"1. 欧标槽型单点锁
+        
+        
+          
+            欧标双锁芯 + 单点插芯
+            DIN 18251 / 18252 标准；夹持或套筒驱动钥匙/旋钮；无需抬把手；扭矩 1.2 N·m。
+          
+          进入锁族页面 →
+        
+       (在新标签页打开)","/zh/locks/euro-cylinder-mortise","欧标槽型锁芯 + 插芯锁体（DIN）",0.11
+"src-pas-24 (在新标签页打开)","/zh/sources/src-pas-24","英国标准 PAS 24: 门窗总成增强防盗性能技术规范 (多点锁基准)",0.11
+"日本 MIWA 75PM / PMK 外装插芯锁水滴旋钮夹具同心度校验 (在新标签页打开)","/zh/locks/jp-miwa-case","日式插芯锁体与锁芯（MIWA / GOAL 类）",0.11
+"数据与下载 (Data Hub) (在新标签页打开)","/zh/data","开放数据与机器可读文件下载",0.11
+"日本 MIWA 13LA / MA 锁体侧边面板 U 销锁芯固定工程 (在新标签页打开)","/zh/locks/jp-miwa-case","日式插芯锁体与锁芯（MIWA / GOAL 类）",0.11
+"查看新加坡金属闸门锁图谱 → (在新标签页打开)","/zh/locks/sg-metal-gate-lock","新加坡 HDB 金属防盗闸锁",0.12
+"日标插芯锁体 (在新标签页打开)","/zh/locks/jp-miwa-case","日式插芯锁体与锁芯（MIWA / GOAL 类）",0.12
+"src-august-spec (在新标签页打开)","/zh/sources/src-august-spec","August Wi-Fi Smart Lock 官方设计说明与技术规格",0.12
+"← 返回竞品工程横评
+   (在新标签页打开)","/zh/competitors","主流后装智能锁竞品工程对比总览",0.12
+"全站地图与索引树 → (在新标签页打开)","/zh/site-map","全站工程页面关系地图与分级导览",0.12
+"外装夜闩锁 (在新标签页打开)","/zh/locks/rim-nightlatch","外装夜锁（贴面安装）",0.13
+"src-tedee-spec (在新标签页打开)","/zh/sources/src-tedee-spec","Tedee GO2 官方技术规格与设计手册",0.13
+"6. 瑞士圆柱锁芯
+        
+        
+          
+            瑞士圆柱锁芯 (RZ Ø22 mm)
+            KESO / ASSA ABLOY Ø22mm 柱体；侧边螺钉固定；Nuki/Tedee 具备专属 RZ 夹具底座。
+          
+          进入锁族页面 →
+        
+       (在新标签页打开)","/zh/locks/swiss-round-cylinder","瑞士圆柱锁芯（Ø22 mm Rundzylinder / RZ）",0.13
+"新加坡 HDB 铁闸门内侧加装防误触手伸格栅亚克力挡板 (在新标签页打开)","/zh/locks/sg-metal-gate-lock","新加坡 HDB 金属防盗闸锁",0.14
+"查看代际时间线 →
+   (在新标签页打开)","/zh/competitors-timeline","智能锁代际演进与上市时间线",0.14
+"src-ttlock-api (在新标签页打开)","/zh/sources/src-ttlock-api","TTLock (通通锁) 开放平台开放接口与系统技术白皮书",0.14
+"🇮🇳 南亚非洲 (在新标签页打开)","/zh/categories/af-sa","🇮🇳🇿🇦 非洲与南亚板块",0.14
+"5. 北欧椭圆锁芯
+        
+        
+          
+            北欧椭圆锁芯 (斯堪的纳维亚)
+            双螺钉贯穿锁体固定；SimonsVoss 3061 基础安装外41.3/内31.9mm（概述写30mm，订货待核）；需北欧专用适配转接板。
+          
+          进入锁族页面 →
+        
+       (在新标签页打开)","/zh/locks/nordic-oval-cylinder","北欧椭圆锁芯（斯堪的纳维亚锁族）",0.15
+"src-bs-3621 (在新标签页打开)","/zh/sources/src-bs-3621","英国标准 BS 3621: 防盗插芯锁与夜闩锁五金技术规范",0.15
+"4. 英式 5 拨杆锁
+        
+        
+          
+            英国 5 拨杆防盗插芯锁
+            BS 3621 / BS 8621；全机械杠杆无锁芯；无外露旋钮，无法直接后装夹持电机。
+          
+          进入锁族页面 →
+        
+       (在新标签页打开)","/zh/locks/uk-5-lever-mortice","五拨杆插芯锁（BS 3621）",0.15
+"查看外部文献索引 →
+   (在新标签页打开)","/zh/competitor-reviews","全球后装智能锁外部评测与对比文献索引",0.15
+"进入扩展资料库独立总览页 → (在新标签页打开)","/zh/extended-resources","全球门锁与非欧区域扩展资料库",0.15
+"转接工具 (12) (在新标签页打开)","/zh/adapters","标准转接工具与五金配件库",0.15
+"🇺🇸 北美板块 (在新标签页打开)","/zh/categories/na","🇺🇸 北美标准板块",0.15
+"海外电商防盗锁统计 (在新标签页打开)","/zh/bestseller-matrix","📊 海外电商代表性防盗机械锁兼容性条目统计 (本库收录)",0.16
+"多点联动锁专项 (在新标签页打开)","/zh/multipoint-locks","多点联动锁 (MPL) 机械机制与后装条件",0.16
+"src-en-1303 (在新标签页打开)","/zh/sources/src-en-1303","EN 1303: 建筑五金 - 门锁用锁芯 - 要求与试验方法",0.16
+"DIN 18251 标准插芯锁体总成与把手方轴/锁芯孔位 (在新标签页打开)","/zh/locks/euro-cylinder-mortise","欧标槽型锁芯 + 插芯锁体（DIN）",0.16
+"src-en-12209 (在新标签页打开)","/zh/sources/src-en-12209","EN 12209: 建筑五金 - 机械操作锁具与锁扣板 - 要求与试验方法",0.16
+"uPVC 塑钢与断桥铝门多点联动锁 (Multipoint) 抬把手上锁实测 (在新标签页打开)","/zh/locks/multipoint-upvc","多点联动锁（uPVC / 复合门）",0.16
+"查看美式插芯锁组图谱 → (在新标签页打开)","/zh/locks/us-mortise","美式插芯锁组（ANSI/BHMA A156.13）",0.17
+"← 返回竞品对比总览
+   (在新标签页打开)","/zh/competitors","主流后装智能锁竞品工程对比总览",0.17
+"← 返回工程师设计要点 (Design Guide)
+   (在新标签页打开)","/zh/design-guide","智能锁硬件工程师设计要点与工程假设指南",0.17
+"来源可信度四档规范 → (在新标签页打开)","/zh/sources-confidence","数据来源规范与可信度分级体系",0.17
+"📊 Table View (Opens in new tab)","/en/locks/table","Lock Families Table",0.17
+"韩系推拉插芯整锁 (在新标签页打开)","/zh/locks/kr-pushpull-mortise","韩系推拉式数字锁基座（插芯锁体）",0.17
+"现场实录 (41) (在新标签页打开)","/zh/field-issues","现场实录与故障工单",0.18
+"查看日式插芯锁体图谱 → (在新标签页打开)","/zh/locks/jp-miwa-case","日式插芯锁体与锁芯（MIWA / GOAL 类）",0.18
+"Tedee 矩阵 ↗ (在新标签页打开)","/zh/tedee-2022-smart-locks-compared","Tedee 2022 智能锁对比整理与兼容矩阵",0.18
+"🇸🇬 东南亚 (在新标签页打开)","/zh/categories/sea","🇸🇬🇲🇾 东南亚板块",0.18
+"现场实录 (工程实录与避坑汇编) (在新标签页打开)","/zh/field-issues","现场实录与故障工单",0.18
+"英国 BS 3621 认证 5 拨杆防盗插芯死锁安装与防钻硬化钢板 (在新标签页打开)","/zh/locks/uk-5-lever-mortice","五拨杆插芯锁（BS 3621）",0.18
+"EN 12209 机械锁具标准 (需对照正文) (在新标签页打开)","/zh/sources/src-en-12209","EN 12209: 建筑五金 - 机械操作锁具与锁扣板 - 要求与试验方法",0.19
+"src-din-18251 (在新标签页打开)","/zh/sources/src-din-18251","DIN 18251: 门用插芯锁 - 锁体尺寸与工程规范 (第1至3部分)",0.19
+"src-en-179-1125 (在新标签页打开)","/zh/sources/src-en-179-1125","EN 179 / EN 1125: 紧急出口装置与通道推杠逃生门安全标准",0.19
+"src-as-4145-2 (在新标签页打开)","/zh/sources/src-as-4145-2","AS 4145.2-2008: 门窗用锁具与五金 - 机械锁具",0.19
+"North America Deadbolt
+    August Wi-Fi (4th Gen)
+    ⌀72mm 紧凑圆柱造型，保留外锁芯，内嵌 Wi-Fi 直连射频。
+   (在新标签页打开)","/zh/competitors-august-wifi","August Wi-Fi Smart Lock (4th Gen) 竞品工程解析",0.19
+"查看韩系推拉插芯锁图谱 → (在新标签页打开)","/zh/locks/kr-pushpull-mortise","韩系推拉式数字锁基座（插芯锁体）",0.20
+"相邻五金加装调研 (在新标签页打开)","/zh/adjacent-products","相邻五金领域加装改造技术调研与借鉴",0.20
+"DIN 18252 来源卡 ↗ (在新标签页打开)","/zh/sources/src-din-18252","DIN 18252: 建筑五金 - 门用槽型锁芯 - 要求与试验方法",0.21
+"新加坡 HDB 铁花防盗铁闸门金属立柱内嵌插芯锁实态 (在新标签页打开)","/zh/locks/sg-metal-gate-lock","新加坡 HDB 金属防盗闸锁",0.21
+"src-din-18252 (在新标签页打开)","/zh/sources/src-din-18252","DIN 18252: 建筑五金 - 门用槽型锁芯 - 要求与试验方法",0.21
+"现场实测规范 (待核实测) (在新标签页打开)","/zh/sources/src-field-measurement","现场实测与工规量具采样待核规范",0.21
+"src-ti-ldc0851 (在新标签页打开)","/zh/sources/src-ti-ldc0851","德州仪器 TI LDC0851 微功耗差分电感式接近开关数据手册",0.21
+"ANSI 单缸插销死锁 (在新标签页打开)","/zh/locks/us-deadbolt","单缸插销锁（ANSI/BHMA A156.36）",0.21
+"查看欧标槽型锁芯图谱 → (在新标签页打开)","/zh/locks/euro-cylinder-mortise","欧标槽型锁芯 + 插芯锁体（DIN）",0.22
+"物理尺寸速查表 (在新标签页打开)","/zh/dimension-reference","后装智能锁关键物理尺寸工程速查表",0.22
+"多点联动锁 (在新标签页打开)","/zh/locks/multipoint-upvc","多点联动锁（uPVC / 复合门）",0.22
+"欧洲门锁总览 (在新标签页打开)","/zh/euro-locks-overview","欧洲门锁统计与图片总览",0.22
+"src-ti-drv8213 (在新标签页打开)","/zh/sources/src-ti-drv8213","德州仪器 TI DRV8213 低压全桥电机驱动芯片数据手册",0.22
+"src-eu-battery-regulation (在新标签页打开)","/zh/sources/src-eu-battery-regulation","欧盟新电池法规 - Regulation (EU) 2023/1542",0.23
+"src-omron-d2hw (在新标签页打开)","/zh/sources/src-omron-d2hw","欧姆龙 Omron D2HW 密封型超微型微动开关规格书",0.24
+"非欧扩展资料库 → (在新标签页打开)","/zh/extended-resources","全球门锁与非欧区域扩展资料库",0.24
+"原始数据中心与机读文件下载 (在新标签页打开)","/zh/data","开放数据与机器可读文件下载",0.24
+"全球外部对比与评测文献索引 (在新标签页打开)","/zh/competitor-reviews","全球后装智能锁外部评测与对比文献索引",0.24
+"August Wi-Fi (在新标签页打开)","/zh/competitors-august-wifi","August Wi-Fi Smart Lock (4th Gen) 竞品工程解析",0.24
+"工程师设计要点 (在新标签页打开)","/zh/design-guide","智能锁硬件工程师设计要点与工程假设指南",0.25
+"🌎 拉美新兴 (在新标签页打开)","/zh/categories/latam","🌎 拉美新兴板块",0.25
+"🇪🇺 欧陆五国 (在新标签页打开)","/zh/categories/europe5","🇪🇺 欧陆五国板块",0.25
+"🇦🇪 中东海湾 (在新标签页打开)","/zh/categories/gcc","🇦🇪🇸🇦 中东海湾板块",0.25
+"🇯🇵 日韩精工 (在新标签页打开)","/zh/categories/jp-kr","🇯🇵🇰🇷 日韩精工板块",0.25
+"历史厂商横评 · Literature
+        ⚡ Tedee 2022 智能锁对比整理 →
+        原文全文抓取、重现 4 款智能锁（Tedee/Nuki/Danalock/Yale）尺寸、扭矩与兼容矩阵。
+       (在新标签页打开)","/zh/tedee-2022-smart-locks-compared","Tedee 2022 智能锁对比整理与兼容矩阵",0.26
+"现场实测待核规范 ↗ (在新标签页打开)","/zh/sources/src-field-measurement","现场实测与工规量具采样待核规范",0.27
+"src-interlink-fsr400 (在新标签页打开)","/zh/sources/src-interlink-fsr400","Interlink Electronics FSR 400 系列力敏电阻技术手册",0.27
+"/zh/tedee-2022... (在新标签页打开)","/zh/tedee-2022-smart-locks-compared","Tedee 2022 智能锁对比整理与兼容矩阵",0.28
+"src-tedee-2022 (在新标签页打开)","/zh/sources/src-tedee-2022","Tedee 2022 智能锁主流机型横评文献",0.28
+"Nuki Ultra (在新标签页打开)","/zh/competitors-nuki-smart-lock-ultra","Nuki Smart Lock Ultra",0.28
+"src-iec-62133-un383 (在新标签页打开)","/zh/sources/src-iec-62133-un383","UN 38.3 锂电池运输安全试验与 IEC 62133-2 电气安全规范",0.28
+"欧洲 22 款实拍图谱 (在新标签页打开)","/zh/euro-locks-catalog","欧洲 22 款实物锁型图谱全录",0.29
+"查阅数据可信度分级体系 → (在新标签页打开)","/zh/sources-confidence","数据来源规范与可信度分级体系",0.30
+"← 返回传感解耦与 4D 真值表
+   (在新标签页打开)","/zh/sensor-architecture","锁舌与门位传感解耦架构与 4D 真值表",0.31
+"Level Bolt (在新标签页打开)","/zh/competitors-level-bolt","Level Bolt 隐形智能锁竞品工程解析",0.31
+"src-eu-cra-regulation (在新标签页打开)","/zh/sources/src-eu-cra-regulation","欧盟网络韧性法案 (CRA) - Regulation (EU) 2024/2847",0.32
+"全球机械门锁数据来源与可信度分级规范 (在新标签页打开)","/zh/sources-confidence","数据来源规范与可信度分级体系",0.32
+"数据可信度分级体系 (在新标签页打开)","/zh/sources-confidence","数据来源规范与可信度分级体系",0.33
+"数据可信度分级体系 ↗ (在新标签页打开)","/zh/sources-confidence","数据来源规范与可信度分级体系",0.33
+"Yale Linus L2 (在新标签页打开)","/zh/competitors-yale-linus-l2","Yale Linus Smart Lock L2",0.33
+"来源可信度分级体系 (在新标签页打开)","/zh/sources-confidence","数据来源规范与可信度分级体系",0.33
+"Sold Secure SS 312 ↗ (在新标签页打开)","/zh/sources/src-ss-312","SS 312 / Sold Secure: 斯堪的纳维亚与英国高安全锁芯规范",0.34
+"LOQED Touch (在新标签页打开)","/zh/competitors-loqed-touch","LOQED Touch Smart Lock",0.38
+"企业规模与公开信号 (在新标签页打开)","/zh/market-signals","企业规模与公开市场信号",0.39
+"欧标槽型锁芯插芯锁 (在新标签页打开)","/zh/locks/euro-cylinder-mortise","欧标槽型锁芯 + 插芯锁体（DIN）",0.42
+"电机扭矩与工作电流理论推导 (在新标签页打开)","/zh/torque-current-estimate","电机扭矩、转速与工作电流理论推导模型",0.46
+"Tedee 2022 智能锁横向对比文献与兼容矩阵 → (在新标签页打开)","/zh/tedee-2022-smart-locks-compared","Tedee 2022 智能锁对比整理与兼容矩阵",0.48
+"锁型图库 (75) (在新标签页打开)","/zh/locks/","锁型图库",0.85
+"搜索 (在新标签页打开)","/search","搜索",0.85
+"Nuki Smart Lock Ultra (在新标签页打开)","/zh/competitors-nuki-smart-lock-ultra","Nuki Smart Lock Ultra",0.85
+"Tedee PRO (在新标签页打开)","/zh/competitors-tedee-pro","Tedee PRO",0.85
+"Danalock V3 (在新标签页打开)","/zh/competitors-danalock-v3","Danalock V3",0.85
+"Yale Linus Smart Lock L2 (在新标签页打开)","/zh/competitors-yale-linus-l2","Yale Linus Smart Lock L2",0.85
+"← 返回欧洲门锁统计与图片总览
+   (在新标签页打开)","/zh/euro-locks-overview","欧洲门锁统计与图片总览",0.85
+"独立图谱子页 · Catalog
+        📋 欧洲 22 款实物锁型图谱全录 →
+        修正重复 ID、统一 UK 代码、消除同图复用，包含每一款真实实拍图与工程参数。
+       (在新标签页打开)","/zh/euro-locks-catalog","欧洲 22 款实物锁型图谱全录",0.85
+"🇯🇵🇰🇷 日韩精工板块
+    日本 MIWA 13LA / B5 旋钮锁，韩国推拉式整体替换锁体。
+    进入日韩图谱 &rarr;
+   (在新标签页打开)","/zh/categories/jp-kr","🇯🇵🇰🇷 日韩精工板块",0.85
+"🇸🇬🇲🇾 东南亚板块
+    新加坡组屋 (HDB) 耐火木门与金属防盗铁闸双门联动改造方案。
+    进入东南亚图谱 &rarr;
+   (在新标签页打开)","/zh/categories/sea","🇸🇬🇲🇾 东南亚板块",0.85
+"🇦🇪🇸🇦 中东海湾板块
+    海湾厚实木门英标 85mm 重型插芯锁，耐高温防尘密封要求。
+    进入中东图谱 &rarr;
+   (在新标签页打开)","/zh/categories/gcc","🇦🇪🇸🇦 中东海湾板块",0.85
+"🌎 拉美新兴板块
+    巴西 ABNT 极窄背距 (20-40mm) 型材门插芯锁改造方案。
+    进入拉美图谱 &rarr;
+   (在新标签页打开)","/zh/categories/latam","🌎 拉美新兴板块",0.85
+"🇮🇳🇿🇦 非洲与南亚板块
+    印度 Godrej 三插销外装防撬死锁与南亚常见外装夜闩。
+    进入南亚与非洲图谱 &rarr;
+   (在新标签页打开)","/zh/categories/af-sa","🇮🇳🇿🇦 非洲与南亚板块",0.85
+"搜索工程规范与参数 → (在新标签页打开)","/zh/search","搜索",0.85
+"★ 核心加装基准
+      
+        
+        [1]
+      
+      
+        
+          🇺🇸 北美标准板块
+          14 款
+        
+        
+        
+          基准: 美标单缸插销死锁 (Schlage B60)
+        
+        
+      
+     (在新标签页打开)","/zh/categories/na","🇺🇸 北美标准板块",0.85
+"★ 核心加装基准
+      
+        
+        [2]
+      
+      
+        
+          🇪🇺 欧陆五国板块
+          16 款
+        
+        
+        
+          基准: 欧标槽型双锁芯 (DIN 18252)
+        
+        
+      
+     (在新标签页打开)","/zh/categories/europe5","🇪🇺 欧陆五国板块",0.85
+"★ 核心加装基准
+      
+        
+        [3]
+      
+      
+        
+          🇦🇺🇬🇧 澳洲与英国板块
+          16 款
+        
+        
+        
+          基准: 澳式表面安装双扣死锁 (Lockwood 001)
+        
+        
+      
+     (在新标签页打开)","/zh/categories/uk-anz","🇦🇺🇬🇧 澳洲与英国板块",0.85
+"[4]
+      
+      
+        
+          🇯🇵🇰🇷 日韩精工板块
+          1 款
+        
+        
+        
+          基准: 日本 MIWA 13LA / B5 防犯旋钮锁
+        
+        
+          
+            ⚠️ 覆盖不足，欢迎补充
+            反馈 →
+          
+      
+     (在新标签页打开)","/zh/categories/jp-kr","🇯🇵🇰🇷 日韩精工板块",0.85
+"[5]
+      
+      
+        
+          🇸🇬🇲🇾 东南亚板块
+          14 款
+        
+        
+        
+          基准: 新加坡 HDB 铁闸双门联动锁
+        
+        
+      
+     (在新标签页打开)","/zh/categories/sea","🇸🇬🇲🇾 东南亚板块",0.85
+"[6]
+      
+      
+        
+          🇦🇪🇸🇦 中东海湾板块
+          2 款
+        
+        
+        
+          基准: 海湾厚木门英标 85mm 重型插芯锁
+        
+        
+          
+            ⚠️ 覆盖不足，欢迎补充
+            反馈 →
+          
+      
+     (在新标签页打开)","/zh/categories/gcc","🇦🇪🇸🇦 中东海湾板块",0.85
+"[7]
+      
+      
+        
+          🌎 拉美新兴板块
+          10 款
+        
+        
+        
+          基准: 巴西 ABNT 极窄背距插芯锁 (PADO)
+        
+        
+      
+     (在新标签页打开)","/zh/categories/latam","🌎 拉美新兴板块",0.85
+"[8]
+      
+      
+        
+          🇮🇳🇿🇦 非洲与南亚板块
+          2 款
+        
+        
+        
+          基准: 印度与南亚 Godrej 三插销外装防撬死锁
+        
+        
+          
+            ⚠️ 覆盖不足，欢迎补充
+            反馈 →
+          
+      
+     (在新标签页打开)","/zh/categories/af-sa","🇮🇳🇿🇦 非洲与南亚板块",0.85
+"Tedee GO (在新标签页打开)","/zh/competitors-tedee-go","Tedee GO",0.85
+"Tedee GO2 (在新标签页打开)","/zh/competitors-tedee-go2","Tedee GO2",0.85
+"SwitchBot Lock Pro (在新标签页打开)","/zh/competitors-switchbot-lock-pro","SwitchBot Lock Pro",0.85
+"数据贡献与测试提报指引 (在新标签页打开)","/zh/contribute","贡献",0.85
+"src-tedee-2022-comparison (在新标签页打开)","/zh/sources/src-tedee-2022-comparison","src-tedee-2022-comparison",0.85

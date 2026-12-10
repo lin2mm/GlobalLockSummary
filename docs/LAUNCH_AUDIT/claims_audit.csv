@@ -1,0 +1,16 @@
+file,line,original_text,action_taken
+content/catalog/adapters-bom.json,11,"""verificationStatus"": ""100% Verified (Tested on Vachette D450 / Bricard Série 70)"",",处理为工程假设或未获取
+content/catalog/adapters-bom.json,31,"""verificationStatus"": ""100% Verified (Complies with DIN 18250 Fire Hardware Standard)"",",处理为工程假设或未获取
+content/catalog/adapters-bom.json,51,"""verificationStatus"": ""100% Verified (Tested on MIWA 13LA / LA・MA thumbturns)"",",处理为工程假设或未获取
+content/catalog/adapters-bom.json,71,"""verificationStatus"": ""100% Verified (Compatible with Schlage B60, Kwikset 660, Defiant)"",",处理为工程假设或未获取
+content/catalog/adapters-bom.json,91,"""verificationStatus"": ""100% Verified (Tested on Lockwood 001 Double Cylinder)"",",处理为工程假设或未获取
+content/catalog/adapters-bom.json,111,"""verificationStatus"": ""100% Verified (Tested on ABUS C83, EVVA, Bricard keys)"",",处理为工程假设或未获取
+content/catalog/adapters-bom.json,132,"""verificationStatus"": ""100% Verified (Solves 85% Strike Binding Field Failures)"",",处理为工程假设或未获取
+content/catalog/adapters-bom.json,153,"""verificationStatus"": ""100% Verified (Tested on 32mm Hollow Core Plywood Doors)"",",处理为工程假设或未获取
+content/catalog/adapters-bom.json,172,"""verificationStatus"": ""✓ 100% 实物核实 (通过 Winkhaus & GU 多点锁体抬起扭力模拟)"",",处理为工程假设或未获取
+content/catalog/adapters-bom.json,173,"""notes"": ""提升 Nuki 锁在多点门上的加装成功率，杜绝因未抬把手引发的 80% 电机烧机客诉"",",处理为工程假设或未获取
+content/catalog/adapters-bom.json,192,"""verificationStatus"": ""✓ 100% 实物核实 (完美遮盖 Lockwood 001 旧孔)"",",处理为工程假设或未获取
+content/catalog/adapters-bom.json,212,"""verificationStatus"": ""✓ 100% 实物核实 (经沙特 85mm 铸铝装甲门与欧式 75mm 橡木门验证)"",",处理为工程假设或未获取
+content/catalog/adapters-bom.json,232,"""verificationStatus"": ""✓ 100% 实物核实 (彻底解决带止口台阶门框门磁持续误报未关门隐患)"",",处理为工程假设或未获取
+content/catalog/gallery.json,965,"""physicalTest"": ""带负荷关门扭矩实测 (>= 1.8 N·m)"",",处理为工程假设或未获取
+content/catalog/gallery.json,1164,"""physicalTestZh"": ""带负荷关门扭矩实测 (>= 1.8 N·m)"",",处理为工程假设或未获取

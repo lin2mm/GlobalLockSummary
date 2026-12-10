@@ -1,0 +1,6978 @@
+[
+  {
+    "url": "/404",
+    "title": {
+      "zh": "页面未找到 (404)"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "404.html",
+    "kind": "meta"
+  },
+  {
+    "url": "/adapters",
+    "title": {
+      "zh": "标准转接工具与五金配件库"
+    },
+    "stage": 2,
+    "relatedStages": [
+      0
+    ],
+    "category": "部件与工具",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "adapters.html",
+    "kind": "step_page"
+  },
+  {
+    "url": "/adjacent-products",
+    "title": {
+      "zh": "相邻五金领域加装改造技术调研与借鉴"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "adjacent-products.html",
+    "kind": "step_page"
+  },
+  {
+    "url": "/bestseller-matrix",
+    "title": {
+      "zh": "📊 海外电商代表性防盗机械锁兼容性条目统计 (本库收录)"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "bestseller-matrix.html",
+    "kind": "step_page"
+  },
+  {
+    "url": "/categories/af-sa",
+    "title": {
+      "zh": "🇮🇳🇿🇦 非洲与南亚板块"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "现场与案例",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "categories/af-sa.html",
+    "kind": "library"
+  },
+  {
+    "url": "/categories/europe5",
+    "title": {
+      "zh": "🇪🇺 欧陆五国板块"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "现场与案例",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "categories/europe5.html",
+    "kind": "library"
+  },
+  {
+    "url": "/categories/gcc",
+    "title": {
+      "zh": "🇦🇪🇸🇦 中东海湾板块"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "现场与案例",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "categories/gcc.html",
+    "kind": "library"
+  },
+  {
+    "url": "/categories/jp-kr",
+    "title": {
+      "zh": "🇯🇵🇰🇷 日韩精工板块"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "现场与案例",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "categories/jp-kr.html",
+    "kind": "library"
+  },
+  {
+    "url": "/categories/latam",
+    "title": {
+      "zh": "🌎 拉美新兴板块"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "现场与案例",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "categories/latam.html",
+    "kind": "library"
+  },
+  {
+    "url": "/categories/na",
+    "title": {
+      "zh": "🇺🇸 北美标准板块"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "现场与案例",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "categories/na.html",
+    "kind": "library"
+  },
+  {
+    "url": "/categories/sea",
+    "title": {
+      "zh": "🇸🇬🇲🇾 东南亚板块"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "现场与案例",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "categories/sea.html",
+    "kind": "library"
+  },
+  {
+    "url": "/categories/uk-anz",
+    "title": {
+      "zh": "🇦🇺🇬🇧 澳洲与英国板块"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "现场与案例",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "categories/uk-anz.html",
+    "kind": "library"
+  },
+  {
+    "url": "/competitor-reviews",
+    "title": {
+      "zh": "全球后装智能锁外部评测与对比文献索引"
+    },
+    "stage": 0,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "competitor-reviews.html",
+    "kind": "step_page"
+  },
+  {
+    "url": "/competitors-august-wifi",
+    "title": {
+      "zh": "August Wi-Fi Smart Lock (4th Gen) 后装锁工程解析"
+    },
+    "stage": 0,
+    "relatedStages": [
+      0
+    ],
+    "category": "后装锁与品牌",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "competitors-august-wifi.html",
+    "kind": "step_page"
+  },
+  {
+    "url": "/competitors-brands",
+    "title": {
+      "zh": "全球后装智能锁标杆品牌档案库"
+    },
+    "stage": 0,
+    "relatedStages": [
+      0
+    ],
+    "category": "后装锁与品牌",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "competitors-brands.html",
+    "kind": "step_page"
+  },
+  {
+    "url": "/competitors-danalock-v3",
+    "title": {
+      "zh": "Danalock V3"
+    },
+    "stage": 0,
+    "relatedStages": [
+      0
+    ],
+    "category": "后装锁与品牌",
+    "depth": "L2",
+    "confidenceWorstTier": "二手参考",
+    "pageType": "detail",
+    "relPath": "competitors-danalock-v3.html",
+    "kind": "step_page"
+  },
+  {
+    "url": "/competitors-level-bolt",
+    "title": {
+      "zh": "Level Bolt 隐形智能锁后装锁工程解析"
+    },
+    "stage": 0,
+    "relatedStages": [
+      0
+    ],
+    "category": "后装锁与品牌",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "competitors-level-bolt.html",
+    "kind": "step_page"
+  },
+  {
+    "url": "/competitors-loqed-touch",
+    "title": {
+      "zh": "LOQED Touch Smart Lock"
+    },
+    "stage": 0,
+    "relatedStages": [
+      0
+    ],
+    "category": "后装锁与品牌",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "competitors-loqed-touch.html",
+    "kind": "step_page"
+  },
+  {
+    "url": "/competitors-nuki-3",
+    "title": {
+      "zh": "Nuki Smart Lock 3.0 / 3.0 Pro"
+    },
+    "stage": 0,
+    "relatedStages": [
+      0
+    ],
+    "category": "后装锁与品牌",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "competitors-nuki-3.html",
+    "kind": "step_page"
+  },
+  {
+    "url": "/competitors-nuki-4-pro",
+    "title": {
+      "zh": "Nuki Smart Lock 4.0 Pro"
+    },
+    "stage": 0,
+    "relatedStages": [
+      0
+    ],
+    "category": "后装锁与品牌",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "competitors-nuki-4-pro.html",
+    "kind": "step_page"
+  },
+  {
+    "url": "/competitors-nuki-smart-lock-ultra",
+    "title": {
+      "zh": "Nuki Smart Lock Ultra"
+    },
+    "stage": 0,
+    "relatedStages": [
+      0
+    ],
+    "category": "后装锁与品牌",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "competitors-nuki-smart-lock-ultra.html",
+    "kind": "step_page"
+  },
+  {
+    "url": "/competitors-switchbot-lock-pro",
+    "title": {
+      "zh": "SwitchBot Lock Pro"
+    },
+    "stage": 0,
+    "relatedStages": [
+      0
+    ],
+    "category": "后装锁与品牌",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "competitors-switchbot-lock-pro.html",
+    "kind": "step_page"
+  },
+  {
+    "url": "/competitors-tedee-go",
+    "title": {
+      "zh": "Tedee GO"
+    },
+    "stage": 0,
+    "relatedStages": [
+      0
+    ],
+    "category": "后装锁与品牌",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "competitors-tedee-go.html",
+    "kind": "step_page"
+  },
+  {
+    "url": "/competitors-tedee-go2",
+    "title": {
+      "zh": "Tedee GO2"
+    },
+    "stage": 0,
+    "relatedStages": [
+      0
+    ],
+    "category": "后装锁与品牌",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "competitors-tedee-go2.html",
+    "kind": "step_page"
+  },
+  {
+    "url": "/competitors-tedee-pro",
+    "title": {
+      "zh": "Tedee PRO"
+    },
+    "stage": 0,
+    "relatedStages": [
+      0
+    ],
+    "category": "后装锁与品牌",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "competitors-tedee-pro.html",
+    "kind": "step_page"
+  },
+  {
+    "url": "/competitors-timeline",
+    "title": {
+      "zh": "智能锁代际演进与上市时间线"
+    },
+    "stage": 0,
+    "relatedStages": [
+      0
+    ],
+    "category": "后装锁与品牌",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "competitors-timeline.html",
+    "kind": "step_page"
+  },
+  {
+    "url": "/competitors-yale-linus-l2",
+    "title": {
+      "zh": "Yale Linus Smart Lock L2"
+    },
+    "stage": 0,
+    "relatedStages": [
+      0
+    ],
+    "category": "后装锁与品牌",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "competitors-yale-linus-l2.html",
+    "kind": "step_page"
+  },
+  {
+    "url": "/competitors",
+    "title": {
+      "zh": "主流后装智能锁工程对比总览"
+    },
+    "stage": 0,
+    "relatedStages": [
+      0
+    ],
+    "category": "后装锁与品牌",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "competitors.html",
+    "kind": "step_page"
+  },
+  {
+    "url": "/contribute",
+    "title": {
+      "zh": "贡献"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "contribute.html",
+    "kind": "step_page"
+  },
+  {
+    "url": "/copyright-policy",
+    "title": {
+      "zh": "版权、引用与下架机制说明"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "copyright-policy.html",
+    "kind": "step_page"
+  },
+  {
+    "url": "/data-hub",
+    "title": {
+      "zh": "全球机械门锁工程数据中心与 B2B 资产枢纽"
+    },
+    "stage": 6,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "data-hub.html",
+    "kind": "meta"
+  },
+  {
+    "url": "/data",
+    "title": {
+      "zh": "开放数据与机器可读文件下载"
+    },
+    "stage": 6,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "data.html",
+    "kind": "meta"
+  },
+  {
+    "url": "/design-guide",
+    "title": {
+      "zh": "智能锁硬件工程师设计要点与工程假设指南"
+    },
+    "stage": 1,
+    "relatedStages": [
+      1
+    ],
+    "category": "方法与来源",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "design-guide.html",
+    "kind": "step_page"
+  },
+  {
+    "url": "/devices/1control-dory",
+    "title": {
+      "zh": "1Control DORY"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "部件与工具",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "devices/1control-dory.html",
+    "kind": "library"
+  },
+  {
+    "url": "/devices/aqara-u200",
+    "title": {
+      "zh": "Aqara Smart Lock U200"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "部件与工具",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "devices/aqara-u200.html",
+    "kind": "library"
+  },
+  {
+    "url": "/devices/asia-pushpull-digital",
+    "title": {
+      "zh": "Push-pull digital lock sets (Asian market category)"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "部件与工具",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "devices/asia-pushpull-digital.html",
+    "kind": "library"
+  },
+  {
+    "url": "/devices/august-smart-lock",
+    "title": {
+      "zh": "August Smart Lock (Pro / Wi-Fi)"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "部件与工具",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "devices/august-smart-lock.html",
+    "kind": "library"
+  },
+  {
+    "url": "/devices/",
+    "title": {
+      "zh": "参考设备"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "部件与工具",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "index",
+    "relPath": "devices/index.html",
+    "kind": "library"
+  },
+  {
+    "url": "/devices/nuki-smart-lock",
+    "title": {
+      "zh": "Nuki Smart Lock"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "部件与工具",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "devices/nuki-smart-lock.html",
+    "kind": "library"
+  },
+  {
+    "url": "/devices/switchbot-lock-pro",
+    "title": {
+      "zh": "SwitchBot Lock Pro"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "部件与工具",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "devices/switchbot-lock-pro.html",
+    "kind": "library"
+  },
+  {
+    "url": "/devices/tedee-smart-lock",
+    "title": {
+      "zh": "Tedee smart lock"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "部件与工具",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "devices/tedee-smart-lock.html",
+    "kind": "library"
+  },
+  {
+    "url": "/devices/yale-linus-l2",
+    "title": {
+      "zh": "Yale Linus L2"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "部件与工具",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "devices/yale-linus-l2.html",
+    "kind": "library"
+  },
+  {
+    "url": "/dimension-reference",
+    "title": {
+      "zh": "后装智能锁关键物理尺寸工程速查表"
+    },
+    "stage": 2,
+    "relatedStages": [
+      2
+    ],
+    "category": "方法与来源",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "dimension-reference.html",
+    "kind": "step_page"
+  },
+  {
+    "url": "/doorframe-sensor-module",
+    "title": {
+      "zh": "门框独立传感模组设计与微瓦功耗方案"
+    },
+    "stage": 4,
+    "relatedStages": [
+      4
+    ],
+    "category": "方法与来源",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "doorframe-sensor-module.html",
+    "kind": "step_page"
+  },
+  {
+    "url": "/drilling-templates",
+    "title": {
+      "zh": "📐 海外主流防盗锁 1:1 官方开孔打样模板"
+    },
+    "stage": 2,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "drilling-templates.html",
+    "kind": "step_page"
+  },
+  {
+    "url": "/drive-protection",
+    "title": {
+      "zh": "电机驱动电路保护原则与台架验证"
+    },
+    "stage": 5,
+    "relatedStages": [
+      5
+    ],
+    "category": "方法与来源",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "drive-protection.html",
+    "kind": "step_page"
+  },
+  {
+    "url": "/en/adapters",
+    "title": {
+      "en": "Hardware Adapters &amp; BOM Gallery"
+    },
+    "stage": 2,
+    "relatedStages": [
+      0
+    ],
+    "category": "部件与工具",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "en/adapters.html",
+    "kind": "step_page"
+  },
+  {
+    "url": "/en/adjacent-products",
+    "title": {
+      "en": "Adjacent Hardware Retrofit Survey &amp; Engineering Takeaways"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "en/adjacent-products.html",
+    "kind": "step_page"
+  },
+  {
+    "url": "/en/bestseller-matrix",
+    "title": {
+      "en": "🛒 Global E-Commerce Bestsellers &amp; Smart Retrofit Compatibility Matrix"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "en/bestseller-matrix.html",
+    "kind": "step_page"
+  },
+  {
+    "url": "/en/categories/af-sa",
+    "title": {
+      "en": "🇮🇳🇿🇦 South Asia &amp; Africa"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "现场与案例",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "en/categories/af-sa.html",
+    "kind": "library"
+  },
+  {
+    "url": "/en/categories/europe5",
+    "title": {
+      "en": "🇪🇺 Continental Europe"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "现场与案例",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "en/categories/europe5.html",
+    "kind": "library"
+  },
+  {
+    "url": "/en/categories/gcc",
+    "title": {
+      "en": "🇦🇪🇸🇦 Middle East GCC"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "现场与案例",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "en/categories/gcc.html",
+    "kind": "library"
+  },
+  {
+    "url": "/en/categories/jp-kr",
+    "title": {
+      "en": "🇯🇵🇰🇷 Japan &amp; Korea"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "现场与案例",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "en/categories/jp-kr.html",
+    "kind": "library"
+  },
+  {
+    "url": "/en/categories/latam",
+    "title": {
+      "en": "🌎 Latin America"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "现场与案例",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "en/categories/latam.html",
+    "kind": "library"
+  },
+  {
+    "url": "/en/categories/na",
+    "title": {
+      "en": "🇺🇸 North America"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "现场与案例",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "en/categories/na.html",
+    "kind": "library"
+  },
+  {
+    "url": "/en/categories/sea",
+    "title": {
+      "en": "🇸🇬🇲🇾 South East Asia"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "现场与案例",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "en/categories/sea.html",
+    "kind": "library"
+  },
+  {
+    "url": "/en/categories/uk-anz",
+    "title": {
+      "en": "🇦🇺🇬🇧 Australia &amp; UK"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "现场与案例",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "en/categories/uk-anz.html",
+    "kind": "library"
+  },
+  {
+    "url": "/en/competitor-reviews",
+    "title": {
+      "en": "Global Smart Lock External Reviews &amp; Benchmark Index"
+    },
+    "stage": 0,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "en/competitor-reviews.html",
+    "kind": "step_page"
+  },
+  {
+    "url": "/en/competitors-august-wifi",
+    "title": {
+      "en": "August Wi-Fi Smart Lock (4th Gen) Teardown"
+    },
+    "stage": 0,
+    "relatedStages": [
+      0
+    ],
+    "category": "后装锁与品牌",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "en/competitors-august-wifi.html",
+    "kind": "step_page"
+  },
+  {
+    "url": "/en/competitors-brands",
+    "title": {
+      "en": "Global Retrofit Smart Lock Brand Directory"
+    },
+    "stage": 0,
+    "relatedStages": [
+      0
+    ],
+    "category": "后装锁与品牌",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "en/competitors-brands.html",
+    "kind": "step_page"
+  },
+  {
+    "url": "/en/competitors-danalock-v3",
+    "title": {
+      "en": "Danalock V3"
+    },
+    "stage": 0,
+    "relatedStages": [
+      0
+    ],
+    "category": "后装锁与品牌",
+    "depth": "L2",
+    "confidenceWorstTier": "二手参考",
+    "pageType": "detail",
+    "relPath": "en/competitors-danalock-v3.html",
+    "kind": "step_page"
+  },
+  {
+    "url": "/en/competitors-level-bolt",
+    "title": {
+      "en": "Level Bolt Invisible Smart Lock Teardown"
+    },
+    "stage": 0,
+    "relatedStages": [
+      0
+    ],
+    "category": "后装锁与品牌",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "en/competitors-level-bolt.html",
+    "kind": "step_page"
+  },
+  {
+    "url": "/en/competitors-loqed-touch",
+    "title": {
+      "en": "LOQED Touch Smart Lock"
+    },
+    "stage": 0,
+    "relatedStages": [
+      0
+    ],
+    "category": "后装锁与品牌",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "en/competitors-loqed-touch.html",
+    "kind": "step_page"
+  },
+  {
+    "url": "/en/competitors-nuki-3",
+    "title": {
+      "en": "Nuki Smart Lock 3.0 / 3.0 Pro"
+    },
+    "stage": 0,
+    "relatedStages": [
+      0
+    ],
+    "category": "后装锁与品牌",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "en/competitors-nuki-3.html",
+    "kind": "step_page"
+  },
+  {
+    "url": "/en/competitors-nuki-4-pro",
+    "title": {
+      "en": "Nuki Smart Lock 4.0 Pro"
+    },
+    "stage": 0,
+    "relatedStages": [
+      0
+    ],
+    "category": "后装锁与品牌",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "en/competitors-nuki-4-pro.html",
+    "kind": "step_page"
+  },
+  {
+    "url": "/en/competitors-nuki-smart-lock-ultra",
+    "title": {
+      "en": "Nuki Smart Lock Ultra"
+    },
+    "stage": 0,
+    "relatedStages": [
+      0
+    ],
+    "category": "后装锁与品牌",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "en/competitors-nuki-smart-lock-ultra.html",
+    "kind": "step_page"
+  },
+  {
+    "url": "/en/competitors-switchbot-lock-pro",
+    "title": {
+      "en": "SwitchBot Lock Pro"
+    },
+    "stage": 0,
+    "relatedStages": [
+      0
+    ],
+    "category": "后装锁与品牌",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "en/competitors-switchbot-lock-pro.html",
+    "kind": "step_page"
+  },
+  {
+    "url": "/en/competitors-tedee-go",
+    "title": {
+      "en": "Tedee GO"
+    },
+    "stage": 0,
+    "relatedStages": [
+      0
+    ],
+    "category": "后装锁与品牌",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "en/competitors-tedee-go.html",
+    "kind": "step_page"
+  },
+  {
+    "url": "/en/competitors-tedee-go2",
+    "title": {
+      "en": "Tedee GO2"
+    },
+    "stage": 0,
+    "relatedStages": [
+      0
+    ],
+    "category": "后装锁与品牌",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "en/competitors-tedee-go2.html",
+    "kind": "step_page"
+  },
+  {
+    "url": "/en/competitors-tedee-pro",
+    "title": {
+      "en": "Tedee PRO"
+    },
+    "stage": 0,
+    "relatedStages": [
+      0
+    ],
+    "category": "后装锁与品牌",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "en/competitors-tedee-pro.html",
+    "kind": "step_page"
+  },
+  {
+    "url": "/en/competitors-timeline",
+    "title": {
+      "en": "Smart Lock Iteration &amp; Launch Timeline"
+    },
+    "stage": 0,
+    "relatedStages": [
+      0
+    ],
+    "category": "后装锁与品牌",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "en/competitors-timeline.html",
+    "kind": "step_page"
+  },
+  {
+    "url": "/en/competitors-yale-linus-l2",
+    "title": {
+      "en": "Yale Linus Smart Lock L2"
+    },
+    "stage": 0,
+    "relatedStages": [
+      0
+    ],
+    "category": "后装锁与品牌",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "en/competitors-yale-linus-l2.html",
+    "kind": "step_page"
+  },
+  {
+    "url": "/en/competitors",
+    "title": {
+      "en": "Retrofit Smart Lock Competitors Engineering Benchmark"
+    },
+    "stage": 0,
+    "relatedStages": [
+      0
+    ],
+    "category": "后装锁与品牌",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "en/competitors.html",
+    "kind": "step_page"
+  },
+  {
+    "url": "/en/contribute",
+    "title": {
+      "en": "Contribute"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "en/contribute.html",
+    "kind": "step_page"
+  },
+  {
+    "url": "/en/copyright-policy",
+    "title": {
+      "en": "Copyright, Fair Use &amp; Takedown Policy"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "en/copyright-policy.html",
+    "kind": "step_page"
+  },
+  {
+    "url": "/en/data-hub",
+    "title": {
+      "en": "Global Mechanical Lock Engineering Data &amp; B2B API Hub"
+    },
+    "stage": 6,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "en/data-hub.html",
+    "kind": "meta"
+  },
+  {
+    "url": "/en/data",
+    "title": {
+      "en": "Open Datasets &amp; Machine-Readable Downloads"
+    },
+    "stage": 6,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "en/data.html",
+    "kind": "meta"
+  },
+  {
+    "url": "/en/design-guide",
+    "title": {
+      "en": "Smart Lock Hardware Engineering Design Guide &amp; Technical Assumptions"
+    },
+    "stage": 1,
+    "relatedStages": [
+      1
+    ],
+    "category": "方法与来源",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "en/design-guide.html",
+    "kind": "step_page"
+  },
+  {
+    "url": "/en/devices/1control-dory",
+    "title": {
+      "en": "1Control DORY"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "部件与工具",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "en/devices/1control-dory.html",
+    "kind": "library"
+  },
+  {
+    "url": "/en/devices/aqara-u200",
+    "title": {
+      "en": "Aqara Smart Lock U200"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "部件与工具",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "en/devices/aqara-u200.html",
+    "kind": "library"
+  },
+  {
+    "url": "/en/devices/asia-pushpull-digital",
+    "title": {
+      "en": "Push-pull digital lock sets (Asian market category)"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "部件与工具",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "en/devices/asia-pushpull-digital.html",
+    "kind": "library"
+  },
+  {
+    "url": "/en/devices/august-smart-lock",
+    "title": {
+      "en": "August Smart Lock (Pro / Wi-Fi)"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "部件与工具",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "en/devices/august-smart-lock.html",
+    "kind": "library"
+  },
+  {
+    "url": "/en/devices/",
+    "title": {
+      "en": "Reference devices"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "部件与工具",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "index",
+    "relPath": "en/devices/index.html",
+    "kind": "library"
+  },
+  {
+    "url": "/en/devices/nuki-smart-lock",
+    "title": {
+      "en": "Nuki Smart Lock"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "部件与工具",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "en/devices/nuki-smart-lock.html",
+    "kind": "library"
+  },
+  {
+    "url": "/en/devices/switchbot-lock-pro",
+    "title": {
+      "en": "SwitchBot Lock Pro"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "部件与工具",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "en/devices/switchbot-lock-pro.html",
+    "kind": "library"
+  },
+  {
+    "url": "/en/devices/tedee-smart-lock",
+    "title": {
+      "en": "Tedee smart lock"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "部件与工具",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "en/devices/tedee-smart-lock.html",
+    "kind": "library"
+  },
+  {
+    "url": "/en/devices/yale-linus-l2",
+    "title": {
+      "en": "Yale Linus L2"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "部件与工具",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "en/devices/yale-linus-l2.html",
+    "kind": "library"
+  },
+  {
+    "url": "/en/dimension-reference",
+    "title": {
+      "en": "Critical Physical Dimensions Engineering Reference Table"
+    },
+    "stage": 2,
+    "relatedStages": [
+      2
+    ],
+    "category": "方法与来源",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "en/dimension-reference.html",
+    "kind": "step_page"
+  },
+  {
+    "url": "/en/doorframe-sensor-module",
+    "title": {
+      "en": "Doorframe Sensing Module &amp; Micro-Watt Architecture"
+    },
+    "stage": 4,
+    "relatedStages": [
+      4
+    ],
+    "category": "方法与来源",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "en/doorframe-sensor-module.html",
+    "kind": "step_page"
+  },
+  {
+    "url": "/en/drilling-templates",
+    "title": {
+      "en": "📐 Global Official Lock Drilling Templates &amp; Dimensions Guide"
+    },
+    "stage": 2,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "en/drilling-templates.html",
+    "kind": "step_page"
+  },
+  {
+    "url": "/en/drive-protection",
+    "title": {
+      "en": "Motor Drive Circuit Protection &amp; Bench Validation"
+    },
+    "stage": 5,
+    "relatedStages": [
+      5
+    ],
+    "category": "方法与来源",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "en/drive-protection.html",
+    "kind": "step_page"
+  },
+  {
+    "url": "/en/euro-locks-catalog",
+    "title": {
+      "en": "European 22 Physical Lock Models Catalog"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "en/euro-locks-catalog.html",
+    "kind": "step_page"
+  },
+  {
+    "url": "/en/euro-locks-overview",
+    "title": {
+      "en": "European Locks Overview &amp; Specifications"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "en/euro-locks-overview.html",
+    "kind": "step_page"
+  },
+  {
+    "url": "/en/extended-resources",
+    "title": {
+      "en": "Global Extended Hardware &amp; Regional Archive"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "en/extended-resources.html",
+    "kind": "step_page"
+  },
+  {
+    "url": "/en/field-issues",
+    "title": {
+      "en": "Field Failure Gallery &amp; Installation Pitfalls"
+    },
+    "stage": 6,
+    "relatedStages": [
+      0
+    ],
+    "category": "现场与案例",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "en/field-issues.html",
+    "kind": "step_page"
+  },
+  {
+    "url": "/en/frame-module",
+    "title": {
+      "en": "Frame Sensing Module Power &amp; Near-Field Wireless Analysis"
+    },
+    "stage": 4,
+    "relatedStages": [
+      4
+    ],
+    "category": "方法与来源",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "en/frame-module.html",
+    "kind": "step_page"
+  },
+  {
+    "url": "/en/glossary",
+    "title": {
+      "en": "📚 Bilingual Mechanical &amp; Smart Retrofit Engineering Glossary"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "en/glossary.html",
+    "kind": "step_page"
+  },
+  {
+    "url": "/en/identify",
+    "title": {
+      "en": "Identify your lock"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "en/identify.html",
+    "kind": "step_page"
+  },
+  {
+    "url": "/en/",
+    "title": {
+      "en": "Open Knowledge Base &amp; Visual Gallery of World Mechanical Door Locks"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L1",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "index",
+    "relPath": "en/index.html",
+    "kind": "step_page"
+  },
+  {
+    "url": "/en/indigenous-guides",
+    "title": {
+      "en": "Global Indigenous Lock Standards &amp; Identification Matrix"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "en/indigenous-guides.html",
+    "kind": "library"
+  },
+  {
+    "url": "/en/install-gallery",
+    "title": {
+      "en": "🔧 Global Lock Installation Field Cases Gallery"
+    },
+    "stage": 6,
+    "relatedStages": [
+      0
+    ],
+    "category": "现场与案例",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "en/install-gallery.html",
+    "kind": "step_page"
+  },
+  {
+    "url": "/en/japan-engravings",
+    "title": {
+      "en": "🇯🇵 Japan Faceplate Engravings Lookup Directory (フロント刻印)"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "en/japan-engravings.html",
+    "kind": "step_page"
+  },
+  {
+    "url": "/en/locks/au-deadlatch",
+    "title": {
+      "en": "Australian deadlatch and deadlock"
+    },
+    "stage": 1,
+    "relatedStages": [
+      1
+    ],
+    "category": "锁型与标准",
+    "depth": "L3",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "en/locks/au-deadlatch.html",
+    "kind": "library"
+  },
+  {
+    "url": "/en/locks/euro-cylinder-mortise",
+    "title": {
+      "en": "Euro profile cylinder in a mortise case (DIN)"
+    },
+    "stage": 1,
+    "relatedStages": [
+      1
+    ],
+    "category": "锁型与标准",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "en/locks/euro-cylinder-mortise.html",
+    "kind": "library"
+  },
+  {
+    "url": "/en/locks/in-mortise-rim",
+    "title": {
+      "en": "Indian mortise handle set, rim nightlatch and cylindrical lock"
+    },
+    "stage": 1,
+    "relatedStages": [
+      1
+    ],
+    "category": "锁型与标准",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "en/locks/in-mortise-rim.html",
+    "kind": "library"
+  },
+  {
+    "url": "/en/locks/",
+    "title": {
+      "en": "Lock Catalog"
+    },
+    "stage": 1,
+    "relatedStages": [
+      1
+    ],
+    "category": "锁型与标准",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "index",
+    "relPath": "en/locks/index.html",
+    "kind": "library"
+  },
+  {
+    "url": "/en/locks/jp-miwa-case",
+    "title": {
+      "en": "Japanese mortise case and cylinder (MIWA / GOAL style)"
+    },
+    "stage": 1,
+    "relatedStages": [
+      1
+    ],
+    "category": "锁型与标准",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "en/locks/jp-miwa-case.html",
+    "kind": "library"
+  },
+  {
+    "url": "/en/locks/kr-pushpull-mortise",
+    "title": {
+      "en": "Korean push-pull digital lock base (mortise)"
+    },
+    "stage": 1,
+    "relatedStages": [
+      1
+    ],
+    "category": "锁型与标准",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "en/locks/kr-pushpull-mortise.html",
+    "kind": "library"
+  },
+  {
+    "url": "/en/locks/multipoint-upvc",
+    "title": {
+      "en": "Multipoint locking system (uPVC / composite)"
+    },
+    "stage": 1,
+    "relatedStages": [
+      1
+    ],
+    "category": "锁型与标准",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "en/locks/multipoint-upvc.html",
+    "kind": "library"
+  },
+  {
+    "url": "/en/locks/nordic-oval-cylinder",
+    "title": {
+      "en": "Nordic oval cylinder (Scandinavian profile)"
+    },
+    "stage": 1,
+    "relatedStages": [
+      1
+    ],
+    "category": "锁型与标准",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "en/locks/nordic-oval-cylinder.html",
+    "kind": "library"
+  },
+  {
+    "url": "/en/locks/padlock-hasppad",
+    "title": {
+      "en": "Padlock, hasp and staple"
+    },
+    "stage": 1,
+    "relatedStages": [
+      1
+    ],
+    "category": "锁型与标准",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "en/locks/padlock-hasppad.html",
+    "kind": "library"
+  },
+  {
+    "url": "/en/locks/rim-nightlatch",
+    "title": {
+      "en": "Rim nightlatch (surface-mounted)"
+    },
+    "stage": 1,
+    "relatedStages": [
+      1
+    ],
+    "category": "锁型与标准",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "en/locks/rim-nightlatch.html",
+    "kind": "library"
+  },
+  {
+    "url": "/en/locks/sg-hdb-mortise",
+    "title": {
+      "en": "Singapore HDB main-door mortise set and metal gate lock"
+    },
+    "stage": 1,
+    "relatedStages": [
+      1
+    ],
+    "category": "锁型与标准",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "en/locks/sg-hdb-mortise.html",
+    "kind": "library"
+  },
+  {
+    "url": "/en/locks/sg-metal-gate-lock",
+    "title": {
+      "en": "Singapore HDB metal security gate lock"
+    },
+    "stage": 1,
+    "relatedStages": [
+      1
+    ],
+    "category": "锁型与标准",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "en/locks/sg-metal-gate-lock.html",
+    "kind": "library"
+  },
+  {
+    "url": "/en/locks/swiss-round-cylinder",
+    "title": {
+      "en": "Swiss round cylinder (Ø22 mm Rundzylinder / RZ)"
+    },
+    "stage": 1,
+    "relatedStages": [
+      1
+    ],
+    "category": "锁型与标准",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "en/locks/swiss-round-cylinder.html",
+    "kind": "library"
+  },
+  {
+    "url": "/en/locks/table",
+    "title": {
+      "en": "Lock Families Table"
+    },
+    "stage": 2,
+    "relatedStages": [
+      1
+    ],
+    "category": "锁型与标准",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "en/locks/table.html",
+    "kind": "library"
+  },
+  {
+    "url": "/en/locks/uk-5-lever-mortice",
+    "title": {
+      "en": "5-lever mortice deadlock (BS 3621)"
+    },
+    "stage": 1,
+    "relatedStages": [
+      1
+    ],
+    "category": "锁型与标准",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "en/locks/uk-5-lever-mortice.html",
+    "kind": "library"
+  },
+  {
+    "url": "/en/locks/uk-oval-cylinder",
+    "title": {
+      "en": "UK oval cylinder (uPVC and composite doors) [Pending Field Verification]"
+    },
+    "stage": 1,
+    "relatedStages": [
+      1
+    ],
+    "category": "锁型与标准",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "en/locks/uk-oval-cylinder.html",
+    "kind": "library"
+  },
+  {
+    "url": "/en/locks/us-bored-lever",
+    "title": {
+      "en": "Bored lever or knob set (ANSI/BHMA A156.2)"
+    },
+    "stage": 1,
+    "relatedStages": [
+      1
+    ],
+    "category": "锁型与标准",
+    "depth": "L3",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "en/locks/us-bored-lever.html",
+    "kind": "library"
+  },
+  {
+    "url": "/en/locks/us-deadbolt",
+    "title": {
+      "en": "Single-cylinder deadbolt (ANSI/BHMA A156.36)"
+    },
+    "stage": 1,
+    "relatedStages": [
+      1
+    ],
+    "category": "锁型与标准",
+    "depth": "L3",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "en/locks/us-deadbolt.html",
+    "kind": "library"
+  },
+  {
+    "url": "/en/locks/us-mortise",
+    "title": {
+      "en": "Mortise lockset (ANSI/BHMA A156.13)"
+    },
+    "stage": 1,
+    "relatedStages": [
+      1
+    ],
+    "category": "锁型与标准",
+    "depth": "L3",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "en/locks/us-mortise.html",
+    "kind": "library"
+  },
+  {
+    "url": "/en/market-signals",
+    "title": {
+      "en": "Enterprise Scale &amp; Public Market Signals"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "en/market-signals.html",
+    "kind": "step_page"
+  },
+  {
+    "url": "/en/measure",
+    "title": {
+      "en": "Measuring guide"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "en/measure.html",
+    "kind": "step_page"
+  },
+  {
+    "url": "/en/multipoint-locks",
+    "title": {
+      "en": "Multipoint Locks (MPL) Kinematics &amp; Retrofit Feasibility"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "en/multipoint-locks.html",
+    "kind": "step_page"
+  },
+  {
+    "url": "/en/open-items",
+    "title": {
+      "en": "Open Items &amp; Field Verification List"
+    },
+    "stage": 6,
+    "relatedStages": [
+      6
+    ],
+    "category": "方法与来源",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "en/open-items.html",
+    "kind": "step_page"
+  },
+  {
+    "url": "/en/patent-avoidance",
+    "title": {
+      "en": "Retrofit Smart Lock Patent Avoidance &amp; FTO Guide"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "en/patent-avoidance.html",
+    "kind": "step_page"
+  },
+  {
+    "url": "/en/photo",
+    "title": {
+      "en": "Photo measure"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "en/photo.html",
+    "kind": "step_page"
+  },
+  {
+    "url": "/en/retrofit/full-lock-replacement",
+    "title": {
+      "en": "Full lock replacement on the same footprint"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "en/retrofit/full-lock-replacement.html",
+    "kind": "step_page"
+  },
+  {
+    "url": "/en/retrofit/gate-actuator",
+    "title": {
+      "en": "Gate actuator (lever, chain or magnetic)"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "en/retrofit/gate-actuator.html",
+    "kind": "step_page"
+  },
+  {
+    "url": "/en/retrofit/",
+    "title": {
+      "en": "Retrofit architectures"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "index",
+    "relPath": "en/retrofit/index.html",
+    "kind": "step_page"
+  },
+  {
+    "url": "/en/retrofit/integrated-cylinder",
+    "title": {
+      "en": "Electronics integrated in the cylinder"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "en/retrofit/integrated-cylinder.html",
+    "kind": "step_page"
+  },
+  {
+    "url": "/en/retrofit/interior-handle-motor",
+    "title": {
+      "en": "Motor replacing the interior handle"
+    },
+    "stage": 3,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "en/retrofit/interior-handle-motor.html",
+    "kind": "step_page"
+  },
+  {
+    "url": "/en/retrofit/motor-on-thumbturn",
+    "title": {
+      "en": "Motor on the thumb-turn"
+    },
+    "stage": 3,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "en/retrofit/motor-on-thumbturn.html",
+    "kind": "step_page"
+  },
+  {
+    "url": "/en/retrofit/rim-lock-motor",
+    "title": {
+      "en": "Motor on a rim (surface-mounted) lock"
+    },
+    "stage": 3,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "en/retrofit/rim-lock-motor.html",
+    "kind": "step_page"
+  },
+  {
+    "url": "/en/retrofit/surface-deadbolt-motor",
+    "title": {
+      "en": "Surface motor on a deadbolt turn-piece"
+    },
+    "stage": 3,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "en/retrofit/surface-deadbolt-motor.html",
+    "kind": "step_page"
+  },
+  {
+    "url": "/en/retrofit-",
+    "title": {
+      "en": "Retrofit Master Index Tree (9 Engineering Branches)"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "en/retrofit-index.html",
+    "kind": "step_page"
+  },
+  {
+    "url": "/en/retrofit",
+    "title": {
+      "en": "Smart Lock Retrofit Architectures &amp; Engineering Pitfalls"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "en/retrofit.html",
+    "kind": "step_page"
+  },
+  {
+    "url": "/en/search",
+    "title": {
+      "en": "Search"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "en/search.html",
+    "kind": "step_page"
+  },
+  {
+    "url": "/en/sensor-architecture",
+    "title": {
+      "en": "Decoupled Bolt &amp; Door Sensing &amp; 4D Truth Table"
+    },
+    "stage": 4,
+    "relatedStages": [
+      4
+    ],
+    "category": "方法与来源",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "en/sensor-architecture.html",
+    "kind": "step_page"
+  },
+  {
+    "url": "/en/site-map",
+    "title": {
+      "en": "Engineering Site Map &amp; Hierarchical Directory"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L1",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "en/site-map.html",
+    "kind": "meta"
+  },
+  {
+    "url": "/en/sources/src-as-4145-2",
+    "title": {
+      "en": "AS 4145.2-2008: Locksets and hardware for doors and windows - Mechanical locksets"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L3",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "en/sources/src-as-4145-2.html",
+    "kind": "library"
+  },
+  {
+    "url": "/en/sources/src-assa-switch-contacts",
+    "title": {
+      "en": "ASSA ABLOY Architectural Lock Monitoring Microswitch &amp; Contact Specifications"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L3",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "en/sources/src-assa-switch-contacts.html",
+    "kind": "library"
+  },
+  {
+    "url": "/en/sources/src-august-spec",
+    "title": {
+      "en": "August Wi-Fi Smart Lock Technical Specifications &amp; Installation Architecture"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L3",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "en/sources/src-august-spec.html",
+    "kind": "library"
+  },
+  {
+    "url": "/en/sources/src-bs-3621",
+    "title": {
+      "en": "BS 3621: Thief Resistant Lock Assemblies - Key Operated Mortice and Rim"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L3",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "en/sources/src-bs-3621.html",
+    "kind": "library"
+  },
+  {
+    "url": "/en/sources/src-current-estimate-formula",
+    "title": {
+      "en": "Smart Lock Motor Dynamics &amp; Current Engineering Estimation Model"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L3",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "en/sources/src-current-estimate-formula.html",
+    "kind": "library"
+  },
+  {
+    "url": "/en/sources/src-din-18251",
+    "title": {
+      "en": "DIN 18251: Mortise Locks for Doors - Dimensions and Engineering Specifications (Parts 1 to 3)"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L3",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "en/sources/src-din-18251.html",
+    "kind": "library"
+  },
+  {
+    "url": "/en/sources/src-din-18252",
+    "title": {
+      "en": "DIN 18252: Building Hardware - Profile Cylinders for Locks - Requirements and Test Methods"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L3",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "en/sources/src-din-18252.html",
+    "kind": "library"
+  },
+  {
+    "url": "/en/sources/src-en-12209",
+    "title": {
+      "en": "EN 12209: Building Hardware - Mechanically Operated Locks and Latches - Requirements and Test Methods"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L3",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "en/sources/src-en-12209.html",
+    "kind": "library"
+  },
+  {
+    "url": "/en/sources/src-en-1303",
+    "title": {
+      "en": "EN 1303: Building Hardware - Cylinders for Locks - Requirements and Test Methods"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L3",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "en/sources/src-en-1303.html",
+    "kind": "library"
+  },
+  {
+    "url": "/en/sources/src-en-179-1125",
+    "title": {
+      "en": "EN 179 / EN 1125: Emergency Exit Devices and Panic Exit Hardware"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L3",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "en/sources/src-en-179-1125.html",
+    "kind": "library"
+  },
+  {
+    "url": "/en/sources/src-era-catalog",
+    "title": {
+      "en": "ERA Home Security Architectural Hardware Multipoint Technical Catalog"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L3",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "en/sources/src-era-catalog.html",
+    "kind": "library"
+  },
+  {
+    "url": "/en/sources/src-eu-battery-regulation",
+    "title": {
+      "en": "EU Batteries and Waste Batteries Regulation - Regulation (EU) 2023/1542"
+    },
+    "stage": 3,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L3",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "en/sources/src-eu-battery-regulation.html",
+    "kind": "library"
+  },
+  {
+    "url": "/en/sources/src-eu-cra-regulation",
+    "title": {
+      "en": "EU Cyber Resilience Act (CRA) - Regulation (EU) 2024/2847"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L3",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "en/sources/src-eu-cra-regulation.html",
+    "kind": "library"
+  },
+  {
+    "url": "/en/sources/src-eu-red-cybersecurity",
+    "title": {
+      "en": "EU Radio Equipment Directive (RED) Delegated Regulation &amp; EN 18031 Series"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L3",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "en/sources/src-eu-red-cybersecurity.html",
+    "kind": "library"
+  },
+  {
+    "url": "/en/sources/src-field-measurement",
+    "title": {
+      "en": "Field Physical Measurement &amp; Engineering Gauge Pending Protocol"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L3",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "en/sources/src-field-measurement.html",
+    "kind": "library"
+  },
+  {
+    "url": "/en/sources/src-iec-62133-un383",
+    "title": {
+      "en": "UN 38.3 Lithium Battery Transport Safety &amp; IEC 62133-2 Secondary Cells Safety"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L3",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "en/sources/src-iec-62133-un383.html",
+    "kind": "library"
+  },
+  {
+    "url": "/en/sources/src-interlink-fsr400",
+    "title": {
+      "en": "Interlink Electronics FSR 400 Series Force Sensing Resistor Data Sheet"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L3",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "en/sources/src-interlink-fsr400.html",
+    "kind": "library"
+  },
+  {
+    "url": "/en/sources/src-motor-blog-ref",
+    "title": {
+      "en": "Micromotor &amp; Gearbox Application Engineering Blog"
+    },
+    "stage": 3,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L3",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "en/sources/src-motor-blog-ref.html",
+    "kind": "library"
+  },
+  {
+    "url": "/en/sources/src-nuki-spec",
+    "title": {
+      "en": "Nuki Smart Lock Official Technical Specifications &amp; Installation Gauge"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L3",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "en/sources/src-nuki-spec.html",
+    "kind": "library"
+  },
+  {
+    "url": "/en/sources/src-omron-d2hw",
+    "title": {
+      "en": "Omron D2HW Sealed Ultra-Subminiature Basic Switch Datasheet"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L3",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "en/sources/src-omron-d2hw.html",
+    "kind": "library"
+  },
+  {
+    "url": "/en/sources/src-pas-24",
+    "title": {
+      "en": "PAS 24: Enhanced Security Performance Requirements for Doorsets and Windows"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L3",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "en/sources/src-pas-24.html",
+    "kind": "library"
+  },
+  {
+    "url": "/en/sources/src-ss-312",
+    "title": {
+      "en": "SS 312 / Sold Secure: Specification for High Security Cylinders"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L3",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "en/sources/src-ss-312.html",
+    "kind": "library"
+  },
+  {
+    "url": "/en/sources/src-tedee-2022-comparison",
+    "title": {
+      "en": "src-tedee-2022-comparison"
+    },
+    "stage": 0,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L3",
+    "confidenceWorstTier": "二手参考",
+    "pageType": "detail",
+    "relPath": "en/sources/src-tedee-2022-comparison.html",
+    "kind": "library"
+  },
+  {
+    "url": "/en/sources/src-tedee-2022",
+    "title": {
+      "en": "The Best Smart Locks for 2022: Tedee, Nuki, Danalock, and Linus Compared"
+    },
+    "stage": 0,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L3",
+    "confidenceWorstTier": "二手参考",
+    "pageType": "detail",
+    "relPath": "en/sources/src-tedee-2022.html",
+    "kind": "library"
+  },
+  {
+    "url": "/en/sources/src-tedee-spec",
+    "title": {
+      "en": "Tedee GO2 Official Technical Specifications &amp; Design Manual"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L3",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "en/sources/src-tedee-spec.html",
+    "kind": "library"
+  },
+  {
+    "url": "/en/sources/src-ti-drv8213",
+    "title": {
+      "en": "Texas Instruments DRV8213 Low-Voltage H-Bridge Motor Driver Datasheet"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L3",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "en/sources/src-ti-drv8213.html",
+    "kind": "library"
+  },
+  {
+    "url": "/en/sources/src-ti-ldc0851",
+    "title": {
+      "en": "Texas Instruments LDC0851 Differential Inductive Switch Datasheet"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L3",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "en/sources/src-ti-ldc0851.html",
+    "kind": "library"
+  },
+  {
+    "url": "/en/sources/src-ttlock-api",
+    "title": {
+      "en": "TTLock Open Platform API &amp; Wireless Protocol Specifications"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L3",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "en/sources/src-ttlock-api.html",
+    "kind": "library"
+  },
+  {
+    "url": "/en/sources-confidence",
+    "title": {
+      "en": "Data Sources &amp; Confidence Tiering System"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "en/sources-confidence.html",
+    "kind": "step_page"
+  },
+  {
+    "url": "/en/standards/ansi-a156-13",
+    "title": {
+      "en": "ANSI/BHMA A156.13 Mortise locks"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "锁型与标准",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "en/standards/ansi-a156-13.html",
+    "kind": "library"
+  },
+  {
+    "url": "/en/standards/ansi-a156-2",
+    "title": {
+      "en": "ANSI/BHMA A156.2 Bored and preassembled locks and latches"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "锁型与标准",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "en/standards/ansi-a156-2.html",
+    "kind": "library"
+  },
+  {
+    "url": "/en/standards/ansi-a156-25",
+    "title": {
+      "en": "ANSI/BHMA A156.25 Electrified locking devices"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "锁型与标准",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "en/standards/ansi-a156-25.html",
+    "kind": "library"
+  },
+  {
+    "url": "/en/standards/ansi-a156-36",
+    "title": {
+      "en": "ANSI/BHMA A156.36 Auxiliary locks and associated products (deadbolts)"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "锁型与标准",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "en/standards/ansi-a156-36.html",
+    "kind": "library"
+  },
+  {
+    "url": "/en/standards/as-4145-2",
+    "title": {
+      "en": "AS 4145.2-2008 Locksets and hardware for doors and windows - Mechanical locksets"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "锁型与标准",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "en/standards/as-4145-2.html",
+    "kind": "library"
+  },
+  {
+    "url": "/en/standards/bs-10621",
+    "title": {
+      "en": "BS 10621 Thief resistant locks lockable from outside only"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "锁型与标准",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "en/standards/bs-10621.html",
+    "kind": "library"
+  },
+  {
+    "url": "/en/standards/bs-3621",
+    "title": {
+      "en": "BS 3621 Thief resistant locks operated by key from both sides"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "锁型与标准",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "en/standards/bs-3621.html",
+    "kind": "library"
+  },
+  {
+    "url": "/en/standards/bs-8621",
+    "title": {
+      "en": "BS 8621 Thief resistant locks with keyless egress (thumb-turn or push-pad)"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "锁型与标准",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "en/standards/bs-8621.html",
+    "kind": "library"
+  },
+  {
+    "url": "/en/standards/din-18251",
+    "title": {
+      "en": "DIN 18251 Mortise locks for doors — case dimensions and requirements"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "锁型与标准",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "en/standards/din-18251.html",
+    "kind": "library"
+  },
+  {
+    "url": "/en/standards/din-18252",
+    "title": {
+      "en": "DIN 18252 Profile cylinders for doors"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "锁型与标准",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "en/standards/din-18252.html",
+    "kind": "library"
+  },
+  {
+    "url": "/en/standards/en-12209",
+    "title": {
+      "en": "EN 12209 Mechanically operated locks and latching devices"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "锁型与标准",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "en/standards/en-12209.html",
+    "kind": "library"
+  },
+  {
+    "url": "/en/standards/en-1303",
+    "title": {
+      "en": "EN 1303 Cylinders for locks"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "锁型与标准",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "en/standards/en-1303.html",
+    "kind": "library"
+  },
+  {
+    "url": "/en/standards/en-1634-1",
+    "title": {
+      "en": "EN 1634-1 Fire resistance and smoke control tests for door and shutter assemblies"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "锁型与标准",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "en/standards/en-1634-1.html",
+    "kind": "library"
+  },
+  {
+    "url": "/en/standards/",
+    "title": {
+      "en": "Lock standards index"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "锁型与标准",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "index",
+    "relPath": "en/standards/index.html",
+    "kind": "library"
+  },
+  {
+    "url": "/en/standards/jp-jis-a4702",
+    "title": {
+      "en": "JIS A 4702 (designation to be confirmed) Japanese door and hardware standard"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "锁型与标准",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "en/standards/jp-jis-a4702.html",
+    "kind": "library"
+  },
+  {
+    "url": "/en/standards/sg-scdf-coc",
+    "title": {
+      "en": "SCDF CoC (Singapore) Certificate of Conformity for fire-rated doorsets"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "锁型与标准",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "en/standards/sg-scdf-coc.html",
+    "kind": "library"
+  },
+  {
+    "url": "/en/standards/ss-312",
+    "title": {
+      "en": "Sold Secure SS312 Sold Secure cylinder scheme (Bronze, Silver, Diamond)"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "锁型与标准",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "en/standards/ss-312.html",
+    "kind": "library"
+  },
+  {
+    "url": "/en/standards/ts-007",
+    "title": {
+      "en": "TS 007 Enhanced security cylinder standard (1, 2 or 3 star)"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "锁型与标准",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "en/standards/ts-007.html",
+    "kind": "library"
+  },
+  {
+    "url": "/en/state-sensing",
+    "title": {
+      "en": "Lock State Sensing &amp; Strike Bolt Detection Analysis"
+    },
+    "stage": 4,
+    "relatedStages": [
+      4
+    ],
+    "category": "方法与来源",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "en/state-sensing.html",
+    "kind": "step_page"
+  },
+  {
+    "url": "/en/tedee-2022-smart-locks-compared",
+    "title": {
+      "en": "Tedee 2022 Smart Locks Comparison &amp; Matrix"
+    },
+    "stage": 0,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L2",
+    "confidenceWorstTier": "二手参考",
+    "pageType": "detail",
+    "relPath": "en/tedee-2022-smart-locks-compared.html",
+    "kind": "step_page"
+  },
+  {
+    "url": "/en/torque-current-estimate",
+    "title": {
+      "en": "Motor Torque, Speed &amp; Operating Current Derivation"
+    },
+    "stage": 3,
+    "relatedStages": [
+      3
+    ],
+    "category": "方法与来源",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "en/torque-current-estimate.html",
+    "kind": "step_page"
+  },
+  {
+    "url": "/en/visitor-overview",
+    "title": {
+      "en": "Global Mechanical Locks &amp; Smart Retrofit Buyer Guide"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "en/visitor-overview.html",
+    "kind": "step_page"
+  },
+  {
+    "url": "/euro-locks-catalog",
+    "title": {
+      "zh": "欧洲 22 款实物锁型图谱全录"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "euro-locks-catalog.html",
+    "kind": "step_page"
+  },
+  {
+    "url": "/euro-locks-overview",
+    "title": {
+      "zh": "欧洲门锁统计与图片总览"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "euro-locks-overview.html",
+    "kind": "step_page"
+  },
+  {
+    "url": "/extended-resources",
+    "title": {
+      "zh": "全球门锁与非欧区域扩展资料库"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "extended-resources.html",
+    "kind": "step_page"
+  },
+  {
+    "url": "/field-issues",
+    "title": {
+      "zh": "现场实录与故障工单"
+    },
+    "stage": 6,
+    "relatedStages": [
+      0
+    ],
+    "category": "现场与案例",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "field-issues.html",
+    "kind": "step_page"
+  },
+  {
+    "url": "/frame-module",
+    "title": {
+      "zh": "门框传感模块供电与近场无线握手工程分析"
+    },
+    "stage": 4,
+    "relatedStages": [
+      4
+    ],
+    "category": "方法与来源",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "frame-module.html",
+    "kind": "step_page"
+  },
+  {
+    "url": "/glossary",
+    "title": {
+      "zh": "📚 出海门锁五金与智能化改造工程词典"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "glossary.html",
+    "kind": "step_page"
+  },
+  {
+    "url": "/identify",
+    "title": {
+      "zh": "识别我的锁"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "identify.html",
+    "kind": "step_page"
+  },
+  {
+    "url": "/",
+    "title": {
+      "zh": "全球机械门锁开放知识库与实物图谱"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L1",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "index.html",
+    "kind": "step_page"
+  },
+  {
+    "url": "/indigenous-guides",
+    "title": {
+      "zh": "全球机械门锁工业索引与本土辨锁指南"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "indigenous-guides.html",
+    "kind": "library"
+  },
+  {
+    "url": "/install-gallery",
+    "title": {
+      "zh": "🔧 全球各类安装工程实物案例图库"
+    },
+    "stage": 6,
+    "relatedStages": [
+      0
+    ],
+    "category": "现场与案例",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "install-gallery.html",
+    "kind": "step_page"
+  },
+  {
+    "url": "/japan-engravings",
+    "title": {
+      "zh": "🇯🇵 日本主流门锁面板刻印速查字典 (フロント刻印)"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "japan-engravings.html",
+    "kind": "step_page"
+  },
+  {
+    "url": "/locks/au-deadlatch",
+    "title": {
+      "zh": "澳洲活舌锁与死锁"
+    },
+    "stage": 1,
+    "relatedStages": [
+      1
+    ],
+    "category": "锁型与标准",
+    "depth": "L3",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "locks/au-deadlatch.html",
+    "kind": "library"
+  },
+  {
+    "url": "/locks/euro-cylinder-mortise",
+    "title": {
+      "zh": "欧标槽型锁芯 + 插芯锁体（DIN）"
+    },
+    "stage": 1,
+    "relatedStages": [
+      1
+    ],
+    "category": "锁型与标准",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "locks/euro-cylinder-mortise.html",
+    "kind": "library"
+  },
+  {
+    "url": "/locks/in-mortise-rim",
+    "title": {
+      "zh": "印度插芯把手锁、外装夜锁与球形锁"
+    },
+    "stage": 1,
+    "relatedStages": [
+      1
+    ],
+    "category": "锁型与标准",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "locks/in-mortise-rim.html",
+    "kind": "library"
+  },
+  {
+    "url": "/locks/",
+    "title": {
+      "zh": "锁型图库"
+    },
+    "stage": 1,
+    "relatedStages": [
+      1
+    ],
+    "category": "锁型与标准",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "index",
+    "relPath": "locks/index.html",
+    "kind": "library"
+  },
+  {
+    "url": "/locks/jp-miwa-case",
+    "title": {
+      "zh": "日式插芯锁体与锁芯（MIWA / GOAL 类）"
+    },
+    "stage": 1,
+    "relatedStages": [
+      1
+    ],
+    "category": "锁型与标准",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "locks/jp-miwa-case.html",
+    "kind": "library"
+  },
+  {
+    "url": "/locks/kr-pushpull-mortise",
+    "title": {
+      "zh": "韩系推拉式数字锁基座（插芯锁体）"
+    },
+    "stage": 1,
+    "relatedStages": [
+      1
+    ],
+    "category": "锁型与标准",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "locks/kr-pushpull-mortise.html",
+    "kind": "library"
+  },
+  {
+    "url": "/locks/multipoint-upvc",
+    "title": {
+      "zh": "多点联动锁（uPVC / 复合门）"
+    },
+    "stage": 1,
+    "relatedStages": [
+      1
+    ],
+    "category": "锁型与标准",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "locks/multipoint-upvc.html",
+    "kind": "library"
+  },
+  {
+    "url": "/locks/nordic-oval-cylinder",
+    "title": {
+      "zh": "北欧椭圆锁芯（斯堪的纳维亚锁族）"
+    },
+    "stage": 1,
+    "relatedStages": [
+      1
+    ],
+    "category": "锁型与标准",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "locks/nordic-oval-cylinder.html",
+    "kind": "library"
+  },
+  {
+    "url": "/locks/padlock-hasppad",
+    "title": {
+      "zh": "挂锁、搭扣与锁鼻"
+    },
+    "stage": 1,
+    "relatedStages": [
+      1
+    ],
+    "category": "锁型与标准",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "locks/padlock-hasppad.html",
+    "kind": "library"
+  },
+  {
+    "url": "/locks/rim-nightlatch",
+    "title": {
+      "zh": "外装夜锁（贴面安装）"
+    },
+    "stage": 1,
+    "relatedStages": [
+      1
+    ],
+    "category": "锁型与标准",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "locks/rim-nightlatch.html",
+    "kind": "library"
+  },
+  {
+    "url": "/locks/sg-hdb-mortise",
+    "title": {
+      "zh": "新加坡 HDB 主门插芯锁组与铁闸锁"
+    },
+    "stage": 1,
+    "relatedStages": [
+      1
+    ],
+    "category": "锁型与标准",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "locks/sg-hdb-mortise.html",
+    "kind": "library"
+  },
+  {
+    "url": "/locks/sg-metal-gate-lock",
+    "title": {
+      "zh": "新加坡 HDB 金属防盗闸锁"
+    },
+    "stage": 1,
+    "relatedStages": [
+      1
+    ],
+    "category": "锁型与标准",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "locks/sg-metal-gate-lock.html",
+    "kind": "library"
+  },
+  {
+    "url": "/locks/swiss-round-cylinder",
+    "title": {
+      "zh": "瑞士圆柱锁芯（Ø22 mm Rundzylinder / RZ）"
+    },
+    "stage": 1,
+    "relatedStages": [
+      1
+    ],
+    "category": "锁型与标准",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "locks/swiss-round-cylinder.html",
+    "kind": "library"
+  },
+  {
+    "url": "/locks/table",
+    "title": {
+      "zh": "锁型参数速查表"
+    },
+    "stage": 2,
+    "relatedStages": [
+      1
+    ],
+    "category": "锁型与标准",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "locks/table.html",
+    "kind": "library"
+  },
+  {
+    "url": "/locks/uk-5-lever-mortice",
+    "title": {
+      "zh": "五拨杆插芯锁（BS 3621）"
+    },
+    "stage": 1,
+    "relatedStages": [
+      1
+    ],
+    "category": "锁型与标准",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "locks/uk-5-lever-mortice.html",
+    "kind": "library"
+  },
+  {
+    "url": "/locks/uk-oval-cylinder",
+    "title": {
+      "zh": "英标椭圆锁芯（uPVC 与复合门）[待核实测]"
+    },
+    "stage": 1,
+    "relatedStages": [
+      1
+    ],
+    "category": "锁型与标准",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "locks/uk-oval-cylinder.html",
+    "kind": "library"
+  },
+  {
+    "url": "/locks/us-bored-lever",
+    "title": {
+      "zh": "开孔式把手锁 / 球形锁（ANSI/BHMA A156.2）"
+    },
+    "stage": 1,
+    "relatedStages": [
+      1
+    ],
+    "category": "锁型与标准",
+    "depth": "L3",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "locks/us-bored-lever.html",
+    "kind": "library"
+  },
+  {
+    "url": "/locks/us-deadbolt",
+    "title": {
+      "zh": "单缸插销锁（ANSI/BHMA A156.36）"
+    },
+    "stage": 1,
+    "relatedStages": [
+      1
+    ],
+    "category": "锁型与标准",
+    "depth": "L3",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "locks/us-deadbolt.html",
+    "kind": "library"
+  },
+  {
+    "url": "/locks/us-mortise",
+    "title": {
+      "zh": "美式插芯锁组（ANSI/BHMA A156.13）"
+    },
+    "stage": 1,
+    "relatedStages": [
+      1
+    ],
+    "category": "锁型与标准",
+    "depth": "L3",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "locks/us-mortise.html",
+    "kind": "library"
+  },
+  {
+    "url": "/market-signals",
+    "title": {
+      "zh": "企业规模与公开市场信号"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "market-signals.html",
+    "kind": "step_page"
+  },
+  {
+    "url": "/measure",
+    "title": {
+      "zh": "测量指南"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "measure.html",
+    "kind": "step_page"
+  },
+  {
+    "url": "/multipoint-locks",
+    "title": {
+      "zh": "多点联动锁 (MPL) 机械机制与后装条件"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "multipoint-locks.html",
+    "kind": "step_page"
+  },
+  {
+    "url": "/open-items",
+    "title": {
+      "zh": "待核对条目与实测工程清单"
+    },
+    "stage": 6,
+    "relatedStages": [
+      6
+    ],
+    "category": "方法与来源",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "open-items.html",
+    "kind": "step_page"
+  },
+  {
+    "url": "/patent-avoidance",
+    "title": {
+      "zh": "后装智能锁专利壁垒与海外规避设计Patent FTO Guide"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "patent-avoidance.html",
+    "kind": "step_page"
+  },
+  {
+    "url": "/photo",
+    "title": {
+      "zh": "拍照量尺寸"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "photo.html",
+    "kind": "step_page"
+  },
+  {
+    "url": "/retrofit/full-lock-replacement",
+    "title": {
+      "zh": "同孔位整体换锁"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "retrofit/full-lock-replacement.html",
+    "kind": "step_page"
+  },
+  {
+    "url": "/retrofit/gate-actuator",
+    "title": {
+      "zh": "铁闸执行器（拨杆 / 链条 / 磁力）"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "retrofit/gate-actuator.html",
+    "kind": "step_page"
+  },
+  {
+    "url": "/retrofit/",
+    "title": {
+      "zh": "改造架构对照"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "index",
+    "relPath": "retrofit/index.html",
+    "kind": "step_page"
+  },
+  {
+    "url": "/retrofit/integrated-cylinder",
+    "title": {
+      "zh": "电子部件集成在锁芯内"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "retrofit/integrated-cylinder.html",
+    "kind": "step_page"
+  },
+  {
+    "url": "/retrofit/interior-handle-motor",
+    "title": {
+      "zh": "电机取代内侧把手"
+    },
+    "stage": 3,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "retrofit/interior-handle-motor.html",
+    "kind": "step_page"
+  },
+  {
+    "url": "/retrofit/motor-on-thumbturn",
+    "title": {
+      "zh": "电机驱动内侧旋钮"
+    },
+    "stage": 3,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "retrofit/motor-on-thumbturn.html",
+    "kind": "step_page"
+  },
+  {
+    "url": "/retrofit/rim-lock-motor",
+    "title": {
+      "zh": "外装锁（贴面锁）电机改造"
+    },
+    "stage": 3,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "retrofit/rim-lock-motor.html",
+    "kind": "step_page"
+  },
+  {
+    "url": "/retrofit/surface-deadbolt-motor",
+    "title": {
+      "zh": "表面安装：驱动插销旋钮"
+    },
+    "stage": 3,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "retrofit/surface-deadbolt-motor.html",
+    "kind": "step_page"
+  },
+  {
+    "url": "/retrofit-",
+    "title": {
+      "zh": "后装智能锁改装设计全景索引树Retrofit Master Index"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "retrofit-index.html",
+    "kind": "step_page"
+  },
+  {
+    "url": "/retrofit",
+    "title": {
+      "zh": "智能锁改造架构与工程避坑指南"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "retrofit.html",
+    "kind": "step_page"
+  },
+  {
+    "url": "/search",
+    "title": {
+      "zh": "搜索"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "search.html",
+    "kind": "step_page"
+  },
+  {
+    "url": "/sensor-architecture",
+    "title": {
+      "zh": "锁舌与门位传感解耦架构与 4D 真值表"
+    },
+    "stage": 4,
+    "relatedStages": [
+      4
+    ],
+    "category": "方法与来源",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "sensor-architecture.html",
+    "kind": "step_page"
+  },
+  {
+    "url": "/site-map",
+    "title": {
+      "zh": "全站工程页面关系地图与分级导览"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "site-map.html",
+    "kind": "meta"
+  },
+  {
+    "url": "/sources/src-as-4145-2",
+    "title": {
+      "zh": "AS 4145.2-2008: 门窗用锁具与五金 - 机械锁具"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "sources/src-as-4145-2.html",
+    "kind": "library"
+  },
+  {
+    "url": "/sources/src-assa-switch-contacts",
+    "title": {
+      "zh": "ASSA ABLOY 门锁监控微动开关与机械触点技术规范"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "sources/src-assa-switch-contacts.html",
+    "kind": "library"
+  },
+  {
+    "url": "/sources/src-august-spec",
+    "title": {
+      "zh": "August Wi-Fi Smart Lock 官方设计说明与技术规格"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "sources/src-august-spec.html",
+    "kind": "library"
+  },
+  {
+    "url": "/sources/src-bs-3621",
+    "title": {
+      "zh": "英国标准 BS 3621: 防盗插芯锁与夜闩锁五金技术规范"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "sources/src-bs-3621.html",
+    "kind": "library"
+  },
+  {
+    "url": "/sources/src-current-estimate-formula",
+    "title": {
+      "zh": "智能锁电机动力学与电流工程估算模型"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "sources/src-current-estimate-formula.html",
+    "kind": "library"
+  },
+  {
+    "url": "/sources/src-din-18251",
+    "title": {
+      "zh": "DIN 18251: 门用插芯锁 - 锁体尺寸与工程规范 (第1至3部分)"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "sources/src-din-18251.html",
+    "kind": "library"
+  },
+  {
+    "url": "/sources/src-din-18252",
+    "title": {
+      "zh": "DIN 18252: 建筑五金 - 门用槽型锁芯 - 要求与试验方法"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "sources/src-din-18252.html",
+    "kind": "library"
+  },
+  {
+    "url": "/sources/src-en-12209",
+    "title": {
+      "zh": "EN 12209: 建筑五金 - 机械操作锁具与锁扣板 - 要求与试验方法"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "sources/src-en-12209.html",
+    "kind": "library"
+  },
+  {
+    "url": "/sources/src-en-1303",
+    "title": {
+      "zh": "EN 1303: 建筑五金 - 门锁用锁芯 - 要求与试验方法"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "sources/src-en-1303.html",
+    "kind": "library"
+  },
+  {
+    "url": "/sources/src-en-179-1125",
+    "title": {
+      "zh": "EN 179 / EN 1125: 紧急出口装置与通道推杠逃生门安全标准"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "sources/src-en-179-1125.html",
+    "kind": "library"
+  },
+  {
+    "url": "/sources/src-era-catalog",
+    "title": {
+      "zh": "ERA Home Security 英国多点联动锁与锁体官方工程选型手册"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "sources/src-era-catalog.html",
+    "kind": "library"
+  },
+  {
+    "url": "/sources/src-eu-battery-regulation",
+    "title": {
+      "zh": "欧盟新电池法规 - Regulation (EU) 2023/1542"
+    },
+    "stage": 3,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "sources/src-eu-battery-regulation.html",
+    "kind": "library"
+  },
+  {
+    "url": "/sources/src-eu-cra-regulation",
+    "title": {
+      "zh": "欧盟网络韧性法案 (CRA) - Regulation (EU) 2024/2847"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "sources/src-eu-cra-regulation.html",
+    "kind": "library"
+  },
+  {
+    "url": "/sources/src-eu-red-cybersecurity",
+    "title": {
+      "zh": "欧盟无线电设备指令 (RED) 网络安全授权条例与 EN 18031 标准"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "sources/src-eu-red-cybersecurity.html",
+    "kind": "library"
+  },
+  {
+    "url": "/sources/src-field-measurement",
+    "title": {
+      "zh": "现场实测与工规量具采样待核规范"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "sources/src-field-measurement.html",
+    "kind": "library"
+  },
+  {
+    "url": "/sources/src-iec-62133-un383",
+    "title": {
+      "zh": "UN 38.3 锂电池运输安全试验与 IEC 62133-2 电气安全规范"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "sources/src-iec-62133-un383.html",
+    "kind": "library"
+  },
+  {
+    "url": "/sources/src-interlink-fsr400",
+    "title": {
+      "zh": "Interlink Electronics FSR 400 系列力敏电阻技术手册"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "sources/src-interlink-fsr400.html",
+    "kind": "library"
+  },
+  {
+    "url": "/sources/src-motor-blog-ref",
+    "title": {
+      "zh": "微电机与齿轮箱应用经验参考博客"
+    },
+    "stage": 3,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "sources/src-motor-blog-ref.html",
+    "kind": "library"
+  },
+  {
+    "url": "/sources/src-nuki-spec",
+    "title": {
+      "zh": "Nuki Smart Lock 官方技术白皮书与安装尺寸量规"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "sources/src-nuki-spec.html",
+    "kind": "library"
+  },
+  {
+    "url": "/sources/src-omron-d2hw",
+    "title": {
+      "zh": "欧姆龙 Omron D2HW 密封型超微型微动开关规格书"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "sources/src-omron-d2hw.html",
+    "kind": "library"
+  },
+  {
+    "url": "/sources/src-pas-24",
+    "title": {
+      "zh": "英国标准 PAS 24: 门窗总成增强防盗性能技术规范 (多点锁基准)"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "sources/src-pas-24.html",
+    "kind": "library"
+  },
+  {
+    "url": "/sources/src-ss-312",
+    "title": {
+      "zh": "SS 312 / Sold Secure: 斯堪的纳维亚与英国高安全锁芯规范"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "sources/src-ss-312.html",
+    "kind": "library"
+  },
+  {
+    "url": "/sources/src-tedee-2022-comparison",
+    "title": {
+      "zh": "src-tedee-2022-comparison"
+    },
+    "stage": 0,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L2",
+    "confidenceWorstTier": "二手参考",
+    "pageType": "detail",
+    "relPath": "sources/src-tedee-2022-comparison.html",
+    "kind": "library"
+  },
+  {
+    "url": "/sources/src-tedee-2022",
+    "title": {
+      "zh": "Tedee 2022 智能锁主流机型横评文献"
+    },
+    "stage": 0,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L2",
+    "confidenceWorstTier": "二手参考",
+    "pageType": "detail",
+    "relPath": "sources/src-tedee-2022.html",
+    "kind": "library"
+  },
+  {
+    "url": "/sources/src-tedee-spec",
+    "title": {
+      "zh": "Tedee GO2 官方技术规格与设计手册"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "sources/src-tedee-spec.html",
+    "kind": "library"
+  },
+  {
+    "url": "/sources/src-ti-drv8213",
+    "title": {
+      "zh": "德州仪器 TI DRV8213 低压全桥电机驱动芯片数据手册"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "sources/src-ti-drv8213.html",
+    "kind": "library"
+  },
+  {
+    "url": "/sources/src-ti-ldc0851",
+    "title": {
+      "zh": "德州仪器 TI LDC0851 微功耗差分电感式接近开关数据手册"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "sources/src-ti-ldc0851.html",
+    "kind": "library"
+  },
+  {
+    "url": "/sources/src-ttlock-api",
+    "title": {
+      "zh": "TTLock (通通锁) 开放平台开放接口与系统技术白皮书"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "sources/src-ttlock-api.html",
+    "kind": "library"
+  },
+  {
+    "url": "/sources-confidence",
+    "title": {
+      "zh": "数据来源规范与可信度分级体系"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "sources-confidence.html",
+    "kind": "step_page"
+  },
+  {
+    "url": "/standards/ansi-a156-13",
+    "title": {
+      "zh": "ANSI/BHMA A156.13 美式插芯锁"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "锁型与标准",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "standards/ansi-a156-13.html",
+    "kind": "library"
+  },
+  {
+    "url": "/standards/ansi-a156-2",
+    "title": {
+      "zh": "ANSI/BHMA A156.2 开孔式与预装锁具及锁扣"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "锁型与标准",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "standards/ansi-a156-2.html",
+    "kind": "library"
+  },
+  {
+    "url": "/standards/ansi-a156-25",
+    "title": {
+      "zh": "ANSI/BHMA A156.25 电动化锁具装置"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "锁型与标准",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "standards/ansi-a156-25.html",
+    "kind": "library"
+  },
+  {
+    "url": "/standards/ansi-a156-36",
+    "title": {
+      "zh": "ANSI/BHMA A156.36 辅助锁及相关产品（插销锁）"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "锁型与标准",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "standards/ansi-a156-36.html",
+    "kind": "library"
+  },
+  {
+    "url": "/standards/as-4145-2",
+    "title": {
+      "zh": "AS 4145.2-2008 门窗锁具及五金 - 机械锁具（澳洲标准）"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "锁型与标准",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "standards/as-4145-2.html",
+    "kind": "library"
+  },
+  {
+    "url": "/standards/bs-10621",
+    "title": {
+      "zh": "BS 10621 仅可从外侧上锁的防盗锁"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "锁型与标准",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "standards/bs-10621.html",
+    "kind": "library"
+  },
+  {
+    "url": "/standards/bs-3621",
+    "title": {
+      "zh": "BS 3621 双面钥匙操作的防盗锁"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "锁型与标准",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "standards/bs-3621.html",
+    "kind": "library"
+  },
+  {
+    "url": "/standards/bs-8621",
+    "title": {
+      "zh": "BS 8621 带免钥匙逃生的防盗锁（旋钮或按钮）"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "锁型与标准",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "standards/bs-8621.html",
+    "kind": "library"
+  },
+  {
+    "url": "/standards/din-18251",
+    "title": {
+      "zh": "DIN 18251 门用插芯锁——锁体尺寸与要求"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "锁型与标准",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "standards/din-18251.html",
+    "kind": "library"
+  },
+  {
+    "url": "/standards/din-18252",
+    "title": {
+      "zh": "DIN 18252 门用槽型锁芯"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "锁型与标准",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "standards/din-18252.html",
+    "kind": "library"
+  },
+  {
+    "url": "/standards/en-12209",
+    "title": {
+      "zh": "EN 12209 机械操作锁具与锁扣装置"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "锁型与标准",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "standards/en-12209.html",
+    "kind": "library"
+  },
+  {
+    "url": "/standards/en-1303",
+    "title": {
+      "zh": "EN 1303 锁用锁芯"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "锁型与标准",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "standards/en-1303.html",
+    "kind": "library"
+  },
+  {
+    "url": "/standards/en-1634-1",
+    "title": {
+      "zh": "EN 1634-1 门与卷帘门组的耐火与防烟试验"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "锁型与标准",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "standards/en-1634-1.html",
+    "kind": "library"
+  },
+  {
+    "url": "/standards/",
+    "title": {
+      "zh": "锁具标准索引"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "锁型与标准",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "index",
+    "relPath": "standards/index.html",
+    "kind": "library"
+  },
+  {
+    "url": "/standards/jp-jis-a4702",
+    "title": {
+      "zh": "JIS A 4702 (designation to be confirmed) 日本门与五金标准"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "锁型与标准",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "standards/jp-jis-a4702.html",
+    "kind": "library"
+  },
+  {
+    "url": "/standards/sg-scdf-coc",
+    "title": {
+      "zh": "SCDF CoC (Singapore) 耐火门组符合性证书（CoC）"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "锁型与标准",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "standards/sg-scdf-coc.html",
+    "kind": "library"
+  },
+  {
+    "url": "/standards/ss-312",
+    "title": {
+      "zh": "Sold Secure SS312 Sold Secure 锁芯认证（铜、银、钻石）"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "锁型与标准",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "standards/ss-312.html",
+    "kind": "library"
+  },
+  {
+    "url": "/standards/ts-007",
+    "title": {
+      "zh": "TS 007 增强安全锁芯标准（一星、二星、三星）"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "锁型与标准",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "standards/ts-007.html",
+    "kind": "library"
+  },
+  {
+    "url": "/state-sensing",
+    "title": {
+      "zh": "门锁状态感知与入扣传感方案工程分析"
+    },
+    "stage": 4,
+    "relatedStages": [
+      4
+    ],
+    "category": "方法与来源",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "state-sensing.html",
+    "kind": "step_page"
+  },
+  {
+    "url": "/tedee-2022-smart-locks-compared",
+    "title": {
+      "zh": "Tedee 2022 智能锁对比整理与兼容矩阵"
+    },
+    "stage": 0,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L2",
+    "confidenceWorstTier": "二手参考",
+    "pageType": "detail",
+    "relPath": "tedee-2022-smart-locks-compared.html",
+    "kind": "step_page"
+  },
+  {
+    "url": "/torque-current-estimate",
+    "title": {
+      "zh": "电机扭矩、转速与工作电流理论推导模型"
+    },
+    "stage": 3,
+    "relatedStages": [
+      3
+    ],
+    "category": "方法与来源",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "torque-current-estimate.html",
+    "kind": "step_page"
+  },
+  {
+    "url": "/visitor-overview",
+    "title": {
+      "zh": "全球机械门锁选型与智能改装指南"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "visitor-overview.html",
+    "kind": "step_page"
+  },
+  {
+    "url": "/zh/adapters",
+    "title": {
+      "zh": "标准转接工具与五金配件库"
+    },
+    "stage": 2,
+    "relatedStages": [
+      0
+    ],
+    "category": "部件与工具",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "zh/adapters.html",
+    "kind": "step_page"
+  },
+  {
+    "url": "/zh/adjacent-products",
+    "title": {
+      "zh": "相邻五金领域加装改造技术调研与借鉴"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "zh/adjacent-products.html",
+    "kind": "step_page"
+  },
+  {
+    "url": "/zh/bestseller-matrix",
+    "title": {
+      "zh": "📊 海外电商代表性防盗机械锁兼容性条目统计 (本库收录)"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "zh/bestseller-matrix.html",
+    "kind": "step_page"
+  },
+  {
+    "url": "/zh/categories/af-sa",
+    "title": {
+      "zh": "🇮🇳🇿🇦 非洲与南亚板块"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "现场与案例",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "zh/categories/af-sa.html",
+    "kind": "library"
+  },
+  {
+    "url": "/zh/categories/europe5",
+    "title": {
+      "zh": "🇪🇺 欧陆五国板块"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "现场与案例",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "zh/categories/europe5.html",
+    "kind": "library"
+  },
+  {
+    "url": "/zh/categories/gcc",
+    "title": {
+      "zh": "🇦🇪🇸🇦 中东海湾板块"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "现场与案例",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "zh/categories/gcc.html",
+    "kind": "library"
+  },
+  {
+    "url": "/zh/categories/jp-kr",
+    "title": {
+      "zh": "🇯🇵🇰🇷 日韩精工板块"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "现场与案例",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "zh/categories/jp-kr.html",
+    "kind": "library"
+  },
+  {
+    "url": "/zh/categories/latam",
+    "title": {
+      "zh": "🌎 拉美新兴板块"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "现场与案例",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "zh/categories/latam.html",
+    "kind": "library"
+  },
+  {
+    "url": "/zh/categories/na",
+    "title": {
+      "zh": "🇺🇸 北美标准板块"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "现场与案例",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "zh/categories/na.html",
+    "kind": "library"
+  },
+  {
+    "url": "/zh/categories/sea",
+    "title": {
+      "zh": "🇸🇬🇲🇾 东南亚板块"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "现场与案例",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "zh/categories/sea.html",
+    "kind": "library"
+  },
+  {
+    "url": "/zh/categories/uk-anz",
+    "title": {
+      "zh": "🇦🇺🇬🇧 澳洲与英国板块"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "现场与案例",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "zh/categories/uk-anz.html",
+    "kind": "library"
+  },
+  {
+    "url": "/zh/competitor-reviews",
+    "title": {
+      "zh": "全球后装智能锁外部评测与对比文献索引"
+    },
+    "stage": 0,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "zh/competitor-reviews.html",
+    "kind": "step_page"
+  },
+  {
+    "url": "/zh/competitors-august-wifi",
+    "title": {
+      "zh": "August Wi-Fi Smart Lock (4th Gen) 后装锁工程解析"
+    },
+    "stage": 0,
+    "relatedStages": [
+      0
+    ],
+    "category": "后装锁与品牌",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "zh/competitors-august-wifi.html",
+    "kind": "step_page"
+  },
+  {
+    "url": "/zh/competitors-brands",
+    "title": {
+      "zh": "全球后装智能锁标杆品牌档案库"
+    },
+    "stage": 0,
+    "relatedStages": [
+      0
+    ],
+    "category": "后装锁与品牌",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "zh/competitors-brands.html",
+    "kind": "step_page"
+  },
+  {
+    "url": "/zh/competitors-danalock-v3",
+    "title": {
+      "zh": "Danalock V3"
+    },
+    "stage": 0,
+    "relatedStages": [
+      0
+    ],
+    "category": "后装锁与品牌",
+    "depth": "L2",
+    "confidenceWorstTier": "二手参考",
+    "pageType": "detail",
+    "relPath": "zh/competitors-danalock-v3.html",
+    "kind": "step_page"
+  },
+  {
+    "url": "/zh/competitors-level-bolt",
+    "title": {
+      "zh": "Level Bolt 隐形智能锁后装锁工程解析"
+    },
+    "stage": 0,
+    "relatedStages": [
+      0
+    ],
+    "category": "后装锁与品牌",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "zh/competitors-level-bolt.html",
+    "kind": "step_page"
+  },
+  {
+    "url": "/zh/competitors-loqed-touch",
+    "title": {
+      "zh": "LOQED Touch Smart Lock"
+    },
+    "stage": 0,
+    "relatedStages": [
+      0
+    ],
+    "category": "后装锁与品牌",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "zh/competitors-loqed-touch.html",
+    "kind": "step_page"
+  },
+  {
+    "url": "/zh/competitors-nuki-3",
+    "title": {
+      "zh": "Nuki Smart Lock 3.0 / 3.0 Pro"
+    },
+    "stage": 0,
+    "relatedStages": [
+      0
+    ],
+    "category": "后装锁与品牌",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "zh/competitors-nuki-3.html",
+    "kind": "step_page"
+  },
+  {
+    "url": "/zh/competitors-nuki-4-pro",
+    "title": {
+      "zh": "Nuki Smart Lock 4.0 Pro"
+    },
+    "stage": 0,
+    "relatedStages": [
+      0
+    ],
+    "category": "后装锁与品牌",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "zh/competitors-nuki-4-pro.html",
+    "kind": "step_page"
+  },
+  {
+    "url": "/zh/competitors-nuki-smart-lock-ultra",
+    "title": {
+      "zh": "Nuki Smart Lock Ultra"
+    },
+    "stage": 0,
+    "relatedStages": [
+      0
+    ],
+    "category": "后装锁与品牌",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "zh/competitors-nuki-smart-lock-ultra.html",
+    "kind": "step_page"
+  },
+  {
+    "url": "/zh/competitors-switchbot-lock-pro",
+    "title": {
+      "zh": "SwitchBot Lock Pro"
+    },
+    "stage": 0,
+    "relatedStages": [
+      0
+    ],
+    "category": "后装锁与品牌",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "zh/competitors-switchbot-lock-pro.html",
+    "kind": "step_page"
+  },
+  {
+    "url": "/zh/competitors-tedee-go",
+    "title": {
+      "zh": "Tedee GO"
+    },
+    "stage": 0,
+    "relatedStages": [
+      0
+    ],
+    "category": "后装锁与品牌",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "zh/competitors-tedee-go.html",
+    "kind": "step_page"
+  },
+  {
+    "url": "/zh/competitors-tedee-go2",
+    "title": {
+      "zh": "Tedee GO2"
+    },
+    "stage": 0,
+    "relatedStages": [
+      0
+    ],
+    "category": "后装锁与品牌",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "zh/competitors-tedee-go2.html",
+    "kind": "step_page"
+  },
+  {
+    "url": "/zh/competitors-tedee-pro",
+    "title": {
+      "zh": "Tedee PRO"
+    },
+    "stage": 0,
+    "relatedStages": [
+      0
+    ],
+    "category": "后装锁与品牌",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "zh/competitors-tedee-pro.html",
+    "kind": "step_page"
+  },
+  {
+    "url": "/zh/competitors-timeline",
+    "title": {
+      "zh": "智能锁代际演进与上市时间线"
+    },
+    "stage": 0,
+    "relatedStages": [
+      0
+    ],
+    "category": "后装锁与品牌",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "zh/competitors-timeline.html",
+    "kind": "step_page"
+  },
+  {
+    "url": "/zh/competitors-yale-linus-l2",
+    "title": {
+      "zh": "Yale Linus Smart Lock L2"
+    },
+    "stage": 0,
+    "relatedStages": [
+      0
+    ],
+    "category": "后装锁与品牌",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "zh/competitors-yale-linus-l2.html",
+    "kind": "step_page"
+  },
+  {
+    "url": "/zh/competitors",
+    "title": {
+      "zh": "主流后装智能锁工程对比总览"
+    },
+    "stage": 0,
+    "relatedStages": [
+      0
+    ],
+    "category": "后装锁与品牌",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "zh/competitors.html",
+    "kind": "step_page"
+  },
+  {
+    "url": "/zh/contribute",
+    "title": {
+      "zh": "贡献"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "zh/contribute.html",
+    "kind": "step_page"
+  },
+  {
+    "url": "/zh/copyright-policy",
+    "title": {
+      "zh": "版权、引用与下架机制说明"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "zh/copyright-policy.html",
+    "kind": "step_page"
+  },
+  {
+    "url": "/zh/data-hub",
+    "title": {
+      "zh": "全球机械门锁工程数据中心与 B2B 资产枢纽"
+    },
+    "stage": 6,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "zh/data-hub.html",
+    "kind": "meta"
+  },
+  {
+    "url": "/zh/data",
+    "title": {
+      "zh": "开放数据与机器可读文件下载"
+    },
+    "stage": 6,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "zh/data.html",
+    "kind": "meta"
+  },
+  {
+    "url": "/zh/design-guide",
+    "title": {
+      "zh": "智能锁硬件工程师设计要点与工程假设指南"
+    },
+    "stage": 1,
+    "relatedStages": [
+      1
+    ],
+    "category": "方法与来源",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "zh/design-guide.html",
+    "kind": "step_page"
+  },
+  {
+    "url": "/zh/devices/1control-dory",
+    "title": {
+      "zh": "1Control DORY"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "部件与工具",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "zh/devices/1control-dory.html",
+    "kind": "library"
+  },
+  {
+    "url": "/zh/devices/aqara-u200",
+    "title": {
+      "zh": "Aqara Smart Lock U200"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "部件与工具",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "zh/devices/aqara-u200.html",
+    "kind": "library"
+  },
+  {
+    "url": "/zh/devices/asia-pushpull-digital",
+    "title": {
+      "zh": "Push-pull digital lock sets (Asian market category)"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "部件与工具",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "zh/devices/asia-pushpull-digital.html",
+    "kind": "library"
+  },
+  {
+    "url": "/zh/devices/august-smart-lock",
+    "title": {
+      "zh": "August Smart Lock (Pro / Wi-Fi)"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "部件与工具",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "zh/devices/august-smart-lock.html",
+    "kind": "library"
+  },
+  {
+    "url": "/zh/devices/",
+    "title": {
+      "zh": "参考设备"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "部件与工具",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "index",
+    "relPath": "zh/devices/index.html",
+    "kind": "library"
+  },
+  {
+    "url": "/zh/devices/nuki-smart-lock",
+    "title": {
+      "zh": "Nuki Smart Lock"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "部件与工具",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "zh/devices/nuki-smart-lock.html",
+    "kind": "library"
+  },
+  {
+    "url": "/zh/devices/switchbot-lock-pro",
+    "title": {
+      "zh": "SwitchBot Lock Pro"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "部件与工具",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "zh/devices/switchbot-lock-pro.html",
+    "kind": "library"
+  },
+  {
+    "url": "/zh/devices/tedee-smart-lock",
+    "title": {
+      "zh": "Tedee smart lock"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "部件与工具",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "zh/devices/tedee-smart-lock.html",
+    "kind": "library"
+  },
+  {
+    "url": "/zh/devices/yale-linus-l2",
+    "title": {
+      "zh": "Yale Linus L2"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "部件与工具",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "zh/devices/yale-linus-l2.html",
+    "kind": "library"
+  },
+  {
+    "url": "/zh/dimension-reference",
+    "title": {
+      "zh": "后装智能锁关键物理尺寸工程速查表"
+    },
+    "stage": 2,
+    "relatedStages": [
+      2
+    ],
+    "category": "方法与来源",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "zh/dimension-reference.html",
+    "kind": "step_page"
+  },
+  {
+    "url": "/zh/doorframe-sensor-module",
+    "title": {
+      "zh": "门框独立传感模组设计与微瓦功耗方案"
+    },
+    "stage": 4,
+    "relatedStages": [
+      4
+    ],
+    "category": "方法与来源",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "zh/doorframe-sensor-module.html",
+    "kind": "step_page"
+  },
+  {
+    "url": "/zh/drilling-templates",
+    "title": {
+      "zh": "📐 海外主流防盗锁 1:1 官方开孔打样模板"
+    },
+    "stage": 2,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "zh/drilling-templates.html",
+    "kind": "step_page"
+  },
+  {
+    "url": "/zh/drive-protection",
+    "title": {
+      "zh": "电机驱动电路保护原则与台架验证"
+    },
+    "stage": 5,
+    "relatedStages": [
+      5
+    ],
+    "category": "方法与来源",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "zh/drive-protection.html",
+    "kind": "step_page"
+  },
+  {
+    "url": "/zh/euro-locks-catalog",
+    "title": {
+      "zh": "欧洲 22 款实物锁型图谱全录"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "zh/euro-locks-catalog.html",
+    "kind": "step_page"
+  },
+  {
+    "url": "/zh/euro-locks-overview",
+    "title": {
+      "zh": "欧洲门锁统计与图片总览"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "zh/euro-locks-overview.html",
+    "kind": "step_page"
+  },
+  {
+    "url": "/zh/extended-resources",
+    "title": {
+      "zh": "全球门锁与非欧区域扩展资料库"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "zh/extended-resources.html",
+    "kind": "step_page"
+  },
+  {
+    "url": "/zh/field-issues",
+    "title": {
+      "zh": "现场实录与故障工单"
+    },
+    "stage": 6,
+    "relatedStages": [
+      0
+    ],
+    "category": "现场与案例",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "zh/field-issues.html",
+    "kind": "step_page"
+  },
+  {
+    "url": "/zh/frame-module",
+    "title": {
+      "zh": "门框传感模块供电与近场无线握手工程分析"
+    },
+    "stage": 4,
+    "relatedStages": [
+      4
+    ],
+    "category": "方法与来源",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "zh/frame-module.html",
+    "kind": "step_page"
+  },
+  {
+    "url": "/zh/glossary",
+    "title": {
+      "zh": "📚 出海门锁五金与智能化改造工程词典"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "zh/glossary.html",
+    "kind": "step_page"
+  },
+  {
+    "url": "/zh/identify",
+    "title": {
+      "zh": "识别我的锁"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "zh/identify.html",
+    "kind": "step_page"
+  },
+  {
+    "url": "/zh/",
+    "title": {
+      "zh": "全球机械门锁开放知识库与实物图谱"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L1",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "index",
+    "relPath": "zh/index.html",
+    "kind": "step_page"
+  },
+  {
+    "url": "/zh/indigenous-guides",
+    "title": {
+      "zh": "全球机械门锁工业索引与本土辨锁指南"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "zh/indigenous-guides.html",
+    "kind": "library"
+  },
+  {
+    "url": "/zh/install-gallery",
+    "title": {
+      "zh": "🔧 全球各类安装工程实物案例图库"
+    },
+    "stage": 6,
+    "relatedStages": [
+      0
+    ],
+    "category": "现场与案例",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "zh/install-gallery.html",
+    "kind": "step_page"
+  },
+  {
+    "url": "/zh/japan-engravings",
+    "title": {
+      "zh": "🇯🇵 日本主流门锁面板刻印速查字典 (フロント刻印)"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "zh/japan-engravings.html",
+    "kind": "step_page"
+  },
+  {
+    "url": "/zh/locks/au-deadlatch",
+    "title": {
+      "zh": "澳洲活舌锁与死锁"
+    },
+    "stage": 1,
+    "relatedStages": [
+      1
+    ],
+    "category": "锁型与标准",
+    "depth": "L3",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "zh/locks/au-deadlatch.html",
+    "kind": "library"
+  },
+  {
+    "url": "/zh/locks/euro-cylinder-mortise",
+    "title": {
+      "zh": "欧标槽型锁芯 + 插芯锁体（DIN）"
+    },
+    "stage": 1,
+    "relatedStages": [
+      1
+    ],
+    "category": "锁型与标准",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "zh/locks/euro-cylinder-mortise.html",
+    "kind": "library"
+  },
+  {
+    "url": "/zh/locks/in-mortise-rim",
+    "title": {
+      "zh": "印度插芯把手锁、外装夜锁与球形锁"
+    },
+    "stage": 1,
+    "relatedStages": [
+      1
+    ],
+    "category": "锁型与标准",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "zh/locks/in-mortise-rim.html",
+    "kind": "library"
+  },
+  {
+    "url": "/zh/locks/",
+    "title": {
+      "zh": "锁型图库"
+    },
+    "stage": 1,
+    "relatedStages": [
+      1
+    ],
+    "category": "锁型与标准",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "index",
+    "relPath": "zh/locks/index.html",
+    "kind": "library"
+  },
+  {
+    "url": "/zh/locks/jp-miwa-case",
+    "title": {
+      "zh": "日式插芯锁体与锁芯（MIWA / GOAL 类）"
+    },
+    "stage": 1,
+    "relatedStages": [
+      1
+    ],
+    "category": "锁型与标准",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "zh/locks/jp-miwa-case.html",
+    "kind": "library"
+  },
+  {
+    "url": "/zh/locks/kr-pushpull-mortise",
+    "title": {
+      "zh": "韩系推拉式数字锁基座（插芯锁体）"
+    },
+    "stage": 1,
+    "relatedStages": [
+      1
+    ],
+    "category": "锁型与标准",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "zh/locks/kr-pushpull-mortise.html",
+    "kind": "library"
+  },
+  {
+    "url": "/zh/locks/multipoint-upvc",
+    "title": {
+      "zh": "多点联动锁（uPVC / 复合门）"
+    },
+    "stage": 1,
+    "relatedStages": [
+      1
+    ],
+    "category": "锁型与标准",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "zh/locks/multipoint-upvc.html",
+    "kind": "library"
+  },
+  {
+    "url": "/zh/locks/nordic-oval-cylinder",
+    "title": {
+      "zh": "北欧椭圆锁芯（斯堪的纳维亚锁族）"
+    },
+    "stage": 1,
+    "relatedStages": [
+      1
+    ],
+    "category": "锁型与标准",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "zh/locks/nordic-oval-cylinder.html",
+    "kind": "library"
+  },
+  {
+    "url": "/zh/locks/padlock-hasppad",
+    "title": {
+      "zh": "挂锁、搭扣与锁鼻"
+    },
+    "stage": 1,
+    "relatedStages": [
+      1
+    ],
+    "category": "锁型与标准",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "zh/locks/padlock-hasppad.html",
+    "kind": "library"
+  },
+  {
+    "url": "/zh/locks/rim-nightlatch",
+    "title": {
+      "zh": "外装夜锁（贴面安装）"
+    },
+    "stage": 1,
+    "relatedStages": [
+      1
+    ],
+    "category": "锁型与标准",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "zh/locks/rim-nightlatch.html",
+    "kind": "library"
+  },
+  {
+    "url": "/zh/locks/sg-hdb-mortise",
+    "title": {
+      "zh": "新加坡 HDB 主门插芯锁组与铁闸锁"
+    },
+    "stage": 1,
+    "relatedStages": [
+      1
+    ],
+    "category": "锁型与标准",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "zh/locks/sg-hdb-mortise.html",
+    "kind": "library"
+  },
+  {
+    "url": "/zh/locks/sg-metal-gate-lock",
+    "title": {
+      "zh": "新加坡 HDB 金属防盗闸锁"
+    },
+    "stage": 1,
+    "relatedStages": [
+      1
+    ],
+    "category": "锁型与标准",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "zh/locks/sg-metal-gate-lock.html",
+    "kind": "library"
+  },
+  {
+    "url": "/zh/locks/swiss-round-cylinder",
+    "title": {
+      "zh": "瑞士圆柱锁芯（Ø22 mm Rundzylinder / RZ）"
+    },
+    "stage": 1,
+    "relatedStages": [
+      1
+    ],
+    "category": "锁型与标准",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "zh/locks/swiss-round-cylinder.html",
+    "kind": "library"
+  },
+  {
+    "url": "/zh/locks/table",
+    "title": {
+      "zh": "锁型参数速查表"
+    },
+    "stage": 2,
+    "relatedStages": [
+      1
+    ],
+    "category": "锁型与标准",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "zh/locks/table.html",
+    "kind": "library"
+  },
+  {
+    "url": "/zh/locks/uk-5-lever-mortice",
+    "title": {
+      "zh": "五拨杆插芯锁（BS 3621）"
+    },
+    "stage": 1,
+    "relatedStages": [
+      1
+    ],
+    "category": "锁型与标准",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "zh/locks/uk-5-lever-mortice.html",
+    "kind": "library"
+  },
+  {
+    "url": "/zh/locks/uk-oval-cylinder",
+    "title": {
+      "zh": "英标椭圆锁芯（uPVC 与复合门）[待核实测]"
+    },
+    "stage": 1,
+    "relatedStages": [
+      1
+    ],
+    "category": "锁型与标准",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "zh/locks/uk-oval-cylinder.html",
+    "kind": "library"
+  },
+  {
+    "url": "/zh/locks/us-bored-lever",
+    "title": {
+      "zh": "开孔式把手锁 / 球形锁（ANSI/BHMA A156.2）"
+    },
+    "stage": 1,
+    "relatedStages": [
+      1
+    ],
+    "category": "锁型与标准",
+    "depth": "L3",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "zh/locks/us-bored-lever.html",
+    "kind": "library"
+  },
+  {
+    "url": "/zh/locks/us-deadbolt",
+    "title": {
+      "zh": "单缸插销锁（ANSI/BHMA A156.36）"
+    },
+    "stage": 1,
+    "relatedStages": [
+      1
+    ],
+    "category": "锁型与标准",
+    "depth": "L3",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "zh/locks/us-deadbolt.html",
+    "kind": "library"
+  },
+  {
+    "url": "/zh/locks/us-mortise",
+    "title": {
+      "zh": "美式插芯锁组（ANSI/BHMA A156.13）"
+    },
+    "stage": 1,
+    "relatedStages": [
+      1
+    ],
+    "category": "锁型与标准",
+    "depth": "L3",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "zh/locks/us-mortise.html",
+    "kind": "library"
+  },
+  {
+    "url": "/zh/market-signals",
+    "title": {
+      "zh": "企业规模与公开市场信号"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "zh/market-signals.html",
+    "kind": "step_page"
+  },
+  {
+    "url": "/zh/measure",
+    "title": {
+      "zh": "测量指南"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "zh/measure.html",
+    "kind": "step_page"
+  },
+  {
+    "url": "/zh/multipoint-locks",
+    "title": {
+      "zh": "多点联动锁 (MPL) 机械机制与后装条件"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "zh/multipoint-locks.html",
+    "kind": "step_page"
+  },
+  {
+    "url": "/zh/open-items",
+    "title": {
+      "zh": "待核对条目与实测工程清单"
+    },
+    "stage": 6,
+    "relatedStages": [
+      6
+    ],
+    "category": "方法与来源",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "zh/open-items.html",
+    "kind": "step_page"
+  },
+  {
+    "url": "/zh/patent-avoidance",
+    "title": {
+      "zh": "后装智能锁专利壁垒与海外规避设计Patent FTO Guide"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "zh/patent-avoidance.html",
+    "kind": "step_page"
+  },
+  {
+    "url": "/zh/photo",
+    "title": {
+      "zh": "拍照量尺寸"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "zh/photo.html",
+    "kind": "step_page"
+  },
+  {
+    "url": "/zh/retrofit/full-lock-replacement",
+    "title": {
+      "zh": "同孔位整体换锁"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "zh/retrofit/full-lock-replacement.html",
+    "kind": "step_page"
+  },
+  {
+    "url": "/zh/retrofit/gate-actuator",
+    "title": {
+      "zh": "铁闸执行器（拨杆 / 链条 / 磁力）"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "zh/retrofit/gate-actuator.html",
+    "kind": "step_page"
+  },
+  {
+    "url": "/zh/retrofit/",
+    "title": {
+      "zh": "改造架构对照"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "index",
+    "relPath": "zh/retrofit/index.html",
+    "kind": "step_page"
+  },
+  {
+    "url": "/zh/retrofit/integrated-cylinder",
+    "title": {
+      "zh": "电子部件集成在锁芯内"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "zh/retrofit/integrated-cylinder.html",
+    "kind": "step_page"
+  },
+  {
+    "url": "/zh/retrofit/interior-handle-motor",
+    "title": {
+      "zh": "电机取代内侧把手"
+    },
+    "stage": 3,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "zh/retrofit/interior-handle-motor.html",
+    "kind": "step_page"
+  },
+  {
+    "url": "/zh/retrofit/motor-on-thumbturn",
+    "title": {
+      "zh": "电机驱动内侧旋钮"
+    },
+    "stage": 3,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "zh/retrofit/motor-on-thumbturn.html",
+    "kind": "step_page"
+  },
+  {
+    "url": "/zh/retrofit/rim-lock-motor",
+    "title": {
+      "zh": "外装锁（贴面锁）电机改造"
+    },
+    "stage": 3,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "zh/retrofit/rim-lock-motor.html",
+    "kind": "step_page"
+  },
+  {
+    "url": "/zh/retrofit/surface-deadbolt-motor",
+    "title": {
+      "zh": "表面安装：驱动插销旋钮"
+    },
+    "stage": 3,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "zh/retrofit/surface-deadbolt-motor.html",
+    "kind": "step_page"
+  },
+  {
+    "url": "/zh/retrofit-",
+    "title": {
+      "zh": "后装智能锁改装设计全景索引树Retrofit Master Index"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "zh/retrofit-index.html",
+    "kind": "step_page"
+  },
+  {
+    "url": "/zh/retrofit",
+    "title": {
+      "zh": "智能锁改造架构与工程避坑指南"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "zh/retrofit.html",
+    "kind": "step_page"
+  },
+  {
+    "url": "/zh/search",
+    "title": {
+      "zh": "搜索"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "zh/search.html",
+    "kind": "step_page"
+  },
+  {
+    "url": "/zh/sensor-architecture",
+    "title": {
+      "zh": "锁舌与门位传感解耦架构与 4D 真值表"
+    },
+    "stage": 4,
+    "relatedStages": [
+      4
+    ],
+    "category": "方法与来源",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "zh/sensor-architecture.html",
+    "kind": "step_page"
+  },
+  {
+    "url": "/zh/site-map",
+    "title": {
+      "zh": "全站工程页面关系地图与分级导览"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L1",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "zh/site-map.html",
+    "kind": "meta"
+  },
+  {
+    "url": "/zh/sources/src-as-4145-2",
+    "title": {
+      "zh": "AS 4145.2-2008: 门窗用锁具与五金 - 机械锁具"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L3",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "zh/sources/src-as-4145-2.html",
+    "kind": "library"
+  },
+  {
+    "url": "/zh/sources/src-assa-switch-contacts",
+    "title": {
+      "zh": "ASSA ABLOY 门锁监控微动开关与机械触点技术规范"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L3",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "zh/sources/src-assa-switch-contacts.html",
+    "kind": "library"
+  },
+  {
+    "url": "/zh/sources/src-august-spec",
+    "title": {
+      "zh": "August Wi-Fi Smart Lock 官方设计说明与技术规格"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L3",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "zh/sources/src-august-spec.html",
+    "kind": "library"
+  },
+  {
+    "url": "/zh/sources/src-bs-3621",
+    "title": {
+      "zh": "英国标准 BS 3621: 防盗插芯锁与夜闩锁五金技术规范"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L3",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "zh/sources/src-bs-3621.html",
+    "kind": "library"
+  },
+  {
+    "url": "/zh/sources/src-current-estimate-formula",
+    "title": {
+      "zh": "智能锁电机动力学与电流工程估算模型"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L3",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "zh/sources/src-current-estimate-formula.html",
+    "kind": "library"
+  },
+  {
+    "url": "/zh/sources/src-din-18251",
+    "title": {
+      "zh": "DIN 18251: 门用插芯锁 - 锁体尺寸与工程规范 (第1至3部分)"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L3",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "zh/sources/src-din-18251.html",
+    "kind": "library"
+  },
+  {
+    "url": "/zh/sources/src-din-18252",
+    "title": {
+      "zh": "DIN 18252: 建筑五金 - 门用槽型锁芯 - 要求与试验方法"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L3",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "zh/sources/src-din-18252.html",
+    "kind": "library"
+  },
+  {
+    "url": "/zh/sources/src-en-12209",
+    "title": {
+      "zh": "EN 12209: 建筑五金 - 机械操作锁具与锁扣板 - 要求与试验方法"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L3",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "zh/sources/src-en-12209.html",
+    "kind": "library"
+  },
+  {
+    "url": "/zh/sources/src-en-1303",
+    "title": {
+      "zh": "EN 1303: 建筑五金 - 门锁用锁芯 - 要求与试验方法"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L3",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "zh/sources/src-en-1303.html",
+    "kind": "library"
+  },
+  {
+    "url": "/zh/sources/src-en-179-1125",
+    "title": {
+      "zh": "EN 179 / EN 1125: 紧急出口装置与通道推杠逃生门安全标准"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L3",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "zh/sources/src-en-179-1125.html",
+    "kind": "library"
+  },
+  {
+    "url": "/zh/sources/src-era-catalog",
+    "title": {
+      "zh": "ERA Home Security 英国多点联动锁与锁体官方工程选型手册"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L3",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "zh/sources/src-era-catalog.html",
+    "kind": "library"
+  },
+  {
+    "url": "/zh/sources/src-eu-battery-regulation",
+    "title": {
+      "zh": "欧盟新电池法规 - Regulation (EU) 2023/1542"
+    },
+    "stage": 3,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L3",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "zh/sources/src-eu-battery-regulation.html",
+    "kind": "library"
+  },
+  {
+    "url": "/zh/sources/src-eu-cra-regulation",
+    "title": {
+      "zh": "欧盟网络韧性法案 (CRA) - Regulation (EU) 2024/2847"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L3",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "zh/sources/src-eu-cra-regulation.html",
+    "kind": "library"
+  },
+  {
+    "url": "/zh/sources/src-eu-red-cybersecurity",
+    "title": {
+      "zh": "欧盟无线电设备指令 (RED) 网络安全授权条例与 EN 18031 标准"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L3",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "zh/sources/src-eu-red-cybersecurity.html",
+    "kind": "library"
+  },
+  {
+    "url": "/zh/sources/src-field-measurement",
+    "title": {
+      "zh": "现场实测与工规量具采样待核规范"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L3",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "zh/sources/src-field-measurement.html",
+    "kind": "library"
+  },
+  {
+    "url": "/zh/sources/src-iec-62133-un383",
+    "title": {
+      "zh": "UN 38.3 锂电池运输安全试验与 IEC 62133-2 电气安全规范"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L3",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "zh/sources/src-iec-62133-un383.html",
+    "kind": "library"
+  },
+  {
+    "url": "/zh/sources/src-interlink-fsr400",
+    "title": {
+      "zh": "Interlink Electronics FSR 400 系列力敏电阻技术手册"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L3",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "zh/sources/src-interlink-fsr400.html",
+    "kind": "library"
+  },
+  {
+    "url": "/zh/sources/src-motor-blog-ref",
+    "title": {
+      "zh": "微电机与齿轮箱应用经验参考博客"
+    },
+    "stage": 3,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L3",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "zh/sources/src-motor-blog-ref.html",
+    "kind": "library"
+  },
+  {
+    "url": "/zh/sources/src-nuki-spec",
+    "title": {
+      "zh": "Nuki Smart Lock 官方技术白皮书与安装尺寸量规"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L3",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "zh/sources/src-nuki-spec.html",
+    "kind": "library"
+  },
+  {
+    "url": "/zh/sources/src-omron-d2hw",
+    "title": {
+      "zh": "欧姆龙 Omron D2HW 密封型超微型微动开关规格书"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L3",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "zh/sources/src-omron-d2hw.html",
+    "kind": "library"
+  },
+  {
+    "url": "/zh/sources/src-pas-24",
+    "title": {
+      "zh": "英国标准 PAS 24: 门窗总成增强防盗性能技术规范 (多点锁基准)"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L3",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "zh/sources/src-pas-24.html",
+    "kind": "library"
+  },
+  {
+    "url": "/zh/sources/src-ss-312",
+    "title": {
+      "zh": "SS 312 / Sold Secure: 斯堪的纳维亚与英国高安全锁芯规范"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L3",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "zh/sources/src-ss-312.html",
+    "kind": "library"
+  },
+  {
+    "url": "/zh/sources/src-tedee-2022-comparison",
+    "title": {
+      "zh": "src-tedee-2022-comparison"
+    },
+    "stage": 0,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L3",
+    "confidenceWorstTier": "二手参考",
+    "pageType": "detail",
+    "relPath": "zh/sources/src-tedee-2022-comparison.html",
+    "kind": "library"
+  },
+  {
+    "url": "/zh/sources/src-tedee-2022",
+    "title": {
+      "zh": "Tedee 2022 智能锁主流机型横评文献"
+    },
+    "stage": 0,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L3",
+    "confidenceWorstTier": "二手参考",
+    "pageType": "detail",
+    "relPath": "zh/sources/src-tedee-2022.html",
+    "kind": "library"
+  },
+  {
+    "url": "/zh/sources/src-tedee-spec",
+    "title": {
+      "zh": "Tedee GO2 官方技术规格与设计手册"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L3",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "zh/sources/src-tedee-spec.html",
+    "kind": "library"
+  },
+  {
+    "url": "/zh/sources/src-ti-drv8213",
+    "title": {
+      "zh": "德州仪器 TI DRV8213 低压全桥电机驱动芯片数据手册"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L3",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "zh/sources/src-ti-drv8213.html",
+    "kind": "library"
+  },
+  {
+    "url": "/zh/sources/src-ti-ldc0851",
+    "title": {
+      "zh": "德州仪器 TI LDC0851 微功耗差分电感式接近开关数据手册"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L3",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "zh/sources/src-ti-ldc0851.html",
+    "kind": "library"
+  },
+  {
+    "url": "/zh/sources/src-ttlock-api",
+    "title": {
+      "zh": "TTLock (通通锁) 开放平台开放接口与系统技术白皮书"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L3",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "zh/sources/src-ttlock-api.html",
+    "kind": "library"
+  },
+  {
+    "url": "/zh/sources-confidence",
+    "title": {
+      "zh": "数据来源规范与可信度分级体系"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "zh/sources-confidence.html",
+    "kind": "step_page"
+  },
+  {
+    "url": "/zh/standards/ansi-a156-13",
+    "title": {
+      "zh": "ANSI/BHMA A156.13 美式插芯锁"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "锁型与标准",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "zh/standards/ansi-a156-13.html",
+    "kind": "library"
+  },
+  {
+    "url": "/zh/standards/ansi-a156-2",
+    "title": {
+      "zh": "ANSI/BHMA A156.2 开孔式与预装锁具及锁扣"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "锁型与标准",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "zh/standards/ansi-a156-2.html",
+    "kind": "library"
+  },
+  {
+    "url": "/zh/standards/ansi-a156-25",
+    "title": {
+      "zh": "ANSI/BHMA A156.25 电动化锁具装置"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "锁型与标准",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "zh/standards/ansi-a156-25.html",
+    "kind": "library"
+  },
+  {
+    "url": "/zh/standards/ansi-a156-36",
+    "title": {
+      "zh": "ANSI/BHMA A156.36 辅助锁及相关产品（插销锁）"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "锁型与标准",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "zh/standards/ansi-a156-36.html",
+    "kind": "library"
+  },
+  {
+    "url": "/zh/standards/as-4145-2",
+    "title": {
+      "zh": "AS 4145.2-2008 门窗锁具及五金 - 机械锁具（澳洲标准）"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "锁型与标准",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "zh/standards/as-4145-2.html",
+    "kind": "library"
+  },
+  {
+    "url": "/zh/standards/bs-10621",
+    "title": {
+      "zh": "BS 10621 仅可从外侧上锁的防盗锁"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "锁型与标准",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "zh/standards/bs-10621.html",
+    "kind": "library"
+  },
+  {
+    "url": "/zh/standards/bs-3621",
+    "title": {
+      "zh": "BS 3621 双面钥匙操作的防盗锁"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "锁型与标准",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "zh/standards/bs-3621.html",
+    "kind": "library"
+  },
+  {
+    "url": "/zh/standards/bs-8621",
+    "title": {
+      "zh": "BS 8621 带免钥匙逃生的防盗锁（旋钮或按钮）"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "锁型与标准",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "zh/standards/bs-8621.html",
+    "kind": "library"
+  },
+  {
+    "url": "/zh/standards/din-18251",
+    "title": {
+      "zh": "DIN 18251 门用插芯锁——锁体尺寸与要求"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "锁型与标准",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "zh/standards/din-18251.html",
+    "kind": "library"
+  },
+  {
+    "url": "/zh/standards/din-18252",
+    "title": {
+      "zh": "DIN 18252 门用槽型锁芯"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "锁型与标准",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "zh/standards/din-18252.html",
+    "kind": "library"
+  },
+  {
+    "url": "/zh/standards/en-12209",
+    "title": {
+      "zh": "EN 12209 机械操作锁具与锁扣装置"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "锁型与标准",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "zh/standards/en-12209.html",
+    "kind": "library"
+  },
+  {
+    "url": "/zh/standards/en-1303",
+    "title": {
+      "zh": "EN 1303 锁用锁芯"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "锁型与标准",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "zh/standards/en-1303.html",
+    "kind": "library"
+  },
+  {
+    "url": "/zh/standards/en-1634-1",
+    "title": {
+      "zh": "EN 1634-1 门与卷帘门组的耐火与防烟试验"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "锁型与标准",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "zh/standards/en-1634-1.html",
+    "kind": "library"
+  },
+  {
+    "url": "/zh/standards/",
+    "title": {
+      "zh": "锁具标准索引"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "锁型与标准",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "index",
+    "relPath": "zh/standards/index.html",
+    "kind": "library"
+  },
+  {
+    "url": "/zh/standards/jp-jis-a4702",
+    "title": {
+      "zh": "JIS A 4702 (designation to be confirmed) 日本门与五金标准"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "锁型与标准",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "zh/standards/jp-jis-a4702.html",
+    "kind": "library"
+  },
+  {
+    "url": "/zh/standards/sg-scdf-coc",
+    "title": {
+      "zh": "SCDF CoC (Singapore) 耐火门组符合性证书（CoC）"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "锁型与标准",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "zh/standards/sg-scdf-coc.html",
+    "kind": "library"
+  },
+  {
+    "url": "/zh/standards/ss-312",
+    "title": {
+      "zh": "Sold Secure SS312 Sold Secure 锁芯认证（铜、银、钻石）"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "锁型与标准",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "zh/standards/ss-312.html",
+    "kind": "library"
+  },
+  {
+    "url": "/zh/standards/ts-007",
+    "title": {
+      "zh": "TS 007 增强安全锁芯标准（一星、二星、三星）"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "锁型与标准",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "zh/standards/ts-007.html",
+    "kind": "library"
+  },
+  {
+    "url": "/zh/state-sensing",
+    "title": {
+      "zh": "门锁状态感知与入扣传感方案工程分析"
+    },
+    "stage": 4,
+    "relatedStages": [
+      4
+    ],
+    "category": "方法与来源",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "zh/state-sensing.html",
+    "kind": "step_page"
+  },
+  {
+    "url": "/zh/tedee-2022-smart-locks-compared",
+    "title": {
+      "zh": "Tedee 2022 智能锁对比整理与兼容矩阵"
+    },
+    "stage": 0,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L2",
+    "confidenceWorstTier": "二手参考",
+    "pageType": "detail",
+    "relPath": "zh/tedee-2022-smart-locks-compared.html",
+    "kind": "step_page"
+  },
+  {
+    "url": "/zh/torque-current-estimate",
+    "title": {
+      "zh": "电机扭矩、转速与工作电流理论推导模型"
+    },
+    "stage": 3,
+    "relatedStages": [
+      3
+    ],
+    "category": "方法与来源",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "zh/torque-current-estimate.html",
+    "kind": "step_page"
+  },
+  {
+    "url": "/zh/visitor-overview",
+    "title": {
+      "zh": "全球机械门锁选型与智能改装指南"
+    },
+    "stage": 1,
+    "relatedStages": [
+      0
+    ],
+    "category": "方法与来源",
+    "depth": "L2",
+    "confidenceWorstTier": "官方资料",
+    "pageType": "detail",
+    "relPath": "zh/visitor-overview.html",
+    "kind": "step_page"
+  }
+]

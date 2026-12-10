@@ -1,0 +1,789 @@
+[
+  {
+    "fact_id": "fact-cylinder-euro-profile",
+    "topic": "cylinder_profile",
+    "name": {
+      "zh": "欧标槽型双锁芯基准截面",
+      "en": "Euro Profile Cylinder Baseline Geometry"
+    },
+    "value": "17 x 33 mm 水滴型截面",
+    "unit": "mm",
+    "condition": {
+      "zh": "DIN 18252 / EN 1303 规定标准单/双欧标锁芯",
+      "en": "DIN 18252 / EN 1303 standard single/double euro cylinders"
+    },
+    "tier": "A",
+    "source_id": "src-din-18252",
+    "family_ids": [
+      "euro-cylinder-mortise"
+    ],
+    "page_path": "/zh/euro-locks-catalog",
+    "page_path_en": "/en/euro-locks-catalog",
+    "anchor": "eu-19",
+    "image": "/assets/img/gallery/eu-19_real.jpg"
+  },
+  {
+    "fact_id": "fact-cylinder-nordic-oval",
+    "topic": "cylinder_profile",
+    "name": {
+      "zh": "北欧椭圆锁芯截面与双螺栓定位",
+      "en": "Nordic Oval Cylinder Profile & Fixing Holes"
+    },
+    "value": "长轴约 30mm 椭圆形，顶端双螺栓贯穿固定",
+    "unit": "mm",
+    "condition": {
+      "zh": "斯堪的纳维亚单/双椭圆锁芯，通常装于 ASSA 模块化锁体（需对照标准/法规正文）",
+      "en": "Scandinavian single/double oval cylinders on ASSA modular cases (requires full-text standard verification)"
+    },
+    "tier": "B",
+    "source_id": "src-ss-312",
+    "family_ids": [
+      "nordic-oval-cylinder"
+    ],
+    "page_path": "/zh/locks/nordic-oval-cylinder",
+    "page_path_en": "/en/locks/nordic-oval-cylinder",
+    "anchor": "measurements",
+    "image": "/assets/img/gallery/eu-25_schematic.png"
+  },
+  {
+    "fact_id": "fact-cylinder-swiss-rz",
+    "topic": "cylinder_profile",
+    "name": {
+      "zh": "瑞士 RZ 圆柱锁芯外径",
+      "en": "Swiss RZ Round Cylinder Outer Diameter"
+    },
+    "value": "外径 Ø22 mm 圆柱截面",
+    "unit": "mm",
+    "condition": {
+      "zh": "瑞士标准圆柱锁芯（瑞士 78mm PZ 锁体）",
+      "en": "Swiss standard round cylinders on 78mm PZ cases"
+    },
+    "tier": "B",
+    "source_id": "src-tedee-2022",
+    "family_ids": [
+      "swiss-round-cylinder"
+    ],
+    "page_path": "/zh/locks/swiss-round-cylinder",
+    "page_path_en": "/en/locks/swiss-round-cylinder",
+    "anchor": "measurements",
+    "image": "/assets/img/gallery/eu-26_schematic.png"
+  },
+  {
+    "fact_id": "fact-cylinder-uk-oval",
+    "topic": "cylinder_profile",
+    "name": {
+      "zh": "英国椭圆锁芯截面与中心距",
+      "en": "UK Oval Cylinder Profile & Centre Distance"
+    },
+    "value": "扁椭圆截面，中心距实测待核",
+    "unit": "mm",
+    "condition": {
+      "zh": "英国传统木门与早期多点锁齿轮箱",
+      "en": "UK legacy timber doors and early multipoint gearboxes"
+    },
+    "tier": "E",
+    "source_id": "src-field-measurement",
+    "family_ids": [
+      "uk-oval-cylinder"
+    ],
+    "page_path": "/zh/locks/uk-oval-cylinder",
+    "page_path_en": "/en/locks/uk-oval-cylinder",
+    "anchor": "measurements",
+    "image": "/assets/img/gallery/uk-04_real.jpg"
+  },
+  {
+    "fact_id": "fact-cylinder-exposure-clamp",
+    "topic": "dimension_measurement",
+    "name": {
+      "zh": "锁芯夹持式安装内侧最小外凸高",
+      "en": "Minimum Internal Cylinder Projection for Clamping"
+    },
+    "value": "≥ 3.0",
+    "unit": "mm",
+    "condition": {
+      "zh": "锁芯金属紧定夹持套件（如 Nuki 夹持底板）",
+      "en": "Metal clamping brackets around cylinder (e.g. Nuki clamp plate)"
+    },
+    "tier": "B",
+    "source_id": "src-nuki-spec",
+    "family_ids": [
+      "euro-cylinder-mortise"
+    ],
+    "page_path": "/zh/measure",
+    "page_path_en": "/en/measure",
+    "anchor": "3-锁芯长度",
+    "image": "/assets/img/gallery/eu-19_real.jpg"
+  },
+  {
+    "fact_id": "fact-cylinder-exposure-tape",
+    "topic": "dimension_measurement",
+    "name": {
+      "zh": "背胶贴装内侧锁芯外凸允许值",
+      "en": "Internal Cylinder Projection for Adhesive Mounting"
+    },
+    "value": "≤ 1.0",
+    "unit": "mm",
+    "condition": {
+      "zh": "内侧锁芯过平或凹进门扇表面时的工业背胶底板贴装",
+      "en": "Industrial adhesive backplate when cylinder is flush or indented"
+    },
+    "tier": "B",
+    "source_id": "src-nuki-spec",
+    "family_ids": [
+      "euro-cylinder-mortise"
+    ],
+    "page_path": "/zh/measure",
+    "page_path_en": "/en/measure",
+    "anchor": "3-锁芯长度",
+    "image": "/assets/img/gallery/eu-19_real.jpg"
+  },
+  {
+    "fact_id": "fact-knob-outer-diameter",
+    "topic": "dimension_measurement",
+    "name": {
+      "zh": "欧标内旋钮外径典型区间",
+      "en": "Typical Euro Thumbturn Outer Diameter"
+    },
+    "value": "28 ~ 34",
+    "unit": "mm",
+    "condition": {
+      "zh": "常见欧标带旋钮锁芯外端部",
+      "en": "Common thumbturn euro cylinder inner ends"
+    },
+    "tier": "B",
+    "source_id": "src-tedee-2022",
+    "family_ids": [
+      "euro-cylinder-mortise"
+    ],
+    "page_path": "/zh/measure",
+    "page_path_en": "/en/measure",
+    "anchor": "5-方轴",
+    "image": "/assets/img/gallery/eu-19_real.jpg"
+  },
+  {
+    "fact_id": "fact-knob-projection-height",
+    "topic": "dimension_measurement",
+    "name": {
+      "zh": "欧标内旋钮外凸高度典型区间",
+      "en": "Typical Euro Thumbturn Projection Height"
+    },
+    "value": "18 ~ 28",
+    "unit": "mm",
+    "condition": {
+      "zh": "旋钮转动包络与转接套爪配合空间",
+      "en": "Thumbturn envelope and adapter collar depth"
+    },
+    "tier": "B",
+    "source_id": "src-tedee-2022",
+    "family_ids": [
+      "euro-cylinder-mortise"
+    ],
+    "page_path": "/zh/measure",
+    "page_path_en": "/en/measure",
+    "anchor": "5-方轴",
+    "image": "/assets/img/gallery/eu-19_real.jpg"
+  },
+  {
+    "fact_id": "fact-backset-euro-standard",
+    "topic": "dimension_measurement",
+    "name": {
+      "zh": "欧标插芯锁常见背距",
+      "en": "Standard Euro Mortise Backset Values"
+    },
+    "value": "35 / 45 / 55 / 65",
+    "unit": "mm",
+    "condition": {
+      "zh": "DIN 18251 木门及窄边框型材门",
+      "en": "DIN 18251 timber doors and narrow-stile profile doors"
+    },
+    "tier": "C",
+    "source_id": "src-din-18251",
+    "family_ids": [
+      "euro-cylinder-mortise"
+    ],
+    "page_path": "/zh/measure",
+    "page_path_en": "/en/measure",
+    "anchor": "1-背距",
+    "image": "/assets/img/gallery/eu-19_real.jpg"
+  },
+  {
+    "fact_id": "fact-pz-multipoint-uk-pending",
+    "topic": "dimension_measurement",
+    "name": {
+      "zh": "英国多点联动锁 PZ 中心距 (待核实测)",
+      "en": "UK Multipoint Lock PZ Centre Distance (Pending Field Verification)"
+    },
+    "value": "92 (待现场复核实测)",
+    "unit": "mm",
+    "condition": {
+      "zh": "英国市场常见多点锁及复合门齿轮箱（需现场核查 92mm/68mm 分布）",
+      "en": "UK market multipoint lock gearboxes (pending verification of 92mm/68mm split)"
+    },
+    "tier": "E",
+    "source_id": "src-field-measurement",
+    "family_ids": [
+      "multipoint-upvc",
+      "uk-oval-cylinder"
+    ],
+    "page_path": "/zh/multipoint-locks",
+    "page_path_en": "/en/multipoint-locks",
+    "anchor": "pz-pending-note",
+    "image": "/assets/img/gallery/eu-20_real.jpg"
+  },
+  {
+    "fact_id": "fact-strike-pocket-depth-pending",
+    "topic": "dimension_measurement",
+    "name": {
+      "zh": "欧标门框扣盒深度 (待核实测)",
+      "en": "Euro Strike Box Pocket Depth (Pending Field Verification)"
+    },
+    "value": "未获取 (需实测)",
+    "unit": "mm",
+    "condition": {
+      "zh": "欧洲存量门框扣盒方舌避空槽深（防锁舌顶死）",
+      "en": "Pocket depth in European strike plates to prevent deadbolt bottoming out"
+    },
+    "tier": "E",
+    "source_id": "src-field-measurement",
+    "family_ids": [
+      "euro-cylinder-mortise"
+    ],
+    "page_path": "/zh/measure",
+    "page_path_en": "/en/measure",
+    "anchor": "4-面板",
+    "image": "/assets/img/gallery/eu-19_real.jpg"
+  },
+  {
+    "fact_id": "fact-deadbolt-thickness-euro",
+    "topic": "dimension_measurement",
+    "name": {
+      "zh": "欧标主锁舌端面厚度",
+      "en": "Euro Main Deadbolt Thickness"
+    },
+    "value": "10 ~ 12",
+    "unit": "mm",
+    "condition": {
+      "zh": "DIN 18251 标准伸出方舌截面厚度",
+      "en": "DIN 18251 standard extended deadbolt cross section"
+    },
+    "tier": "C",
+    "source_id": "src-din-18251",
+    "family_ids": [
+      "euro-cylinder-mortise"
+    ],
+    "page_path": "/zh/measure",
+    "page_path_en": "/en/measure",
+    "anchor": "4-面板",
+    "image": "/assets/img/gallery/eu-19_real.jpg"
+  },
+  {
+    "fact_id": "fact-door-gap-clearance",
+    "topic": "dimension_measurement",
+    "name": {
+      "zh": "门扇与门框净间隙公差",
+      "en": "Clearance Gap Between Door Leaf and Frame"
+    },
+    "value": "2.5 ~ 4.5",
+    "unit": "mm",
+    "condition": {
+      "zh": "保证锁舌顺畅伸缩且密封胶条适度压缩的标准间隙（需对照标准/法规正文）",
+      "en": "Standard clearance ensuring smooth bolt throw and weatherstrip compression (requires full-text standard verification)"
+    },
+    "tier": "C",
+    "source_id": "src-din-18251",
+    "family_ids": [
+      "euro-cylinder-mortise",
+      "multipoint-upvc"
+    ],
+    "page_path": "/zh/measure",
+    "page_path_en": "/en/measure",
+    "anchor": "6-门厚",
+    "image": "/assets/img/gallery/eu-19_real.jpg"
+  },
+  {
+    "fact_id": "fact-torque-en12209-key-max",
+    "topic": "torque_mechanical",
+    "name": {
+      "zh": "锁芯钥匙操作最大力矩 (EN 1303 分级表 / 需对照 EN 12209 正文)",
+      "en": "Key Operating Torque Benchmark (EN 1303 classification / Needs EN 12209 text check)"
+    },
+    "value": "≤ 1.5",
+    "unit": "N·m",
+    "condition": {
+      "zh": "EN 1303 锁芯扭矩测试要求为 ≤ 1.5 N·m；EN 12209 锁体整机操作扭矩待对照正文复核",
+      "en": "EN 1303 cylinder test specifies ≤ 1.5 N·m; EN 12209 full mortise operating torque pending standard text verification"
+    },
+    "tier": "C",
+    "source_id": "src-en-1303",
+    "family_ids": [
+      "euro-cylinder-mortise"
+    ],
+    "page_path": "/zh/euro-locks-overview",
+    "page_path_en": "/en/euro-locks-overview",
+    "anchor": "retrofit-matrix",
+    "image": "/assets/img/gallery/eu-19_real.jpg"
+  },
+  {
+    "fact_id": "fact-torque-nuki-calibrated",
+    "topic": "torque_mechanical",
+    "name": {
+      "zh": "Nuki Smart Lock 官方额定标定输出扭矩",
+      "en": "Nuki Smart Lock Rated Output Torque"
+    },
+    "value": "2.0",
+    "unit": "N·m",
+    "condition": {
+      "zh": "欧标后装智能电机标杆机型额定设计力矩",
+      "en": "Rated design torque for benchmark European retrofit smart lock"
+    },
+    "tier": "B",
+    "source_id": "src-nuki-spec",
+    "family_ids": [
+      "euro-cylinder-mortise"
+    ],
+    "page_path": "/zh/tedee-2022-smart-locks-compared",
+    "page_path_en": "/en/tedee-2022-smart-locks-compared",
+    "anchor": "tedee-matrix",
+    "image": "/assets/img/gallery/eu-19_real.jpg"
+  },
+  {
+    "fact_id": "fact-torque-tedee-benchmark-tested",
+    "topic": "torque_mechanical",
+    "name": {
+      "zh": "Tedee 2022 文章评测横测扭矩数据",
+      "en": "Tedee 2022 Benchmark Literature Torque Value"
+    },
+    "value": "≥ 1.2 (声称最高达 1.5)",
+    "unit": "N·m",
+    "condition": {
+      "zh": "Tedee 2022 年官方博客对四款主流智能锁横向评测数据",
+      "en": "Tedee 2022 comparative article evaluation across 4 smart locks"
+    },
+    "tier": "C",
+    "source_id": "src-tedee-2022",
+    "family_ids": [
+      "euro-cylinder-mortise"
+    ],
+    "page_path": "/zh/tedee-2022-smart-locks-compared",
+    "page_path_en": "/en/tedee-2022-smart-locks-compared",
+    "anchor": "tedee-matrix",
+    "image": "/assets/img/gallery/eu-19_real.jpg"
+  },
+  {
+    "fact_id": "fact-torque-tedee-go2-rated",
+    "topic": "torque_mechanical",
+    "name": {
+      "zh": "Tedee GO2 官方额定工作扭矩",
+      "en": "Tedee GO2 Official Rated Operating Torque"
+    },
+    "value": "1.6",
+    "unit": "N·m",
+    "condition": {
+      "zh": "Tedee GO2 干电池机型旋钮驱动额定扭矩",
+      "en": "Tedee GO2 dry-battery model rated thumbturn torque"
+    },
+    "tier": "B",
+    "source_id": "src-tedee-spec",
+    "family_ids": [
+      "euro-cylinder-mortise"
+    ],
+    "page_path": "/zh/tedee-2022-smart-locks-compared",
+    "page_path_en": "/en/tedee-2022-smart-locks-compared",
+    "anchor": "tedee-matrix",
+    "image": "/assets/img/gallery/eu-19_real.jpg"
+  },
+  {
+    "fact_id": "fact-torque-motor-blog-estimate",
+    "topic": "torque_mechanical",
+    "name": {
+      "zh": "电机厂商行业博客锁舌运行力矩估算",
+      "en": "Motor Manufacturer Blog Empirical Torque Estimates"
+    },
+    "value": "闩锁 0.3~0.6；死栓 0.8~1.5",
+    "unit": "N·m",
+    "condition": {
+      "zh": "微电机厂商博客规划经验范围（低可信度粗略参考）",
+      "en": "Micromotor vendor blog rule-of-thumb estimate (low confidence)"
+    },
+    "tier": "C",
+    "source_id": "src-motor-blog-ref",
+    "family_ids": [
+      "euro-cylinder-mortise"
+    ],
+    "page_path": "/zh/torque-current-estimate",
+    "page_path_en": "/en/torque-current-estimate",
+    "anchor": "empirical-benchmarks",
+    "image": "/assets/img/gallery/eu-19_real.jpg"
+  },
+  {
+    "fact_id": "fact-torque-weathered-door-pending",
+    "topic": "torque_mechanical",
+    "name": {
+      "zh": "老旧受潮门扇下沉卡阻实测扭矩 (待核实测)",
+      "en": "Weathered/Binding Door Real-World Torque (Pending Field Verification)"
+    },
+    "value": "未获取 (需实测)",
+    "unit": "N·m",
+    "condition": {
+      "zh": "温差变形或门框下沉导致锁舌错位擦框的极端阻力",
+      "en": "Extreme binding resistance due to thermal warping or sagging frames"
+    },
+    "tier": "E",
+    "source_id": "src-field-measurement",
+    "family_ids": [
+      "euro-cylinder-mortise",
+      "multipoint-upvc"
+    ],
+    "page_path": "/zh/torque-current-estimate",
+    "page_path_en": "/en/torque-current-estimate",
+    "anchor": "empirical-benchmarks",
+    "image": "/assets/img/gallery/eu-19_real.jpg"
+  },
+  {
+    "fact_id": "fact-mpl-handle-lift-prerequisite",
+    "topic": "torque_mechanical",
+    "name": {
+      "zh": "多点联动锁必须人工抬把手约束",
+      "en": "Multipoint Lock Manual Handle Lift Prerequisite"
+    },
+    "value": "电机仅驱动凸轮锁止，严禁直接电机驱动多点锁点连杆",
+    "unit": "状态特征",
+    "condition": {
+      "zh": "抬把手型多点锁（uPVC / 复合门 / Winkhaus / FUHR）（需对照标准/法规正文）",
+      "en": "Lever-operated multipoint locks (uPVC / composite / Winkhaus / FUHR) (requires full-text standard verification)"
+    },
+    "tier": "C",
+    "source_id": "src-en-12209",
+    "family_ids": [
+      "multipoint-upvc"
+    ],
+    "page_path": "/zh/multipoint-locks",
+    "page_path_en": "/en/multipoint-locks",
+    "anchor": "handle-lift-kinematics",
+    "image": "/assets/img/gallery/eu-20_real.jpg"
+  },
+  {
+    "fact_id": "fact-current-calc-single-point-basic",
+    "topic": "electrical_current",
+    "name": {
+      "zh": "基础版单点锁估算工作电流 (1.2 N·m / 10 rpm)",
+      "en": "Basic Single-Point Estimated Operating Current (1.2 N·m / 10 rpm)"
+    },
+    "value": "约 0.97",
+    "unit": "A",
+    "condition": {
+      "zh": "3.7V 锂电池供电，综合传动效率 η=35%，输出机械功率 1.26 W",
+      "en": "3.7V Li-ion battery, total efficiency η=35%, mechanical power 1.26 W"
+    },
+    "tier": "D",
+    "source_id": "src-current-estimate-formula",
+    "family_ids": [
+      "euro-cylinder-mortise"
+    ],
+    "page_path": "/zh/torque-current-estimate",
+    "page_path_en": "/en/torque-current-estimate",
+    "anchor": "model-calculation-table",
+    "image": "/assets/img/gallery/eu-19_real.jpg"
+  },
+  {
+    "fact_id": "fact-current-calc-euro-enhanced",
+    "topic": "electrical_current",
+    "name": {
+      "zh": "增强版标准欧标估算工作电流 (1.5 N·m / 10 rpm)",
+      "en": "Enhanced Euro Estimated Operating Current (1.5 N·m / 10 rpm)"
+    },
+    "value": "约 1.21",
+    "unit": "A",
+    "condition": {
+      "zh": "3.7V 锂电池供电，综合传动效率 η=35%，输出机械功率 1.57 W",
+      "en": "3.7V Li-ion battery, total efficiency η=35%, mechanical power 1.57 W"
+    },
+    "tier": "D",
+    "source_id": "src-current-estimate-formula",
+    "family_ids": [
+      "euro-cylinder-mortise",
+      "multipoint-upvc"
+    ],
+    "page_path": "/zh/torque-current-estimate",
+    "page_path_en": "/en/torque-current-estimate",
+    "anchor": "model-calculation-table",
+    "image": "/assets/img/gallery/eu-19_real.jpg"
+  },
+  {
+    "fact_id": "fact-current-calc-high-torque-resistant",
+    "topic": "electrical_current",
+    "name": {
+      "zh": "大扭矩抗阻版估算工作电流 (2.0 N·m / 10 rpm)",
+      "en": "High-Torque Anti-Binding Estimated Operating Current (2.0 N·m / 10 rpm)"
+    },
+    "value": "约 1.62",
+    "unit": "A",
+    "condition": {
+      "zh": "3.7V 锂电池供电，综合传动效率 η=35%，输出机械功率 2.09 W，要求电池内阻 <120mΩ",
+      "en": "3.7V Li-ion battery, total efficiency η=35%, mechanical power 2.09 W, cell ESR <120mΩ"
+    },
+    "tier": "D",
+    "source_id": "src-current-estimate-formula",
+    "family_ids": [
+      "euro-cylinder-mortise"
+    ],
+    "page_path": "/zh/torque-current-estimate",
+    "page_path_en": "/en/torque-current-estimate",
+    "anchor": "model-calculation-table",
+    "image": "/assets/img/gallery/eu-19_real.jpg"
+  },
+  {
+    "fact_id": "fact-current-calc-high-speed-cycle",
+    "topic": "electrical_current",
+    "name": {
+      "zh": "高速开锁工况估算峰值电流 (1.5 N·m / 20 rpm)",
+      "en": "High-Speed Cycle Estimated Peak Current (1.5 N·m / 20 rpm)"
+    },
+    "value": "约 2.43",
+    "unit": "A",
+    "condition": {
+      "zh": "3.7V 锂电池供电，综合传动效率 η=35%，输出机械功率 3.14 W，要求放电倍率 ≥2C",
+      "en": "3.7V Li-ion battery, total efficiency η=35%, mechanical power 3.14 W, discharge rate ≥2C"
+    },
+    "tier": "D",
+    "source_id": "src-current-estimate-formula",
+    "family_ids": [
+      "euro-cylinder-mortise"
+    ],
+    "page_path": "/zh/torque-current-estimate",
+    "page_path_en": "/en/torque-current-estimate",
+    "anchor": "model-calculation-table",
+    "image": "/assets/img/gallery/eu-19_real.jpg"
+  },
+  {
+    "fact_id": "fact-current-calc-low-speed-heavy-mpl",
+    "topic": "electrical_current",
+    "name": {
+      "zh": "低速重载多点版估算电流 (3.0 N·m / 5 rpm)",
+      "en": "Low-Speed Heavy MPL Estimated Current (3.0 N·m / 5 rpm)"
+    },
+    "value": "约 1.21",
+    "unit": "A",
+    "condition": {
+      "zh": "3.7V 锂电池供电，综合传动效率 η=35%，大减速比 (250:1+)，输出机械功率 1.57 W",
+      "en": "3.7V Li-ion battery, total efficiency η=35%, ratio 250:1+, mechanical power 1.57 W"
+    },
+    "tier": "D",
+    "source_id": "src-current-estimate-formula",
+    "family_ids": [
+      "multipoint-upvc"
+    ],
+    "page_path": "/zh/torque-current-estimate",
+    "page_path_en": "/en/torque-current-estimate",
+    "anchor": "model-calculation-table",
+    "image": "/assets/img/gallery/eu-20_real.jpg"
+  },
+  {
+    "fact_id": "fact-compliance-red-cybersecurity",
+    "topic": "compliance_cert",
+    "name": {
+      "zh": "RED 指令网络安全强制生效节点",
+      "en": "RED Directive Cybersecurity Mandatory Deadline"
+    },
+    "value": "2025 年 8 月起全面强制执行",
+    "unit": "强制时间节点",
+    "condition": {
+      "zh": "欧盟无线电设备指令 (RED) 授权法案及 EN 18031 标准系列（需对照标准/法规正文）",
+      "en": "EU Radio Equipment Directive (RED) Delegated Regulation & EN 18031 series (requires full-text standard verification)"
+    },
+    "tier": "B",
+    "source_id": "src-eu-red-cybersecurity",
+    "family_ids": [
+      "euro-cylinder-mortise"
+    ],
+    "page_path": "/zh/retrofit-index",
+    "page_path_en": "/en/retrofit-index",
+    "anchor": "node-7",
+    "image": "/assets/img/gallery/eu-19_real.jpg"
+  },
+  {
+    "fact_id": "fact-compliance-eu-cra-class1",
+    "topic": "compliance_cert",
+    "name": {
+      "zh": "欧盟 CRA 网络韧性法案重要产品 I 类节点",
+      "en": "EU CRA Cyber Resilience Act Important Class I Deadlines"
+    },
+    "value": "漏洞报告 2026-09-11；全面适用 2027-12-11",
+    "unit": "强制时间节点",
+    "condition": {
+      "zh": "欧盟 Cyber Resilience Act (Regulation (EU) 2024/2847)，智能锁列入重要产品 I 类（需对照标准/法规正文）",
+      "en": "Regulation (EU) 2024/2847, smart door locks classified under Important Class I (requires full-text standard verification)"
+    },
+    "tier": "B",
+    "source_id": "src-eu-cra-regulation",
+    "family_ids": [
+      "euro-cylinder-mortise"
+    ],
+    "page_path": "/zh/retrofit-index",
+    "page_path_en": "/en/retrofit-index",
+    "anchor": "node-7",
+    "image": "/assets/img/gallery/eu-19_real.jpg"
+  },
+  {
+    "fact_id": "fact-compliance-battery-removability",
+    "topic": "compliance_cert",
+    "name": {
+      "zh": "欧盟新电池法案便携电池可拆卸与可更换强制节点",
+      "en": "EU Battery Regulation Removability and Replaceability Deadline"
+    },
+    "value": "2027 年 2 月 18 日起强制生效",
+    "unit": "强制时间节点",
+    "condition": {
+      "zh": "Regulation (EU) 2023/1542 第 11 条，终端用户使用市售通用工具即可无损拆卸与更换（需对照标准/法规正文）",
+      "en": "Regulation (EU) 2023/1542 Article 11, end-user replaceable with commercial tools (requires full-text standard verification)"
+    },
+    "tier": "B",
+    "source_id": "src-eu-battery-regulation",
+    "family_ids": [
+      "euro-cylinder-mortise"
+    ],
+    "page_path": "/zh/retrofit-index",
+    "page_path_en": "/en/retrofit-index",
+    "anchor": "node-7",
+    "image": "/assets/img/gallery/eu-19_real.jpg"
+  },
+  {
+    "fact_id": "fact-compliance-battery-un383-iec",
+    "topic": "compliance_cert",
+    "name": {
+      "zh": "锂电池海空运与电气安全认证准入",
+      "en": "Lithium Battery UN 38.3 & IEC 62133-2 Compliance"
+    },
+    "value": "UN 38.3 + IEC 62133-2 强制通行",
+    "unit": "安全规范",
+    "condition": {
+      "zh": "全球出海含锂电池智能门锁空运、海运及整机电气安全必备认证（需对照标准/法规正文）",
+      "en": "Mandatory transport testing and safety certification for battery-powered smart hardware (requires full-text standard verification)"
+    },
+    "tier": "B",
+    "source_id": "src-iec-62133-un383",
+    "family_ids": [
+      "euro-cylinder-mortise"
+    ],
+    "page_path": "/zh/retrofit-index",
+    "page_path_en": "/en/retrofit-index",
+    "anchor": "node-7",
+    "image": "/assets/img/gallery/eu-19_real.jpg"
+  },
+  {
+    "fact_id": "fact-compliance-panic-egress-en179",
+    "topic": "compliance_cert",
+    "name": {
+      "zh": "欧洲紧急逃生与防火门防破坏规范",
+      "en": "European Panic Exit & Fire Door Safety Requirements"
+    },
+    "value": "严禁破坏机械瞬时退舌开门与阻碍闭门器完全闭合",
+    "unit": "强制安全警示",
+    "condition": {
+      "zh": "EN 179 / EN 1125 紧急疏散通道门与 EN 1634-1 防火防烟门（需对照标准/法规正文）",
+      "en": "EN 179 / EN 1125 emergency egress and EN 1634-1 fire/smoke resistance assemblies (requires full-text standard verification)"
+    },
+    "tier": "C",
+    "source_id": "src-en-179-1125",
+    "family_ids": [
+      "euro-cylinder-mortise"
+    ],
+    "page_path": "/zh/euro-locks-overview",
+    "page_path_en": "/en/euro-locks-overview",
+    "anchor": "safety-alert",
+    "image": "/assets/img/gallery/eu-19_real.jpg"
+  },
+  {
+    "fact_id": "fact-sensing-truth-table-4d",
+    "topic": "state_sensing",
+    "name": {
+      "zh": "四维状态真值表与已锁判定逻辑",
+      "en": "4D State Truth Table & Locking Logic"
+    },
+    "value": "必须同时满足输出轴到位、关门、完全入扣且多点锁就绪",
+    "unit": "真值判定准则",
+    "condition": {
+      "zh": "面向后装智能门锁状态感知（工程假设）",
+      "en": "Retrofit smart lock state estimation (engineering hypothesis)"
+    },
+    "tier": "D",
+    "source_id": "src-assa-switch-contacts",
+    "family_ids": [
+      "euro-cylinder-mortise",
+      "multipoint-upvc"
+    ],
+    "page_path": "/zh/state-sensing",
+    "page_path_en": "/en/state-sensing",
+    "anchor": "truth-table",
+    "image": "/assets/img/gallery/eu-19_real.jpg"
+  },
+  {
+    "fact_id": "fact-sensing-resistor-4state",
+    "topic": "state_sensing",
+    "name": {
+      "zh": "扣盒四态电阻编码防破坏监控原则",
+      "en": "4-State Resistor Coding Tamper-Proof Principles"
+    },
+    "value": "通过串并联基准电阻区分闭合、断开、断线与短路",
+    "unit": "设计原则",
+    "condition": {
+      "zh": "门框扣盒线路安全监控（工程假设）",
+      "en": "Strike pocket line supervision (engineering hypothesis)"
+    },
+    "tier": "D",
+    "source_id": "src-assa-switch-contacts",
+    "family_ids": [
+      "euro-cylinder-mortise"
+    ],
+    "page_path": "/zh/state-sensing",
+    "page_path_en": "/en/state-sensing",
+    "anchor": "resistor-coding",
+    "image": "/assets/img/gallery/eu-19_real.jpg"
+  },
+  {
+    "fact_id": "fact-frame-module-power-method",
+    "topic": "frame_module",
+    "name": {
+      "zh": "门框独立传感模块微瓦功耗估算模型",
+      "en": "Frame Sensing Module Microwatt Power Budget Methodology"
+    },
+    "value": "Q_day = I_sleep*24h + N_events*(I_sense*t_sense + I_tx*t_tx)",
+    "unit": "计算模板",
+    "condition": {
+      "zh": "原电池纽扣电池独立供电（工程假设，占位值待台架实测）",
+      "en": "Primary coin cell power (engineering hypothesis, bench data pending)"
+    },
+    "tier": "D",
+    "source_id": "src-current-estimate-formula",
+    "family_ids": [
+      "euro-cylinder-mortise"
+    ],
+    "page_path": "/zh/frame-module",
+    "page_path_en": "/en/frame-module",
+    "anchor": "power-budget",
+    "image": "/assets/img/gallery/eu-19_real.jpg"
+  },
+  {
+    "fact_id": "fact-drive-protection-drv8213-candidate",
+    "topic": "drive_protection",
+    "name": {
+      "zh": "TI DRV8213 电机驱动芯片台架实验候选",
+      "en": "TI DRV8213 Motor Driver Test-Bench Evaluation Candidate"
+    },
+    "value": "1.65V-11V 供电，集成 IPROPI 电流镜像与比较器停机锁存",
+    "unit": "芯片技术参数",
+    "condition": {
+      "zh": "实验室测试台架候选评估（明确声明不构成投板生产批准）",
+      "en": "Laboratory test bench candidate only (strictly not approved for production tape-out)"
+    },
+    "tier": "D",
+    "source_id": "src-ti-drv8213",
+    "family_ids": [
+      "euro-cylinder-mortise"
+    ],
+    "page_path": "/zh/drive-protection",
+    "page_path_en": "/en/drive-protection",
+    "anchor": "bench-candidate",
+    "image": "/assets/img/gallery/eu-19_real.jpg"
+  }
+]

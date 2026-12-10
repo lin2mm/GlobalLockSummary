@@ -1,0 +1,140 @@
+{
+  "id": "swiss-round-cylinder",
+  "status": "needs-review",
+  "regions": [
+    "Switzerland",
+    "Liechtenstein"
+  ],
+  "title": {
+    "en": "Swiss round cylinder (Ø22 mm Rundzylinder / RZ)",
+    "zh": "瑞士圆柱锁芯（Ø22 mm Rundzylinder / RZ）"
+  },
+  "aliases": {
+    "en": [
+      "Swiss round profile",
+      "Rundzylinder 22mm",
+      "RZ cylinder",
+      "Kaba round cylinder"
+    ],
+    "zh": [
+      "瑞士圆柱锁芯",
+      "22mm 圆柱锁芯",
+      "RZ 锁芯",
+      "Kaba 圆柱锁"
+    ]
+  },
+  "summary": {
+    "en": "The Swiss domestic building hardware standard characterized by a Ø22 mm cylindrical profile body with a bottom retaining rib. Governed historically by Kaba/ASSA ABLOY Swiss architecture, the cylinder is retained by a lateral fixing screw. While the Ø22 mm diameter is physically verified on ASSA ABLOY technical drawings, certain drawing callouts and retaining rib dimensions remain unverified and marked pending field audit.",
+    "zh": "瑞士本国极具代表性的建筑五金标准，特征为直径 Ø22 mm 的圆柱形锁芯主体并带有下部定位凸肋。历史上由 Kaba 及 ASSA ABLOY 瑞士体系主导，通过锁体侧面紧固螺钉固定。Ø22 mm 直径经 ASSA ABLOY 公开图纸交叉确认，但图纸中部分工程标注与下部凸肋具体公差仍未完全获取，标定为待核。"
+  },
+  "anatomy": {
+    "en": [
+      "Ø22 mm circular cylinder profile with bottom locating rib",
+      "Mortise lock case machined specifically for Swiss round profile cutouts",
+      "Standard Swiss backset (commonly 60 mm PZ)"
+    ],
+    "zh": [
+      "Ø22 mm 圆形柱体，下方带有定位导向凸肋",
+      "专门为瑞士圆柱孔冲裁的专用插芯锁体",
+      "瑞士标准常见背距与中心距"
+    ]
+  },
+  "measurements": [
+    {
+      "key": "cylinderLength",
+      "typical": {
+        "en": "65 mm total symmetrical (32.5 / 32.5 mm) or modular variants (Ø22 mm profile)",
+        "zh": "65 mm 对称总长（32.5 / 32.5 mm）或模块化加长（Ø22 mm 柱身）"
+      },
+      "tolerance": {
+        "en": "Exact profile fit; Ø22 mm outer diameter tolerance ±0.1 mm",
+        "zh": "精密开孔配合；Ø22 mm 外径公差 ±0.1 mm"
+      },
+      "how": {
+        "en": "Measure outer cylinder diameter with a caliper (must be 22 mm, not 17 mm DIN).",
+        "zh": "用游标卡尺测量锁芯圆柱外径（瑞士标准为 22 mm，欧标 DIN 为 17 mm）。"
+      }
+    },
+    {
+      "key": "doorThickness",
+      "typical": {
+        "en": "40–60 mm Swiss exterior and interior entrance doors",
+        "zh": "40–60 mm 瑞士入户门与室内门扇"
+      },
+      "tolerance": {
+        "en": "Matched to cylinder half-lengths",
+        "zh": "与锁芯内/外段长度匹配"
+      },
+      "how": {
+        "en": "Measure door leaf thickness across the lock case position.",
+        "zh": "测量锁体安装位置的门扇总厚度。"
+      }
+    },
+    {
+      "key": "centreDistance",
+      "typical": {
+        "en": "78 mm (Swiss standard PZ Entfernung)",
+        "zh": "78 mm（瑞士标准 PZ 锁芯至把手中心距）"
+      },
+      "tolerance": {
+        "en": "None — strict Swiss mortise standard",
+        "zh": "无公差——瑞士标准锁体严格规定"
+      },
+      "how": {
+        "en": "Measure distance between square spindle centre and cylinder centre.",
+        "zh": "测量方轴中心到圆柱锁芯中心孔距。"
+      }
+    }
+  ],
+  "measureOrder": [
+    "cylinderLength",
+    "centreDistance",
+    "doorThickness"
+  ],
+  "standards": [
+    "en-12209",
+    "en-1303"
+  ],
+  "retrofit": {
+    "architectures": [
+      "motor-on-thumbturn",
+      "integrated-cylinder"
+    ],
+    "notes": {
+      "en": "Nuki and Tedee offer dedicated Swiss Round (RZ) adapter brackets or replacement cylinders. Nuki provides an RZ adapter plate clamped onto the protruding 22mm cylinder.",
+      "zh": "Nuki 与 Tedee 均提供专用的瑞士圆柱（RZ）转接件或改装组件。Nuki 提供针对外露 22mm 锁芯的专用夹持底板，Tedee 则提供瑞士圆柱模块化替换芯。"
+    }
+  },
+  "faq": {
+    "en": [
+      {
+        "q": "Can I install a standard Euro DIN smart lock on a Swiss door?",
+        "a": "Directly no, because the Swiss cutout is Ø22 mm and standard Euro smart lock clamping bases are shaped for 17×33 mm teardrop euro profiles. A Swiss-specific adapter or replacement cylinder is mandatory."
+      },
+      {
+        "q": "Does Nuki Smart Lock support Swiss round cylinders?",
+        "a": "Yes. Nuki manufactures an official Swiss Round Profile (RZ) adapter plate (clamp/glue version) specifically designed for 22 mm round bodies."
+      }
+    ],
+    "zh": [
+      {
+        "q": "普通欧标智能锁能否直接装在瑞士门上？",
+        "a": "直接装不行。瑞士锁孔为 Ø22 mm 圆孔，而普通欧标后装电机的夹持底座是按 17×33 mm 水滴形设计的。必须选购专门的瑞士 RZ 转接底座或更换锁芯。"
+      },
+      {
+        "q": "Nuki 智能锁支持瑞士圆柱锁芯吗？",
+        "a": "支持。Nuki 官方提供 Swiss Round Profile (RZ) 专用转接件（夹持与贴胶双版本），针对 22 mm 圆形柱身量身定制。"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "ASSA ABLOY / KESO 22mm Swiss Round Cylinder Technical Dimensional Drawing",
+      "url": "https://www.keso.ch/en/products/mechanical-locking-systems/keso-8000omega2/"
+    },
+    {
+      "title": "Nuki Support – Installation on Swiss Round Profile (RZ) Cylinders",
+      "url": "https://support.nuki.io/hc/en-us/articles/360016462798-Installation-on-a-round-cylinder"
+    }
+  ]
+}
