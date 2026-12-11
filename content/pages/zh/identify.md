@@ -32,7 +32,7 @@ description: 面向门锁识别与现场安装人员：通过五问机械特征�
   </div>
 
   <div class="entry-page-nav-actions" style="display: flex; flex-wrap: wrap; gap: 0.75rem; align-items: center;">
-    <a class="btn btn-primary" href="/zh/measure.html" style="text-decoration: none;">下一步：获取精准量测指南 →</a>
+    <a class="btn btn-primary" href="/zh/measure.html" style="text-decoration: none;">现场流程分支：获取精准量测指南 →</a>
     <a class="btn btn-secondary" href="/zh/dimension-reference.html" style="text-decoration: none;">查阅尺寸基准表 →</a>
     <a class="btn btn-secondary" href="/zh/design-guide.html" style="text-decoration: none;">前往工程设计要点与工程假设指南 →</a>
     <a class="back-home-link" href="/zh/index.html" style="font-size: 0.85rem; color: #64748b; text-decoration: underline; margin-left: auto;">← 返回首页</a>
@@ -66,3 +66,11 @@ description: 面向门锁识别与现场安装人员：通过五问机械特征�
 ## 向导能力边界与置信度约束
 
 本向导仅作为现场快速排查工具，不能替代卡尺实测。五问向导推导出的结果属于工程概率匹配，需通过实际测量尺寸予以确认或排除；各项锁族数据按 [数据来源规范与可信度分级体系](sources-confidence.html) 执行官方资料核对。
+
+<div class="step-nav-footer" style="display: flex; justify-content: space-between; align-items: center; margin-top: 36px; padding-top: 18px; border-top: 2px solid #e2e8f0; font-size: 0.88rem;">
+  <a href="/zh/competitors" style="padding: 8px 16px; background: #f1f5f9; color: #0f172a; text-decoration: none; border-radius: 6px; font-weight: 600; border: 1px solid #cbd5e1;">&larr; 上一步</a>
+  <div style="display: flex; gap: 0.75rem; align-items: center;">
+    <a href="/zh/measure" style="padding: 8px 16px; background: #f1f5f9; color: #0f172a; text-decoration: none; border-radius: 6px; font-weight: 600; border: 1px solid #cbd5e1;">现场流程分支：获取精准量测指南 &rarr;</a>
+    <a href="/zh/dimension-reference" style="padding: 8px 16px; background: #2563eb; color: #ffffff; text-decoration: none; border-radius: 6px; font-weight: 600;">下一步: 2. 核对结构与尺寸 (安装包络与公差) &rarr;</a>
+  </div>
+</div>

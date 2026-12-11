@@ -32,8 +32,8 @@ description: 如何正确测量门锁——背距、中心距、锁芯两段长�
   </div>
 
   <div class="entry-page-nav-actions" style="display: flex; flex-wrap: wrap; gap: 0.75rem; align-items: center;">
-    <a class="btn btn-primary" href="/zh/dimension-reference.html" style="text-decoration: none;">下一步：查对尺寸基准表 →</a>
-    <a class="btn btn-secondary" href="/zh/identify.html" style="text-decoration: none;">回现场锁型排查向导 →</a>
+    <a class="btn btn-primary" href="/zh/dimension-reference.html" style="text-decoration: none;">下一步: 2. 核对结构与尺寸（合流到研发主链）→</a>
+    <a class="btn btn-secondary" href="/zh/identify.html" style="text-decoration: none;">← 上一步</a>
     <a class="btn btn-secondary" href="/zh/torque-current-estimate.html" style="text-decoration: none;">计算驱动参数 →</a>
     <a class="back-home-link" href="/zh/index.html" style="font-size: 0.85rem; color: #64748b; text-decoration: underline; margin-left: auto;">← 返回首页</a>
   </div>
@@ -128,3 +128,8 @@ description: 如何正确测量门锁——背距、中心距、锁芯两段长�
 
 **哪个测量导致最多的改造失败？**
 锁芯长度。它用两个数字表示，人们只记一个，结果夹爪离门面的距离就是错的。
+
+<div class="step-nav-footer" style="display: flex; justify-content: space-between; align-items: center; margin-top: 36px; padding-top: 18px; border-top: 2px solid #e2e8f0; font-size: 0.88rem;">
+  <a href="/zh/identify" style="padding: 8px 16px; background: #f1f5f9; color: #0f172a; text-decoration: none; border-radius: 6px; font-weight: 600; border: 1px solid #cbd5e1;">&larr; 上一步</a>
+  <a href="/zh/dimension-reference" style="padding: 8px 16px; background: #2563eb; color: #ffffff; text-decoration: none; border-radius: 6px; font-weight: 600;">下一步: 2. 核对结构与尺寸（合流到研发主链）&rarr;</a>
+</div>

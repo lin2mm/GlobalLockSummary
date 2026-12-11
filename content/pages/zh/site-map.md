@@ -71,7 +71,7 @@ lang: "zh"
         <div style="font-size: 0.92rem; font-weight: 700; color: #0f172a;">0 调研后装产品 →</div>
         <div style="font-size: 0.78rem; color: #64748b; margin-top: 2px;">标杆品牌代际演进与架构分类</div>
       </a>
-      <a href="/zh/design-guide.html" style="display: block; padding: 0.75rem 1rem; background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #0B1D47; border-radius: 4px; text-decoration: none; color: inherit;">
+      <a href="/zh/identify.html" style="display: block; padding: 0.75rem 1rem; background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #0B1D47; border-radius: 4px; text-decoration: none; color: inherit;">
         <div style="font-size: 0.72rem; font-weight: 800; color: #0B1D47;">步骤 1 · 构型</div>
         <div style="font-size: 0.92rem; font-weight: 700; color: #0f172a;">1 识别锁型 →</div>
         <div style="font-size: 0.78rem; color: #64748b; margin-top: 2px;">机械分类与排他红线识别</div>

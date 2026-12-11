@@ -10,6 +10,9 @@ lang: "zh"
   <div class="entry-page-purpose" style="font-size: 1.1rem; font-weight: 800; color: #0B1D47; margin-bottom: 0.75rem;">
     🎯 核心解决问题：我要设计、开发或改进一款智能锁（贯穿 7 步工程研发闭环）。
   </div>
+  <p style="font-size: 0.9rem; color: #b45309; background: #fef3c7; border: 1px solid #fde68a; border-radius: 6px; padding: 0.6rem 0.85rem; margin: 0 0 1rem; line-height: 1.5; font-weight: 600;">
+    本页定位：跨七步的工程设计要点与工程假设指南，不是七步中的某一步。按步骤进入，请回到研发流程。
+  </p>
   <p style="font-size: 0.9rem; color: #334155; line-height: 1.6; margin: 0 0 1rem;">
     本页为硬件决策主入口：涵盖锁型工程分类、动力选型、传动公差、状态传感与准入安规，串联完整研发流程。
   </p>
@@ -51,7 +54,7 @@ lang: "zh"
   </div>
 
 <div class="step-nav-header" style="background: #0f172a; color: #ffffff; padding: 8px 16px; border-radius: 6px; margin-bottom: 16px; display: flex; justify-content: space-between; align-items: center; font-size: 0.82rem;">
-  <span style="font-weight: 700; color: #38bdf8;">第 1 步 / 共 7 步 (研发闭环流程)</span>
+  <span style="font-weight: 700; color: #38bdf8;">跨七步指导层 (研发闭环流程)</span>
   <a href="/zh/site-map" style="color: #cbd5e1; text-decoration: underline;">查看全站 7 步地图 →</a>
 </div>
 
@@ -411,7 +414,6 @@ lang: "zh"
 </div>
 
 
-<div class="step-nav-footer" style="display: flex; justify-content: space-between; align-items: center; margin-top: 36px; padding-top: 18px; border-top: 2px solid #e2e8f0; font-size: 0.88rem;">
-  <a href="/zh/competitors" style="padding: 8px 16px; background: #f1f5f9; color: #0f172a; text-decoration: none; border-radius: 6px; font-weight: 600; border: 1px solid #cbd5e1;">&larr; 上一步</a>
-  <a href="/zh/dimension-reference" style="padding: 8px 16px; background: #2563eb; color: #ffffff; text-decoration: none; border-radius: 6px; font-weight: 600;">下一步: 2. 核对结构与尺寸 (安装包络与公差) &rarr;</a>
+<div class="step-nav-footer" style="display: flex; justify-content: flex-start; align-items: center; margin-top: 36px; padding-top: 18px; border-top: 2px solid #e2e8f0; font-size: 0.88rem;">
+  <a href="/zh/#engineering-start" style="padding: 8px 16px; background: #f1f5f9; color: #0f172a; text-decoration: none; border-radius: 6px; font-weight: 600; border: 1px solid #cbd5e1;">&larr; 返回研发流程</a>
 </div>
