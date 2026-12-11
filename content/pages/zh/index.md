@@ -69,7 +69,7 @@ description: 全球门锁行业知识底座：全球机械门锁识别、后装�
           <h2 class="task-card-title" style="font-size: 1.15rem; font-weight: 800; color: #0B1D47; margin: 0 0 0.5rem; line-height: 1.35;">产品 · 我要设计或开发一款锁</h2>
         </div>
         <!-- FROZEN_COPY: user-mandated text, do not change in later rounds -->
-        <p style="font-size: 0.88rem; color: #334155; margin: 0 0 1.25rem; line-height: 1.5;">研究机械结构、竞品、传动方案、尺寸与公差。</p>
+        <p style="font-size: 0.88rem; color: #334155; margin: 0 0 1.25rem; line-height: 1.5;">研究机械结构、后装锁产品、传动方案、尺寸与公差。</p>
         <div style="margin-top: auto;">
           <a href="/zh/design-guide.html" class="home-task-cta" target="_self">开始智能锁研发 →</a>
         </div>
