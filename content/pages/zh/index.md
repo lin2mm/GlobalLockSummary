@@ -204,6 +204,15 @@ description: 全球门锁行业知识底座：全球机械门锁识别、后装�
       <p class="r18-tree-desc">系统化后装工程研发链路：覆盖前期研究、方案设计、并行研发、集成装配到测试验证迭代：</p>
     </div>
 
+    <!-- 工程师设计要点：跨七步工程指导层 -->
+    <div class="home-guide-layer">
+      <a class="home-guide-link" href="/zh/design-guide.html">
+        <span class="home-guide-title">工程师设计要点</span>
+        <span class="home-guide-desc">贯穿七步研发流程的工程设计参考，帮助工程师核对机械结构、驱动传动、安装适配、安全约束与验证要求。</span>
+        <span class="home-guide-cta">查看工程师设计要点 →</span>
+      </a>
+    </div>
+
     <!-- 响应式正交树形图容器 (桌面 1144px 横向发散，<=900px 自适应纵向排列) -->
     <div class="r18-tree-container">
       <!-- Col 1: 前期分析 4 节点 -->
