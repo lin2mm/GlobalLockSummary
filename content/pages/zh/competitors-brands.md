@@ -16,7 +16,7 @@ lang: "zh"
   <div style="display: inline-block; padding: 3px 8px; background: #1e293b; border: 1px solid #334155; border-radius: 4px; font-size: 0.72rem; font-weight: 700; color: #38bdf8; text-transform: uppercase; margin-bottom: 10px;">
     Hardware Brand Archive
   </div>
-  <h1 style="margin: 0 0 10px; font-size: 1.75rem; font-weight: 800; letter-spacing: -0.02em; color: #ffffff;">全球后装智能锁标杆品牌档案库</h1>
+  <h1 style="margin: 0 0 10px; font-size: 1.75rem; font-weight: 800; letter-spacing: -0.02em; color: #ffffff;">后装锁品牌与代际矩阵</h1>
   <p style="margin: 0; font-size: 0.94rem; color: #cbd5e1; line-height: 1.5; max-width: 820px;">
     全面收录全球 8 大核心智能门锁品牌（Nuki、Tedee、Yale、Danalock、SwitchBot、LOQED、August、Level）的公司背景、创立年份、股权结构、主销市场与产品线。
   </p>
