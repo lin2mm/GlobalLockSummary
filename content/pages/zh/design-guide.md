@@ -34,7 +34,7 @@ lang: "zh"
   </div>
 
   <div class="entry-page-nav-actions" style="display: flex; flex-wrap: wrap; gap: 0.75rem; align-items: center;">
-    <a class="btn btn-primary" href="/zh/torque-current-estimate.html" style="text-decoration: none;">下一步：算扭矩与电流估算 →</a>
+    <a class="btn btn-primary" href="/zh/torque-current-estimate.html" style="text-decoration: none;">下一步：计算驱动参数 →</a>
     <a class="btn btn-secondary" href="/zh/competitors.html" style="text-decoration: none;">前置：看成熟后装锁总览 →</a>
     <a class="btn btn-secondary" href="/zh/site-map.html" style="text-decoration: none;">全站 7 步研发地图 →</a>
     <a class="back-home-link" href="/zh/index.html" style="font-size: 0.85rem; color: #64748b; text-decoration: underline; margin-left: auto;">← 返回首页</a>
@@ -59,11 +59,11 @@ lang: "zh"
   【本页重点】：确立欧标、美标、日标三大主流锁体改装判定逻辑，坚决避开英式 5 拨杆与防火逃生门排他红线。
 </div>
 
-  <!-- 分支 1：先认锁 -->
+  <!-- 分支 1：先识别锁型 -->
   <section class="guide-branch" id="branch-1" style="margin-bottom: 32px; border-bottom: 1px solid #e2e8f0; padding-bottom: 24px;">
     <h2 style="font-size: 1.1rem; color: #0f172a; border-left: 4px solid #2563eb; padding-left: 10px; margin-bottom: 12px;">
       <div style="margin-bottom:12px;"><a href="/zh/competitors" style="color:#2563eb; text-decoration:underline; font-weight:700;">⚡ 研发前置：看成熟后装锁 (Nuki/Tedee/Danalock/Yale) 如何适配与取舍 →</a></div>
-1. 先认锁：3 大主流门锁类别 + 1 行专项排除
+1. 先识别锁型：3 大主流门锁类别 + 1 行专项排除
     </h2>
     <p style="font-size: 0.88rem; color: #475569; margin-bottom: 14px;">
       <b>核心结论：</b>判断能否后装的第一步是识别机械机构驱动路径。欧标单点可通过夹爪或替换锁芯驱动；多点锁必须依赖人手抬把手预置锁点；非欧标需按截面选配转接法兰；专项机械锁与逃生门暂不支持直接后装。
@@ -413,5 +413,5 @@ lang: "zh"
 
 <div class="step-nav-footer" style="display: flex; justify-content: space-between; align-items: center; margin-top: 36px; padding-top: 18px; border-top: 2px solid #e2e8f0; font-size: 0.88rem;">
   <a href="/zh/competitors" style="padding: 8px 16px; background: #f1f5f9; color: #0f172a; text-decoration: none; border-radius: 6px; font-weight: 600; border: 1px solid #cbd5e1;">&larr; 上一步</a>
-  <a href="/zh/dimension-reference" style="padding: 8px 16px; background: #2563eb; color: #ffffff; text-decoration: none; border-radius: 6px; font-weight: 600;">下一步: 2. 查尺寸 (安装包络与公差) &rarr;</a>
+  <a href="/zh/dimension-reference" style="padding: 8px 16px; background: #2563eb; color: #ffffff; text-decoration: none; border-radius: 6px; font-weight: 600;">下一步: 2. 核对结构与尺寸 (安装包络与公差) &rarr;</a>
 </div>

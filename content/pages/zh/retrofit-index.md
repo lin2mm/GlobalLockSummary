@@ -98,14 +98,14 @@ slug: "retrofit-index.html"
 </details>
 <details class="tree-branch" id="s1" open style="margin-bottom: 16px; border: 1px solid #cbd5e1; border-radius: 8px; background: #ffffff; overflow: hidden;">
   <summary style="padding: 12px 16px; background: #f8fafc; font-weight: 700; font-size: 1.05rem; color: #0f172a; cursor: pointer; display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #e2e8f0;">
-    <span>🌳 1 认锁 (锁型与机构)</span>
+    <span>🌳 1 识别锁型 (锁型与机构)</span>
     <span style="font-size: 0.75rem; font-weight: 600; padding: 2px 8px; border-radius: 4px; background: #0284c715; color: #0284c7; border: 1px solid #0284c740;">
       官方资料 (已核实)
     </span>
   </summary>
   <div style="padding: 14px 18px;">
     <p style="margin: 0 0 12px; font-size: 0.86rem; color: #475569;">
-      <b>核心要点：</b>先认锁芯与锁体机构，区分欧标、北欧、瑞士、英标及多点联动。
+      <b>核心要点：</b>先识别锁芯与锁体机构，区分欧标、北欧、瑞士、英标及多点联动。
     </p>
     <div style="overflow-x: auto;">
       <ul class="tree-node-list" style="list-style: none; padding-left: 20px; margin: 0; position: relative;">

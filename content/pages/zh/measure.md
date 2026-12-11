@@ -34,7 +34,7 @@ description: 如何正确测量门锁——背距、中心距、锁芯两段长�
   <div class="entry-page-nav-actions" style="display: flex; flex-wrap: wrap; gap: 0.75rem; align-items: center;">
     <a class="btn btn-primary" href="/zh/dimension-reference.html" style="text-decoration: none;">下一步：查对尺寸基准表 →</a>
     <a class="btn btn-secondary" href="/zh/identify.html" style="text-decoration: none;">回现场锁型排查向导 →</a>
-    <a class="btn btn-secondary" href="/zh/torque-current-estimate.html" style="text-decoration: none;">算扭矩与电流 →</a>
+    <a class="btn btn-secondary" href="/zh/torque-current-estimate.html" style="text-decoration: none;">计算驱动参数 →</a>
     <a class="back-home-link" href="/zh/index.html" style="font-size: 0.85rem; color: #64748b; text-decoration: underline; margin-left: auto;">← 返回首页</a>
   </div>
 </div>

@@ -87,5 +87,5 @@ lang: "zh"
 </div>
 
 <div style="padding: 12px 16px; background: #f1f5f9; border-radius: 6px; font-size: 0.84rem; color: #475569;">
-  相关设计分支：<a href="/zh/design-guide#branch-1" style="color: #2563eb; text-decoration: underline;">分支 1: 认锁型与机构分类</a> · <a href="/zh/retrofit-index" style="color: #2563eb; text-decoration: underline;">改装设计全景索引树</a> · <a href="/zh/sources-confidence" style="color: #2563eb; text-decoration: underline;">数据可信度分级体系</a>
+  相关设计分支：<a href="/zh/design-guide#branch-1" style="color: #2563eb; text-decoration: underline;">分支 1: 识别锁型与机构分类</a> · <a href="/zh/retrofit-index" style="color: #2563eb; text-decoration: underline;">改装设计全景索引树</a> · <a href="/zh/sources-confidence" style="color: #2563eb; text-decoration: underline;">数据可信度分级体系</a>
 </div>

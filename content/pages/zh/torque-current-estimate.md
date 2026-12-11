@@ -150,7 +150,7 @@ slug: "torque-current-estimate.html"
 
 <div class="step-nav-footer" style="display: flex; justify-content: space-between; align-items: center; margin-top: 36px; padding-top: 18px; border-top: 2px solid #e2e8f0; font-size: 0.88rem;">
   <a href="/zh/dimension-reference" style="padding: 8px 16px; background: #f1f5f9; color: #0f172a; text-decoration: none; border-radius: 6px; font-weight: 600; border: 1px solid #cbd5e1;">&larr; 上一步</a>
-  <a href="/zh/state-sensing" style="padding: 8px 16px; background: #2563eb; color: #ffffff; text-decoration: none; border-radius: 6px; font-weight: 600;">下一步: 4. 配传感与门框 &rarr;</a>
+  <a href="/zh/state-sensing" style="padding: 8px 16px; background: #2563eb; color: #ffffff; text-decoration: none; border-radius: 6px; font-weight: 600;">下一步: 4. 设计传感与安装适配 &rarr;</a>
 </div>
 
 

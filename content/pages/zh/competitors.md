@@ -498,7 +498,7 @@ lang: "zh"
 
 <div class="step-nav-footer" style="display: flex; justify-content: space-between; align-items: center; margin-top: 36px; padding-top: 18px; border-top: 2px solid #e2e8f0; font-size: 0.88rem;">
   <span></span>
-  <a href="/zh/design-guide" style="padding: 8px 16px; background: #2563eb; color: #ffffff; text-decoration: none; border-radius: 6px; font-weight: 600;">下一步: 1. 认锁体 (3类锁型+排他红线) &rarr;</a>
+  <a href="/zh/design-guide" style="padding: 8px 16px; background: #2563eb; color: #ffffff; text-decoration: none; border-radius: 6px; font-weight: 600;">下一步: 1. 识别锁型 (3类锁型+排他红线) &rarr;</a>
 </div>
 
   <a href="/zh/competitors-august-wifi" style="padding: 16px; background: #ffffff; border: 1px solid #cbd5e1; border-radius: 8px; text-decoration: none; color: #0f172a; display: block; box-shadow: 0 1px 3px rgba(0,0,0,0.05);">

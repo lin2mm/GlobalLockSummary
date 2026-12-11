@@ -68,37 +68,37 @@ lang: "zh"
     <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 0.75rem;">
       <a href="/zh/competitors.html" style="display: block; padding: 0.75rem 1rem; background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #0B1D47; border-radius: 4px; text-decoration: none; color: inherit;">
         <div style="font-size: 0.72rem; font-weight: 800; color: #0B1D47;">步骤 0 · 调研</div>
-        <div style="font-size: 0.92rem; font-weight: 700; color: #0f172a;">0 看后装锁 →</div>
+        <div style="font-size: 0.92rem; font-weight: 700; color: #0f172a;">0 调研后装产品 →</div>
         <div style="font-size: 0.78rem; color: #64748b; margin-top: 2px;">标杆品牌代际演进与架构分类</div>
       </a>
       <a href="/zh/design-guide.html" style="display: block; padding: 0.75rem 1rem; background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #0B1D47; border-radius: 4px; text-decoration: none; color: inherit;">
         <div style="font-size: 0.72rem; font-weight: 800; color: #0B1D47;">步骤 1 · 构型</div>
-        <div style="font-size: 0.92rem; font-weight: 700; color: #0f172a;">1 认锁 →</div>
+        <div style="font-size: 0.92rem; font-weight: 700; color: #0f172a;">1 识别锁型 →</div>
         <div style="font-size: 0.78rem; color: #64748b; margin-top: 2px;">机械分类与排他红线识别</div>
       </a>
       <a href="/zh/dimension-reference.html" style="display: block; padding: 0.75rem 1rem; background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #0B1D47; border-radius: 4px; text-decoration: none; color: inherit;">
         <div style="font-size: 0.72rem; font-weight: 800; color: #0B1D47;">步骤 2 · 量测</div>
-        <div style="font-size: 0.92rem; font-weight: 700; color: #0f172a;">2 查尺寸 →</div>
+        <div style="font-size: 0.92rem; font-weight: 700; color: #0f172a;">2 核对结构与尺寸 →</div>
         <div style="font-size: 0.78rem; color: #64748b; margin-top: 2px;">安装包络与公差基准矩阵</div>
       </a>
       <a href="/zh/torque-current-estimate.html" style="display: block; padding: 0.75rem 1rem; background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #0B1D47; border-radius: 4px; text-decoration: none; color: inherit;">
         <div style="font-size: 0.72rem; font-weight: 800; color: #0B1D47;">步骤 3 · 动力</div>
-        <div style="font-size: 0.92rem; font-weight: 700; color: #0f172a;">3 算扭矩与电流 →</div>
+        <div style="font-size: 0.92rem; font-weight: 700; color: #0f172a;">3 计算驱动参数 →</div>
         <div style="font-size: 0.78rem; color: #64748b; margin-top: 2px;">动力总成模型与电机推导</div>
       </a>
       <a href="/zh/state-sensing.html" style="display: block; padding: 0.75rem 1rem; background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #0B1D47; border-radius: 4px; text-decoration: none; color: inherit;">
         <div style="font-size: 0.72rem; font-weight: 800; color: #0B1D47;">步骤 4 · 传感</div>
-        <div style="font-size: 0.92rem; font-weight: 700; color: #0f172a;">4 配传感与门框 →</div>
+        <div style="font-size: 0.92rem; font-weight: 700; color: #0f172a;">4 设计传感与安装适配 →</div>
         <div style="font-size: 0.78rem; color: #64748b; margin-top: 2px;">门框状态与传感器拓扑设计</div>
       </a>
       <a href="/zh/drive-protection.html" style="display: block; padding: 0.75rem 1rem; background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #0B1D47; border-radius: 4px; text-decoration: none; color: inherit;">
         <div style="font-size: 0.72rem; font-weight: 800; color: #0B1D47;">步骤 5 · 电路</div>
-        <div style="font-size: 0.92rem; font-weight: 700; color: #0f172a;">5 保安全与合规 →</div>
+        <div style="font-size: 0.92rem; font-weight: 700; color: #0f172a;">5 核查安全与合规 →</div>
         <div style="font-size: 0.78rem; color: #64748b; margin-top: 2px;">H 桥锁存保护与逃生防火</div>
       </a>
       <a href="/zh/open-items.html" style="display: block; padding: 0.75rem 1rem; background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #0B1D47; border-radius: 4px; text-decoration: none; color: inherit;">
         <div style="font-size: 0.72rem; font-weight: 800; color: #0B1D47;">步骤 6 · 验证</div>
-        <div style="font-size: 0.92rem; font-weight: 700; color: #0f172a;">6 做验证与测试 →</div>
+        <div style="font-size: 0.92rem; font-weight: 700; color: #0f172a;">6 实测验证 →</div>
         <div style="font-size: 0.78rem; color: #64748b; margin-top: 2px;">实验室台架与待核清单闭环</div>
       </a>
     </div>

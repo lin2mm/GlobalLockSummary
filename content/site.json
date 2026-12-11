@@ -228,11 +228,11 @@
       "step": 0,
       "slug": "competitors.html",
       "title": {
-        "zh": "0. 看后装锁 (8 大标杆品牌代际演进)",
+        "zh": "0. 调研后装产品 (8 大标杆品牌代际演进)",
         "en": "0. Benchmark Competitors (8 Brands & Lineage)"
       },
       "shortTitle": {
-        "zh": "0. 看后装锁",
+        "zh": "0. 调研后装产品",
         "en": "0. Competitors"
       },
       "target": {
@@ -248,11 +248,11 @@
       "step": 1,
       "slug": "design-guide.html",
       "title": {
-        "zh": "1. 认锁 (3 类锁型与排他红线)",
+        "zh": "1. 识别锁型 (3 类锁型与排他红线)",
         "en": "1. Identify Locks (3 Lock Types & Red Lines)"
       },
       "shortTitle": {
-        "zh": "1. 认锁",
+        "zh": "1. 识别锁型",
         "en": "1. Identify"
       },
       "target": {
@@ -268,11 +268,11 @@
       "step": 2,
       "slug": "dimension-reference.html",
       "title": {
-        "zh": "2. 查尺寸 (安装包络与公差基准)",
+        "zh": "2. 核对结构与尺寸 (安装包络与公差基准)",
         "en": "2. Measure Dimensions (Envelope & Tolerances)"
       },
       "shortTitle": {
-        "zh": "2. 查尺寸",
+        "zh": "2. 核对结构与尺寸",
         "en": "2. Dimensions"
       },
       "target": {
@@ -288,11 +288,11 @@
       "step": 3,
       "slug": "torque-current-estimate.html",
       "title": {
-        "zh": "3. 算扭矩与电流 (动力总成模型)",
+        "zh": "3. 计算驱动参数 (动力总成模型)",
         "en": "3. Calculate Torque & Current (Powertrain Model)"
       },
       "shortTitle": {
-        "zh": "3. 算扭矩与电流",
+        "zh": "3. 计算驱动参数",
         "en": "3. Torque & Current"
       },
       "target": {
@@ -308,11 +308,11 @@
       "step": 4,
       "slug": "state-sensing.html",
       "title": {
-        "zh": "4. 配传感与门框 (四维状态检测)",
+        "zh": "4. 设计传感与安装适配 (四维状态检测)",
         "en": "4. State Sensing & Strike Module (4D Truth Table)"
       },
       "shortTitle": {
-        "zh": "4. 配传感与门框",
+        "zh": "4. 设计传感与安装适配",
         "en": "4. Sensing & Frame"
       },
       "target": {
@@ -328,11 +328,11 @@
       "step": 5,
       "slug": "drive-protection.html",
       "title": {
-        "zh": "5. 保安全与合规 (逃生防火与电路锁存)",
+        "zh": "5. 核查安全与合规 (逃生防火与电路锁存)",
         "en": "5. Drive Protection & Compliance (Safety & Circuit)"
       },
       "shortTitle": {
-        "zh": "5. 保安全与合规",
+        "zh": "5. 核查安全与合规",
         "en": "5. Protection & Safety"
       },
       "target": {
@@ -348,11 +348,11 @@
       "step": 6,
       "slug": "open-items.html",
       "title": {
-        "zh": "6. 做验证与测试 (台架与待核清单闭环)",
+        "zh": "6. 实测验证 (台架与待核清单闭环)",
         "en": "6. Verification & Test (Bench & Open Items)"
       },
       "shortTitle": {
-        "zh": "6. 做验证与测试",
+        "zh": "6. 实测验证",
         "en": "6. Verification"
       },
       "target": {

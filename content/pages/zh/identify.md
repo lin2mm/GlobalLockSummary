@@ -34,7 +34,7 @@ description: 面向门锁识别与现场安装人员：通过五问机械特征�
   <div class="entry-page-nav-actions" style="display: flex; flex-wrap: wrap; gap: 0.75rem; align-items: center;">
     <a class="btn btn-primary" href="/zh/measure.html" style="text-decoration: none;">下一步：获取精准量测指南 →</a>
     <a class="btn btn-secondary" href="/zh/dimension-reference.html" style="text-decoration: none;">查阅尺寸基准表 →</a>
-    <a class="btn btn-secondary" href="/zh/design-guide.html" style="text-decoration: none;">前往认锁研发指南 →</a>
+    <a class="btn btn-secondary" href="/zh/design-guide.html" style="text-decoration: none;">前往工程设计要点与工程假设指南 →</a>
     <a class="back-home-link" href="/zh/index.html" style="font-size: 0.85rem; color: #64748b; text-decoration: underline; margin-left: auto;">← 返回首页</a>
   </div>
 </div>
