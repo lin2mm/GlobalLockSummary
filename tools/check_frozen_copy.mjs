@@ -222,6 +222,32 @@ for (const scopeCfg of config.forbiddenScopes) {
         }
       }
     }
+  } else if (scopeName === 'all-zh') {
+    // Zero-tolerance forbidden check across all visible text of _site/zh/ and _site/index.html
+    for (const f of zhHtmlFiles) {
+      const rel = path.relative(SITE_DIR, f).replace(/\\/g, '/');
+      const raw = fs.readFileSync(f, 'utf8');
+      const normAll = decodeAndNormalize(stripTags(raw));
+      for (const term of scopeCfg.terms) {
+        const normTerm = decodeAndNormalize(term);
+        let p = 0;
+        while ((p = normAll.indexOf(normTerm, p)) !== -1) {
+          let isFalsePositive = false;
+          if (term === '认锁' && p > 0) {
+            const charBefore = normAll[p - 1];
+            if (['确', '辨', '默', '否'].includes(charBefore)) {
+              isFalsePositive = true;
+            }
+          }
+          if (!isFalsePositive) {
+            errors.push(`[FORBIDDEN IN ALL-ZH] Term "${term}" appeared in visible text of ${rel}`);
+            failureCount++;
+            globalHits++;
+          }
+          p += normTerm.length;
+        }
+      }
+    }
   } else if (scopeName === 'inner-legacy') {
     // Scan inner pages (excluding home zh/index.html & index.html) body only
     // Use word boundary filtering to exclude false-positive substrings like "确认锁"
