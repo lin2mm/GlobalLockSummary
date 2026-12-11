@@ -1,5 +1,5 @@
 ---
-title: "全球后装智能锁标杆品牌档案库"
+title: "后装锁品牌与代际矩阵"
 description: "收录全球 8 大标杆智能锁品牌（Nuki, Tedee, Yale, Danalock, SwitchBot, LOQED, August, Level）的企业沿革、股权结构、主要市场与硬件产品线。"
 slug: "competitors-brands.html"
 lang: "zh"

@@ -141,7 +141,7 @@ lang: "zh"
       <summary style="font-weight: 700; color: #0B1D47; cursor: pointer; margin-bottom: 0.5rem;">⚡ 后装锁与标杆方案</summary>
       <ul style="margin: 0; padding-left: 1.25rem; font-size: 0.85rem; color: #334155; line-height: 1.8;">
         <li><a href="/zh/competitors.html">主流后装锁工程对比总览</a> (12 款横评)</li>
-        <li><a href="/zh/competitors-brands.html">8 大标杆品牌代际演进</a></li>
+        <li><a href="/zh/competitors-brands.html">后装锁品牌与代际矩阵</a></li>
         <li><a href="/zh/competitor-reviews.html">全球对比与文献索引</a> (15 篇文献)</li>
         <li><a href="/zh/patent-avoidance.html">公开专利规避设计参考</a> <span style="font-size: 0.7rem; color: #64748b;">(非法律意见)</span></li>
       </ul>

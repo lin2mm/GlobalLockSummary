@@ -225,9 +225,7 @@
   },
   {
     "url": "/competitors-brands",
-    "title": {
-      "zh": "全球后装智能锁标杆品牌档案库"
-    },
+    "title": "后装锁品牌与代际矩阵",
     "stage": 0,
     "relatedStages": [
       0
@@ -4865,9 +4863,7 @@
   },
   {
     "url": "/zh/competitors-brands",
-    "title": {
-      "zh": "全球后装智能锁标杆品牌档案库"
-    },
+    "title": "后装锁品牌与代际矩阵",
     "stage": 0,
     "relatedStages": [
       0
