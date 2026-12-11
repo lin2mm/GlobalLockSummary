@@ -127,7 +127,7 @@ lang: "zh"
     <details open style="border: 1px solid #e2e8f0; border-radius: 6px; padding: 0.75rem; background: #f8fafc;">
       <summary style="font-weight: 700; color: #0B1D47; cursor: pointer; margin-bottom: 0.5rem;">📐 产品工程与设计规范</summary>
       <ul style="margin: 0; padding-left: 1.25rem; font-size: 0.85rem; color: #334155; line-height: 1.8;">
-        <li><a href="/zh/design-guide.html">智能锁研发工程指南</a> (七步方法论)</li>
+        <li><a href="/zh/design-guide.html">工程师设计要点</a> (七步方法论)</li>
         <li><a href="/zh/dimension-reference.html">尺寸与公差基准矩阵</a> (包络与配合)</li>
         <li><a href="/zh/torque-current-estimate.html">扭矩与电流估算器</a> (动力学公式)</li>
         <li><a href="/zh/state-sensing.html">四维状态检测拓扑</a> (门位与锁舌)</li>

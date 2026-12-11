@@ -512,7 +512,7 @@
   {
     "url": "/design-guide",
     "title": {
-      "zh": "智能锁硬件工程师设计要点与工程假设指南"
+      "zh": "工程师设计要点"
     },
     "stage": 1,
     "relatedStages": [
@@ -5150,7 +5150,7 @@
   {
     "url": "/zh/design-guide",
     "title": {
-      "zh": "智能锁硬件工程师设计要点与工程假设指南"
+      "zh": "工程师设计要点"
     },
     "stage": 1,
     "relatedStages": [

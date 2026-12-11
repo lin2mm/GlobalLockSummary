@@ -2519,7 +2519,7 @@ function buildLlmsTxt() {
     'measure.html': lang === 'zh' ? '测量' : 'Measure',
     'photo.html': lang === 'zh' ? '拍照量尺寸' : 'Photo measuring',
     'euro-locks-overview.html': lang === 'zh' ? '欧洲锁型统计与图片总览' : 'European Locks Overview & Statistics',
-    'design-guide.html': lang === 'zh' ? '后装设计参考指南' : 'Retrofit Design Guide',
+    'design-guide.html': lang === 'zh' ? '工程师设计要点' : 'Retrofit Design Guide',
     'sources-confidence.html': lang === 'zh' ? '数据来源与可信度分级体系' : 'Sources & Confidence Framework',
     'retrofit-index.html': lang === 'zh' ? '后装智能锁改装设计全景索引树' : 'Retrofit Master Index Tree',
     'multipoint-locks.html': lang === 'zh' ? '多点联动锁机制与后装条件' : 'Multipoint Locks Kinematics',

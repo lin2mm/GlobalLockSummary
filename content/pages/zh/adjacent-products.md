@@ -7,7 +7,7 @@ lang: "zh"
 
 <div class="category-top-nav" style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px; padding-bottom: 12px; border-bottom: 1px solid #e2e8f0;">
   <a class="category-top-nav__back" href="/zh/design-guide" style="text-decoration: none; font-size: 0.88rem; font-weight: 600; color: #0f172a;">
-    ← 返回后装设计参考指南 (Design Guide)
+    ← 返回工程师设计要点 (Design Guide)
   </a>
   <span style="font-size: 0.82rem; color: #64748b; font-family: ui-monospace, monospace;">ADJACENT-SYSTEMS · CC BY 4.0</span>
 </div>
