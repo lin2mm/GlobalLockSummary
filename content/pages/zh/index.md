@@ -398,18 +398,3 @@ description: 全球门锁行业知识底座：全球机械门锁识别、后装�
     </a>
   </div>
 </section>
-
-<!-- 相关工程资料 -->
-<section class="home-section" aria-label="相关工程资料" style="margin-bottom: 2rem;">
-  <div style="border: 1px solid #cbd5e1; border-radius: 8px; padding: 1.25rem 1.5rem; background: #ffffff;">
-    <h3 style="font-size: 1.05rem; font-weight: 700; color: #0B1D47; margin: 0 0 0.75rem;">相关工程资料</h3>
-    <ul style="margin: 0; padding-left: 1.25rem; font-size: 0.9rem; line-height: 1.8; color: #334155;">
-      <li><a href="/zh/competitors-brands.html" style="color: #2563eb; text-decoration: underline; font-weight: 600;">后装锁品牌与代际矩阵</a></li>
-      <li><a href="/zh/data.html" style="color: #2563eb; text-decoration: underline; font-weight: 600;">开放数据与机器可读文件下载</a></li>
-      <li><a href="/zh/engineering-matrices.html" style="color: #2563eb; text-decoration: underline; font-weight: 600;">三大统一工程矩阵 (Engineering Matrices: M1, M2, M3)</a></li>
-      <li><a href="/zh/extended-resources.html" style="color: #2563eb; text-decoration: underline; font-weight: 600;">全球门锁与非欧区域扩展资料库</a></li>
-      <li><a href="/zh/knowledge-map.html" style="color: #2563eb; text-decoration: underline; font-weight: 600;">全球门锁工程知识地图 (Engineering Knowledge Map)</a></li>
-    </ul>
-  </div>
-</section>
-

@@ -351,6 +351,9 @@ lang: "zh"
 </div>
 
 
+
+相关页面：[📊 海外电商代表性防盗机械锁兼容性条目统计 (本库收录)](/zh/bestseller-matrix.html)；[三大统一工程矩阵 (Engineering Matrices: M1, M2, M3)](/zh/engineering-matrices.html)；[📚 出海门锁五金与智能化改造工程词典](/zh/glossary.html)
+
 <div class="step-nav-footer" style="display: flex; justify-content: space-between; align-items: center; margin-top: 36px; padding-top: 18px; border-top: 2px solid #e2e8f0; font-size: 0.88rem;">
   <div style="display: flex; gap: 0.75rem; align-items: center;">
     <a href="/zh/identify" style="padding: 8px 16px; background: #f1f5f9; color: #0f172a; text-decoration: none; border-radius: 6px; font-weight: 600; border: 1px solid #cbd5e1;">&larr; 上一步</a>

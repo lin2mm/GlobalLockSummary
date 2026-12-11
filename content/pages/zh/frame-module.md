@@ -118,3 +118,5 @@ lang: "zh"
 <div style="padding: 12px 16px; background: #f1f5f9; border-radius: 6px; font-size: 0.84rem; color: #475569;">
   相关设计分支：<a href="/zh/design-guide#branch-4" style="color: #2563eb; text-decoration: underline;">分支 4: 电机驱动与减速比</a> · <a href="/zh/retrofit-index" style="color: #2563eb; text-decoration: underline;">改装设计全景索引树</a> · <a href="/zh/sources-confidence" style="color: #2563eb; text-decoration: underline;">数据可信度分级体系</a>
 </div>
+
+相关页面：[门框独立传感模组设计与微瓦功耗方案](/zh/doorframe-sensor-module.html)

@@ -292,3 +292,4 @@ lang: "zh"
   </table>
 </div>
 
+相关页面：[全球门锁与非欧区域扩展资料库](/zh/extended-resources.html)
